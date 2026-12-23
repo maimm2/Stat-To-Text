@@ -234,7 +234,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_75.csv")
+    df = pd.read_csv("./tables/table_75.csv")
     # Convert columns to numeric where possible
     for col in ["occupancy_rate", "avg_nightly_rate", "bookings_month", "cancellation_rate", "staff_count", "star_level"]:
         df[col] = pd.to_numeric(df[col], errors="coerce")

@@ -1,6 +1,6 @@
 
 [ERROR] Script exited with code 1
-  File "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-OSS-20B/c.checking_statements/python_code_table_35.py", line 1
+  File "./GPT-OSS-20B/c.checking_statements/python_code_table_35.py", line 1
     Could you please provide the list of statements that need to be evaluated against the CSV data?
           ^^^
 SyntaxError: invalid syntax

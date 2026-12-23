@@ -227,7 +227,7 @@ def stmt_20(df):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_71.csv")
+    df = pd.read_csv("./tables/table_71.csv")
     # Convert numeric columns
     numeric_cols = ["age", "bp_systolic", "bp_diastolic", "cholesterol_mg_dl", "bmi"]
     for col in numeric_cols:

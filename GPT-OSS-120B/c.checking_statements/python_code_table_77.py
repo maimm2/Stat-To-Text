@@ -244,7 +244,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_77.csv")
+    df = pd.read_csv("./tables/table_77.csv")
     # Standardize zone strings
     df["zone"] = df["zone"].astype(str).str.lower().str.strip()
     # Convert numeric columns

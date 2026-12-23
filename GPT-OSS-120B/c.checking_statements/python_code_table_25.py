@@ -226,7 +226,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_25.csv")
+    df = pd.read_csv("./tables/table_25.csv")
     # Convert columns that should be numeric
     numeric_cols = ["occupancy_rate", "avg_nightly_rate", "bookings_month",
                     "cancellation_rate", "staff_count", "star_level"]

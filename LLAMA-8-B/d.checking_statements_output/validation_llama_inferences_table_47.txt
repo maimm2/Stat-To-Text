@@ -25,12 +25,12 @@ ValueError: Buffer dtype mismatch, expected 'Python object' but got 'double'
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_47.py", line 543, in <module>
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_47.csv")
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_47.py", line 537, in main
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_47.py", line 543, in <module>
+    main("./tables/table_47.csv")
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_47.py", line 537, in main
     truth, explanation = func(df)
                          ^^^^^^^^
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_47.py", line 45, in stmt_2
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_47.py", line 45, in stmt_2
     viol = local[local["zone"] == "industrial" & local["avg_humidity"] <= 61.8]
                                   ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
   File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/common.py", line 76, in new_method

@@ -238,7 +238,7 @@ def stmt_20(df: pd.DataFrame):
     return exists, expl
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_4.csv")
+    df = pd.read_csv("./tables/table_4.csv")
 
     # Convert numeric columns safely
     numeric_cols = ["household_size", "monthly_income_k", "rent_k", "utility_cost", "vehicle_count"]

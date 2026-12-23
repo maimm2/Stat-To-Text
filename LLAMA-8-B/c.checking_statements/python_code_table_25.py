@@ -510,4 +510,4 @@ def main(file_path: str):
         print_result(num, description, truth, explanation)
 
 if __name__ == "__main__":
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_25.csv")
+    main("./tables/table_25.csv")

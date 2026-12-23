@@ -21,7 +21,7 @@ def stmt_2(df: pd.DataFrame):
     return truth, explanation
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_8.csv")
+    df = pd.read_csv("./tables/table_8.csv")
 
     # Convert likely numeric columns safely.
     for col in df.columns:

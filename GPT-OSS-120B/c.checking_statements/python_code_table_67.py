@@ -219,7 +219,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_67.csv")
+    df = pd.read_csv("./tables/table_67.csv")
     # Convert numeric columns
     numeric_cols = ["avg_temp_c", "avg_humidity", "pm25", "noise_db", "foot_traffic", "power_use_kwh"]
     for col in numeric_cols:

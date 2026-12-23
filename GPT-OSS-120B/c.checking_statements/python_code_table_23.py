@@ -238,7 +238,7 @@ def stmt_20(df):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_23.csv")
+    df = pd.read_csv("./tables/table_23.csv")
     # Standardize string columns
     df["vehicle_type"] = df["vehicle_type"].astype(str).str.lower()
     df["weather"] = df["weather"].astype(str).str.lower()

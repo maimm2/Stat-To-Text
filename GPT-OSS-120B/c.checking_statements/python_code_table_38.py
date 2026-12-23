@@ -234,7 +234,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_38.csv")
+    df = pd.read_csv("./tables/table_38.csv")
 
     # Convert numeric columns
     numeric_cols = ["farm_id", "acreage", "yield_tons", "irrigation_hours_week",

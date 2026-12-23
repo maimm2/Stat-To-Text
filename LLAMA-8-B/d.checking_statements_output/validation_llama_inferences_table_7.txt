@@ -13,12 +13,12 @@ TypeError: unsupported operand type(s) for &: 'float' and 'bool'
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 544, in <module>
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_7.csv")
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 538, in main
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 544, in <module>
+    main("./tables/table_7.csv")
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 538, in main
     truth, explanation = func(df)
                          ^^^^^^^^
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 46, in stmt_2
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 46, in stmt_2
     viol = local[local["zone"] == "residential"] & (local["avg_humidity"] > 58.8)
            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
   File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/common.py", line 76, in new_method

@@ -237,7 +237,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_50.csv")
+    df = pd.read_csv("./tables/table_50.csv")
 
     # Convert numeric columns
     numeric_cols = ["grade_level", "study_hours_week", "attendance_rate", "test_score"]

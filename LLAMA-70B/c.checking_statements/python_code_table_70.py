@@ -540,4 +540,4 @@ def main(file_path: str):
         print_result(num, description, truth, explanation)
 
 if __name__ == "__main__":
-    main("./GPT-3-Tables/table_70.csv")
+    main("./tables/table_70.csv")

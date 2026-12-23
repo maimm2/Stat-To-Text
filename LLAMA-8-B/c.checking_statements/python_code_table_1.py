@@ -587,4 +587,4 @@ def main(file_path: str):
         print_result(num, description, truth, explanation)
 
 if __name__ == "__main__":
-    main("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_1.csv")
+    main("./tables/table_1.csv")

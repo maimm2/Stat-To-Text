@@ -250,7 +250,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_6.csv")
+    df = pd.read_csv("./tables/table_6.csv")
 
     # Convert numeric columns safely
     numeric_cols = ['age', 'games_played', 'minutes_per_game', 'points_per_game', 'assists_per_game', 'rebounds_per_game']

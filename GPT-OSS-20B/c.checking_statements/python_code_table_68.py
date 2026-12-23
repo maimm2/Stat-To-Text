@@ -240,7 +240,7 @@ def stmt_20(df: pd.DataFrame):
         return False, f"Only {count} out of {total} non-organic farms use > 700 kg fertilizer."
 
 def main():
-    path = "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_68.csv"
+    path = "./tables/table_68.csv"
     df = pd.read_csv(path)
 
     # Convert numeric columns

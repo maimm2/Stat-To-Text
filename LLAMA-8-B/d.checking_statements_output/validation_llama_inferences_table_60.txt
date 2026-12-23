@@ -17,12 +17,12 @@ Statement 4: TRUE
 
 [ERROR] Script exited with code 1
 Traceback (most recent call last):
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 521, in <module>
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_60.csv")
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 515, in main
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 521, in <module>
+    main("./tables/table_60.csv")
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 515, in main
     truth, explanation = func(df)
                          ^^^^^^^^
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 110, in stmt_5
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 110, in stmt_5
     truth = bool(local["test_score"] != 100).all()
             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 1577, in __nonzero__

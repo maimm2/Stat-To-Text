@@ -1,6 +1,6 @@
 
 [ERROR] Script exited with code 1
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_56.py", line 65
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_56.py", line 65
     truth = local["games_played"] > 60.0).all()
                                         ^
 SyntaxError: unmatched ')'

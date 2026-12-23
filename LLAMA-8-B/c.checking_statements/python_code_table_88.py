@@ -553,4 +553,4 @@ def print_result(statement_no: int, description: str, truth: bool, explanation: 
     print(f"  - Explanation: {explanation}")
 
 if __name__ == "__main__":
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_88.csv")
+    main("./tables/table_88.csv")

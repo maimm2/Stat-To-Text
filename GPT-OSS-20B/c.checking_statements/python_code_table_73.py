@@ -17,7 +17,7 @@ def stmt_2(df: pd.DataFrame):
     return False, "No statement provided for evaluation."
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_73.csv")
+    df = pd.read_csv("./tables/table_73.csv")
 
     # Convert likely numeric columns safely.
     for col in df.columns:

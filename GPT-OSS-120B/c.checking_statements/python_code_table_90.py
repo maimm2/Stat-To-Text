@@ -232,7 +232,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_90.csv")
+    df = pd.read_csv("./tables/table_90.csv")
 
     # Convert numeric columns
     for col in ["grade_level", "study_hours_week", "attendance_rate", "test_score"]:

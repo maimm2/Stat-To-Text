@@ -566,4 +566,4 @@ def main(file_path: str):
 
 if __name__ == "__main__":
     import sys
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_98.csv")
+    main("./tables/table_98.csv")

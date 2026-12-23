@@ -241,7 +241,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_36.csv")
+    df = pd.read_csv("./tables/table_36.csv")
     # Convert numeric columns
     for col in ["age", "games_played", "minutes_per_game", "points_per_game",
                 "assists_per_game", "rebounds_per_game"]:

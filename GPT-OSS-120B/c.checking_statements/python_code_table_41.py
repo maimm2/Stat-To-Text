@@ -238,7 +238,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_41.csv")
+    df = pd.read_csv("./tables/table_41.csv")
     df = _prepare_df(df)
 
     checks = [

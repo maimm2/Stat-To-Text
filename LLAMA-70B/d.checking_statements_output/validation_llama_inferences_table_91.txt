@@ -2,7 +2,7 @@
 [ERROR] Script exited with code 1
 Traceback (most recent call last):
   File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_91.py", line 526, in <module>
-    main("./GPT-3-Tables/table_91.csv")
+    main("./tables/table_91.csv")
   File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_91.py", line 522, in main
     description = func.__doc__.strip()
                   ^^^^^^^^^^^^^^^^^^

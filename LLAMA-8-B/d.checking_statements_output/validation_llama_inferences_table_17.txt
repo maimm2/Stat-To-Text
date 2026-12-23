@@ -19,12 +19,12 @@ Statement 4: FALSE
 
 [ERROR] Script exited with code 1
 Traceback (most recent call last):
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 515, in <module>
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_17.csv")
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 509, in main
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 515, in <module>
+    main("./tables/table_17.csv")
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 509, in main
     truth, explanation = func(df)
                          ^^^^^^^^
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 114, in stmt_5
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 114, in stmt_5
     preview = zones[(zones.eq("industrial") & zones.eq("downtown"))].to_dict(orient="records")
               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.12/dist-packages/pandas/util/_decorators.py", line 333, in wrapper

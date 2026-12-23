@@ -210,7 +210,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_12.csv")
+    df = pd.read_csv("./tables/table_12.csv")
     # Convert numeric columns safely
     for col in ["monthly_sales_k", "transactions", "avg_basket_size", "staff_count", "customer_satisfaction"]:
         df[col] = pd.to_numeric(df[col], errors="coerce")

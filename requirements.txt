@@ -1,0 +1,7 @@
+pandas
+torch
+transformers>=4.55.0
+accelerate
+# gpt-oss only (MXFP4 kernels)
+kernels>=0.12.0,<0.15.0
+triton==3.4.0

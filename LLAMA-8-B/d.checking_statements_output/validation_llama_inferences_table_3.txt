@@ -1,12 +1,12 @@
 
 [ERROR] Script exited with code 1
 Traceback (most recent call last):
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_3.py", line 554, in <module>
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_3.csv")
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_3.py", line 548, in main
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_3.py", line 554, in <module>
+    main("./tables/table_3.csv")
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_3.py", line 548, in main
     truth, explanation = func(df)
                          ^^^^^^^^
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_3.py", line 18, in stmt_1
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_3.py", line 18, in stmt_1
     local["vehicle_type"] = local["vehicle_type"].str.isin(["truck", "van", "bus"])
                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AttributeError: 'StringMethods' object has no attribute 'isin'

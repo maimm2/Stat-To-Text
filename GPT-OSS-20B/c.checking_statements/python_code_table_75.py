@@ -210,7 +210,7 @@ def stmt_20(df: pd.DataFrame):
     return False, f"{len(viol)} hotels violate the rule (staff counts: {', '.join(map(str, viol['staff_count'].tolist()))})."
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_75.csv")
+    df = pd.read_csv("./tables/table_75.csv")
 
     # Convert numeric columns safely
     numeric_cols = ["occupancy_rate", "avg_nightly_rate", "bookings_month",

@@ -274,7 +274,7 @@ def stmt_20(df: pd.DataFrame):
         return False, f"{len(viol)} employees with rating 4.5 violate remote days rule (IDs: {ids})."
 
 def main():
-    df = pd.read_csv("/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_29.csv")
+    df = pd.read_csv("./tables/table_29.csv")
 
     # Convert numeric columns safely
     for col in df.columns:

@@ -6,7 +6,7 @@ Statement 1: TRUE
 [ERROR] Script exited with code 1
 Traceback (most recent call last):
   File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_89.py", line 533, in <module>
-    main("./GPT-3-Tables/table_89.csv")
+    main("./tables/table_89.csv")
   File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_89.py", line 527, in main
     truth, explanation = func(df)
                          ^^^^^^^^

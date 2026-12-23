@@ -13,12 +13,12 @@ Statement 3: FALSE
 
 [ERROR] Script exited with code 1
 Traceback (most recent call last):
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 557, in <module>
-    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_23.csv")
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 551, in main
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 557, in <module>
+    main("./tables/table_23.csv")
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 551, in main
     truth, explanation = func(df)
                          ^^^^^^^^
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 92, in stmt_4
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 92, in stmt_4
     truth = bool(local["delay_minutes"] < 20).all()
             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 1577, in __nonzero__

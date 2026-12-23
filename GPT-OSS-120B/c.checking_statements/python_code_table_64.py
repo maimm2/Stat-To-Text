@@ -191,7 +191,7 @@ def stmt_20(df):
     return False, f"{len(viol)} size‑6 households exceed 9.2k (max: {viol['monthly_income_k'].max()}k)."
 
 def main():
-    df = pd.read_csv("./GPT-3-Tables/table_64.csv")
+    df = pd.read_csv("./tables/table_64.csv")
     # Convert numeric columns where possible
     numeric_cols = ["household_size", "monthly_income_k", "rent_k", "utility_cost", "vehicle_count"]
     for col in numeric_cols:

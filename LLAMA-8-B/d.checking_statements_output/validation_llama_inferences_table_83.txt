@@ -1,6 +1,6 @@
 
 [ERROR] Script exited with code 1
-  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_83.py", line 115
+  File "./LLAMA-8-B/c.checking_statements/python_code_table_83.py", line 115
     expl = f"Found {len(local[local['delay_minutes'].gt(30]))} vehicles with a delay of 30 minutes or more. Violating rows: {preview}."
                                                           ^
 SyntaxError: closing parenthesis ']' does not match opening parenthesis '('

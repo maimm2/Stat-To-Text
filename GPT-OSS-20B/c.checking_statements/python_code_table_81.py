@@ -255,7 +255,7 @@ def stmt_20(df: pd.DataFrame):
     return truth, expl
 
 def main():
-    path = "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_81.csv"
+    path = "./tables/table_81.csv"
     df = pd.read_csv(path)
 
     # Convert numeric columns
