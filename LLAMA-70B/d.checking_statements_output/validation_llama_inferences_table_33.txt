@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All vehicles in the table have a distance traveled of over 90 km.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one van in the table that traveled over 200 km.
+  - Explanation: Found at least one van that traveled over 200 km.
+
+Statement 3: TRUE
+  - 3. Most vehicles in the table have an average speed of over 50 kph.
+  - Explanation: Most vehicles have an average speed of over 50 kph.
+
+Statement 4: TRUE
+  - 4. If a vehicle is a truck, then its fuel used is over 10 liters.
+  - Explanation: No violations found. Checked 6 trucks.
+
+Statement 5: TRUE
+  - 5. No vehicle in the table has a delay of over 30 minutes and clear weather.
+  - Explanation: No vehicle has a delay of over 30 minutes and clear weather.
+
+Statement 6: TRUE
+  - 6. All buses in the table have a fuel used of over 7 liters.
+  - Explanation: All buses have a fuel used of over 7 liters.
+
+Statement 7: TRUE
+  - 7. There exists at least one vehicle in the table that traveled over 240 km and had a delay of over 20 minutes.
+  - Explanation: Found at least one vehicle that traveled over 240 km and had a delay of over 20 minutes.
+
+Statement 8: TRUE
+  - 8. Most vehicles in the table have a delay of over 10 minutes.
+  - Explanation: Most vehicles have a delay of over 10 minutes.
+
+Statement 9: TRUE
+  - 9. If a vehicle is a van, then its average speed is less than 65 kph.
+  - Explanation: No violations found. Checked 4 vans.
+
+Statement 10: TRUE
+  - 10. All vehicles in the table with a distance traveled of over 200 km have a delay of over 15 minutes.
+  - Explanation: No violations found. Checked 4 vehicles.
+
+Statement 11: TRUE
+  - 11. There exists at least one truck in the table that traveled over 220 km and had a delay of over 15 minutes.
+  - Explanation: Found at least one truck that traveled over 220 km and had a delay of over 15 minutes.
+
+Statement 12: FALSE
+  - 12. No vehicle in the table has a fuel used of over 40 liters and an average speed of over 60 kph.
+  - Explanation: Found 1 vehicles with a fuel used of over 40 liters and an average speed of over 60 kph. Vehicles: [{'fuel_used_l': 40.3, 'avg_speed_kph': 61.6}].
+
+Statement 13: TRUE
+  - 13. Most vehicles in the table have a fuel used of over 5 liters.
+  - Explanation: Most vehicles have a fuel used of over 5 liters.
+
+Statement 14: TRUE
+  - 14. If a vehicle is a bus, then its distance traveled is over 100 km.
+  - Explanation: No violations found. Checked 5 buses.
+
+Statement 15: TRUE
+  - 15. All vehicles in the table with a delay of over 25 minutes have a fuel used of over 10 liters.
+  - Explanation: No violations found. Checked 2 vehicles.
+
+Statement 16: TRUE
+  - 16. There exists at least one vehicle in the table that traveled over 160 km and had a delay of over 20 minutes.
+  - Explanation: Found at least one vehicle that traveled over 160 km and had a delay of over 20 minutes.
+
+Statement 17: TRUE
+  - 17. Most vehicles in the table have an average speed of over 55 kph.
+  - Explanation: Most vehicles have an average speed of over 55 kph.
+
+Statement 18: TRUE
+  - 18. If a vehicle is a truck, then its distance traveled is over 90 km.
+  - Explanation: No violations found. Checked 6 trucks.
+
+Statement 19: TRUE
+  - 19. No vehicle in the table has a fuel used of over 30 liters and an average speed of over 65 kph.
+  - Explanation: No vehicle has a fuel used of over 30 liters and an average speed of over 65 kph.
+
+Statement 20: FALSE
+  - 20. All vehicles in the table with a distance traveled of over 140 km have a delay of over 5 minutes.
+  - Explanation: Found 1 violating vehicles. Violating vehicles: [{'distance_km': 162.6, 'delay_minutes': 4}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All vehicles in the data have a distance traveled of less than 250 km.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one van that traveled a distance of over 200 km.
+  - Explanation: Found at least one van that traveled a distance of over 200 km.
+
+Statement 3: TRUE
+  - 3. Most vehicles in the data have an average speed of less than 65 kph.
+  - Explanation: Most vehicles have an average speed of less than 65 kph.
+
+Statement 4: TRUE
+  - 4. If a vehicle is a bus, then its fuel used is greater than 20 liters.
+  - Explanation: No violations found. Checked 6 buses.
+
+Statement 5: TRUE
+  - 5. No trucks in the data have a delay time of more than 22 minutes.
+  - Explanation: No trucks have a delay time of more than 22 minutes.
+
+Statement 6: FALSE
+  - 6. All vehicles that traveled in clear weather have a delay time of less than 22 minutes.
+  - Explanation: Found 2 violating rows. Violating rows: [{'weather': 'clear', 'delay_minutes': 22}, {'weather': 'clear', 'delay_minutes': 22}].
+
+Statement 7: TRUE
+  - 7. There exists at least one vehicle that traveled in windy weather and had a delay time of 16 minutes.
+  - Explanation: Found at least one vehicle that traveled in windy weather and had a delay time of 16 minutes.
+
+Statement 8: TRUE
+  - 8. Most vehicles in the data have a fuel used of less than 30 liters.
+  - Explanation: Most vehicles have a fuel used of less than 30 liters.
+
+Statement 9: TRUE
+  - 9. If a vehicle is a van, then its average speed is less than 70 kph.
+  - Explanation: No violations found. Checked 4 vans.
+
+Statement 10: TRUE
+  - 10. All vehicles that traveled a distance of over 200 km have a fuel used of more than 15 liters.
+  - Explanation: All vehicles that traveled a distance of over 200 km have a fuel used of more than 15 liters.
+
+Statement 11: TRUE
+  - 11. There exists at least one bus that traveled a distance of over 180 km.
+  - Explanation: Found at least one bus that traveled a distance of over 180 km.
+
+Statement 12: TRUE
+  - 12. No vehicles in the data have an average speed of more than 70 kph.
+  - Explanation: No vehicles have an average speed of more than 70 kph.
+
+Statement 13: TRUE
+  - 13. All trucks in the data have a distance traveled of less than 240 km.
+  - Explanation: All trucks have a distance traveled of less than 240 km.
+
+Statement 14: TRUE
+  - 14. Most vehicles in the data have a delay time of less than 20 minutes.
+  - Explanation: Most vehicles have a delay time of less than 20 minutes.
+
+Statement 15: TRUE
+  - 15. If a vehicle traveled in rainy weather, then its delay time is greater than 10 minutes.
+  - Explanation: No violations found. Checked 0 vehicles that traveled in rainy weather.
+
+Statement 16: TRUE
+  - 16. There exists at least one vehicle that traveled in cloudy weather and had a delay time of 4 minutes.
+  - Explanation: Found at least one vehicle that traveled in cloudy weather and had a delay time of 4 minutes.
+
+Statement 17: TRUE
+  - 17. All vehicles that have a fuel used of more than 40 liters have a distance traveled of over 150 km.
+  - Explanation: All vehicles that have a fuel used of more than 40 liters have a distance traveled of over 150 km.
+
+Statement 18: TRUE
+  - 18. No buses in the data have a fuel used of less than 20 liters.
+  - Explanation: No buses have a fuel used of less than 20 liters.
+
+Statement 19: TRUE
+  - 19. Most vehicles in the data have an average speed of more than 45 kph.
+  - Explanation: Most vehicles have an average speed of more than 45 kph.
+
+Statement 20: TRUE
+  - 20. If a vehicle is a truck, then its fuel used is greater than 10 liters.
+  - Explanation: No violations found. Checked 5 trucks.

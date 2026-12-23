@@ -1,0 +1,20 @@
+1. All hotels in the dataset have an occupancy rate between 65% and 88.4%.
+2. There exists at least one hotel in Denver with an occupancy rate less than 70%.
+3. Most hotels in the dataset have an average nightly rate greater than $120.
+4. If a hotel is in Atlanta, then its occupancy rate is greater than 80%.
+5. No hotel in the dataset has a cancellation rate greater than 15.2% and an occupancy rate greater than 80%.
+6. All hotels with a star level of 5 have an average nightly rate greater than $175.
+7. There exists at least one hotel in Phoenix with a staff count greater than 40.
+8. Most hotels in the dataset have a bookings month greater than 700.
+9. If a hotel is in Boston, then its average nightly rate is greater than $110.
+10. No hotel in the dataset has an occupancy rate greater than 85% and a cancellation rate less than 8%.
+11. All hotels with a star level of 3 have an occupancy rate less than 80%.
+12. There exists at least one hotel in Chicago with a staff count less than 35.
+13. Most hotels in the dataset have a cancellation rate less than 12%.
+14. If a hotel is in Denver, then its average nightly rate is greater than $170.
+15. No hotel in the dataset has a bookings month greater than 1000 and a cancellation rate greater than 12%.
+16. All hotels with a star level of 4 have an occupancy rate greater than 75%.
+17. There exists at least one hotel in Atlanta with a staff count greater than 40.
+18. Most hotels in the dataset have an occupancy rate greater than 70%.
+19. If a hotel is in Phoenix, then its average nightly rate is greater than $140.
+20. No hotel in the dataset has a staff count less than 30 and an occupancy rate greater than 80%.

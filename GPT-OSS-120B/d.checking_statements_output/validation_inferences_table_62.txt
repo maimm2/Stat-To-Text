@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the west region have monthly sales between 98.9k and 125.6k.
+  - Explanation: All 4 west stores satisfy the range.
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the east region with monthly sales above 150k.
+  - Explanation: Found 2 matching store(s).
+
+Statement 3: TRUE
+  - 3. There exists at least one store with average basket size above 65.
+  - Explanation: Found 1 store(s) with basket size >65.
+
+Statement 4: TRUE
+  - 4. Most stores have customer satisfaction of at least 4.0.
+  - Explanation: 8/15 stores meet the threshold.
+
+Statement 5: TRUE
+  - 5. If a store is in the north region, then its monthly sales are at least 74.7k.
+  - Explanation: All 5 north stores have sales >=74.7k.
+
+Statement 6: TRUE
+  - 6. If a store has staff count greater than 20, then its customer satisfaction is at most 4.4.
+  - Explanation: All 4 stores with >20 staff satisfy satisfaction <=4.4.
+
+Statement 7: TRUE
+  - 7. No store in the south region has customer satisfaction below 3.6.
+  - Explanation: All 3 south stores have satisfaction >=3.6.
+
+Statement 8: TRUE
+  - 8. All stores with transactions above 2500 have average basket size above 60.
+  - Explanation: All 1 high‑transaction stores have basket size >60.
+
+Statement 9: TRUE
+  - 9. If a store's average basket size is below 50, then its customer satisfaction is at least 4.1.
+  - Explanation: All 2 low‑basket stores meet satisfaction >=4.1.
+
+Statement 10: TRUE
+  - 10. No store has monthly sales exceeding 200k.
+  - Explanation: All stores have sales <=200k.
+
+Statement 11: TRUE
+  - 11. Most stores have staff count of 20 or fewer.
+  - Explanation: 11/15 stores have staff <=20.
+
+Statement 12: TRUE
+  - 12. If a store is in the east region, then its average basket size is between 60 and 63.5.
+  - Explanation: All 3 east stores satisfy the basket size range.
+
+Statement 13: TRUE
+  - 13. All stores with customer satisfaction of 3.9 have monthly sales between 98.9k and 144.2k.
+  - Explanation: All 3 stores with satisfaction 3.9 meet the sales range.
+
+Statement 14: TRUE
+  - 14. There exists at least one store with average basket size exactly 63.4.
+  - Explanation: Found 2 matching store(s).
+
+Statement 15: TRUE
+  - 15. If a store's monthly sales are above 150k, then its customer satisfaction is at least 4.0.
+  - Explanation: All 5 high‑sales stores have satisfaction >=4.0.
+
+Statement 16: TRUE
+  - 16. No store in the north region has average basket size above 64.
+  - Explanation: All 5 north stores have basket size <=64.
+
+Statement 17: TRUE
+  - 17. All stores with staff count of 20 have customer satisfaction of at least 3.9.
+  - Explanation: All 2 stores with 20 staff meet satisfaction >=3.9.
+
+Statement 18: TRUE
+  - 18. There exists at least one store with monthly sales exactly 125.6k.
+  - Explanation: Found 1 matching store(s).
+
+Statement 19: TRUE
+  - 19. There exists at least one store with staff count of 26.
+  - Explanation: Found 1 matching store(s).
+
+Statement 20: TRUE
+  - 20. If a store is in the west region, then its customer satisfaction is at most 4.1.
+  - Explanation: All 4 west stores have satisfaction <=4.1.

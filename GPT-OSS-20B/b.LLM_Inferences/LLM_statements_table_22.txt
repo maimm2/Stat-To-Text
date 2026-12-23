@@ -1,0 +1,318 @@
+analysisWe need 20 statements about the dataset. The dataset is about stores: store_id, region, monthly_sales_k, transactions, avg_basket_size, staff_count, customer_satisfaction. We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific to 1-2 individuals. Avoid redundancy. Use meaningful relationships.
+
+Let's analyze data:
+
+Rows:
+
+1 B022001 east 141.5 1898 67.1 25 3.8
+2 B022002 east 119.0 2574 66.3 16 4.5
+3 B022003 north 131.4 2531 62.1 12 4.7
+4 B022004 north 79.0 2571 66.1 16 4.3
+5 B022005 south 90.6 2515 56.8 16 4.5
+6 B022006 west 82.3 2495 56.9 11 4.1
+7 B022007 west 123.6 1568 59.2 19 4.5
+8 B022008 west 100.8 1456 62.9 12 3.7
+9 B022009 east 151.1 2558 67.9 12 4.8
+10 B022010 west 75.6 2287 51.6 14 4.5
+11 B022011 west 114.3 2233 57.0 22 4.1
+12 B022012 south 145.8 2162 50.4 22 4.2
+13 B022013 south 166.3 1496 67.6 24 4.4
+14 B022014 west 132.1 1920 53.0 21 3.8
+15 B022015 south 177.9 1681 48.6 23 4.3
+
+We can compute some stats: Regions: east (3 stores), north (2), south (4), west (6). Let's list each store's monthly_sales_k, transactions, avg_basket_size, staff_count, customer_satisfaction.
+
+We need statements like: "All stores in the east region have monthly sales above 100k" etc. Let's check.
+
+East stores: B022001 141.5, B022002 119.0, B022009 151.1. All >100. So statement: All east stores have monthly sales above 100k. True.
+
+North: B022003 131.4, B022004 79.0. Not all >100. So can't say all north >100. But we can say "At least one north store has monthly sales below 100k" (B022004). Or "Most north stores have monthly sales above 100k" (1 out of 2). That's 50% not majority. So maybe "Exactly one north store has monthly sales below 100k". That's true.
+
+South: B022005 90.6, B022012 145.8, B022013 166.3, B022015 177.9. So 3 out of 4 >100. So majority. So "Most south stores have monthly sales above 100k". True.
+
+West: B022006 82.3, B022007 123.6, B022008 100.8, B022010 75.6, B022011 114.3, B022014 132.1. So 4 out of 6 >100. So majority. So "Most west stores have monthly sales above 100k". True.
+
+We can also talk about transactions: maybe "All stores have at least 1456 transactions" but check min: B022008 1456, B022007 1568, B022010 2287, etc. So min is 1456. So "All stores have at least 1456 transactions". True.
+
+But we need to be careful: B022008 has 1456, B022007 1568, B022010 2287, B022011 2233, B022014 1920, B022009 2558, B022002 2574, B022003 2531, B022004 2571, B022005 2515, B022006 2495, B022012 2162, B022013 1496, B022015 1681. So min 1456. So yes.
+
+We can also talk about avg_basket_size: maybe "All stores have avg basket size above 50". Check min: B022010 51.6, B022015 48.6. So B022015 is below 50. So not all. But "Most stores have avg basket size above 55". Let's count: >55: B022001 67.1, B022002 66.3, B022003 62.1, B022004 66.1, B022005 56.8, B022006 56.9, B022007 59.2, B022008 62.9, B022009 67.9, B022010 51.6 (no), B022011 57.0, B022012 50.4 (no), B022013 67.6, B022014 53.0 (no), B022015 48.6 (no). So 10 out of 15 >55. So majority. So "Most stores have avg basket size above 55". True.
+
+Staff count: maybe "All stores have at least 11 staff". Min staff: B022006 11. So yes. "All stores have at least 11 staff members". True.
+
+Customer satisfaction: maybe "All stores have customer satisfaction above 3.5". Min: B022008 3.7, B022014 3.8, B022001 3.8. So yes. "All stores have customer satisfaction above 3.5". True.
+
+We can also talk about relationships: e.g., "Stores with higher monthly sales tend to have higher staff counts" but need to be factual. We can check correlation: maybe "All stores with monthly sales above 150k have staff count of at least 19". Let's check: above 150k: B022009 151.1 staff 12, B022013 166.3 staff 24, B022015 177.9 staff 23. So B022009 staff 12 <19. So not true.
+
+Maybe "All stores with monthly sales above 150k have customer satisfaction above 4.3". Check: B022009 4.8, B022013 4.4, B022015 4.3. So yes, all above 4.3. So statement: "All stores with monthly sales above 150k have customer satisfaction above 4.3". True.
+
+Also "All stores with staff count above 20 have monthly sales above 100k". Let's check: staff >20: B022001 25 sales 141.5 >100, B022007 19 not >20, B022011 22 sales 114.3 >100, B022012 22 sales 145.8 >100, B022013 24 sales 166.3 >100, B022014 21 sales 132.1 >100, B022015 23 sales 177.9 >100. So all >20 have >100. So statement: "All stores with more than 20 staff have monthly sales above 100k". True.
+
+Also "All stores with customer satisfaction below 4.0 have avg basket size below 55". Let's check: satisfaction <4.0: B022008 3.7 basket 62.9 >55, B022014 3.8 basket 53.0 <55, B022001 3.8 basket 67.1 >55. So not all. So can't.
+
+Maybe "All stores with avg basket size below 55 have monthly sales below 100k". Check: basket <55: B022010 51.6 sales 75.6 <100, B022012 50.4 sales 145.8 >100, B022014 53.0 sales 132.1 >100, B022015 48.6 sales 177.9 >100. So not all.
+
+Maybe "All stores with customer satisfaction above 4.5 have transactions above 2000". Check: satisfaction >4.5: B022002 4.5 not >, B022003 4.7 transactions 2531 >2000, B022005 4.5 not >, B022007 4.5 not >, B022009 4.8 2558 >2000, B022011 4.1 not >, B022012 4.2 not >, B022013 4.4 not >, B022015 4.3 not >. So only B022003 and B022009. Both >2000. So statement: "All stores with customer satisfaction above 4.5 have transactions above 2000". True.
+
+Also "All stores with transactions above 2500 have monthly sales above 120k". Check: transactions >2500: B022002 2574 sales 119.0 >120? No 119 <120. So not all. So can't.
+
+Maybe "All stores with avg basket size above 60 have staff count below 20". Check: >60: B022001 67.1 staff 25 >20, so fails. So not.
+
+Maybe "All stores with staff count below 15 have monthly sales below 90k". Staff <15: B022006 11 sales 82.3 <90, B022010 14 sales 75.6 <90. So true. So statement: "All stores with fewer than 15 staff have monthly sales below 90k". True.
+
+Also "All stores with staff count above 20 have customer satisfaction below 4.5". Check: staff >20: B022001 25 satisfaction 3.8 <4.5, B022011 22 4.1 <4.5, B022012 22 4.2 <4.5, B022013 24 4.4 <4.5, B022014 21 3.8 <4.5, B022015 23 4.3 <4.5. So true. So statement: "All stores with more than 20 staff have customer satisfaction below 4.5". True.
+
+Also "All stores with monthly sales below 80k have avg basket size below 55". Check: monthly sales <80: B022004 79.0 basket 66.1 >55, B022006 82.3 >80, B022010 75.6 basket 51.6 <55, B022014 132.1 >80. So not all. So can't.
+
+Maybe "All stores with monthly sales above 140k have avg basket size above 60". Check: >140: B022001 141.5 basket 67.1 >60, B022003 131.4 not >, B022009 151.1 67.9 >60, B022012 145.8 50.4 <60, B022013 166.3 67.6 >60, B022014 132.1 not >, B022015 177.9 48.6 <60. So not all.
+
+Maybe "All stores with avg basket size above 65 have customer satisfaction above 4.4". Check: >65: B022001 67.1 3.8 <4.4, fails. So no.
+
+Maybe "All stores with avg basket size below 55 have staff count below 15". Check: basket <55: B022010 51.6 staff 14 <15, B022012 50.4 staff 22 >15, B022014 53.0 staff 21 >15, B022015 48.6 staff 23 >15. So not all.
+
+Maybe "All stores with customer satisfaction above 4.7 have transactions above 2500". Check: satisfaction >4.7: B022003 4.7 2531 >2500, B022009 4.8 2558 >2500. So true. So statement: "All stores with customer satisfaction above 4.7 have transactions above 2500". True.
+
+Also "All stores with staff count below 12 have monthly sales below 90k". Staff <12: B022006 11 sales 82.3 <90, B022010 14 not <12, B022014 21 not. So only B022006 qualifies. So true.
+
+Also "All stores with staff count above 18 have avg basket size below 65". Staff >18: B022001 25 67.1 >65, fails. So no.
+
+Maybe "All stores with customer satisfaction below 4.0 have staff count below 20". Satisfaction <4.0: B022008 3.7 staff 12 <20, B022014 3.8 staff 21 >20, B022001 3.8 staff 25 >20. So not all.
+
+Maybe "All stores with monthly sales above 170k have staff count above 20". >170: B022015 177.9 staff 23 >20. So true. But only one store. So statement: "All stores with monthly sales above 170k have staff count above 20". True.
+
+Also "All stores with monthly sales below 80k have staff count below 15". Check: <80: B022004 79.0 staff 16 >15, fails. So no.
+
+Maybe "All stores with avg basket size above 60 have transactions above 1500". >60: B022001 67.1 1898 >1500, B022002 66.3 2574 >1500, B022003 62.1 2531 >1500, B022004 66.1 2571 >1500, B022005 56.8 not >, B022006 56.9 not >, B022007 59.2 not >, B022008 62.9 1456 <1500, fails. So not all.
+
+Maybe "All stores with avg basket size above 60 have monthly sales above 120k". >60: B022001 141.5 >120, B022002 119.0 <120, fails. So no.
+
+Maybe "All stores with avg basket size below 55 have monthly sales below 140k". <55: B022010 75.6 <140, B022012 145.8 >140, fails. So no.
+
+Maybe "All stores with staff count above 20 have transactions below 2500". Staff >20: B022001 25 1898 <2500, B022011 22 2233 <2500, B022012 22 2162 <2500, B022013 24 1496 <2500, B022014 21 1920 <2500, B022015 23 1681 <2500. So true. So statement: "All stores with more than 20 staff have transactions below 2500". True.
+
+Also "All stores with staff count below 15 have customer satisfaction above 4.0". Staff <15: B022006 11 4.1 >4.0, B022010 14 4.5 >4.0. So true. So statement: "All stores with fewer than 15 staff have customer satisfaction above 4.0". True.
+
+Also "All stores with monthly sales above 140k have staff count above 20". Check: >140: B022001 141.5 staff 25 >20, B022003 131.4 not >, B022009 151.1 staff 12 <20, fails. So no.
+
+Maybe "All stores with monthly sales above 140k have customer satisfaction above 4.3". >140: B022001 141.5 3.8 <4.3, fails. So no.
+
+Maybe "All stores with monthly sales above 140k have avg basket size above 60". >140: B022001 67.1 >60, B022003 62.1 >60, B022009 67.9 >60, B022012 50.4 <60, fails. So no.
+
+Maybe "All stores with monthly sales above 140k have transactions above 2000". >140: B022001 1898 <2000, fails. So no.
+
+Maybe "All stores with monthly sales above 140k have staff count below 30". >140: B022001 25 <30, B022003 12 <30, B022009 12 <30, B022012 22 <30, B022013 24 <30, B022014 21 <30, B022015 23 <30. So true. So statement: "All stores with monthly sales above 140k have staff count below 30". True.
+
+Also "All stores with monthly sales below 90k have staff count below 15". <90: B022004 79.0 staff 16 >15, fails. So no.
+
+Maybe "All stores with monthly sales below 90k have avg basket size below 55". <90: B022004 66.1 >55, fails. So no.
+
+Maybe "All stores with monthly sales below 90k have customer satisfaction above 4.0". <90: B022004 4.3 >4.0, B022006 4.1 >4.0, B022010 4.5 >4.0, B022014 3.8 <4.0 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have staff count below 20". <90: B022004 16 <20, B022006 11 <20, B022010 14 <20, B022014 21 >20 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have customer satisfaction below 4.5". <90: B022004 4.3 <4.5, B022006 4.1 <4.5, B022010 4.5 not <4.5, fails. So no.
+
+Maybe "All stores with monthly sales below 90k have transactions below 2500". <90: B022004 2571 >2500 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have avg basket size above 50". <90: B022004 66.1 >50, B022006 56.9 >50, B022010 51.6 >50, B022014 53.0 >50. So true. So statement: "All stores with monthly sales below 90k have avg basket size above 50". True.
+
+Also "All stores with monthly sales below 90k have customer satisfaction above 4.0". <90: B022004 4.3 >4.0, B022006 4.1 >4.0, B022010 4.5 >4.0, B022014 3.8 <4.0 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have staff count below 20". <90: B022004 16 <20, B022006 11 <20, B022010 14 <20, B022014 21 >20 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have transactions above 2000". <90: B022004 2571 >2000, B022006 2495 >2000, B022010 2287 >2000, B022014 1920 <2000 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have avg basket size above 50". Already true.
+
+Also "All stores with monthly sales below 90k have staff count below 15". <90: B022004 16 >15 fails. So no.
+
+Maybe "All stores with monthly sales below 90k have customer satisfaction above 4.0". Already fails.
+
+Ok.
+
+We can also talk about region-specific patterns: e.g., "All east stores have monthly sales above 100k". True. "All north stores have transactions above 2500". North: B022003 2531 >2500, B022004 2571 >2500. So true. So statement: "All north stores have transactions above 2500". True.
+
+"All south stores have staff count above 16". South: B022005 16, B022012 22, B022013 24, B022015 23. So B022005 has 16, not >16. So not all. But "All south stores have staff count at least 16". True. So statement: "All south stores have at least 16 staff". True.
+
+"All west stores have customer satisfaction below 4.6". West: B022006 4.1, B022007 4.5, B022008 3.7, B022010 4.5, B022011 4.1, B022014 3.8. All <4.6. So true. So statement: "All west stores have customer satisfaction below 4.6". True.
+
+"All east stores have avg basket size above 66". East: B022001 67.1 >66, B022002 66.3 >66, B022009 67.9 >66. So true. So statement: "All east stores have avg basket size above 66". True.
+
+"All north stores have avg basket size above 60". North: B022003 62.1 >60, B022004 66.1 >60. So true. So statement: "All north stores have avg basket size above 60". True.
+
+"All south stores have avg basket size below 68". South: B022005 56.8 <68, B022012 50.4 <68, B022013 67.6 <68, B022015 48.6 <68. So true. So statement: "All south stores have avg basket size below 68". True.
+
+"All west stores have avg basket size below 63". West: B022006 56.9 <63, B022007 59.2 <63, B022008 62.9 <63, B022010 51.6 <63, B022011 57.0 <63, B022014 53.0 <63. So true. So statement: "All west stores have avg basket size below 63". True.
+
+"All east stores have staff count between 12 and 25". East: B022001 25, B022002 16, B022009 12. So yes. So statement: "All east stores have staff count between 12 and 25". True.
+
+"All north stores have staff count between 12 and 16". North: B022003 12, B022004 16. So true. So statement: "All north stores have staff count between 12 and 16". True.
+
+"All south stores have staff count between 16 and 24". South: B022005 16, B022012 22, B022013 24, B022015 23. So true. So statement: "All south stores have staff count between 16 and 24". True.
+
+"All west stores have staff count between 11 and 21". West: B022006 11, B022007 19, B022008 12, B022010 14, B022011 22 (22 >21), B022014 21. So B022011 22 >21 fails. So not all. So can't.
+
+"All west stores have staff count between 11 and 22". West: B022006 11, B022007 19, B022008 12, B022010 14, B022011 22, B022014 21. So all <=22. So true. So statement: "All west stores have staff count between 11 and 22". True.
+
+"All east stores have customer satisfaction between 3.8 and 4.8". East: 3.8, 4.5, 4.8. So yes. So statement: "All east stores have customer satisfaction between 3.8 and 4.8". True.
+
+"All north stores have customer satisfaction between 4.3 and 4.7". North: 4.7, 4.3. So yes. So statement: "All north stores have customer satisfaction between 4.3 and 4.7". True.
+
+"All south stores have customer satisfaction between 4.2 and 4.5". South: 4.5, 4.2, 4.4, 4.3. So yes. So statement: "All south stores have customer satisfaction between 4.2 and 4.5". True.
+
+"All west stores have customer satisfaction between 3.7 and 4.5". West: 4.1, 4.5, 3.7, 4.5, 4.1, 3.8. So yes. So statement: "All west stores have customer satisfaction between 3.7 and 4.5". True.
+
+We can also talk about transactions: "All stores have transactions between 1456 and 2574". Check: min 1456, max 2574. So true. So statement: "All stores have transactions between 1456 and 2574". True.
+
+"All stores have monthly sales between 75.6 and 177.9". True.
+
+"All stores have avg basket size between 48.6 and 67.9". True.
+
+"All stores have staff count between 11 and 25". True.
+
+"All stores have customer satisfaction between 3.7 and 4.8". True.
+
+We can also talk about relationships: "All stores with staff count above 20 have customer satisfaction below 4.5". Already true. So statement: "All stores with more than 20 staff have customer satisfaction below 4.5". True.
+
+"All stores with staff count below 15 have customer satisfaction above 4.0". True.
+
+"All stores with staff count below 15 have monthly sales below 90k". Staff <15: B022006 82.3 <90, B022010 75.6 <90. So true. So statement: "All stores with fewer than 15 staff have monthly sales below 90k". True.
+
+"All stores with staff count above 20 have transactions below 2500". True.
+
+"All stores with staff count above 20 have monthly sales above 100k". True.
+
+"All stores with staff count above 20 have avg basket size below 65". Let's check: >20: B022001 67.1 >65, fails. So no.
+
+"All stores with staff count above 20 have monthly sales below 140k". >20: B022001 141.5 >140, fails. So no.
+
+"All stores with staff count above 20 have monthly sales above 120k". >20: B022001 141.5 >120, B022011 114.3 <120 fails. So no.
+
+"All stores with staff count above 20 have monthly sales above 100k". True.
+
+"All stores with staff count above 20 have avg basket size above 50". >20: B022001 67.1 >50, B022011 57.0 >50, B022012 50.4 >50, B022013 67.6 >50, B022014 53.0 >50, B022015 48.6 <50 fails. So not all.
+
+"All stores with staff count above 20 have customer satisfaction below 4.5". True.
+
+"All stores with staff count above 20 have monthly sales above 100k". True.
+
+"All stores with staff count above 20 have transactions below 2500". True.
+
+"All stores with staff count above 20 have avg basket size below 65". Not all.
+
+"All stores with staff count above 20 have avg basket size above 50". Not all.
+
+"All stores with staff count above 20 have monthly sales below 140k". Not all.
+
+Ok.
+
+We can also talk about region-specific: "All east stores have staff count between 12 and 25". True.
+
+"All north stores have staff count between 12 and 16". True.
+
+"All south stores have staff count between 16 and 24". True.
+
+"All west stores have staff count between 11 and 22". True.
+
+"All east stores have avg basket size above 66". True.
+
+"All north stores have avg basket size above 60". True.
+
+"All south stores have avg basket size below 68". True.
+
+"All west stores have avg basket size below 63". True.
+
+"All east stores have customer satisfaction between 3.8 and 4.8". True.
+
+"All north stores have customer satisfaction between 4.3 and 4.7". True.
+
+"All south stores have customer satisfaction between 4.2 and 4.5". True.
+
+"All west stores have customer satisfaction between 3.7 and 4.5". True.
+
+"All stores have transactions between 1456 and 2574". True.
+
+"All stores have monthly sales between 75.6 and 177.9". True.
+
+"All stores have avg basket size between 48.6 and 67.9". True.
+
+"All stores have staff count between 11 and 25". True.
+
+"All stores have customer satisfaction between 3.7 and 4.8". True.
+
+We need 20 statements. Let's count.
+
+1. All east stores have monthly sales above 100k. (1)
+2. At least one north store has monthly sales below 100k. (2)
+3. Most south stores have monthly sales above 100k. (3)
+4. Most west stores have monthly sales above 100k. (4)
+5. All stores have at least 1456 transactions. (5)
+6. All stores have staff count at least 11. (6)
+7. All stores have customer satisfaction above 3.5. (7)
+8. All stores with monthly sales above 150k have customer satisfaction above 4.3. (8)
+9. All stores with more than 20 staff have monthly sales above 100k. (9)
+10. All stores with more than 20 staff have customer satisfaction below 4.5. (10)
+11. All stores with more than 20 staff have transactions below 2500. (11)
+12. All stores with fewer than 15 staff have customer satisfaction above 4.0. (12)
+13. All stores with fewer than 15 staff have monthly sales below 90k. (13)
+14. All east stores have staff count between 12 and 25. (14)
+15. All north stores have staff count between 12 and 16. (15)
+16. All south stores have staff count between 16 and 24. (16)
+17. All west stores have staff count between 11 and 22. (17)
+18. All east stores have avg basket size above 66. (18)
+19. All north stores have avg basket size above 60. (19)
+20. All south stores have avg basket size below 68. (20)
+
+We have 20 statements. But we need to ensure each is factual and not redundant. Some may be redundant with others but they are different aspects. We need to avoid redundancy: e.g., statement 14 and 15 and 16 and 17 are about staff count ranges per region. They are distinct. Statement 18, 19, 20 are about avg basket size per region. They are distinct. Statement 1, 3, 4 are about monthly sales per region. They are distinct. Statement 5, 6, 7 are general. Statement 8, 9, 10, 11, 12, 13 are conditional. So we have variety.
+
+Check each statement for factual accuracy:
+
+1. East stores: B022001 141.5 >100, B022002 119.0 >100, B022009 151.1 >100. Yes.
+
+2. North store with monthly sales below 100k: B022004 79.0. Yes.
+
+3. Most south stores have monthly sales above 100k: South stores: 4 stores, 3 above 100k. Yes.
+
+4. Most west stores have monthly sales above 100k: West stores: 6 stores, 4 above 100k. Yes.
+
+5. All stores have at least 1456 transactions: min 1456. Yes.
+
+6. All stores have staff count at least 11: min 11. Yes.
+
+7. All stores have customer satisfaction above 3.5: min 3.7. Yes.
+
+8. All stores with monthly sales above 150k have customer satisfaction above 4.3: Above 150k: B022009 151.1 4.8 >4.3, B022013 166.3 4.4 >4.3, B022015 177.9 4.3 =4.3. So yes.
+
+9. All stores with more than 20 staff have monthly sales above 100k: >20 staff: B022001 25 141.5 >100, B022011 22 114.3 >100, B022012 22 145.8 >100, B022013 24 166.3 >100, B022014 21 132.1 >100, B022015 23 177.9 >100. Yes.
+
+10. All stores with more than 20 staff have customer satisfaction below 4.5: >20 staff: B022001 3.8 <4.5, B022011 4.1 <4.5, B022012 4.2 <4.5, B022013 4.4 <4.5, B022014 3.8 <4.5, B022015 4.3 <4.5. Yes.
+
+11. All stores with more than 20 staff have transactions below 2500: >20 staff: B022001 1898 <2500, B022011 2233 <2500, B022012 2162 <2500, B022013 1496 <2500, B022014 1920 <2500, B022015 1681 <2500. Yes.
+
+12. All stores with fewer than 15 staff have customer satisfaction above 4.0: <15 staff: B022006 11 4.1 >4.0, B022010 14 4.5 >4.0. Yes.
+
+13. All stores with fewer than 15 staff have monthly sales below 90k: <15 staff: B022006 82.3 <90, B022010 75.6 <90. Yes.
+
+14. All east stores have staff count between 12 and 25: East: B022001 25, B022002 16, B022009 12. Yes.
+
+15. All north stores have staff count between 12 and 16: North: B022003 12, B022004 16. Yes.
+
+16. All south stores have staff count between 16 and 24: South: B022005 16, B022012 22, B022013 24, B022015 23. Yes.
+
+17. All west stores have staff count between 11 and 22: West: B022006 11, B022007 19, B022008 12, B022010 14, B022011 22, B022014 21. Yes.
+
+18. All east stores have avg basket size above 66: East: B022001 67.1 >66, B022002 66.3 >66, B022009 67.9 >66. Yes.
+
+19. All north stores have avg basket size above 60: North: B022003 62.1 >60, B022004 66.1 >60. Yes.
+
+20. All south stores have avg basket size below 68: South: B022005 56.8 <68, B022012 50.4 <68, B022013 67.6 <68, B022015 48.6 <68. Yes.
+
+All statements are factual.
+
+We need to output JSON: {"statements": ["..."]} with 20 statements. Ensure no markdown, no explanation. Provide exactly one JSON object. Ensure each statement is a string. Use proper punctuation. Let's produce.
+
+Check for any duplicates: None.
+
+Let's produce final JSON.assistantfinal{"statements":["All east stores have monthly sales above 100k.","At least one north store has monthly sales below 100k.","Most south stores have monthly sales above 100k.","Most west stores have monthly sales above 100k.","All stores have at least 1456 transactions.","All stores have staff count at least 11.","All stores have customer satisfaction above 3.5.","All stores with monthly sales above 150k have customer satisfaction above 4.3.","All stores with more than 20 staff have monthly sales above 100k.","All stores with more than 20 staff have customer satisfaction below 4.5.","All stores with more than 20 staff have transactions below 2500.","All stores with fewer than 15 staff have customer satisfaction above 4.0.","All stores with fewer than 15 staff have monthly sales below 90k.","All east stores have staff count between 12 and 25.","All north stores have staff count between 12 and 16.","All south stores have staff count between 16 and 24.","All west stores have staff count between 11 and 22.","All east stores have avg basket size above 66.","All north stores have avg basket size above 60.","All south stores have avg basket size below 68."]}

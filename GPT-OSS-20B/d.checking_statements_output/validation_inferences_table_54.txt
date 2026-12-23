@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All suburban households have at least two members.
+  - Explanation: All 6 suburban households have at least two members.
+
+Statement 2: TRUE
+  - 2. All households with monthly income of 5k or less own three or fewer vehicles.
+  - Explanation: All 3 households with income <=5k own <=3 vehicles.
+
+Statement 3: TRUE
+  - 3. All households with monthly income of 5k or less have utility costs below 200k.
+  - Explanation: All 3 households with income <=5k have utility costs <200k.
+
+Statement 4: TRUE
+  - 4. All households with monthly income of 5k or less pay rent of at least 1.5k.
+  - Explanation: All 3 households with income <=5k pay rent >=1.5k.
+
+Statement 5: TRUE
+  - 5. All households with monthly income of 5k or less pay rent of at most 2.4k.
+  - Explanation: All 3 households with income <=5k pay rent <=2.4k.
+
+Statement 6: TRUE
+  - 6. All households with monthly income of 5k or less have household size of five or fewer.
+  - Explanation: All 3 households with income <=5k have household size <=5.
+
+Statement 7: TRUE
+  - 7. All households with monthly income of 10k or more own at most three vehicles.
+  - Explanation: All 4 households with income >=10k own <=3 vehicles.
+
+Statement 8: TRUE
+  - 8. All households with monthly income of 10k or more have rent of 2.5k or less.
+  - Explanation: All 4 households with income >=10k pay rent <=2.5k.
+
+Statement 9: TRUE
+  - 9. All households with monthly income of 10k or more have utility costs below 215k.
+  - Explanation: All 4 households with income >=10k have utility costs <215k.
+
+Statement 10: TRUE
+  - 10. All households with monthly income of 10k or more have household size of six or fewer.
+  - Explanation: All 4 households with income >=10k have household size <=6.
+
+Statement 11: TRUE
+  - 11. All households with internet type fiber own at most three vehicles.
+  - Explanation: All 6 fiber households own <=3 vehicles.
+
+Statement 12: TRUE
+  - 12. All fiber households pay rent of 2.5k or less.
+  - Explanation: All 6 fiber households pay rent <=2.5k.
+
+Statement 13: TRUE
+  - 13. All fiber households have household size of six or fewer.
+  - Explanation: All 6 fiber households have household size <=6.
+
+Statement 14: TRUE
+  - 14. All cable households pay rent of 2.1k or less.
+  - Explanation: All 4 cable households pay rent <=2.1k.
+
+Statement 15: TRUE
+  - 15. All cable households have utility costs below 192k.
+  - Explanation: All 4 cable households have utility costs <192k.
+
+Statement 16: TRUE
+  - 16. All households with rent of 1k or less have utility costs above 150k.
+  - Explanation: All 2 households with rent <=1k have utility costs >150k.
+
+Statement 17: TRUE
+  - 17. All households with rent of 1k or less have monthly income of 8k or more.
+  - Explanation: All 2 households with rent <=1k have income >=8k.
+
+Statement 18: TRUE
+  - 18. All households with rent of 1k or less have vehicle count of at most 3.
+  - Explanation: All 2 households with rent <=1k have vehicle count <=3.
+
+Statement 19: TRUE
+  - 19. All households with rent of 1k or less have household size of six or fewer.
+  - Explanation: All 2 households with rent <=1k have household size <=6.
+
+Statement 20: TRUE
+  - 20. All households with utility cost over 200k have no vehicles.
+  - Explanation: All 1 households with utility cost >200k have no vehicles.

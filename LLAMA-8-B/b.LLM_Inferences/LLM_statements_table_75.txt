@@ -1,0 +1,20 @@
+1. All hotels in the table have a star level of 3 or higher.
+2. There exists at least one hotel in the table with a cancellation rate of 15.1 or higher.
+3. For all hotels in the table, if the city is Portland, then the hotel has a star level of 4 or 5.
+4. Most hotels in the table have an occupancy rate of 70 or higher.
+5. No hotels in the table have a cancellation rate of 20 or higher.
+6. If a hotel has a star level of 5, then its average nightly rate is $159.0 or higher.
+7. All hotels in the table with a star level of 3 have a staff count of 30 or higher.
+8. There exists at least one hotel in the table with a cancellation rate of 8.2 or lower.
+9. For all hotels in the table, if the city is Austin, then the hotel has a star level of 5.
+10. Most hotels in the table have a bookings month of 717 or higher.
+11. No hotels in the table have a cancellation rate of 14.8 or higher.
+12. If a hotel has a cancellation rate of 10.3 or lower, then its occupancy rate is 64.1 or higher.
+13. All hotels in the table with a star level of 4 have a staff count of 30 or higher.
+14. There exists at least one hotel in the table with an occupancy rate of 81.7 or higher.
+15. For all hotels in the table, if the city is Chicago, then the hotel has a star level of 4 or 5.
+16. Most hotels in the table have a cancellation rate of 10 or lower.
+17. No hotels in the table have a cancellation rate of 13.1 or higher.
+18. If a hotel has a cancellation rate of 8.5 or lower, then its occupancy rate is 81.7 or higher.
+19. All hotels in the table with a star level of 5 have an occupancy rate of 72.3 or higher.
+20. There exists at least one hotel in the table with a bookings month of 974 or higher.

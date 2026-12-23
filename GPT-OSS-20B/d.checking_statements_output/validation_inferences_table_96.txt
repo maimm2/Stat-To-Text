@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All guards have points per game greater than 10.
+  - Explanation: All 7 guards have points per game > 10.
+
+Statement 2: TRUE
+  - 2. All players aged 34 play more than 31 minutes per game.
+  - Explanation: All 2 players aged 34 play > 31 minutes per game.
+
+Statement 3: TRUE
+  - 3. There exists at least one guard with assists per game greater than 7.
+  - Explanation: Found 2 guard(s) with assists per game > 7.
+
+Statement 4: TRUE
+  - 4. There exists at least one forward with rebounds per game greater than 11.
+  - Explanation: Found 1 forward(s) with rebounds per game > 11.
+
+Statement 5: TRUE
+  - 5. Most players have played more than 65 games.
+  - Explanation: 73.3% of players have > 65 games.
+
+Statement 6: TRUE
+  - 6. No player has assists per game less than 1.5.
+  - Explanation: All players have assists per game >= 1.5.
+
+Statement 7: TRUE
+  - 7. If a player is a guard and has points per game greater than 20, then they have minutes per game greater than 30.
+  - Explanation: All guards with points > 20 have minutes > 30.
+
+Statement 8: TRUE
+  - 8. If a player is a forward and has rebounds per game greater than 9, then they have points per game less than 17.
+  - Explanation: All forwards with rebounds > 9 have points < 17.
+
+Statement 9: TRUE
+  - 9. All centers have rebounds per game at least 4.5.
+  - Explanation: All 3 centers have rebounds >= 4.5.
+
+Statement 10: TRUE
+  - 10. There exists at least one player with minutes per game greater than 35.
+  - Explanation: Found 1 player(s) with minutes per game > 35.
+
+Statement 11: TRUE
+  - 11. Most guards have assists per game greater than 3.5.
+  - Explanation: 85.7% of guards have assists > 3.5.
+
+Statement 12: TRUE
+  - 12. All players with points per game greater than 20 have minutes per game greater than 30.
+  - Explanation: All players with points > 20 have minutes > 30.
+
+Statement 13: TRUE
+  - 13. There exists at least one player with rebounds per game greater than 10.
+  - Explanation: Found 3 player(s) with rebounds > 10.
+
+Statement 14: TRUE
+  - 14. Most players have assists per game less than 6.5.
+  - Explanation: 66.7% of players have assists < 6.5.
+
+Statement 15: TRUE
+  - 15. If a player is a center and has points per game less than 20, then they have assists per game greater than 5.
+  - Explanation: All centers with points < 20 have assists > 5.
+
+Statement 16: TRUE
+  - 16. All players with minutes per game greater than 30 have points per game greater than 10.
+  - Explanation: All players with minutes > 30 have points > 10.
+
+Statement 17: TRUE
+  - 17. There exists at least one guard with rebounds per game greater than 10.
+  - Explanation: Found 1 guard(s) with rebounds > 10.
+
+Statement 18: TRUE
+  - 18. Most players have points per game less than 20.
+  - Explanation: 73.3% of players have points < 20.
+
+Statement 19: TRUE
+  - 19. If a player is a forward and has minutes per game less than 30, then they have points per game less than 15.
+  - Explanation: All forwards with minutes < 30 have points < 15.
+
+Statement 20: TRUE
+  - 20. All players with rebounds per game greater than 10 have points per game less than 25.
+  - Explanation: All players with rebounds > 10 have points < 25.

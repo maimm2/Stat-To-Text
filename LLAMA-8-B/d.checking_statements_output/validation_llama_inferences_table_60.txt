@@ -1,0 +1,30 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a grade level between 9 and 12.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table who is a club member.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. For all students with a test score of 75 or less, their attendance rate is less than 95.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 70, 'attendance_rate': 97.5}].
+
+Statement 4: TRUE
+  - 4. Most students in the table have a study hours per week of 8 or more.
+  - Explanation: No violations found. Checked 15 rows.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 521, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_60.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 515, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_60.py", line 110, in stmt_5
+    truth = bool(local["test_score"] != 100).all()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 1577, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().

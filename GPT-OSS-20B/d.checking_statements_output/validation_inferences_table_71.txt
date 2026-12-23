@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All migraine patients have cholesterol at least 172 mg/dl.
+  - Explanation: All 5 migraine patients have cholesterol >= 172 mg/dl.
+
+Statement 2: TRUE
+  - 2. There exists at least one asthma patient who does not smoke.
+  - Explanation: At least one non-smoking asthma patient exists.
+
+Statement 3: TRUE
+  - 3. All patients have BMI above 22.
+  - Explanation: All 15 patients have BMI > 22.
+
+Statement 4: TRUE
+  - 4. No patient has systolic blood pressure below 113.
+  - Explanation: All patients have systolic BP >= 113.
+
+Statement 5: TRUE
+  - 5. All smokers have systolic BP at least 113.
+  - Explanation: All 10 smokers have systolic BP >= 113.
+
+Statement 6: TRUE
+  - 6. Most patients have diastolic blood pressure 94 or lower.
+  - Explanation: 13 out of 15 patients have diastolic BP <= 94.
+
+Statement 7: TRUE
+  - 7. There exists a hypertension patient with diastolic BP of 96.
+  - Explanation: At least one hypertension patient has diastolic BP of 96.
+
+Statement 8: FALSE
+  - 8. All patients with BMI over 30 have cholesterol greater than 170 mg/dl.
+  - Explanation: 1 patients with BMI > 30 violate the rule (cholesterol: 169).
+
+Statement 9: FALSE
+  - 9. There exists a diabetic patient who smokes.
+  - Explanation: No diabetic patient who smokes found.
+
+Statement 10: TRUE
+  - 10. All arthritis patients have BMI 30 or higher.
+  - Explanation: All 3 arthritis patients have BMI >= 30.
+
+Statement 11: TRUE
+  - 11. All asthma patients have systolic blood pressure below 150.
+  - Explanation: All 3 asthma patients have systolic BP < 150.
+
+Statement 12: TRUE
+  - 12. There exists a migraine patient who does not smoke.
+  - Explanation: At least one non-smoking migraine patient exists.
+
+Statement 13: TRUE
+  - 13. All patients have cholesterol between 169 and 245 mg/dl.
+  - Explanation: All 15 patients have cholesterol between 169 and 245 mg/dl.
+
+Statement 14: TRUE
+  - 14. No patient has BMI below 22.3.
+  - Explanation: All patients have BMI >= 22.3.
+
+Statement 15: TRUE
+  - 15. All smokers over 60 have systolic BP 145 or higher.
+  - Explanation: All 3 smokers over 60 have systolic BP >= 145.
+
+Statement 16: TRUE
+  - 16. There exists a hypertension patient with cholesterol below 200.
+  - Explanation: At least one hypertension patient has cholesterol < 200.
+
+Statement 17: TRUE
+  - 17. The diabetic patient has cholesterol between 200 and 210 mg/dl.
+  - Explanation: All 0 diabetic patients have cholesterol between 200 and 210 mg/dl.
+
+Statement 18: TRUE
+  - 18. All patients are aged between 24 and 72.
+  - Explanation: All 15 patients have age between 24 and 72.
+
+Statement 19: TRUE
+  - 19. There exists an asthma patient with diastolic blood pressure of 70.
+  - Explanation: At least one asthma patient has diastolic BP of 70.
+
+Statement 20: TRUE
+  - 20. All arthritis patients have diastolic BP 91 or higher.
+  - Explanation: All 3 arthritis patients have diastolic BP >= 91.

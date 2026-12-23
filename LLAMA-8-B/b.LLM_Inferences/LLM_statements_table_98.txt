@@ -1,0 +1,20 @@
+1. All farms with soybean crop type have soil quality index greater than 68.8.
+2. There exists at least one farm with organic farming method that has soil quality index greater than 70.5.
+3. Most farms with irrigation hours per week greater than 12 have yield tons greater than 400.
+4. No farms with fertilizer kg less than 638 have soil quality index greater than 74.7.
+5. If a farm has irrigation hours per week greater than 12, then its yield tons are greater than 400.
+6. All farms with soil quality index greater than 70 have organic farming method.
+7. There exists at least one farm with corn crop type that has fertilizer kg greater than 918.
+8. For all farms with yield tons greater than 450, their acreage is greater than 94.
+9. If a farm has fertilizer kg greater than 918, then its crop type is corn.
+10. Most farms with irrigation hours per week less than 18 have yield tons less than 450.
+11. No farms with soil quality index less than 68.2 have organic farming method.
+12. If a farm has soil quality index greater than 70, then its fertilizer kg are greater than 638.
+13. All farms with acreage greater than 105 have yield tons greater than 413.7.
+14. There exists at least one farm with rice crop type that has soil quality index greater than 78.4.
+15. For all farms with fertilizer kg greater than 1018, their soil quality index is greater than 68.2.
+16. If a farm has irrigation hours per week greater than 17, then its yield tons are greater than 400.
+17. Most farms with soil quality index greater than 70 have fertilizer kg greater than 638.
+18. No farms with yield tons less than 300 have soil quality index greater than 70.8.
+19. If a farm has organic farming method, then its soil quality index is greater than 70.
+20. All farms with acreage greater than 127 have yield tons greater than 383.4.

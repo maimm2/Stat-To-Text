@@ -1,0 +1,6 @@
+
+[ERROR] Script exited with code 1
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_97.py", line 18
+    expl = f"{len(viol)} downtown sensors violate the range (ids: {', '.join(viol['sensor_id']))})."
+                                                                                               ^
+SyntaxError: f-string: unmatched ')'

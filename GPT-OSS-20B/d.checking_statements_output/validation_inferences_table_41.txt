@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All arthritis patients are older than 50 years.
+  - Explanation: All 5 arthritis patients are older than 50.
+
+Statement 2: TRUE
+  - 2. All hypertension patients have systolic blood pressure greater than 110 mmHg.
+  - Explanation: All 2 hypertension patients have systolic BP > 110.
+
+Statement 3: TRUE
+  - 3. All diabetes patients have cholesterol levels above 200 mg/dL.
+  - Explanation: All 3 diabetes patients have cholesterol > 200 mg/dL.
+
+Statement 4: TRUE
+  - 4. All asthma patients have diastolic blood pressure of 74 mmHg or less.
+  - Explanation: All 2 asthma patients have diastolic BP <= 74.
+
+Statement 5: TRUE
+  - 5. All migraine patients have cholesterol levels of 200 mg/dL or less.
+  - Explanation: All 3 migraine patients have cholesterol <= 200 mg/dL.
+
+Statement 6: TRUE
+  - 6. All arthritis patients have BMI values of 32.9 or less.
+  - Explanation: All 5 arthritis patients have BMI <= 32.9.
+
+Statement 7: TRUE
+  - 7. Most patients in the table are non-smokers.
+  - Explanation: 8 non-smokers vs 7 smokers.
+
+Statement 8: TRUE
+  - 8. No patient has cholesterol greater than 250 mg/dL.
+  - Explanation: All patients have cholesterol <= 250 mg/dL.
+
+Statement 9: TRUE
+  - 9. If a patient smokes, then they are 60 years old or older.
+  - Explanation: All 7 smokers are 60 or older.
+
+Statement 10: TRUE
+  - 10. If a patient has BMI less than 25, then their diagnosis is either arthritis or migraine.
+  - Explanation: All 3 patients with BMI < 25 have diagnosis arthritis or migraine.
+
+Statement 11: TRUE
+  - 11. If a patient has diagnosis arthritis, then their age is greater than 50.
+  - Explanation: All 5 arthritis patients are older than 50.
+
+Statement 12: TRUE
+  - 12. If a patient has diagnosis hypertension, then their diastolic blood pressure is either 76 or 89 mmHg.
+  - Explanation: All 2 hypertension patients have diastolic BP 76 or 89.
+
+Statement 13: TRUE
+  - 13. If a patient has diagnosis diabetes, then their age is between 53 and 69 years inclusive.
+  - Explanation: All 3 diabetes patients have age between 53 and 69.
+
+Statement 14: TRUE
+  - 14. If a patient has diagnosis arthritis, then their cholesterol is between 218 and 239 mg/dL inclusive.
+  - Explanation: All 5 arthritis patients have cholesterol between 218 and 239 mg/dL.
+
+Statement 15: TRUE
+  - 15. If a patient has diagnosis asthma, then their cholesterol is between 172 and 217 mg/dL inclusive.
+  - Explanation: All 2 asthma patients have cholesterol between 172 and 217 mg/dL.
+
+Statement 16: TRUE
+  - 16. If a patient has diagnosis migraine, then their systolic blood pressure is between 112 and 156 mmHg inclusive.
+  - Explanation: All 3 migraine patients have systolic BP between 112 and 156 mmHg.
+
+Statement 17: TRUE
+  - 17. If a patient has diagnosis hypertension, then their age is between 45 and 63 years inclusive.
+  - Explanation: All 2 hypertension patients have age between 45 and 63.
+
+Statement 18: TRUE
+  - 18. If a patient has diagnosis diabetes, then their BMI is between 30.4 and 33.4 inclusive.
+  - Explanation: All 3 diabetes patients have BMI between 30.4 and 33.4.
+
+Statement 19: TRUE
+  - 19. If a patient has diagnosis arthritis, then their BMI is between 22.9 and 32.6 inclusive.
+  - Explanation: All 5 arthritis patients have BMI between 22.9 and 32.6.
+
+Statement 20: TRUE
+  - 20. If a patient has diagnosis hypertension, then their BMI is between 31.0 and 32.9 inclusive.
+  - Explanation: All 2 hypertension patients have BMI between 31.0 and 32.9.

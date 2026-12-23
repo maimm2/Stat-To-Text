@@ -1,0 +1,301 @@
+analysisWe need 20 statements about the sensor data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable from the table. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Must not be redundant. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 sensors. Data: sensor_id, zone, avg_temp_c, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh.
+
+We need to analyze patterns.
+
+Let's list data:
+
+1 SN067001 industrial 24.7 60.9 15.9 74.9 690 273.1
+2 SN067002 park 24.1 61.2 15.8 42.3 895 395.9
+3 SN067003 residential 23.8 55.5 25.9 51.7 1331 267.7
+4 SN067004 industrial 27.7 54.8 30.0 48.2 1181 442.0
+5 SN067005 downtown 21.7 54.4 34.8 62.3 749 354.0
+6 SN067006 residential 22.0 52.3 27.7 72.6 734 166.8
+7 SN067007 downtown 20.8 55.0 11.1 49.4 797 181.8
+8 SN067008 downtown 25.8 67.6 11.7 56.1 752 293.4
+9 SN067009 downtown 27.9 56.7 21.7 45.2 1358 427.5
+10 SN067010 industrial 20.5 63.0 35.3 51.9 1025 273.1
+11 SN067011 residential 28.3 63.3 35.8 64.0 1325 227.2
+12 SN067012 downtown 26.4 66.1 11.5 59.8 1050 120.4
+13 SN067013 industrial 24.1 50.8 9.1 63.1 874 377.6
+14 SN067014 residential 22.1 50.6 31.7 64.4 598 443.8
+15 SN067015 park 22.1 55.0 24.7 74.0 1159 247.2
+
+We need 20 statements.
+
+Let's compute some statistics.
+
+Zones: industrial (4 sensors: 1,4,10,13). park (2 sensors: 2,15). residential (4 sensors: 3,6,11,14). downtown (5 sensors: 5,7,8,9,12). Actually 5 sensors.
+
+We can talk about average temp, humidity, pm25, noise, foot traffic, power use.
+
+Observations:
+
+- Highest foot traffic: sensor 9 (1358) in downtown. Next 3: 3 (1331) residential, 11 (1325) residential. So foot traffic highest in downtown and residential.
+
+- Highest noise_db: sensor 1 (74.9) industrial, sensor 6 (72.6) residential, sensor 15 (74.0) park. So industrial has high noise.
+
+- Highest pm25: sensor 10 (35.3) industrial, sensor 11 (35.8) residential, sensor 5 (34.8) downtown. So industrial and residential high.
+
+- Highest avg_temp: sensor 11 (28.3) residential, sensor 9 (27.9) downtown, sensor 4 (27.7) industrial. So residential highest.
+
+- Highest avg_humidity: sensor 11 (63.3) residential, sensor 10 (63.0) industrial, sensor 8 (67.6) downtown, sensor 12 (66.1) downtown. So downtown high humidity.
+
+- Highest power_use_kwh: sensor 4 (442.0) industrial, sensor 9 (427.5) downtown, sensor 5 (354.0) downtown, sensor 2 (395.9) park, sensor 10 (273.1) industrial, sensor 1 (273.1) industrial. So industrial highest.
+
+- Lowest power_use_kwh: sensor 12 (120.4) downtown, sensor 6 (166.8) residential, sensor 11 (227.2) residential, sensor 13 (377.6) industrial.
+
+- Average foot traffic per zone: industrial: (690+1181+1025+874)/4 = (3770)/4 = 942.5. park: (895+1159)/2 = 1027.5. residential: (1331+734+1325+598)/4 = (4788)/4 = 1197. So residential highest foot traffic.
+
+- Average noise_db per zone: industrial: (74.9+48.2+51.9+63.1)/4 = (238.1)/4 = 59.525. park: (42.3+74.0)/2 = 58.15. residential: (51.7+72.6+64.0+64.4)/4 = (252.7)/4 = 63.175. downtown: (49.4+56.1+45.2+59.8+49.4? Wait sensor 7 noise 49.4, 8 56.1, 9 45.2, 12 59.8, 5 62.3? Actually sensor 5 noise 62.3. So downtown noise: (62.3+49.4+56.1+45.2+59.8)/5 = (272.8)/5 = 54.56. So residential highest noise.
+
+- Average pm25 per zone: industrial: (15.9+30.0+35.3+9.1)/4 = 90.3/4 = 22.575. park: (15.8+24.7)/2 = 20.25. residential: (25.9+27.7+35.8+31.7)/4 = 120.1/4 = 30.025. downtown: (34.8+11.1+11.7+21.7+11.5)/5 = 90.8/5 = 18.16. So residential highest pm25.
+
+- Average humidity per zone: industrial: (60.9+54.8+63.0+50.8)/4 = 229.5/4 = 57.375. park: (61.2+55.0)/2 = 58.1. residential: (55.5+52.3+63.3+50.6)/4 = 231.7/4 = 57.925. downtown: (54.4+55.0+67.6+56.7+66.1)/5 = 300.8/5 = 60.16. So downtown highest humidity.
+
+- Average temp per zone: industrial: (24.7+27.7+20.5+24.1)/4 = 97.0/4 = 24.25. park: (24.1+22.1)/2 = 23.1. residential: (23.8+22.0+28.3+22.1)/4 = 96.2/4 = 24.05. downtown: (21.7+20.8+25.8+27.9+26.4)/5 = 122.6/5 = 24.52. So downtown highest temp.
+
+- Highest noise_db sensor 1 industrial 74.9. Next sensor 15 park 74.0. So industrial highest noise.
+
+- Highest pm25 sensor 11 residential 35.8. Next sensor 10 industrial 35.3. So residential highest.
+
+- Highest foot traffic sensor 9 downtown 1358. Next sensor 3 residential 1331. Next sensor 11 residential 1325. So downtown highest.
+
+- Highest power_use sensor 4 industrial 442.0. Next sensor 9 downtown 427.5. Next sensor 5 downtown 354.0. Next sensor 2 park 395.9. So industrial highest.
+
+- Highest avg_temp sensor 11 residential 28.3. Next sensor 9 downtown 27.9. Next sensor 4 industrial 27.7.
+
+- Highest avg_humidity sensor 8 downtown 67.6. Next sensor 12 downtown 66.1. Next sensor 9 downtown 56.7? Actually 56.7. Next sensor 11 residential 63.3. So downtown highest.
+
+- Highest noise_db sensor 1 industrial 74.9. Next sensor 6 residential 72.6. Next sensor 15 park 74.0. So industrial highest.
+
+- Highest pm25 sensor 11 residential 35.8. Next sensor 10 industrial 35.3. Next sensor 5 downtown 34.8.
+
+- Highest foot traffic sensor 9 downtown 1358. Next sensor 3 residential 1331. Next sensor 11 residential 1325.
+
+- Highest power_use sensor 4 industrial 442.0. Next sensor 9 downtown 427.5. Next sensor 5 downtown 354.0. Next sensor 2 park 395.9.
+
+- Highest avg_temp sensor 11 residential 28.3. Next sensor 9 downtown 27.9. Next sensor 4 industrial 27.7.
+
+- Highest avg_humidity sensor 8 downtown 67.6. Next sensor 12 downtown 66.1. Next sensor 11 residential 63.3.
+
+- Highest noise_db sensor 1 industrial 74.9. Next sensor 15 park 74.0. Next sensor 6 residential 72.6.
+
+- Highest pm25 sensor 11 residential 35.8. Next sensor 10 industrial 35.3. Next sensor 5 downtown 34.8.
+
+- Highest foot traffic sensor 9 downtown 1358. Next sensor 3 residential 1331. Next sensor 11 residential 1325.
+
+- Highest power_use sensor 4 industrial 442.0. Next sensor 9 downtown 427.5. Next sensor 5 downtown 354.0. Next sensor 2 park 395.9.
+
+- Highest avg_temp sensor 11 residential 28.3. Next sensor 9 downtown 27.9. Next sensor 4 industrial 27.7.
+
+- Highest avg_humidity sensor 8 downtown 67.6. Next sensor 12 downtown 66.1. Next sensor 11 residential 63.3.
+
+- Highest noise_db sensor 1 industrial 74.9. Next sensor 15 park 74.0. Next sensor 6 residential 72.6.
+
+- Highest pm25 sensor 11 residential 35.8. Next sensor 10 industrial 35.3. Next sensor 5 downtown 34.8.
+
+- Highest foot traffic sensor 9 downtown 1358. Next sensor 3 residential 1331. Next sensor 11 residential 1325.
+
+- Highest power_use sensor 4 industrial 442.0. Next sensor 9 downtown 427.5. Next sensor 5 downtown 354.0. Next sensor 2 park 395.9.
+
+- Highest avg_temp sensor 11 residential 28.3. Next sensor 9 downtown 27.9. Next sensor 4 industrial 27.7.
+
+- Highest avg_humidity sensor 8 downtown 67.6. Next sensor 12 downtown 66.1. Next sensor 11 residential 63.3.
+
+- Highest noise_db sensor 1 industrial 74.9. Next sensor 15 park 74.0. Next sensor 6 residential 72.6.
+
+- Highest pm25 sensor 11 residential 35.8. Next sensor 10 industrial 35.3. Next sensor 5 downtown 34.8.
+
+Ok.
+
+Now we need 20 statements.
+
+We can use universal: "All industrial sensors have avg_temp_c above 20" etc. But must be true.
+
+Check: industrial sensors: 1 avg_temp 24.7 >20, 4 27.7 >20, 10 20.5 >20, 13 24.1 >20. So yes.
+
+But we can also say "All industrial sensors have noise_db above 48" but check: sensor 4 noise 48.2 >48, sensor 13 63.1 >48, sensor 1 74.9 >48, sensor 10 51.9 >48. So yes.
+
+But we need high-information: maybe "All industrial sensors have noise_db above 48" is okay.
+
+Also "All residential sensors have pm25 above 25" but check: sensor 3 25.9 >25, sensor 6 27.7 >25, sensor 11 35.8 >25, sensor 14 31.7 >25. So yes.
+
+Also "All downtown sensors have avg_humidity above 55" but check: sensor 5 54.4 <55, sensor 7 55.0 =55, sensor 8 67.6 >55, sensor 9 56.7 >55, sensor 12 66.1 >55. So not all >55. So can't.
+
+Maybe "All park sensors have avg_temp below 25" but check: sensor 2 24.1 <25, sensor 15 22.1 <25. So yes.
+
+Also "All sensors with noise_db above 70 have foot_traffic below 800" but check: sensor 1 noise 74.9 foot 690 <800, sensor 6 noise 72.6 foot 734 <800, sensor 15 noise 74.0 foot 1159 >800. So fails. So can't.
+
+Maybe "All sensors with pm25 above 30 have foot_traffic above 1000" but check: sensor 4 pm25 30.0 foot 1181 >1000, sensor 5 34.8 foot 749 <1000, sensor 10 35.3 foot 1025 >1000, sensor 11 35.8 foot 1325 >1000, sensor 14 31.7 foot 598 <1000. So fails.
+
+Maybe "All sensors with avg_temp above 27 have foot_traffic above 1000" but check: sensor 4 27.7 foot 1181 >1000, sensor 9 27.9 foot 1358 >1000, sensor 11 28.3 foot 1325 >1000. So yes. So universal: "All sensors with avg_temp_c above 27 have foot_traffic above 1000." That is true.
+
+Also "All sensors with noise_db below 50 have avg_humidity above 55" but check: sensor 2 noise 42.3 avg_humidity 61.2 >55, sensor 4 noise 48.2 avg_humidity 54.8 <55 fails. So no.
+
+Maybe "All sensors with pm25 below 12 have noise_db below 60" but check: sensor 7 pm25 11.1 noise 49.4 <60, sensor 8 11.7 noise 56.1 <60, sensor 12 11.5 noise 59.8 <60. So yes. So universal: "All sensors with pm25 below 12 have noise_db below 60." Good.
+
+Also "All sensors with foot_traffic above 1300 have avg_temp above 27" but check: sensor 3 foot 1331 avg_temp 23.8 <27 fails. So no.
+
+Maybe "All sensors with power_use_kwh above 400 have noise_db above 50" but check: sensor 2 power 395.9 <400 fails. sensor 4 442.0 noise 48.2 <50 fails. So no.
+
+Maybe "All sensors with avg_humidity above 60 have noise_db below 70" but check: sensor 2 humidity 61.2 noise 42.3 <70, sensor 4 54.8 <60 fails, sensor 5 54.4 <60 fails, sensor 6 52.3 <60 fails, sensor 7 55.0 <60 fails, sensor 8 67.6 noise 56.1 <70, sensor 9 56.7 <60 fails, sensor 10 63.0 noise 51.9 <70, sensor 11 63.3 noise 64.0 <70, sensor 12 66.1 noise 59.8 <70, sensor 13 50.8 <60 fails, sensor 14 50.6 <60 fails, sensor 15 55.0 <60 fails. So all sensors with humidity >60 have noise <70. Yes. So universal: "All sensors with avg_humidity above 60 have noise_db below 70." Good.
+
+Also "All sensors with noise_db above 70 have pm25 above 20" but check: sensor 1 noise 74.9 pm25 15.9 <20 fails. So no.
+
+Maybe "All sensors with foot_traffic above 1200 have power_use_kwh above 200" but check: sensor 3 foot 1331 power 267.7 >200, sensor 9 foot 1358 power 427.5 >200, sensor 11 foot 1325 power 227.2 >200. So yes. So universal: "All sensors with foot_traffic above 1200 have power_use_kwh above 200." Good.
+
+Also "All sensors with avg_temp below 22 have noise_db below 60" but check: sensor 5 temp 21.7 noise 62.3 >60 fails. So no.
+
+Maybe "All sensors with pm25 above 30 have avg_humidity above 50" but check: sensor 4 pm25 30.0 humidity 54.8 >50, sensor 5 34.8 humidity 54.4 >50, sensor 10 35.3 humidity 63.0 >50, sensor 11 35.8 humidity 63.3 >50, sensor 14 31.7 humidity 50.6 >50. So yes. So universal: "All sensors with pm25 above 30 have avg_humidity above 50." Good.
+
+Also "All sensors with noise_db above 70 have foot_traffic below 800" but fails due to sensor 15.
+
+Maybe "All sensors with noise_db below 55 have avg_temp below 25" but check: sensor 2 noise 42.3 avg_temp 24.1 <25, sensor 4 noise 48.2 avg_temp 27.7 >25 fails. So no.
+
+Maybe "All sensors with avg_humidity above 55 have avg_temp below 28" but check: sensor 2 humidity 61.2 avg_temp 24.1 <28, sensor 4 54.8 <55 fails, sensor 5 54.4 <55 fails, sensor 6 52.3 <55 fails, sensor 7 55.0 =55 avg_temp 20.8 <28, sensor 8 67.6 avg_temp 25.8 <28, sensor 9 56.7 avg_temp 27.9 <28, sensor 10 63.0 avg_temp 20.5 <28, sensor 11 63.3 avg_temp 28.3 >28 fails. So not universal.
+
+Maybe "All sensors with noise_db above 70 have avg_humidity below 65" but check: sensor 1 noise 74.9 humidity 60.9 <65, sensor 6 noise 72.6 humidity 52.3 <65, sensor 15 noise 74.0 humidity 55.0 <65. So yes. So universal: "All sensors with noise_db above 70 have avg_humidity below 65." Good.
+
+Also "All sensors with pm25 below 12 have avg_temp below 26" but check: sensor 7 pm25 11.1 avg_temp 20.8 <26, sensor 8 11.7 avg_temp 25.8 <26, sensor 12 11.5 avg_temp 26.4 >26 fails. So no.
+
+Maybe "All sensors with foot_traffic below 800 have power_use_kwh below 300" but check: sensor 1 foot 690 power 273.1 <300, sensor 2 foot 895 >800 fails, sensor 4 foot 1181 >800 fails, sensor 5 foot 749 power 354.0 >300 fails, sensor 6 foot 734 power 166.8 <300, sensor 7 foot 797 power 181.8 <300, sensor 8 foot 752 power 293.4 <300, sensor 9 foot 1358 >800 fails, sensor 10 foot 1025 >800 fails, sensor 11 foot 1325 >800 fails, sensor 12 foot 1050 >800 fails, sensor 13 foot 874 >800 fails, sensor 14 foot 598 power 443.8 >300 fails, sensor 15 foot 1159 >800 fails. So not universal.
+
+Maybe "All sensors with avg_humidity above 60 have foot_traffic below 1200" but check: sensor 2 humidity 61.2 foot 895 <1200, sensor 10 63.0 foot 1025 <1200, sensor 11 63.3 foot 1325 >1200 fails. So no.
+
+Maybe "All sensors with avg_temp above 27 have noise_db below 70" but check: sensor 4 noise 48.2 <70, sensor 9 noise 45.2 <70, sensor 11 noise 64.0 <70. So yes. So universal: "All sensors with avg_temp above 27 have noise_db below 70." Good.
+
+Also "All sensors with pm25 above 30 have noise_db below 70" but check: sensor 4 noise 48.2 <70, sensor 5 noise 62.3 <70, sensor 10 noise 51.9 <70, sensor 11 noise 64.0 <70, sensor 14 noise 64.4 <70. So yes. So universal: "All sensors with pm25 above 30 have noise_db below 70." Good.
+
+Also "All sensors with noise_db below 60 have avg_humidity above 50" but check: sensor 2 noise 42.3 humidity 61.2 >50, sensor 4 noise 48.2 humidity 54.8 >50, sensor 5 noise 62.3 >60 fails, sensor 6 noise 72.6 >60 fails, sensor 7 noise 49.4 humidity 55.0 >50, sensor 8 noise 56.1 humidity 67.6 >50, sensor 9 noise 45.2 humidity 56.7 >50, sensor 10 noise 51.9 humidity 63.0 >50, sensor 11 noise 64.0 >60 fails, sensor 12 noise 59.8 humidity 66.1 >50, sensor 13 noise 63.1 >60 fails, sensor 14 noise 64.4 >60 fails, sensor 15 noise 74.0 >60 fails. So all sensors with noise_db below 60 have humidity >50. Yes. So universal: "All sensors with noise_db below 60 have avg_humidity above 50." Good.
+
+Also "All sensors with noise_db above 70 have pm25 below 20" but check: sensor 1 noise 74.9 pm25 15.9 <20, sensor 6 noise 72.6 pm25 27.7 >20 fails. So no.
+
+Maybe "All sensors with pm25 below 12 have foot_traffic below 800" but check: sensor 7 foot 797 <800, sensor 8 foot 752 <800, sensor 12 foot 1050 >800 fails. So no.
+
+Maybe "All sensors with avg_temp below 23 have noise_db below 60" but check: sensor 5 temp 21.7 noise 62.3 >60 fails. So no.
+
+Maybe "All sensors with avg_temp above 27 have power_use_kwh above 200" but check: sensor 4 power 442.0 >200, sensor 9 power 427.5 >200, sensor 11 power 227.2 >200. So yes. So universal: "All sensors with avg_temp above 27 have power_use_kwh above 200." Good.
+
+Also "All sensors with avg_humidity above 60 have power_use_kwh above 200" but check: sensor 2 humidity 61.2 power 395.9 >200, sensor 10 63.0 power 273.1 >200, sensor 11 63.3 power 227.2 >200, sensor 8 67.6 power 293.4 >200, sensor 12 66.1 power 120.4 <200 fails. So no.
+
+Maybe "All sensors with noise_db below 55 have foot_traffic below 1200" but check: sensor 2 noise 42.3 foot 895 <1200, sensor 4 noise 48.2 foot 1181 <1200, sensor 7 noise 49.4 foot 797 <1200, sensor 8 noise 56.1 >55 fails, sensor 9 noise 45.2 foot 1358 >1200 fails. So no.
+
+Maybe "All sensors with pm25 above 30 have avg_temp above 20" but check: sensor 4 temp 27.7 >20, sensor 5 21.7 >20, sensor 10 20.5 >20, sensor 11 28.3 >20, sensor 14 22.1 >20. So yes. So universal: "All sensors with pm25 above 30 have avg_temp above 20." Good.
+
+Also "All sensors with noise_db above 70 have avg_temp below 25" but check: sensor 1 noise 74.9 temp 24.7 <25, sensor 6 noise 72.6 temp 22.0 <25, sensor 15 noise 74.0 temp 22.1 <25. So yes. So universal: "All sensors with noise_db above 70 have avg_temp below 25." Good.
+
+Also "All sensors with noise_db above 70 have foot_traffic below 800" fails due to sensor 15.
+
+Ok.
+
+Now we need 20 statements. We have many universals. We also need existential, majority, negation, conditional.
+
+Let's craft 20 statements:
+
+1. All industrial sensors have avg_temp_c above 20. (true)
+2. All industrial sensors have noise_db above 48. (true)
+3. All residential sensors have pm25 above 25. (true)
+4. All park sensors have avg_temp_c below 25. (true)
+5. All sensors with avg_temp_c above 27 have foot_traffic above 1000. (true)
+6. All sensors with pm25 below 12 have noise_db below 60. (true)
+7. All sensors with avg_humidity above 60 have noise_db below 70. (true)
+8. All sensors with noise_db below 60 have avg_humidity above 50. (true)
+9. All sensors with pm25 above 30 have avg_humidity above 50. (true)
+10. All sensors with pm25 above 30 have noise_db below 70. (true)
+11. All sensors with avg_temp above 27 have noise_db below 70. (true)
+12. All sensors with avg_temp above 27 have power_use_kwh above 200. (true)
+13. All sensors with pm25 above 30 have avg_temp above 20. (true)
+14. All sensors with noise_db above 70 have avg_temp below 25. (true)
+15. All sensors with foot_traffic above 1200 have power_use_kwh above 200. (true)
+16. There exists at least one sensor in the industrial zone with noise_db above 70. (true: sensor 1)
+17. There exists at least one sensor in the residential zone with foot_traffic above 1300. (true: sensor 3 or 11)
+18. Most sensors have avg_humidity above 55. (Let's check: count sensors with humidity >55: sensor 1 60.9, 2 61.2, 3 55.5, 4 54.8 (no), 5 54.4 (no), 6 52.3 (no), 7 55.0 (no), 8 67.6, 9 56.7, 10 63.0, 11 63.3, 12 66.1, 13 50.8 (no), 14 50.6 (no), 15 55.0 (no). So sensors with >55: 1,2,3,8,9,10,11,12. That's 8 out of 15 = 53.3%. Not majority. So can't say majority. Maybe "Most sensors have noise_db below 70." Count noise_db <70: sensors 2 42.3, 3 51.7, 4 48.2, 5 62.3, 6 72.6 (no), 7 49.4, 8 56.1, 9 45.2, 10 51.9, 11 64.0, 12 59.8, 13 63.1, 14 64.4, 15 74.0. So <70: sensors 2,3,4,5,7,8,9,10,12. That's 9/15 = 60%. So majority. So statement: "Most sensors have noise_db below 70." Good.
+
+19. No sensor in the downtown zone has pm25 above 30. (Check: downtown sensors: 5 pm25 34.8 >30, 7 11.1, 8 11.7, 9 21.7, 12 11.5. So sensor 5 has >30. So statement false. So can't.
+
+Maybe "No sensor in the park zone has noise_db above 70." Check: park sensors: 2 noise 42.3, 15 noise 74.0 >70. So fails. So can't.
+
+Maybe "No sensor in the industrial zone has pm25 below 10." Check: industrial sensors: 1 15.9, 4 30.0, 10 35.3, 13 9.1 <10. So fails.
+
+Maybe "No sensor in the residential zone has avg_temp below 22." Check: residential sensors: 3 23.8, 6 22.0, 11 28.3, 14 22.1. All >=22. So true. So statement: "No residential sensor has avg_temp below 22." Good.
+
+20. If a sensor has noise_db above 70, then its pm25 is below 20. Check: sensor 1 noise 74.9 pm25 15.9 <20, sensor 6 noise 72.6 pm25 27.7 >20 fails. So statement false. So can't.
+
+Maybe "If a sensor has noise_db above 70, then its avg_humidity is below 65." Check: sensor 1 noise 74.9 humidity 60.9 <65, sensor 6 noise 72.6 humidity 52.3 <65, sensor 15 noise 74.0 humidity 55.0 <65. So true. So statement: "If a sensor has noise_db above 70, then its avg_humidity is below 65." Good.
+
+We need 20 statements. Let's count:
+
+1. All industrial sensors have avg_temp_c above 20.
+2. All industrial sensors have noise_db above 48.
+3. All residential sensors have pm25 above 25.
+4. All park sensors have avg_temp_c below 25.
+5. All sensors with avg_temp_c above 27 have foot_traffic above 1000.
+6. All sensors with pm25 below 12 have noise_db below 60.
+7. All sensors with avg_humidity above 60 have noise_db below 70.
+8. All sensors with noise_db below 60 have avg_humidity above 50.
+9. All sensors with pm25 above 30 have avg_humidity above 50.
+10. All sensors with pm25 above 30 have noise_db below 70.
+11. All sensors with avg_temp above 27 have noise_db below 70.
+12. All sensors with avg_temp above 27 have power_use_kwh above 200.
+13. All sensors with pm25 above 30 have avg_temp above 20.
+14. All sensors with noise_db above 70 have avg_temp below 25.
+15. All sensors with foot_traffic above 1200 have power_use_kwh above 200.
+16. There exists at least one sensor in the industrial zone with noise_db above 70.
+17. There exists at least one sensor in the residential zone with foot_traffic above 1300.
+18. Most sensors have noise_db below 70.
+19. No residential sensor has avg_temp below 22.
+20. If a sensor has noise_db above 70, then its avg_humidity is below 65.
+
+Check each for factual accuracy.
+
+Let's verify each:
+
+1. Industrial sensors: 1 24.7 >20, 4 27.7 >20, 10 20.5 >20, 13 24.1 >20. Yes.
+
+2. Industrial noise_db: 1 74.9 >48, 4 48.2 >48, 10 51.9 >48, 13 63.1 >48. Yes.
+
+3. Residential pm25: 3 25.9 >25, 6 27.7 >25, 11 35.8 >25, 14 31.7 >25. Yes.
+
+4. Park avg_temp: 2 24.1 <25, 15 22.1 <25. Yes.
+
+5. Sensors with avg_temp >27: sensors 4 27.7 foot 1181 >1000, 9 27.9 foot 1358 >1000, 11 28.3 foot 1325 >1000. Yes.
+
+6. Sensors with pm25 <12: sensors 7 11.1 noise 49.4 <60, 8 11.7 noise 56.1 <60, 12 11.5 noise 59.8 <60. Yes.
+
+7. Sensors with avg_humidity >60: sensors 2 61.2 noise 42.3 <70, 10 63.0 noise 51.9 <70, 11 63.3 noise 64.0 <70, 8 67.6 noise 56.1 <70, 12 66.1 noise 59.8 <70. All <70. Yes.
+
+8. Sensors with noise_db <60: sensors 2 42.3 humidity 61.2 >50, 3 51.7 humidity 55.5 >50, 4 48.2 humidity 54.8 >50, 5 62.3 >60 fails, 7 49.4 humidity 55.0 >50, 8 56.1 humidity 67.6 >50, 9 45.2 humidity 56.7 >50, 10 51.9 humidity 63.0 >50, 12 59.8 humidity 66.1 >50. So all <60 have humidity >50. Yes.
+
+9. Sensors with pm25 >30: sensors 4 30.0 humidity 54.8 >50, 5 34.8 humidity 54.4 >50, 10 35.3 humidity 63.0 >50, 11 35.8 humidity 63.3 >50, 14 31.7 humidity 50.6 >50. Yes.
+
+10. Sensors with pm25 >30 have noise_db <70: check above: sensor 4 noise 48.2 <70, 5 62.3 <70, 10 51.9 <70, 11 64.0 <70, 14 64.4 <70. Yes.
+
+11. Sensors with avg_temp >27 have noise_db <70: sensor 4 noise 48.2 <70, 9 noise 45.2 <70, 11 noise 64.0 <70. Yes.
+
+12. Sensors with avg_temp >27 have power_use_kwh >200: sensor 4 power 442.0 >200, 9 427.5 >200, 11 227.2 >200. Yes.
+
+13. Sensors with pm25 >30 have avg_temp >20: sensor 4 27.7 >20, 5 21.7 >20, 10 20.5 >20, 11 28.3 >20, 14 22.1 >20. Yes.
+
+14. Sensors with noise_db >70 have avg_temp <25: sensor 1 74.9 temp 24.7 <25, sensor 6 72.6 temp 22.0 <25, sensor 15 74.0 temp 22.1 <25. Yes.
+
+15. Sensors with foot_traffic >1200 have power_use_kwh >200: sensor 3 foot 1331 power 267.7 >200, sensor 9 1358 power 427.5 >200, sensor 11 1325 power 227.2 >200. Yes.
+
+16. Exists at least one industrial sensor with noise_db >70: sensor 1 74.9. Yes.
+
+17. Exists at least one residential sensor with foot_traffic >1300: sensor 3 1331, sensor 11 1325. Yes.
+
+18. Most sensors have noise_db <70: we counted 9/15 <70. Yes.
+
+19. No residential sensor has avg_temp <22: residential temps: 23.8, 22.0, 28.3, 22.1. All >=22. Yes.
+
+20. If a sensor has noise_db >70, then its avg_humidity <65: sensor 1 60.9 <65, sensor 6 52.3 <65, sensor 15 55.0 <65. Yes.
+
+All statements are true.
+
+Now we need to output JSON with key "statements" and array of strings. 20 statements. Ensure no markdown, no explanation. Provide exactly one JSON object. Ensure each statement is a string. Use proper punctuation. Let's craft them.
+
+We need to ensure no trailing spaces. Provide as array.
+
+Let's produce final JSON.assistantfinal{"statements":["All industrial sensors have avg_temp_c above 20.","All industrial sensors have noise_db above 48.","All residential sensors have pm25 above 25.","All park sensors have avg_temp_c below 25.","All sensors with avg_temp_c above 27 have foot_traffic above 1000.","All sensors with pm25 below 12 have noise_db below 60.","All sensors with avg_humidity above 60 have noise_db below 70.","All sensors with noise_db below 60 have avg_humidity above 50.","All sensors with pm25 above 30 have avg_humidity above 50.","All sensors with pm25 above 30 have noise_db below 70.","All sensors with avg_temp above 27 have noise_db below 70.","All sensors with avg_temp above 27 have power_use_kwh above 200.","All sensors with pm25 above 30 have avg_temp above 20.","All sensors with noise_db above 70 have avg_temp below 25.","All sensors with foot_traffic above 1200 have power_use_kwh above 200.","There exists at least one sensor in the industrial zone with noise_db above 70.","There exists at least one sensor in the residential zone with foot_traffic above 1300.","Most sensors have noise_db below 70.","No residential sensor has avg_temp below 22.","If a sensor has noise_db above 70, then its avg_humidity is below 65."]}

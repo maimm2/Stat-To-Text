@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All downtown sensors have average temperature between 24.3°C and 25.2°C.
+  - Explanation: All 4 downtown sensors satisfy the temperature range.
+
+Statement 2: TRUE
+  - 2. All industrial sensors have power use less than 260 kWh.
+  - Explanation: All 4 industrial sensors use <260 kWh.
+
+Statement 3: TRUE
+  - 3. There exists at least one park sensor with noise above 65 dB.
+  - Explanation: Found 2 park sensor(s) with noise >65 dB.
+
+Statement 4: TRUE
+  - 4. Most sensors have average humidity above 55%.
+  - Explanation: 11 out of 15 sensors (73.3%) have humidity >55%.
+
+Statement 5: TRUE
+  - 5. No industrial sensor has noise below 45 dB.
+  - Explanation: No industrial sensor has noise <45 dB.
+
+Statement 6: TRUE
+  - 6. If a sensor is in a park, then its average temperature is at least 21.5°C.
+  - Explanation: All 3 park sensors have temperature ≥21.5 °C.
+
+Statement 7: TRUE
+  - 7. If average temperature exceeds 26°C, then the zone is either industrial or park.
+  - Explanation: All 4 sensors with temp >26 °C are in industrial or park zones.
+
+Statement 8: TRUE
+  - 8. If foot traffic exceeds 1300, then the zone is industrial.
+  - Explanation: All 1 sensors with foot traffic >1300 are industrial.
+
+Statement 9: TRUE
+  - 9. If power use is below 120 kWh, then the zone is industrial.
+  - Explanation: All 1 sensors with power use <120 kWh are industrial.
+
+Statement 10: TRUE
+  - 10. There exists at least one residential sensor with noise above 70 dB.
+  - Explanation: Found 1 residential sensor(s) with noise >70 dB.
+
+Statement 11: TRUE
+  - 11. There exists at least one downtown sensor with PM2.5 below 12.
+  - Explanation: Found 1 downtown sensor(s) with PM2.5 <12.
+
+Statement 12: TRUE
+  - 12. Most sensors have foot traffic between 500 and 1300.
+  - Explanation: 14 out of 15 sensors (93.3%) have foot traffic in [500,1300].
+
+Statement 13: TRUE
+  - 13. No park sensor has power use below 200 kWh.
+  - Explanation: No park sensor uses <200 kWh.
+
+Statement 14: TRUE
+  - 14. All residential sensors have average humidity between 53.2% and 63.7%.
+  - Explanation: All 4 residential sensors satisfy the humidity range.
+
+Statement 15: TRUE
+  - 15. All downtown sensors have noise between 51.7 dB and 64.5 dB.
+  - Explanation: All 4 downtown sensors satisfy the noise range.
+
+Statement 16: TRUE
+  - 16. There exists at least one industrial sensor with foot traffic below 600.
+  - Explanation: Found 1 industrial sensor(s) with foot traffic <600.
+
+Statement 17: TRUE
+  - 17. Most sensors have average temperature below 27°C.
+  - Explanation: 13 out of 15 sensors (86.7%) have temperature <27 °C.
+
+Statement 18: TRUE
+  - 18. If PM2.5 exceeds 35, then the zone is industrial.
+  - Explanation: All 1 sensors with PM2.5 >35 are industrial.
+
+Statement 19: TRUE
+  - 19. If noise is below 45 dB, then the zone is residential.
+  - Explanation: All 2 sensors with noise <45 dB are residential.
+
+Statement 20: TRUE
+  - 20. There exists at least one sensor with foot traffic above 1300 and power use below 200 kWh.
+  - Explanation: Found 1 sensor(s) meeting both criteria.

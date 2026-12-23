@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. For all individuals, if the person is a woman, then her age is between 21 and 43.
+  - Explanation: Missing required columns: {'gender', 'age'}
+
+Statement 2: TRUE
+  - 2. There exists at least one farm that grows soybean and uses irrigation for more than 14 hours per week.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. Most farms with a yield of more than 400 tons have an acreage of more than 100 acres.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 405.1, 'acreage': 97}].
+
+Statement 4: FALSE
+  - 4. No farms with a fertilizer application of less than 700 kg per year have a soil quality index greater than 79.6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fertilizer_kg': 568, 'soil_quality_index': 80.2}].
+
+Statement 5: TRUE
+  - 5. If a farm grows rice, then its yield is less than 400 tons.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: TRUE
+  - 6. All farms with a soil quality index of 80 or more have an organic farming practice.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one farm that grows corn and has a fertilizer application of more than 800 kg per year.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 8: TRUE
+  - 8. For all farms with a yield of more than 350 tons, their irrigation hours per week are more than 13.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 9: FALSE
+  - 9. If a farm grows soybean, then its fertilizer application is less than 800 kg per year.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'soybean', 'fertilizer_kg': 801}].
+
+Statement 10: FALSE
+  - 10. Most farms with a soil quality index of 70 or more have an acreage of more than 80 acres.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 76.0, 'acreage': 78}].
+
+Statement 11: TRUE
+  - 11. No farms with a fertilizer application of more than 1000 kg per year have a soil quality index of 70 or less.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 12: FALSE
+  - 12. If a farm grows wheat, then its yield is more than 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'wheat', 'yield_tons': 287.6}].
+
+Statement 13: TRUE
+  - 13. All farms with an organic farming practice have a fertilizer application of less than 1000 kg per year.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 14: FALSE
+  - 14. There exists at least one farm that grows corn and has a soil quality index of 75 or more.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'corn', 'soil_quality_index': 74.9}].
+
+Statement 15: TRUE
+  - 15. For all farms with a yield of more than 400 tons, their acreage is more than 90 acres.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 16: TRUE
+  - 16. If a farm grows rice, then its irrigation hours per week are less than 18.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 17: FALSE
+  - 17. Most farms with a soil quality index of 80 or more have a yield of more than 350 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'soil_quality_index': 82.3, 'yield_tons': 311.7}, {'soil_quality_index': 80.2, 'yield_tons': 327.1}].
+
+Statement 18: FALSE
+  - 18. No farms with a fertilizer application of less than 600 kg per year have a soil quality index of 80 or more.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fertilizer_kg': 568, 'soil_quality_index': 80.2}].
+
+Statement 19: FALSE
+  - 19. If a farm grows soybean, then its yield is more than 350 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'soybean', 'yield_tons': 337.3}].
+
+Statement 20: FALSE
+  - 20. All farms with a yield of more than 400 tons have a fertilizer application of more than 800 kg per year.
+  - Explanation: Found 2 violating rows. Violating rows: [{'yield_tons': 405.1, 'fertilizer_kg': 772}, {'yield_tons': 426.9, 'fertilizer_kg': 714}].

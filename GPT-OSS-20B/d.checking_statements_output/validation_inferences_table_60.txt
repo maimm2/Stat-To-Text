@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All club members study more than 2.7 hours per week.
+  - Explanation: All 5 club members study more than 2.7 hours.
+
+Statement 2: TRUE
+  - 2. There exists at least one student who scored 97 on the test.
+  - Explanation: At least one student scored 97.
+
+Statement 3: TRUE
+  - 3. Most students have an attendance rate higher than 85%.
+  - Explanation: 12 out of 15 students have attendance >85%.
+
+Statement 4: TRUE
+  - 4. No student studies less than 2.5 hours per week.
+  - Explanation: All students study at least 2.5 hours.
+
+Statement 5: TRUE
+  - 5. All grade 12 students scored 94 or less on the test.
+  - Explanation: All 5 grade 12 students scored ≤94.
+
+Statement 6: FALSE
+  - 6. All students who study more than 10 hours per week scored at least 90.
+  - Explanation: 1 students studying >10h scored <90 (scores: 87).
+
+Statement 7: TRUE
+  - 7. There exists at least one student whose attendance rate is exactly 85%.
+  - Explanation: At least one student has attendance rate exactly 85%.
+
+Statement 8: TRUE
+  - 8. All grade 9 students scored above 80.
+  - Explanation: All 4 grade 9 students scored >80.
+
+Statement 9: TRUE
+  - 9. There exists a grade 10 student who studies less than 3 hours per week.
+  - Explanation: At least one grade 10 student studies <3 hours.
+
+Statement 10: TRUE
+  - 10. All club members have an attendance rate of at least 85%.
+  - Explanation: All 5 club members have attendance ≥85%.
+
+Statement 11: TRUE
+  - 11. The student who studies the most hours per week is S060006, with 11.9 hours.
+  - Explanation: Student S060006 studies the most hours: 11.9.
+
+Statement 12: TRUE
+  - 12. The student with the lowest attendance rate is S060013, at 84.2%.
+  - Explanation: Student S060013 has the lowest attendance: 84.2%.
+
+Statement 13: TRUE
+  - 13. There are more grade 12 students than grade 9 students.
+  - Explanation: Grade 12: 5, Grade 9: 4.
+
+Statement 14: TRUE
+  - 14. The average test score of non‑club members is higher than that of club members.
+  - Explanation: Non‑club mean 86.80 > club mean 80.20.
+
+Statement 15: TRUE
+  - 15. The student with the highest attendance rate is S060005, at 98.2%.
+  - Explanation: Student S060005 has the highest attendance: 98.2%.
+
+Statement 16: TRUE
+  - 16. The student who studies the least hours per week is S060013, with 2.7 hours.
+  - Explanation: Student S060013 studies the least hours: 2.7.
+
+Statement 17: TRUE
+  - 17. There exists a student who studies less than 5 hours per week and scored above 90.
+  - Explanation: At least one student studies <5h and scored >90.
+
+Statement 18: TRUE
+  - 18. All grade 11 students have an attendance rate of at least 87%.
+  - Explanation: All 3 grade 11 students have attendance ≥87%.
+
+Statement 19: FALSE
+  - 19. The lowest test score in the dataset is 75, achieved by students S060002, S060004, and S060010.
+  - Explanation: Lowest score 70 achieved by S060012, not matching expected.
+
+Statement 20: TRUE
+  - 20. The highest test score is 97, earned by student S060007.
+  - Explanation: Highest score 97 earned by S060007.

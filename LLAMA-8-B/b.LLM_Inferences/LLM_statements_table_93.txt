@@ -1,0 +1,20 @@
+1. All vehicles in the table are either vans, trucks, or buses.
+2. There exists at least one vehicle in the table that is a van.
+3. For all vehicles with a distance traveled greater than 200 km, the average speed is greater than 55 kph.
+4. Most vehicles in the table have a delay of 10 minutes or less.
+5. No vehicles in the table have a delay of more than 28 minutes.
+6. If a vehicle has a delay of 10 minutes or less, then it is traveling in rain.
+7. All vehicles traveling in rain have a delay of 10 minutes or more.
+8. There exists at least one vehicle in the table that is traveling in clear weather.
+9. For all vehicles with an average speed greater than 58 kph, the fuel used is less than 40 liters.
+10. Most vehicles in the table have a fuel usage of 30 liters or less.
+11. If a vehicle has a fuel usage of 30 liters or less, then it is a truck.
+12. All vehicles with a fuel usage of 30 liters or less are either trucks or vans.
+13. There exists at least one vehicle in the table that has a delay of 16 minutes or more.
+14. For all vehicles with a delay of 16 minutes or more, the weather is either rain or windy.
+15. If a vehicle has a delay of 16 minutes or more, then it is not traveling in clear weather.
+16. All vehicles traveling in windy weather have a delay of 13 minutes or more.
+17. There exists at least one vehicle in the table that has a delay of 13 minutes or more and is traveling in windy weather.
+18. For all vehicles with a delay of 13 minutes or more, the average speed is less than 57 kph.
+19. Most vehicles in the table have a distance traveled of 200 km or less.
+20. If a vehicle has a distance traveled of 200 km or less, then it is a bus.

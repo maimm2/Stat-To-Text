@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All players in the table are either guards, centers, or forwards.
+  - Explanation: Found 15 violating rows. Violating rows: [{'position': 'guard'}, {'position': 'guard'}, {'position': 'guard'}, {'position': 'center'}, {'position': 'center'}, {'position': 'forward'}, {'position': 'forward'}, {'position': 'guard'}, {'position': 'forward'}, {'position': 'forward'}, {'position': 'guard'}, {'position': 'guard'}, {'position': 'guard'}, {'position': 'forward'}, {'position': 'center'}].
+
+Statement 2: TRUE
+  - 2. There exists at least one guard in the table who plays more than 60 games.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 3: TRUE
+  - 3. For all guards in the table, their points per game are less than 25.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 4: FALSE
+  - 4. Most players in the table have played more than 60 games.
+  - Explanation: Found 1 violating rows. Violating rows: [{'games_played': 60}].
+
+Statement 5: TRUE
+  - 5. No player in the table has played less than 60 games and has more than 5 rebounds per game.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 6: TRUE
+  - 6. If a player is a center, then their age is greater than 32.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 7: FALSE
+  - 7. For all players with more than 5 rebounds per game, their minutes per game are greater than 30.
+  - Explanation: Found 2 violating rows. Violating rows: [{'rebounds_per_game': 11.5, 'minutes_per_game': 30.0}, {'rebounds_per_game': 8.2, 'minutes_per_game': 24.9}].
+
+Statement 8: TRUE
+  - 8. There exists at least one player in the table who is a forward and has more than 8 rebounds per game.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 9: TRUE
+  - 9. All players in the table have an age between 22 and 34.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 10: FALSE
+  - 10. Most players in the table have an age between 24 and 32.
+  - Explanation: Found 5 violating rows. Violating rows: [{'age': 34}, {'age': 33}, {'age': 22}, {'age': 22}, {'age': 34}].
+
+Statement 11: TRUE
+  - 11. If a player is a guard, then their assists per game are greater than 3.5.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 12: FALSE
+  - 12. For all players with more than 7 assists per game, their points per game are greater than 15.
+  - Explanation: Found 2 violating rows. Violating rows: [{'assists_per_game': 7.3, 'points_per_game': 12.1}, {'assists_per_game': 7.3, 'points_per_game': 14.5}].
+
+Statement 13: TRUE
+  - 13. There exists at least one player in the table who is a center and has more than 5 assists per game.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 14: TRUE
+  - 14. No player in the table has more than 7 assists per game and plays less than 65 games.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 15: TRUE
+  - 15. If a player is a forward, then their points per game are greater than 12.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 16: FALSE
+  - 16. For all players with more than 12 points per game, their minutes per game are greater than 30.
+  - Explanation: Found 3 violating rows. Violating rows: [{'points_per_game': 12.1, 'minutes_per_game': 28.5}, {'points_per_game': 14.6, 'minutes_per_game': 30.0}, {'points_per_game': 14.1, 'minutes_per_game': 24.9}].
+
+Statement 17: TRUE
+  - 17. There exists at least one player in the table who is a guard and has more than 20 points per game.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 18: FALSE
+  - 18. Most players in the table have played more than 65 games.
+  - Explanation: Found 4 violating rows. Violating rows: [{'games_played': 61}, {'games_played': 65}, {'games_played': 65}, {'games_played': 60}].
+
+Statement 19: TRUE
+  - 19. If a player is a center, then their rebounds per game are greater than 4.5.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 20: FALSE
+  - 20. For all players with more than 4.5 rebounds per game, their age is greater than 32.
+  - Explanation: Found 11 violating rows. Violating rows: [{'rebounds_per_game': 6.0, 'age': 24}, {'rebounds_per_game': 5.5, 'age': 25}, {'rebounds_per_game': 4.6, 'age': 26}, {'rebounds_per_game': 8.0, 'age': 22}, {'rebounds_per_game': 8.8, 'age': 22}, {'rebounds_per_game': 7.0, 'age': 31}, {'rebounds_per_game': 11.5, 'age': 32}, {'rebounds_per_game': 5.8, 'age': 24}, {'rebounds_per_game': 8.2, 'age': 30}, {'rebounds_per_game': 11.7, 'age': 31}, {'rebounds_per_game': 9.2, 'age': 30}].

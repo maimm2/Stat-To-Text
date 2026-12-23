@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. For all sensors in the park zone, avg_temp_c is between 20.7°C and 27.5°C.
+  - Explanation: All 8 park sensors have avg_temp_c within 20.7‑27.5°C.
+
+Statement 2: TRUE
+  - 2. No industrial sensor has foot_traffic above 1000.
+  - Explanation: No industrial sensor exceeds foot_traffic of 1000.
+
+Statement 3: TRUE
+  - 3. Most sensors record avg_humidity greater than 55%.
+  - Explanation: 12 of 15 sensors (80.0%) have avg_humidity >55%.
+
+Statement 4: TRUE
+  - 4. There exists at least one residential sensor with power_use_kwh exceeding 300.
+  - Explanation: Sensor SN077007 (residential) has power_use_kwh = 366.0.
+
+Statement 5: TRUE
+  - 5. If a sensor is in the downtown zone, its foot_traffic is at least 474.
+  - Explanation: All 3 downtown sensors have foot_traffic ≥474.
+
+Statement 6: TRUE
+  - 6. No park sensor has power_use_kwh less than 120.
+  - Explanation: All park sensors have power_use_kwh ≥120.
+
+Statement 7: FALSE
+  - 7. The maximum foot_traffic value of 1435 occurs in both park and downtown zones.
+  - Explanation: Foot_traffic 1435 missing in zones: park.
+
+Statement 8: TRUE
+  - 8. The mean pm25 across all sensors is approximately 21.2 µg/m³.
+  - Explanation: Mean pm25 = 21.193; difference from 21.2 is 0.007.
+
+Statement 9: TRUE
+  - 9. All residential sensors record avg_temp_c of 23.2°C or higher.
+  - Explanation: All 3 residential sensors meet the threshold.
+
+Statement 10: TRUE
+  - 10. No downtown sensor has noise_db above 60.
+  - Explanation: All downtown sensors have noise_db ≤60.
+
+Statement 11: TRUE
+  - 11. Most sensors have foot_traffic exceeding 500.
+  - Explanation: 14 of 15 sensors (93.3%) have foot_traffic >500.
+
+Statement 12: TRUE
+  - 12. If avg_temp_c is above 26°C, then the sensor’s zone is either park or residential.
+  - Explanation: All 2 sensors with avg_temp_c >26°C are in park or residential.
+
+Statement 13: TRUE
+  - 13. All sensors with power_use_kwh above 400 are located in the park zone.
+  - Explanation: All 1 high‑power sensors are in park.
+
+Statement 14: TRUE
+  - 14. There exists at least one sensor where avg_humidity is below 55%.
+  - Explanation: Sensor SN077003 has avg_humidity = 49.9%.
+
+Statement 15: TRUE
+  - 15. No sensor in the industrial zone has avg_temp_c below 25°C.
+  - Explanation: All industrial sensors have avg_temp_c ≥25°C.
+
+Statement 16: TRUE
+  - 16. The sensor with the lowest pm25 (9.7) is in the park zone.
+  - Explanation: The sensor(s) with pm25 9.7 are in park.
+
+Statement 17: TRUE
+  - 17. All downtown sensors have avg_humidity above 60%.
+  - Explanation: All 3 downtown sensors have avg_humidity >60%.
+
+Statement 18: TRUE
+  - 18. If noise_db is below 45 dB, then foot_traffic is below 700.
+  - Explanation: All 2 sensors with noise_db <45 dB have foot_traffic <700.
+
+Statement 19: TRUE
+  - 19. The highest avg_temp_c (27.5°C) is observed in both park and residential zones.
+  - Explanation: Avg_temp_c 27.5°C appears in zones: residential, park.
+
+Statement 20: TRUE
+  - 20. Most sensors have noise_db between 40 dB and 75 dB.
+  - Explanation: 14 of 15 sensors (93.3%) have noise_db in [40,75].

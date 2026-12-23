@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All guards have points per game between 12.0 and 23.8.
+  - Explanation: All 0 guards have points per game between 12.0 and 23.8.
+
+Statement 2: TRUE
+  - 2. All forwards have minutes per game at least 25.0.
+  - Explanation: All 0 forwards have minutes per game >= 25.0.
+
+Statement 3: TRUE
+  - 3. All centers have rebounds per game at least 5.4.
+  - Explanation: All 0 centers have rebounds per game >= 5.4.
+
+Statement 4: FALSE
+  - 4. The player with the highest points per game is a forward.
+  - Explanation: 1 top point scorer(s) are not forwards.
+
+Statement 5: FALSE
+  - 5. The player with the lowest assists per game is a guard.
+  - Explanation: 1 lowest assist player(s) are not guards.
+
+Statement 6: TRUE
+  - 6. Most players have games played over 60.
+  - Explanation: 13 out of 15 players have games played > 60.
+
+Statement 7: TRUE
+  - 7. All players with age 32 have points per game at least 12.0.
+  - Explanation: All 3 players aged 32 have points per game >= 12.0.
+
+Statement 8: FALSE
+  - 8. The average points per game for guards is higher than for forwards.
+  - Explanation: Guard avg PPG nan <= Forward avg PPG nan.
+
+Statement 9: FALSE
+  - 9. The average rebounds per game for guards is higher than for forwards.
+  - Explanation: Guard avg RPG nan <= Forward avg RPG nan.
+
+Statement 10: FALSE
+  - 10. The player with the highest assists per game is a guard.
+  - Explanation: 1 top assist player(s) are not guards.
+
+Statement 11: FALSE
+  - 11. The player with the lowest rebounds per game is a guard.
+  - Explanation: 1 lowest rebound player(s) are not guards.
+
+Statement 12: FALSE
+  - 12. All players with games played over 70 have minutes per game at least 31.0.
+  - Explanation: 2 player(s) with games played > 70 violate the rule.
+
+Statement 13: FALSE
+  - 13. The player with the highest minutes per game is a guard.
+  - Explanation: 1 top minutes player(s) are not guards.
+
+Statement 14: FALSE
+  - 14. The player with the lowest minutes per game is a forward.
+  - Explanation: 1 lowest minutes player(s) are not forwards.
+
+Statement 15: TRUE
+  - 15. All players with points per game above 20 have assists per game at least 3.1.
+  - Explanation: All 7 players with PPG > 20 have assists >= 3.1.
+
+Statement 16: FALSE
+  - 16. The player with the highest rebounds per game is a guard.
+  - Explanation: 1 top rebound player(s) are not guards.
+
+Statement 17: FALSE
+  - 17. The player with the lowest points per game is a guard.
+  - Explanation: 1 lowest point player(s) are not guards.
+
+Statement 18: FALSE
+  - 18. The player with the highest games played is a guard.
+  - Explanation: 2 top games played player(s) are not guards.
+
+Statement 19: FALSE
+  - 19. The player with the lowest games played is a guard.
+  - Explanation: 1 lowest games played player(s) are not guards.
+
+Statement 20: FALSE
+  - 20. The player with the highest points per game among forwards is a forward.
+  - Explanation: No forwards in dataset.

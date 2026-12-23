@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players in the table have played at least 58 games.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one center who has played 75 games.
+  - Explanation: Found at least one center who has played 75 games.
+
+Statement 3: TRUE
+  - 3. Most players in the table are guards or forwards.
+  - Explanation: Most players are guards or forwards.
+
+Statement 4: TRUE
+  - 4. If a player is a center, then their rebounds per game are greater than 4.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 5: FALSE
+  - 5. No player in the table has played more than 77 games.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 6: TRUE
+  - 6. All players who are 34 years old or older have played less than 75 games.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one player who has scored more than 20 points per game.
+  - Explanation: Found at least one player who has scored more than 20 points per game.
+
+Statement 8: FALSE
+  - 8. Most players in the table have an average of more than 5 assists per game.
+  - Explanation: Not most players have an average of more than 5 assists per game.
+
+Statement 9: TRUE
+  - 9. If a player is a forward, then their points per game are greater than 12.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 10: FALSE
+  - 10. All players who have played more than 70 games have an average of more than 15 points per game.
+  - Explanation: Found 1 violating rows. Violating rows: [{'games_played': 72, 'points_per_game': 14.5}].
+
+Statement 11: TRUE
+  - 11. There exists at least one player who has more than 10 rebounds per game.
+  - Explanation: Found at least one player who has more than 10 rebounds per game.
+
+Statement 12: FALSE
+  - 12. No player in the table has an average of more than 7 assists per game and more than 7 rebounds per game.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 13: FALSE
+  - 13. All players who are 30 years old or younger have played more than 60 games.
+  - Explanation: Found 1 violating rows. Violating rows: [{'age': 21, 'games_played': 58}].
+
+Statement 14: TRUE
+  - 14. Most players in the table have an average of more than 20 minutes per game.
+  - Explanation: Most players have an average of more than 20 minutes per game.
+
+Statement 15: TRUE
+  - 15. If a player is a center, then their minutes per game are greater than 25.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one player who has scored more than 15 points per game and has more than 5 assists per game.
+  - Explanation: Found at least one player who has scored more than 15 points per game and has more than 5 assists per game.
+
+Statement 17: FALSE
+  - 17. All players who have an average of more than 5 rebounds per game have played more than 60 games.
+  - Explanation: Found 1 violating rows. Violating rows: [{'rebounds_per_game': 5.6, 'games_played': 58}].
+
+Statement 18: FALSE
+  - 18. No player in the table has an average of more than 25 points per game and more than 10 rebounds per game.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 19: TRUE
+  - 19. Most players in the table have an average of more than 10 points per game.
+  - Explanation: Most players have an average of more than 10 points per game.
+
+Statement 20: TRUE
+  - 20. If a player is a guard, then their assists per game are greater than 2.
+  - Explanation: No violations found. Checked 4 applicable rows.

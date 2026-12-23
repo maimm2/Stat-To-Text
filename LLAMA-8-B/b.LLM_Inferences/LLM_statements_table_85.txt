@@ -1,0 +1,20 @@
+1. All hotels in the table have a star level of 3 or higher.
+2. There exists at least one hotel in the table with a cancellation rate of 9.1%.
+3. For all hotels in the table, if the city is Boston, then the occupancy rate is greater than 78%.
+4. Most hotels in the table have an average nightly rate greater than $150.
+5. No hotels in the table have a cancellation rate greater than 14.4%.
+6. If a hotel is in Miami, then its average nightly rate is greater than $157.
+7. All hotels in the table with a star level of 5 have an occupancy rate greater than 78.6%.
+8. There exists at least one hotel in the table with a staff count of 31.
+9. For all hotels in the table, if the city is Austin, then the star level is 4 or 5.
+10. Most hotels in the table have a cancellation rate greater than 8.8%.
+11. If a hotel is in Phoenix, then its average nightly rate is between $136.1 and $182.9.
+12. All hotels in the table with a cancellation rate of 9.1% have a city of Boston.
+13. There exists at least one hotel in the table with a bookings month of 694.
+14. For all hotels in the table, if the star level is 3, then the staff count is less than 41.
+15. Most hotels in the table have a staff count greater than 30.
+16. If a hotel is in Atlanta, then its average nightly rate is greater than $115.6.
+17. All hotels in the table with a star level of 5 have a city of Boston or Austin.
+18. There exists at least one hotel in the table with a cancellation rate of 14.6%.
+19. For all hotels in the table, if the city is Denver, then the occupancy rate is less than 64.5%.
+20. Most hotels in the table have a bookings month greater than 694.

@@ -1,0 +1,20 @@
+1. All stores in the north region have monthly sales less than 150k.
+2. There exists at least one store in the west region with customer satisfaction greater than 4.5.
+3. Most stores with staff count greater than 20 have customer satisfaction greater than 4.3.
+4. If a store is in the south region, then its average basket size is greater than 50.
+5. No store in the east region has monthly sales greater than 150k.
+6. All stores with transactions greater than 2500 have average basket size greater than 50.
+7. There exists at least one store in the west region with monthly sales greater than 170k.
+8. Most stores with customer satisfaction greater than 4.5 have staff count greater than 15.
+9. If a store has monthly sales greater than 150k, then it is in the west region.
+10. All stores with staff count less than 15 have customer satisfaction less than 4.5.
+11. There exists at least one store in the north region with transactions greater than 2000.
+12. Most stores with average basket size greater than 60 have monthly sales greater than 100k.
+13. If a store is in the east region, then its customer satisfaction is less than 4.5.
+14. No store in the south region has customer satisfaction less than 3.7.
+15. All stores with monthly sales greater than 150k have transactions greater than 2000.
+16. There exists at least one store in the west region with staff count greater than 20.
+17. Most stores with customer satisfaction greater than 4.0 have monthly sales greater than 100k.
+18. If a store has transactions greater than 2500, then its average basket size is greater than 50.
+19. All stores with staff count greater than 15 have monthly sales greater than 100k.
+20. There exists at least one store in the north region with customer satisfaction greater than 4.5.

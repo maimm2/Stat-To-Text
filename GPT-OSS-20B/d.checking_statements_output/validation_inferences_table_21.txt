@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with diagnosis diabetes have a cholesterol level above 200 mg/dL.
+  - Explanation: All 5 diabetes patients have cholesterol > 200 mg/dL.
+
+Statement 2: TRUE
+  - 2. There exists at least one patient with diagnosis asthma who is a non-smoker.
+  - Explanation: At least one asthma patient is a non-smoker.
+
+Statement 3: TRUE
+  - 3. Most patients have a systolic blood pressure below 150 mmHg.
+  - Explanation: 12 out of 15 patients have systolic BP < 150 mmHg.
+
+Statement 4: TRUE
+  - 4. No patient with diagnosis hypertension has a diastolic blood pressure below 70 mmHg.
+  - Explanation: All 2 hypertension patients have diastolic BP >= 70 mmHg.
+
+Statement 5: FALSE
+  - 5. If a patient is a smoker, then their BMI is greater than 25.
+  - Explanation: 1 smokers violate the rule (BMI: 25.0).
+
+Statement 6: TRUE
+  - 6. All patients aged 70 or older have a BMI less than 35.
+  - Explanation: All 2 patients aged 70+ have BMI < 35.
+
+Statement 7: TRUE
+  - 7. All patients have a BMI between 20 and 35.
+  - Explanation: All patients have BMI between 20 and 35.
+
+Statement 8: TRUE
+  - 8. No patient has a systolic blood pressure below 110 mmHg.
+  - Explanation: No patient has systolic BP < 110 mmHg.
+
+Statement 9: TRUE
+  - 9. If a patient has a diagnosis of hypertension, then their systolic blood pressure is at least 148 mmHg.
+  - Explanation: All 2 hypertension patients have systolic BP >= 148 mmHg.
+
+Statement 10: TRUE
+  - 10. There exists at least one patient with a BMI below 25.
+  - Explanation: At least one patient has BMI < 25.
+
+Statement 11: FALSE
+  - 11. All smokers have a BMI greater than 25.
+  - Explanation: 1 smokers violate the rule (BMI: 25.0).
+
+Statement 12: TRUE
+  - 12. All non-smokers have a BMI less than 35.
+  - Explanation: All 8 non-smokers have BMI < 35.
+
+Statement 13: TRUE
+  - 13. There exists at least one patient with a diagnosis of hypertension who is a non-smoker.
+  - Explanation: At least one hypertension patient is a non-smoker.
+
+Statement 14: TRUE
+  - 14. All patients with a diagnosis of asthma have a systolic blood pressure below 150 mmHg.
+  - Explanation: All 5 asthma patients have systolic BP < 150 mmHg.
+
+Statement 15: TRUE
+  - 15. No patient with a diagnosis of arthritis has a systolic blood pressure above 140 mmHg.
+  - Explanation: All 2 arthritis patients have systolic BP <= 140 mmHg.
+
+Statement 16: TRUE
+  - 16. There exists at least one patient with a diagnosis of diabetes who is a non-smoker.
+  - Explanation: At least one diabetes patient is a non-smoker.
+
+Statement 17: TRUE
+  - 17. All patients with a diagnosis of migraine have a systolic blood pressure below 130 mmHg.
+  - Explanation: All 1 migraine patients have systolic BP < 130 mmHg.
+
+Statement 18: TRUE
+  - 18. All patients with a diagnosis of hypertension have a diastolic blood pressure below 80 mmHg.
+  - Explanation: All 2 hypertension patients have diastolic BP < 80 mmHg.
+
+Statement 19: TRUE
+  - 19. All patients with a diagnosis of diabetes have a systolic blood pressure below 160 mmHg.
+  - Explanation: All 5 diabetes patients have systolic BP < 160 mmHg.
+
+Statement 20: TRUE
+  - 20. All patients with a diagnosis of asthma have a diastolic blood pressure below 95 mmHg.
+  - Explanation: All 5 asthma patients have diastolic BP < 95 mmHg.

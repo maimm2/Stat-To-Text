@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All park sensors have an average temperature above 20 degrees Celsius.
+  - Explanation: All 8 park sensors have avg_temp_c > 20.
+
+Statement 2: TRUE
+  - 2. All downtown sensors have a PM2.5 concentration below 30 micrograms per cubic meter.
+  - Explanation: All 3 downtown sensors have pm25 < 30.
+
+Statement 3: TRUE
+  - 3. All residential sensors have a noise level below 70 decibels.
+  - Explanation: All 3 residential sensors have noise_db < 70.
+
+Statement 4: TRUE
+  - 4. All industrial sensors have foot traffic below 1,000 people.
+  - Explanation: All 1 industrial sensors have foot_traffic < 1000.
+
+Statement 5: TRUE
+  - 5. All sensors with an average humidity above 60 percent have a noise level above 45 decibels.
+  - Explanation: All 8 sensors with avg_humidity > 60 have noise_db > 45.
+
+Statement 6: TRUE
+  - 6. There exists a park sensor with foot traffic greater than 1,400 people.
+  - Explanation: Found 1 park sensor(s) with foot_traffic > 1400.
+
+Statement 7: TRUE
+  - 7. There exists a residential sensor with power usage less than 200 kilowatt-hours.
+  - Explanation: Found 2 residential sensor(s) with power_use_kwh < 200.
+
+Statement 8: TRUE
+  - 8. There exists an industrial sensor with an average temperature above 25 degrees Celsius.
+  - Explanation: Found 1 industrial sensor(s) with avg_temp_c > 25.
+
+Statement 9: TRUE
+  - 9. There exists a downtown sensor with a noise level equal to 55 decibels.
+  - Explanation: Found 1 downtown sensor(s) with noise_db == 55.
+
+Statement 10: TRUE
+  - 10. There exists a park sensor with a PM2.5 concentration below 10 micrograms per cubic meter.
+  - Explanation: Found 1 park sensor(s) with pm25 < 10.
+
+Statement 11: TRUE
+  - 11. Most sensors have foot traffic above 600 people.
+  - Explanation: 73.3% of sensors ( 11 out of 15 ) have foot_traffic > 600.
+
+Statement 12: TRUE
+  - 12. Most sensors have an average temperature below 28 degrees Celsius.
+  - Explanation: 100.0% of sensors ( 15 out of 15 ) have avg_temp_c < 28.
+
+Statement 13: TRUE
+  - 13. Most sensors have a noise level below 70 decibels.
+  - Explanation: 80.0% of sensors ( 12 out of 15 ) have noise_db < 70.
+
+Statement 14: TRUE
+  - 14. No sensor has a PM2.5 concentration greater than 35 micrograms per cubic meter.
+  - Explanation: All sensors have pm25 <= 35.
+
+Statement 15: TRUE
+  - 15. No sensor has a noise level less than 30 decibels.
+  - Explanation: All sensors have noise_db >= 30.
+
+Statement 16: TRUE
+  - 16. No sensor has power usage less than 100 kilowatt-hours.
+  - Explanation: All sensors have power_use_kwh >= 100.
+
+Statement 17: TRUE
+  - 17. If a sensor is located in the park, then its average temperature is above 20 degrees Celsius.
+  - Explanation: All 8 park sensors have avg_temp_c > 20.
+
+Statement 18: TRUE
+  - 18. If a sensor has a noise level above 70 decibels, then its average humidity is below 65 percent.
+  - Explanation: All 3 sensors with noise_db > 70 have avg_humidity < 65.
+
+Statement 19: TRUE
+  - 19. If a sensor has a PM2.5 concentration below 10 micrograms per cubic meter, then its noise level is below 45 decibels.
+  - Explanation: All 1 sensors with pm25 < 10 have noise_db < 45.
+
+Statement 20: TRUE
+  - 20. If a sensor has foot traffic above 1,200 people, then its average temperature is below 28 degrees Celsius.
+  - Explanation: All 6 sensors with foot_traffic > 1200 have avg_temp_c < 28.

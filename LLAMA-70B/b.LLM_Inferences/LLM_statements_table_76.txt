@@ -1,0 +1,20 @@
+1. All players in the table have played at least 58 games.
+2. There exists at least one center who has played 75 games.
+3. Most players in the table are guards or forwards.
+4. If a player is a center, then their rebounds per game are greater than 4.
+5. No player in the table has played more than 77 games.
+6. All players who are 34 years old or older have played less than 75 games.
+7. There exists at least one player who has scored more than 20 points per game.
+8. Most players in the table have an average of more than 5 assists per game.
+9. If a player is a forward, then their points per game are greater than 12.
+10. All players who have played more than 70 games have an average of more than 15 points per game.
+11. There exists at least one player who has more than 10 rebounds per game.
+12. No player in the table has an average of more than 7 assists per game and more than 7 rebounds per game.
+13. All players who are 30 years old or younger have played more than 60 games.
+14. Most players in the table have an average of more than 20 minutes per game.
+15. If a player is a center, then their minutes per game are greater than 25.
+16. There exists at least one player who has scored more than 15 points per game and has more than 5 assists per game.
+17. All players who have an average of more than 5 rebounds per game have played more than 60 games.
+18. No player in the table has an average of more than 25 points per game and more than 10 rebounds per game.
+19. Most players in the table have an average of more than 10 points per game.
+20. If a player is a guard, then their assists per game are greater than 2.

@@ -1,0 +1,20 @@
+1. All farms with organic crops have a soil quality index greater than 68.
+2. There exists at least one farm with non-organic rice that has a yield of over 350 tons.
+3. Most farms with wheat crops have an irrigation hours per week of over 18.
+4. If a farm has a soil quality index of over 79, then it has a yield of over 350 tons.
+5. No farm with organic crops has a fertilizer usage of over 1000 kg.
+6. All farms with soybean crops have an acreage of less than 150.
+7. There exists at least one farm with non-organic corn that has a yield of over 400 tons.
+8. Most farms with rice crops have an irrigation hours per week of less than 17.
+9. If a farm has a fertilizer usage of over 900 kg, then it has a yield of over 350 tons.
+10. All farms with wheat crops have a soil quality index of over 68.
+11. There exists at least one farm with organic soybean that has a yield of over 400 tons.
+12. No farm with non-organic crops has a soil quality index of over 80.
+13. Most farms with corn crops have an acreage of over 100.
+14. If a farm has an acreage of over 140, then it has a yield of over 350 tons.
+15. All farms with organic crops have a fertilizer usage of less than 1000 kg.
+16. There exists at least one farm with non-organic wheat that has a yield of over 450 tons.
+17. Most farms with soybean crops have a fertilizer usage of over 700 kg.
+18. If a farm has a soil quality index of over 78, then it has a yield of over 300 tons.
+19. No farm with organic crops has an irrigation hours per week of over 20.
+20. All farms with non-organic crops have a yield of over 250 tons.

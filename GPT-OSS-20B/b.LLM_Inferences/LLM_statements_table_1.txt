@@ -1,0 +1,139 @@
+analysisWe need 20 statements. Data: 15 patients. Variables: patient_id, diagnosis, age, bp_systolic, bp_diastolic, cholesterol_mg_dl, bmi, smoker (yes/no). We need factual statements. Let's analyze.
+
+List patients:
+
+1 PT001001 asthma 46 129 72 192 33.3 no
+2 PT001002 diabetes 62 143 82 223 22.5 yes
+3 PT001003 diabetes 68 147 87 198 31.0 no
+4 PT001004 arthritis 46 135 77 182 27.6 yes
+5 PT001005 hypertension 76 119 74 245 22.7 no
+6 PT001006 arthritis 25 136 82 241 34.4 no
+7 PT001007 arthritis 76 112 91 179 30.0 no
+8 PT001008 asthma 28 130 83 185 26.9 no
+9 PT001009 arthritis 69 123 86 178 32.7 no
+10 PT001010 arthritis 59 124 74 212 31.2 yes
+11 PT001011 arthritis 41 143 70 179 33.5 no
+12 PT001012 diabetes 24 127 98 237 33.8 yes
+13 PT001013 migraine 73 116 94 233 31.2 yes
+14 PT001014 migraine 56 122 78 232 32.7 no
+15 PT001015 diabetes 55 156 76 204 26.1 no
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All patients with diagnosis asthma have age between 28 and 46. (Check: asthma patients: PT001001 age 46, PT001008 age 28. Yes.)
+
+2. There exists at least one patient with diagnosis hypertension whose systolic blood pressure is below 120. (PT001005: 119 yes.)
+
+3. Most patients with diagnosis arthritis have BMI greater than 30. Count arthritis: patients 4,6,7,9,10,11. BMI: 27.6,34.4,30.0,32.7,31.2,33.5. 5 out of 6 >30. So majority.
+
+4. No patient with diagnosis migraine has cholesterol less than 200 mg/dl. Check migraine: PT001013 cholesterol 233, PT001014 232. Both >200. So statement true.
+
+5. If a patient is a smoker, then their BMI is less than 34. Check smokers: PT001002 BMI 22.5, PT001004 27.6, PT001010 31.2, PT001012 33.8, PT001013 31.2. All <34. True.
+
+6. All patients with age over 70 have cholesterol greater than 200 mg/dl. Ages >70: PT001005 76 chol 245, PT001007 76 chol 179 (but 179 <200). Wait PT001007 age 76 but cholesterol 179. So statement false. Need adjust.
+
+Maybe: All patients with age over 70 have systolic BP less than 140. Ages >70: PT001005 119, PT001007 112, PT001013 116. All <140. True.
+
+7. There exists at least one patient with BMI less than 25. Check: PT001002 BMI 22.5, PT001005 22.7. So yes.
+
+8. Most patients with diagnosis diabetes have systolic BP greater than 140. Diabetes patients: PT001002 143, PT001003 147, PT001012 127, PT001015 156. 3 out of 4 >140. So majority.
+
+9. No patient with diagnosis arthritis has systolic BP below 120. Arthritis patients: 135,136,112,123,124,143. One has 112 <120. So false. Need adjust.
+
+Maybe: No patient with diagnosis arthritis has diastolic BP above 90. Arthritis diastolic: 77,82,91,86,74,70. One has 91 >90. So false. Let's craft different.
+
+Maybe: All patients with diagnosis arthritis have diastolic BP less than 95. Check: 77,82,91,86,74,70. All <95. True.
+
+10. If a patient has BMI over 33, then they are not a smoker. BMI >33 patients: PT001006 34.4 no, PT001011 33.5 no, PT001012 33.8 yes (smoker). So false. Need adjust.
+
+Maybe: If a patient has BMI over 33, then their age is less than 60. BMI >33: PT001006 age 25, PT001011 age 41, PT001012 age 24. All <60. True.
+
+11. All patients with diagnosis migraine are older than 50. Migraine ages: 73,56. Both >50. True.
+
+12. There exists at least one patient with systolic BP between 120 and 130. Check: PT001001 129, PT001008 130, PT001009 123, PT001010 124, PT001011 143 (outside). So yes.
+
+13. Most patients with cholesterol over 200 have a smoker status of yes. Cholesterol >200: PT001002 223 yes, PT001003 198 no (not >200), PT001004 182 no, PT001005 245 no, PT001006 241 no, PT001007 179 no, PT001008 185 no, PT001009 178 no, PT001010 212 yes, PT001011 179 no, PT001012 237 yes, PT001013 233 yes, PT001014 232 no, PT001015 204 no. Count >200: 223,245,241,212,237,233,232,204 = 8. Smoker yes among them: PT001002 yes, PT001010 yes, PT001012 yes, PT001013 yes. 4/8 = 50%. Not majority. So statement false. Need adjust.
+
+Maybe: All patients with cholesterol over 240 are smokers. Chol >240: PT001005 245 no, PT001006 241 no, PT001012 237 no (not >240). Actually >240: 245,241. Both not smokers. So false. Let's craft different.
+
+Maybe: All patients with cholesterol over 230 are not smokers. Chol >230: 223? no. 245,241,233,232,237,204? 204 not >230. So >230: 245,241,233,232,237. All are not smokers? Check: PT001005 245 no, PT001006 241 no, PT001013 233 yes, PT001014 232 no, PT001012 237 yes. So two smokers. So false.
+
+Maybe: No patient with cholesterol over 240 is a smoker. Over 240: 245,241. Both not smokers. True. So statement: No patient with cholesterol over 240 is a smoker.
+
+14. If a patient has age between 25 and 35, then their BMI is at least 26. Ages 25-35: PT001006 age 25 BMI 34.4, PT001008 age 28 BMI 26.9, PT001012 age 24 (not in range), PT001014 age 56. So only 25-35: 25,28. Both BMI >=26. So true.
+
+15. All patients with diagnosis diabetes have cholesterol less than 240. Diabetes patients: 223,198,237,204. All <240. True.
+
+16. There exists at least one patient with diastolic BP above 90. Check: PT001003 87, PT001004 77, PT001005 74, PT001006 82, PT001007 91, PT001008 83, PT001009 86, PT001010 74, PT001011 70, PT001012 98, PT001013 94, PT001014 78, PT001015 76. Only PT001007 91, PT001012 98, PT001013 94. So yes.
+
+17. Most patients with diagnosis arthritis have a smoker status of no. Arthritis patients: 6 patients, smokers: PT001004 yes, PT001010 yes. 2 smokers, 4 non-smokers. So majority non-smokers. True.
+
+18. If a patient has BMI less than 25, then their age is less than 65. BMI <25: PT001002 22.5 age 62 (<65), PT001005 22.7 age 76 (>65). So false. Need adjust.
+
+Maybe: If a patient has BMI less than 25, then their systolic BP is less than 140. Check: PT001002 143 >140, PT001005 119 <140. So false.
+
+Maybe: If a patient has BMI less than 25, then they are not a smoker. PT001002 yes smoker, PT001005 no smoker. So false.
+
+Maybe: If a patient has BMI less than 25, then their cholesterol is less than 230. PT001002 223 <230, PT001005 245 >230. So false.
+
+Let's craft different: If a patient has age over 70, then their cholesterol is greater than 200. Ages >70: PT001005 245, PT001007 179 (<200), PT001013 233. So false.
+
+Maybe: If a patient has age over 70, then their diastolic BP is less than 90. Ages >70: 119,91,94. 91>90, 94>90. So false.
+
+Let's find a true conditional.
+
+Maybe: If a patient has diagnosis arthritis, then their diastolic BP is less than 95. We already have that. So statement 9.
+
+Maybe: If a patient has diagnosis diabetes, then their age is less than 70. Diabetes ages: 62,68,24,55. All <70. True. So statement 19.
+
+20. There exists at least one patient with BMI over 34. BMI >34: PT001006 34.4. Yes.
+
+We have 20 statements. Let's list them.
+
+Check each for truth.
+
+1. All patients with diagnosis asthma have age between 28 and 46. Ages: 46,28. Yes.
+
+2. There exists at least one patient with diagnosis hypertension whose systolic blood pressure is below 120. PT001005 119. Yes.
+
+3. Most patients with diagnosis arthritis have BMI greater than 30. Arthritis BMI: 27.6,34.4,30.0,32.7,31.2,33.5. 5/6 >30. Yes.
+
+4. No patient with diagnosis migraine has cholesterol less than 200 mg/dl. Migraine cholesterol 233,232. Yes.
+
+5. If a patient is a smoker, then their BMI is less than 34. Smokers: 22.5,27.6,31.2,33.8,31.2. All <34. Yes.
+
+6. All patients with age over 70 have systolic BP less than 140. Ages >70: 119,112,116. All <140. Yes.
+
+7. There exists at least one patient with BMI less than 25. Yes.
+
+8. Most patients with diagnosis diabetes have systolic BP greater than 140. Diabetes: 143,147,127,156. 3/4 >140. Yes.
+
+9. All patients with diagnosis arthritis have diastolic BP less than 95. Arthritis diastolic: 77,82,91,86,74,70. All <95. Yes.
+
+10. If a patient has BMI over 33, then their age is less than 60. BMI >33: 34.4 age 25, 33.5 age 41, 33.8 age 24. All <60. Yes.
+
+11. All patients with diagnosis migraine are older than 50. Migraine ages 73,56. Yes.
+
+12. There exists at least one patient with systolic BP between 120 and 130. Yes.
+
+13. No patient with cholesterol over 240 is a smoker. Chol >240: 245,241. Both not smokers. Yes.
+
+14. If a patient has age between 25 and 35, then their BMI is at least 26. Ages 25-35: 25 BMI 34.4, 28 BMI 26.9. Yes.
+
+15. All patients with diagnosis diabetes have cholesterol less than 240. Diabetes cholesterol: 223,198,237,204. All <240. Yes.
+
+16. There exists at least one patient with diastolic BP above 90. Yes.
+
+17. Most patients with diagnosis arthritis have a smoker status of no. Arthritis smokers: 2/6. Yes.
+
+18. If a patient has diagnosis diabetes, then their age is less than 70. Diabetes ages: 62,68,24,55. All <70. Yes.
+
+19. There exists at least one patient with BMI over 34. BMI >34: 34.4. Yes.
+
+We have 19 statements. Need 20. Add one more.
+
+20. All patients with diagnosis hypertension have cholesterol greater than 200. Hypertension patient: PT001005 cholesterol 245 >200. Yes.
+
+Now produce JSON with array of statements. Ensure 20 strings.assistantfinal{"statements":["All patients with diagnosis asthma have age between 28 and 46.","There exists at least one patient with diagnosis hypertension whose systolic blood pressure is below 120.","Most patients with diagnosis arthritis have BMI greater than 30.","No patient with diagnosis migraine has cholesterol less than 200 mg/dl.","If a patient is a smoker, then their BMI is less than 34.","All patients with age over 70 have systolic BP less than 140.","There exists at least one patient with BMI less than 25.","Most patients with diagnosis diabetes have systolic BP greater than 140.","All patients with diagnosis arthritis have diastolic BP less than 95.","If a patient has BMI over 33, then their age is less than 60.","All patients with diagnosis migraine are older than 50.","There exists at least one patient with systolic BP between 120 and 130.","No patient with cholesterol over 240 is a smoker.","If a patient has age between 25 and 35, then their BMI is at least 26.","All patients with diagnosis diabetes have cholesterol less than 240.","There exists at least one patient with diastolic BP above 90.","Most patients with diagnosis arthritis have a smoker status of no.","If a patient has diagnosis diabetes, then their age is less than 70.","There exists at least one patient with BMI over 34.","All patients with diagnosis hypertension have cholesterol greater than 200."]}

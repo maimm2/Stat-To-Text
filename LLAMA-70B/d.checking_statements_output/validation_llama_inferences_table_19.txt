@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the operations department have a monthly salary less than or equal to $10.7k.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one employee in the finance department with a monthly salary greater than $10k.
+  - Explanation: Found 2 satisfying rows. Satisfying rows: [{'department': 'finance', 'monthly_salary_k': 10.1}, {'department': 'finance', 'monthly_salary_k': 10.7}].
+
+Statement 3: TRUE
+  - 3. Most employees in the engineering department have a performance rating greater than 4.0.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 4: FALSE
+  - 4. If an employee has more than 5 years of experience, then they have a monthly salary greater than $5.9k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 9.3, 'monthly_salary_k': 5.9}].
+
+Statement 5: TRUE
+  - 5. No employee in the hr department has a monthly salary less than $6.7k.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 6: FALSE
+  - 6. All employees with more than 5 projects active have a performance rating greater than 4.0.
+  - Explanation: Found 1 violating rows. Violating rows: [{'projects_active': 6, 'performance_rating': 4.0}].
+
+Statement 7: TRUE
+  - 7. There exists at least one employee in the operations department with a performance rating greater than 4.4.
+  - Explanation: Found 1 satisfying rows. Satisfying rows: [{'department': 'operations', 'performance_rating': 4.7}].
+
+Statement 8: TRUE
+  - 8. Most employees in the finance department have a monthly salary greater than $5.5k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 9: FALSE
+  - 9. If an employee has a monthly salary greater than $10k, then they have more than 3 years of experience.
+  - Explanation: Found 3 violating rows. Violating rows: [{'years_experience': 2.4, 'monthly_salary_k': 10.7}, {'years_experience': 2.7, 'monthly_salary_k': 10.2}, {'years_experience': 2.9, 'monthly_salary_k': 10.7}].
+
+Statement 10: FALSE
+  - 10. All employees with a performance rating greater than 4.4 have more than 2 years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 1.5, 'performance_rating': 4.7}].
+
+Statement 11: TRUE
+  - 11. There exists at least one employee in the engineering department with a monthly salary less than $8.2k.
+  - Explanation: Found 2 satisfying rows. Satisfying rows: [{'department': 'engineering', 'monthly_salary_k': 7.5}, {'department': 'engineering', 'monthly_salary_k': 6.4}].
+
+Statement 12: TRUE
+  - 12. Most employees in the operations department have a monthly salary less than $10k.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 13: TRUE
+  - 13. If an employee has more than 10 years of experience, then they have a monthly salary greater than $9k.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 14: TRUE
+  - 14. No employee in the finance department has a monthly salary less than $5.5k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 15: FALSE
+  - 15. All employees with a performance rating greater than 4.6 have more than 5 years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 1.5, 'performance_rating': 4.7}].
+
+Statement 16: TRUE
+  - 16. There exists at least one employee in the hr department with a monthly salary greater than $10k.
+  - Explanation: Found 1 satisfying rows. Satisfying rows: [{'department': 'hr', 'monthly_salary_k': 10.2}].
+
+Statement 17: TRUE
+  - 17. Most employees in the engineering department have a monthly salary greater than $6.4k.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 18: FALSE
+  - 18. If an employee has a monthly salary greater than $9k, then they have more than 5 years of experience.
+  - Explanation: Found 3 violating rows. Violating rows: [{'years_experience': 2.4, 'monthly_salary_k': 10.7}, {'years_experience': 2.7, 'monthly_salary_k': 10.2}, {'years_experience': 2.9, 'monthly_salary_k': 10.7}].
+
+Statement 19: TRUE
+  - 19. All employees with more than 4 projects active have a monthly salary greater than $5k.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one employee in the operations department with a monthly salary greater than $9k.
+  - Explanation: Found 3 satisfying rows. Satisfying rows: [{'department': 'operations', 'monthly_salary_k': 10.7}, {'department': 'operations', 'monthly_salary_k': 9.3}, {'department': 'operations', 'monthly_salary_k': 9.1}].

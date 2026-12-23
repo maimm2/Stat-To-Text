@@ -1,0 +1,20 @@
+1. All households in the suburban region have a monthly income greater than $2.9k.
+2. There exists at least one household in the urban region with a rent of $1.1k.
+3. Most households with a household size of 5 or more have a monthly income greater than $7.6k.
+4. If a household has a vehicle count of 3, then they are located in a rural region.
+5. No households in the rural region have a utility cost less than $102.1.
+6. All households with a monthly income greater than $9.8k have a household size of 1 or 5.
+7. There exists at least one household in the suburban region with a utility cost greater than $154.9.
+8. If a household has a household size of 6, then they have a monthly income greater than $3.2k.
+9. Most households with a rent of $2.0k or less have a household size of 4 or more.
+10. All households with a utility cost less than $127.0 have a household size of 3 or 4.
+11. There exists at least one household in the urban region with a vehicle count of 0.
+12. If a household has a monthly income greater than $7.6k, then they have a household size of 4 or more.
+13. No households in the suburban region have a utility cost greater than $193.2.
+14. All households with a vehicle count of 1 have a monthly income greater than $4.1k.
+15. There exists at least one household in the rural region with a rent of $2.6k.
+16. If a household has a household size of 1, then they have a monthly income greater than $6.0k.
+17. Most households with a utility cost greater than $143.0 have a household size of 5 or more.
+18. All households with a monthly income greater than $9.9k have a household size of 5.
+19. There exists at least one household in the suburban region with a utility cost less than $83.4.
+20. If a household has a vehicle count of 2, then they have a household size of 2 or 6.

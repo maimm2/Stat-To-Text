@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 5-star hotels have an occupancy rate of at least 65.0%.
+  - Explanation: All 8 5‑star hotels meet the occupancy threshold.
+
+Statement 2: TRUE
+  - 2. No 3-star hotel has an average nightly rate above 200.
+  - Explanation: All 4 3‑star hotels have avg nightly rate ≤200.
+
+Statement 3: FALSE
+  - 3. There exists at least one hotel in Austin with a cancellation rate above 15%.
+  - Explanation: No Austin hotel has cancellation >15%.
+
+Statement 4: TRUE
+  - 4. Most hotels have an occupancy rate above 70%.
+  - Explanation: 80.0% of hotels exceed 70% occupancy.
+
+Statement 5: TRUE
+  - 5. If a hotel is located in Boston, its average nightly rate is below 140.
+  - Explanation: All 0 Boston hotels have avg nightly rate <140.
+
+Statement 6: TRUE
+  - 6. All hotels in Dallas have a cancellation rate below 10%.
+  - Explanation: All 0 Dallas hotels have cancellation <10%.
+
+Statement 7: TRUE
+  - 7. No hotel in Chicago has a star level below 5.
+  - Explanation: All 0 Chicago hotels have star level ≥5.
+
+Statement 8: TRUE
+  - 8. There exists at least one hotel with a staff count of exactly 23.
+  - Explanation: Found 1 hotel(s) with staff count = 23.
+
+Statement 9: TRUE
+  - 9. If a hotel's occupancy rate is above 85%, its average nightly rate exceeds 190.
+  - Explanation: All 2 hotels with occupancy >85% have avg nightly rate >190.
+
+Statement 10: TRUE
+  - 10. All hotels with a cancellation rate below 9% have an occupancy rate of at least 78%.
+  - Explanation: All 2 low‑cancellation hotels meet occupancy ≥78%.
+
+Statement 11: TRUE
+  - 11. Most hotels have an average nightly rate above 150.
+  - Explanation: 53.3% of hotels have avg nightly rate >150.
+
+Statement 12: TRUE
+  - 12. No hotel in Phoenix has a star level of 5.
+  - Explanation: All 0 Phoenix hotels are not 5‑star.
+
+Statement 13: TRUE
+  - 13. If a hotel has a staff count of 40 or more, its average nightly rate exceeds 120.
+  - Explanation: All 2 hotels with staff ≥40 have avg nightly rate >120.
+
+Statement 14: TRUE
+  - 14. All hotels in Seattle have bookings per month above 700.
+  - Explanation: All 0 Seattle hotels have bookings >700.
+
+Statement 15: TRUE
+  - 15. There exists at least one hotel with both occupancy rate below 70% and star level 5.
+  - Explanation: Found 3 hotel(s) meeting both conditions.
+
+Statement 16: TRUE
+  - 16. No 3-star hotel has a cancellation rate above 13%.
+  - Explanation: All 4 3‑star hotels have cancellation ≤13%.
+
+Statement 17: TRUE
+  - 17. Most hotels have bookings per month between 700 and 900.
+  - Explanation: 80.0% of hotels have bookings between 700 and 900.
+
+Statement 18: TRUE
+  - 18. If a hotel is in Austin, its star level is either 4 or 5.
+  - Explanation: All 0 Austin hotels have star level 4 or 5.
+
+Statement 19: FALSE
+  - 19. If a hotel has bookings per month above 850, it is located in Boston, Dallas, Seattle, or Austin.
+  - Explanation: 4 hotels violate (cities: boston, dallas, austin, seattle).
+
+Statement 20: FALSE
+  - 20. All hotels with an average nightly rate below 130 are located in Austin, Boston, or Dallas.
+  - Explanation: 4 hotels violate (cities: austin, boston, dallas, atlanta).

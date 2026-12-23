@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All organic farms have soil quality index greater than 68.
+  - Explanation: All 4 organic farms have soil quality index > 68.
+
+Statement 2: TRUE
+  - 2. All wheat farms have irrigation hours greater than 12.
+  - Explanation: All 3 wheat farms have irrigation hours > 12.
+
+Statement 3: TRUE
+  - 3. All soybean farms use between 700 and 1000 kg of fertilizer.
+  - Explanation: All 4 soybean farms use 700-1000 kg of fertilizer.
+
+Statement 4: TRUE
+  - 4. Most farms use less than 1000 kg of fertilizer.
+  - Explanation: 13 out of 15 farms use < 1000 kg of fertilizer.
+
+Statement 5: TRUE
+  - 5. No farm has irrigation hours less than 10.
+  - Explanation: All farms have irrigation hours >= 10.
+
+Statement 6: TRUE
+  - 6. If a farm is corn, then its yield is less than 430 tons.
+  - Explanation: All 4 corn farms have yield < 430 tons.
+
+Statement 7: FALSE
+  - 7. If a farm has acreage over 120 acres, then its soil quality index is greater than 70.
+  - Explanation: 1 farms violate the rule (soil quality index: 68.7).
+
+Statement 8: TRUE
+  - 8. If a farm is organic, then its irrigation hours are less than 21.
+  - Explanation: All 4 organic farms have irrigation hours < 21.
+
+Statement 9: FALSE
+  - 9. All farms with irrigation hours above 15 have yield over 350 tons.
+  - Explanation: 1 farms violate the rule (yield: 299.9).
+
+Statement 10: FALSE
+  - 10. All farms with irrigation hours below 13 have fertilizer usage below 800 kg.
+  - Explanation: 1 farms violate the rule (fertilizer kg: 1039).
+
+Statement 11: TRUE
+  - 11. All farms with soil quality index above 80 have fertilizer usage above 700 kg.
+  - Explanation: All 2 farms with soil quality index > 80 have fertilizer > 700 kg.
+
+Statement 12: TRUE
+  - 12. All farms with yield over 400 tons have soil quality index above 68.
+  - Explanation: All 5 farms with yield > 400 have soil quality index > 68.
+
+Statement 13: TRUE
+  - 13. All farms with yield over 400 tons have acreage over 70 acres.
+  - Explanation: All 5 farms with yield > 400 have acreage > 70.
+
+Statement 14: TRUE
+  - 14. All farms with fertilizer usage above 900 kg have irrigation hours above 12.
+  - Explanation: All 6 farms with fertilizer > 900 have irrigation hours > 12.
+
+Statement 15: TRUE
+  - 15. All farms with irrigation hours above 18 have yield over 350 tons.
+  - Explanation: All 3 farms with irrigation hours > 18 have yield > 350 tons.
+
+Statement 16: TRUE
+  - 16. All farms with irrigation hours above 18 have fertilizer usage above 600 kg.
+  - Explanation: All 3 farms with irrigation hours > 18 have fertilizer > 600 kg.
+
+Statement 17: TRUE
+  - 17. All farms with irrigation hours above 18 have acreage less than 150 acres.
+  - Explanation: All 3 farms with irrigation hours > 18 have acreage < 150.
+
+Statement 18: TRUE
+  - 18. All farms with irrigation hours above 18 have crop type wheat or rice.
+  - Explanation: All 3 farms with irrigation hours > 18 have crop type wheat or rice.
+
+Statement 19: TRUE
+  - 19. There exists at least one farm that is wheat and has irrigation hours above 20.
+  - Explanation: At least one wheat farm has irrigation hours > 20.
+
+Statement 20: TRUE
+  - 20. There exists at least one farm that is corn and has fertilizer usage above 900 kg.
+  - Explanation: At least one corn farm has fertilizer usage > 900 kg.

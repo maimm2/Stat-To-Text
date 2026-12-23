@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - All stores in the east region have customer satisfaction of at least 3.9.
+  - Explanation: All 2 east stores satisfy the condition.
+
+Statement 2: TRUE
+  - Most stores have an average basket size greater than 50.
+  - Explanation: 12/15 stores (80.0%) have basket size > 50.
+
+Statement 3: TRUE
+  - There exists at least one store with staff count 25 and monthly sales above 150.
+  - Explanation: At least one store meets both criteria.
+
+Statement 4: TRUE
+  - If a store has customer satisfaction of 4.7, then its monthly sales are below 100.
+  - Explanation: All 2 store(s) with satisfaction 4.7 have sales < 100.
+
+Statement 5: TRUE
+  - All stores with staff count at least 25 have monthly sales above 145.
+  - Explanation: All 2 qualifying stores have sales > 145.
+
+Statement 6: TRUE
+  - No store in the south region has an average basket size below 49.
+  - Explanation: All 4 south stores have basket size >= 49.
+
+Statement 7: TRUE
+  - The store with the highest monthly sales (173.7) is in the west region and has a staff count of 17.
+  - Explanation: Highest sales = 173.7 in west with staff 17.
+
+Statement 8: TRUE
+  - Stores with customer satisfaction of 3.7 appear in three different regions.
+  - Explanation: Found 3 region(s): ['west', 'north', 'south'].
+
+Statement 9: TRUE
+  - Most stores have customer satisfaction of 4.0 or higher.
+  - Explanation: 9/15 stores (60.0%) have satisfaction >= 4.0.
+
+Statement 10: TRUE
+  - All west stores have an average basket size below 62.
+  - Explanation: All 4 west stores satisfy basket size < 62.
+
+Statement 11: TRUE
+  - If a store’s transactions exceed 2500, then its average basket size is at least 53.
+  - Explanation: All 1 qualifying stores have basket size >= 53.
+
+Statement 12: TRUE
+  - There exists at least one store with monthly sales above 160 and customer satisfaction of 4.0 or higher.
+  - Explanation: At least one store meets both criteria.
+
+Statement 13: TRUE
+  - All stores with an average basket size above 64 have customer satisfaction of at least 4.2.
+  - Explanation: All 2 qualifying stores have satisfaction >= 4.2.
+
+Statement 14: TRUE
+  - The average monthly sales of east region stores is above 150.
+  - Explanation: Average sales = 155.05.
+
+Statement 15: TRUE
+  - A store with the highest staff count (25) in the north region has customer satisfaction of 4.2.
+  - Explanation: All 1 qualifying north store(s) have satisfaction 4.2.
+
+Statement 16: TRUE
+  - Most stores have more than 1800 transactions.
+  - Explanation: 11/15 stores (73.3%) have transactions > 1800.
+
+Statement 17: TRUE
+  - No store in the east region has monthly sales below 147.
+  - Explanation: All 2 east stores have sales >= 147.
+
+Statement 18: TRUE
+  - If a store’s customer satisfaction is 3.7, then its staff count is at most 17.
+  - Explanation: All 4 qualifying stores have staff_count <= 17.
+
+Statement 19: TRUE
+  - There exists at least one store in each region with customer satisfaction of 4.2 or higher.
+  - Explanation: All regions (['west', 'north', 'east', 'south']) have at least one qualifying store.
+
+Statement 20: TRUE
+  - All stores with monthly sales above 150 have a staff count of at least 16.
+  - Explanation: All 4 qualifying stores have staff_count >= 16.

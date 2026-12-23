@@ -1,0 +1,76 @@
+
+Statement 1: TRUE
+  - 1. All club members have attendance rates above 86.0.
+  - Explanation: All 11 club members have attendance > 86.0.
+
+Statement 2: TRUE
+  - 2. All grade 12 students study less than 8 hours per week.
+  - Explanation: All 2 grade 12 students study < 8 hours.
+
+Statement 3: TRUE
+  - 3. All grade 9 students have attendance rates of at least 87.0.
+  - Explanation: All 6 grade 9 students have attendance ≥ 87.0.
+
+Statement 4: TRUE
+  - 4. All students with study hours less than 3 have attendance rates above 86.0.
+  - Explanation: All 3 students with <3 study hours have attendance > 86.0.
+
+Statement 5: TRUE
+  - 5. Most students are club members.
+  - Explanation: 11/15 (73.33%) are club members.
+
+Statement 6: TRUE
+  - 6. Most students have study hours greater than 5.
+  - Explanation: 12/15 (80.00%) have study hours > 5.
+
+Statement 7: TRUE
+  - 7. Most students have attendance rates above 88.0.
+  - Explanation: 10/15 (66.67%) have attendance > 88.0.
+
+Statement 8: TRUE
+  - 8. No student has a test score below 60.
+  - Explanation: Minimum test score is 62.
+
+Statement 9: TRUE
+  - 9. There exists at least one student with a test score of 97.
+  - Explanation: Found 1 student(s) with score 97 (IDs: [nan]).
+
+Statement 10: TRUE
+  - 10. There exists at least one student with study hours greater than 10.
+  - Explanation: Found 4 student(s) with >10 study hours (IDs: [nan, nan, nan, nan]).
+
+Statement 11: TRUE
+  - 11. There exists at least one student with attendance rate above 95.
+  - Explanation: Found 3 student(s) with attendance >95 (IDs: [nan, nan, nan]).
+
+Statement 12: TRUE
+  - 12. There exists at least one student with attendance rate below 90.
+  - Explanation: Found 8 student(s) with attendance <90 (IDs: [nan, nan, nan, nan, nan, nan, nan, nan]).
+
+Statement 13: TRUE
+  - 13. There exists at least one student who is grade 10 and not a club member.
+  - Explanation: Found 2 grade 10 non‑club members (IDs: [nan, nan]).
+
+Statement 14: TRUE
+  - 14. There exists at least one student who is grade 11 and a club member.
+  - Explanation: Found 3 grade 11 club members (IDs: [nan, nan, nan]).
+
+Statement 15: TRUE
+  - 15. There exists at least one student who is grade 12 and a club member.
+  - Explanation: Found 2 grade 12 club members (IDs: [nan, nan]).
+
+Statement 16: TRUE
+  - 16. There exists at least one student with a test score below 70.
+  - Explanation: Found 2 student(s) with score <70 (IDs: [nan, nan]).
+
+Statement 17: TRUE
+  - 17. If a student is a club member, then their test score is at least 62.
+  - Explanation: All 11 club members have test score ≥ 62.
+
+Statement 18: TRUE
+  - 18. If a student is grade 10, then their attendance rate is at least 87.0.
+  - Explanation: All 4 grade 10 students have attendance ≥ 87.0.
+
+Statement 19: TRUE
+  - 19. If a student is grade 10, then their study hours are at most 10.7.
+  - Explanation: All 4 grade 10 students have study hours ≤ 10.7.

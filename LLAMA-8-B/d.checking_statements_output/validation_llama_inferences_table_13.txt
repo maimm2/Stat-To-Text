@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All buses in the table have an average speed of at least 46.5 kph.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one vehicle in the table that is a truck.
+  - Explanation: Found 4 violating rows. Violating rows: [{'vehicle_type': 'truck'}, {'vehicle_type': 'truck'}, {'vehicle_type': 'truck'}, {'vehicle_type': 'truck'}].
+
+Statement 3: FALSE
+  - 3. Most vehicles in the table have a fuel usage of less than 40 liters.
+  - Explanation: Found 2 violating rows. Violating rows: [{'fuel_used_l': 48.3}, {'fuel_used_l': 40.5}].
+
+Statement 4: TRUE
+  - 4. No vehicles in the table have a delay of more than 27 minutes.
+  - Explanation: No violating rows found. Checked 15 rows.
+
+Statement 5: TRUE
+  - 5. If a vehicle is a bus, then its average speed is at least 46.5 kph.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 6: FALSE
+  - 6. All vehicles with a delay of 8 minutes or more have a weather condition of cloudy, clear, or rain.
+  - Explanation: Found 1 violating rows. Violating rows: [{'delay_minutes': 11, 'weather': 'windy'}].
+
+Statement 7: FALSE
+  - 7. There exists at least one vehicle in the table that has a delay of 11 minutes or more.
+  - Explanation: Found 4 violating rows. Violating rows: [{'delay_minutes': 27}, {'delay_minutes': 11}, {'delay_minutes': 18}, {'delay_minutes': 25}].
+
+Statement 8: FALSE
+  - 8. For all vehicles with a fuel usage of less than 30 liters, their average speed is at least 52.4 kph.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fuel_used_l': 24.4, 'avg_speed_kph': 48.7}].
+
+Statement 9: TRUE
+  - 9. If a vehicle is a van, then its average speed is at least 48.7 kph.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 10: TRUE
+  - 10. Most vehicles in the table have a distance traveled of less than 250 kilometers.
+  - Explanation: No violating rows found. Checked 15 rows.
+
+Statement 11: TRUE
+  - 11. No vehicles in the table have a delay of 25 minutes or more and a weather condition of cloudy.
+  - Explanation: No violating rows found.
+
+Statement 12: TRUE
+  - 12. If a vehicle has a delay of 6 minutes or less, then its weather condition is cloudy or clear.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 13: FALSE
+  - 13. All vehicles with a delay of 9 minutes or more have a weather condition of cloudy, clear, or rain.
+  - Explanation: Found 1 violating rows. Violating rows: [{'delay_minutes': 11, 'weather': 'windy'}].
+
+Statement 14: FALSE
+  - 14. There exists at least one vehicle in the table that has a delay of 3 minutes or less.
+  - Explanation: Found 1 violating rows. Violating rows: [{'delay_minutes': 3}].
+
+Statement 15: FALSE
+  - 15. For all vehicles with a fuel usage of at least 30 liters, their average speed is at least 47.2 kph.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fuel_used_l': 40.5, 'avg_speed_kph': 46.5}].
+
+Statement 16: TRUE
+  - 16. If a vehicle is a truck, then its average speed is at least 52.4 kph.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 17: FALSE
+  - 17. Most vehicles in the table have a delay of 8 minutes or less.
+  - Explanation: Found 6 violating rows. Violating rows: [{'delay_minutes': 27}, {'delay_minutes': 11}, {'delay_minutes': 9}, {'delay_minutes': 18}, {'delay_minutes': 9}, {'delay_minutes': 25}].
+
+Statement 18: FALSE
+  - 18. No vehicles in the table have a delay of 18 minutes or more and a weather condition of clear.
+  - Explanation: Found 1 violating rows. Violating rows: [{'delay_minutes': 27, 'weather': 'clear'}].
+
+Statement 19: FALSE
+  - 19. If a vehicle has a delay of 7 minutes or more, then its weather condition is cloudy, windy, or rain.
+  - Explanation: Found 2 violating rows. Violating rows: [{'delay_minutes': 27, 'weather': 'clear'}, {'delay_minutes': 9, 'weather': 'clear'}].
+
+Statement 20: TRUE
+  - 20. All vehicles with a delay of 4 minutes or less have a weather condition of cloudy or clear.
+  - Explanation: No violations found. Checked 2 applicable rows.

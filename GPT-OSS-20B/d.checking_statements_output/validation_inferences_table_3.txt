@@ -1,0 +1,4 @@
+
+Statement 1: FALSE
+  - 1. Ellipsis
+  - Explanation: The statement is not a valid condition.

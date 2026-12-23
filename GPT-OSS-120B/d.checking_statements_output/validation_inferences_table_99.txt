@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All HR employees have a monthly salary between 5.5k and 8.0k inclusive.
+  - Explanation: No HR employees to check.
+
+Statement 2: TRUE
+  - 2. No finance employee has a monthly salary less than 7.3k.
+  - Explanation: No finance employees to check.
+
+Statement 3: TRUE
+  - 3. Most employees have a performance rating of 4.0 or higher.
+  - Explanation: 66.7% of employees have rating >=4.0.
+
+Statement 4: FALSE
+  - 4. There exists at least one marketing employee with a monthly salary above 10k.
+  - Explanation: No marketing employee earns >10k.
+
+Statement 5: TRUE
+  - 5. All engineering employees work exactly 4 remote days per month.
+  - Explanation: No engineering employees to check.
+
+Statement 6: FALSE
+  - 6. If an employee has a performance rating of 4.9, then they are in HR and have at least 6 active projects.
+  - Explanation: 2 employees with rating 4.9 violate (dept/project: [('hr', 6), ('hr', 6)]).
+
+Statement 7: TRUE
+  - 7. Employees with more than 10 years of experience earn a monthly salary of at least 6.0k.
+  - Explanation: All 3 senior employees earn >=6.0k.
+
+Statement 8: TRUE
+  - 8. No operations employee has a performance rating below 3.9.
+  - Explanation: No operations employees to check.
+
+Statement 9: TRUE
+  - 9. Most departments have an average of at least 7 remote work days per month.
+  - Explanation: 60.0% of departments have avg remote days >=7 (means: {'engineering': 4.0, 'finance': 9.333333333333334, 'hr': 8.0, 'marketing': 6.333333333333333, 'operations': 7.5}).
+
+Statement 10: TRUE
+  - 10. There exists at least one employee with exactly 2 active projects and a monthly salary above 7k.
+  - Explanation: Found such an employee.
+
+Statement 11: FALSE
+  - 11. All employees with a monthly salary above 10k belong to either finance or marketing.
+  - Explanation: 2 high‑salary employees are in other departments (marketing, finance).
+
+Statement 12: TRUE
+  - 12. If an employee works in finance, they have at least 3 active projects.
+  - Explanation: No finance employees to check.
+
+Statement 13: TRUE
+  - 13. Most employees have at least 6 remote work days per month.
+  - Explanation: 73.3% of employees have >=6 remote days.
+
+Statement 14: TRUE
+  - 14. There exists at least one employee with 12 remote days and a performance rating of 4.0.
+  - Explanation: Found such an employee.
+
+Statement 15: TRUE
+  - 15. All marketing employees have less than 5 years of experience.
+  - Explanation: No marketing employees to check.
+
+Statement 16: TRUE
+  - 16. No engineering employee has a performance rating above 4.5.
+  - Explanation: No engineering employees to check.
+
+Statement 17: TRUE
+  - 17. Most employees with a performance rating of 4.5 or higher earn a monthly salary of at least 8k.
+  - Explanation: 75.0% of high‑rating employees earn >=8k (count: 4).
+
+Statement 18: FALSE
+  - 18. If an employee has exactly 6 active projects, they are in HR, operations, or finance.
+  - Explanation: 4 employees with 6 projects are in other departments (hr, operations, finance).
+
+Statement 19: TRUE
+  - 19. All employees with less than 5 years of experience have a monthly salary of at most 10.5k.
+  - Explanation: All 3 junior employees earn <=10.5k.
+
+Statement 20: TRUE
+  - 20. No HR employee has a monthly salary above 8.0k.
+  - Explanation: No HR employees to check.

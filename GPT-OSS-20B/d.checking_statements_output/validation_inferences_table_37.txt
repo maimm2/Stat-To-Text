@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All industrial sensors record PM2.5 greater than 15 µg/m³.
+  - Explanation: All 4 industrial sensors have PM2.5 > 15.
+
+Statement 2: TRUE
+  - 2. All park sensors record an average temperature above 21°C.
+  - Explanation: All 3 park sensors have avg_temp_c > 21°C.
+
+Statement 3: TRUE
+  - 3. There exists at least one residential sensor with noise levels exceeding 70 dB.
+  - Explanation: Found 1 residential sensor(s) with noise_db > 70 dB.
+
+Statement 4: TRUE
+  - 4. There exists at least one downtown sensor with foot traffic exceeding 1,000 people.
+  - Explanation: Found 1 downtown sensor(s) with foot_traffic > 1000.
+
+Statement 5: TRUE
+  - 5. Most sensors have average humidity above 55%.
+  - Explanation: 73.3% of sensors have avg_humidity > 55%.
+
+Statement 6: TRUE
+  - 6. No sensor records PM2.5 greater than 40 µg/m³.
+  - Explanation: All sensors have PM2.5 <= 40 µg/m³.
+
+Statement 7: TRUE
+  - 7. If a sensor is in the industrial zone, then its foot traffic is greater than 500.
+  - Explanation: All 4 industrial sensors have foot_traffic > 500.
+
+Statement 8: FALSE
+  - 8. If a sensor has noise levels above 70 dB, then its zone is either park or residential.
+  - Explanation: 1 sensor(s) with noise_db > 70 dB are in zones: industrial.
+
+Statement 9: TRUE
+  - 9. Most sensors have power usage below 350 kWh.
+  - Explanation: 80.0% of sensors have power_use_kwh < 350 kWh.
+
+Statement 10: TRUE
+  - 10. There exists at least one sensor with an average temperature above 27°C.
+  - Explanation: Found 2 sensor(s) with avg_temp_c > 27°C.
+
+Statement 11: TRUE
+  - 11. There exists at least one sensor with PM2.5 below 12 µg/m³.
+  - Explanation: Found 1 sensor(s) with PM2.5 < 12 µg/m³.
+
+Statement 12: TRUE
+  - 12. All residential sensors have average temperatures between 22°C and 26°C.
+  - Explanation: All 4 residential sensors have avg_temp_c between 22°C and 26°C.
+
+Statement 13: TRUE
+  - 13. All downtown sensors have noise levels between 51 dB and 65 dB.
+  - Explanation: All 4 downtown sensors have noise_db between 51 dB and 65 dB.
+
+Statement 14: TRUE
+  - 14. Most sensors have PM2.5 values at or below 30 µg/m³.
+  - Explanation: 73.3% of sensors have PM2.5 <= 30 µg/m³.
+
+Statement 15: TRUE
+  - 15. If a sensor is in the park zone, then its average humidity is below 62%.
+  - Explanation: All 3 park sensors have avg_humidity < 62%.
+
+Statement 16: TRUE
+  - 16. There exists at least one sensor with noise levels below 45 dB.
+  - Explanation: Found 2 sensor(s) with noise_db < 45 dB.
+
+Statement 17: TRUE
+  - 17. There exists at least one sensor with average temperature below 23°C.
+  - Explanation: Found 5 sensor(s) with avg_temp_c < 23°C.
+
+Statement 18: TRUE
+  - 18. All industrial sensors have average temperatures between 21°C and 27°C.
+  - Explanation: All 4 industrial sensors have avg_temp_c between 21°C and 27°C.
+
+Statement 19: TRUE
+  - 19. All sensors with foot traffic greater than 1,200 are located in the park, industrial, or residential zones.
+  - Explanation: All 5 sensors with foot_traffic > 1200 are in allowed zones.
+
+Statement 20: FALSE
+  - 20. If a sensor has noise greater than 70 dB, then its average temperature is above 25°C.
+  - Explanation: 1 sensor(s) with noise_db > 70 dB have avg_temp_c <= 25°C (values: 22.5).

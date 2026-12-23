@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the dataset have an occupancy rate between 64.5% and 88.4%.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one hotel in Phoenix with an occupancy rate greater than 85%.
+  - Explanation: No hotels in Phoenix have occupancy rate greater than 85%.
+
+Statement 3: TRUE
+  - 3. Most hotels in the dataset have an average nightly rate greater than $150.
+  - Explanation: Most hotels have average nightly rate greater than $150.
+
+Statement 4: TRUE
+  - 4. If a hotel is in Phoenix, then its cancellation rate is greater than 9%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 5: TRUE
+  - 5. No hotel in the dataset has a staff count greater than 46.
+  - Explanation: No hotels have staff count greater than 46.
+
+Statement 6: FALSE
+  - 6. All hotels with a star level of 5 have an occupancy rate greater than 78%.
+  - Explanation: Found 1 violating rows. Violating rows: [{'star_level': 5, 'occupancy_rate': 71.6}].
+
+Statement 7: FALSE
+  - 7. There exists at least one hotel in Miami with a star level of 3.
+  - Explanation: No hotels in Miami have star level of 3.
+
+Statement 8: TRUE
+  - 8. Most hotels in the dataset have a bookings per month count greater than 700.
+  - Explanation: Most hotels have bookings per month count greater than 700.
+
+Statement 9: TRUE
+  - 9. If a hotel is in Austin, then its average nightly rate is less than $210.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 10: FALSE
+  - 10. All hotels with a cancellation rate less than 10% have a star level of 4 or 5.
+  - Explanation: Found 2 violating rows. Violating rows: [{'cancellation_rate': 9.7, 'star_level': 3}, {'cancellation_rate': 8.1, 'star_level': 3}].
+
+Statement 11: FALSE
+  - 11. There exists at least one hotel in Chicago with a star level of 4.
+  - Explanation: No hotels in Chicago have star level of 4.
+
+Statement 12: TRUE
+  - 12. No hotel in the dataset has an occupancy rate less than 65% and a star level of 5.
+  - Explanation: No hotels have occupancy rate less than 65% and star level of 5.
+
+Statement 13: FALSE
+  - 13. All hotels with a staff count greater than 35 have an occupancy rate greater than 70%.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 46, 'occupancy_rate': 66.9}].
+
+Statement 14: TRUE
+  - 14. Most hotels in the dataset have an average nightly rate less than $230.
+  - Explanation: Most hotels have average nightly rate less than $230.
+
+Statement 15: TRUE
+  - 15. If a hotel is in Atlanta, then its average nightly rate is greater than $110.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 16: FALSE
+  - 16. There exists at least one hotel in Seattle with a star level of 4.
+  - Explanation: No hotels in Seattle have star level of 4.
+
+Statement 17: FALSE
+  - 17. All hotels with a bookings per month count greater than 900 have a star level of 5.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bookings_month': 906, 'star_level': 4}, {'bookings_month': 974, 'star_level': 3}].
+
+Statement 18: TRUE
+  - 18. No hotel in the dataset has a cancellation rate greater than 14% and a star level of 5.
+  - Explanation: No hotels have cancellation rate greater than 14% and star level of 5.
+
+Statement 19: TRUE
+  - 19. Most hotels in the dataset have a staff count less than 40.
+  - Explanation: Most hotels have staff count less than 40.
+
+Statement 20: TRUE
+  - 20. If a hotel is in Portland, then its occupancy rate is greater than 80%.
+  - Explanation: No violations found. Checked 0 applicable rows.

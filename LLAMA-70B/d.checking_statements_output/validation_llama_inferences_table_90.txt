@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a study hours per week value between 2.7 and 11.7 hours.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table whose attendance rate is greater than 98%.
+  - Explanation: Found 1 students with attendance rate greater than 98%. Example rows: [{'attendance_rate': 98.2}].
+
+Statement 3: TRUE
+  - 3. For all students with a grade level of 12, their test score is less than or equal to 92.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 4: TRUE
+  - 4. If a student is a club member, then their attendance rate is greater than 84%.
+  - Explanation: No violations found. Checked 10 club members.
+
+Statement 5: TRUE
+  - 5. Most students in the table have a study hours per week value less than 7 hours.
+  - Explanation: Most students have study hours per week less than 7 hours.
+
+Statement 6: TRUE
+  - 6. No student in the table has a test score greater than 92 and is not a club member.
+  - Explanation: No students found with test score greater than 92 and not a club member.
+
+Statement 7: FALSE
+  - 7. For all students with a study hours per week value greater than 9 hours, their test score is greater than 83.
+  - Explanation: Found 1 violating rows. Violating rows: [{'study_hours_week': 9.5, 'test_score': 83}].
+
+Statement 8: TRUE
+  - 8. There exists at least one student in the table whose attendance rate is less than 85%.
+  - Explanation: Found 1 students with attendance rate less than 85%. Example rows: [{'attendance_rate': 84.8}].
+
+Statement 9: TRUE
+  - 9. All students with a grade level of 10 have a test score less than or equal to 91.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 10: FALSE
+  - 10. If a student has a study hours per week value greater than 6 hours, then their test score is greater than 77.
+  - Explanation: Found 2 violating rows. Violating rows: [{'study_hours_week': 7.2, 'test_score': 62}, {'study_hours_week': 6.3, 'test_score': 72}].
+
+Statement 11: TRUE
+  - 11. Most students in the table have an attendance rate greater than 86%.
+  - Explanation: Most students have attendance rate greater than 86%.
+
+Statement 12: FALSE
+  - 12. For all students who are not club members, their test score is less than or equal to 90.
+  - Explanation: Found 1 violating rows. Violating rows: [{'club_member': 'no', 'test_score': 91}].
+
+Statement 13: TRUE
+  - 13. There exists at least one student in the table whose study hours per week value is less than 3 hours.
+  - Explanation: Found 2 students with study hours per week less than 3 hours. Example rows: [{'study_hours_week': 2.7}, {'study_hours_week': 2.9}].
+
+Statement 14: TRUE
+  - 14. No student in the table has a test score greater than 92 and is not in grade level 12.
+  - Explanation: No students found with test score greater than 92 and not in grade level 12.
+
+Statement 15: TRUE
+  - 15. For all students with a grade level of 11, their test score is less than or equal to 90.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 16: FALSE
+  - 16. If a student has a study hours per week value greater than 7 hours, then they are a club member.
+  - Explanation: Found 1 violating rows. Violating rows: [{'study_hours_week': 9.5, 'club_member': 'no'}].
+
+Statement 17: TRUE
+  - 17. Most students in the table have a study hours per week value less than 8 hours.
+  - Explanation: Most students have study hours per week less than 8 hours.
+
+Statement 18: TRUE
+  - 18. There exists at least one student in the table whose attendance rate is greater than 96%.
+  - Explanation: Found 2 students with attendance rate greater than 96%. Example rows: [{'attendance_rate': 96.7}, {'attendance_rate': 98.2}].
+
+Statement 19: FALSE
+  - 19. All students with a test score greater than 90 are club members.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 91, 'club_member': 'no'}].
+
+Statement 20: TRUE
+  - 20. For all students with a grade level of 9, their test score is less than or equal to 72.
+  - Explanation: No violations found. Checked 1 applicable rows.

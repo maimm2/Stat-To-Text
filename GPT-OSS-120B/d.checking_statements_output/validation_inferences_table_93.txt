@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. For all routes where the weather is clear, the vehicle type is truck.
+  - Explanation: All 2 clear-weather routes are trucks.
+
+Statement 2: TRUE
+  - 2. There exists at least one van with an average speed greater than 60 kph.
+  - Explanation: 1 van(s) have avg speed >60 kph.
+
+Statement 3: TRUE
+  - 3. Most bus routes have an average speed between 55 kph and 58 kph.
+  - Explanation: 7/8 (87.5%) bus routes are within 55-58 kph.
+
+Statement 4: TRUE
+  - 4. If the vehicle type is truck, then the route distance is at least 111.6 km.
+  - Explanation: All 4 trucks travel >=111.6 km.
+
+Statement 5: TRUE
+  - 5. No van route has a delay of more than 30 minutes.
+  - Explanation: All 3 vans have delay ≤30 minutes.
+
+Statement 6: TRUE
+  - 6. There exists at least one bus route that used less than 15 liters of fuel.
+  - Explanation: 2 bus route(s) used <15 liters of fuel.
+
+Statement 7: TRUE
+  - 7. All routes with rain as the weather have delays of at most 28 minutes.
+  - Explanation: All 7 rainy routes have delay ≤28 minutes.
+
+Statement 8: TRUE
+  - 8. If a route used more than 45 liters of fuel, then the vehicle type is bus.
+  - Explanation: All 2 routes using >45 L are buses.
+
+Statement 9: TRUE
+  - 9. There exists at least one truck route with a delay of exactly 28 minutes.
+  - Explanation: 1 truck route(s) have exactly 28 min delay.
+
+Statement 10: TRUE
+  - 10. Most windy‑weather routes have an average speed above 55 kph.
+  - Explanation: 5/6 (83.3%) windy routes exceed 55 kph.
+
+Statement 11: TRUE
+  - 11. All vans traveled a distance greater than 90 km.
+  - Explanation: All 3 vans travel >90 km.
+
+Statement 12: TRUE
+  - 12. If a route’s delay is 28 minutes, then the weather is either rain or clear.
+  - Explanation: All 3 routes with 28 min delay have weather rain or clear.
+
+Statement 13: TRUE
+  - 13. There exists at least one bus route with a distance shorter than 120 km.
+  - Explanation: 1 bus route(s) have distance <120 km.
+
+Statement 14: TRUE
+  - 14. No truck route used more than 40 liters of fuel.
+  - Explanation: All 4 trucks used ≤40 L of fuel.
+
+Statement 15: TRUE
+  - 15. All routes with an average speed above 60 kph are vans.
+  - Explanation: All 1 routes >60 kph are vans.
+
+Statement 16: TRUE
+  - 16. Most routes experienced a delay of 15 minutes or less.
+  - Explanation: 10/15 (66.7%) routes have delay ≤15 min.
+
+Statement 17: TRUE
+  - 17. If a bus route is longer than 200 km, then it used less than 40 liters of fuel.
+  - Explanation: All 2 long bus routes used <40 L.
+
+Statement 18: TRUE
+  - 18. There exists at least one rainy route that used more than 45 liters of fuel.
+  - Explanation: 2 rainy route(s) used >45 L of fuel.
+
+Statement 19: TRUE
+  - 19. All routes shorter than 100 km are vans.
+  - Explanation: All 1 short routes are vans.
+
+Statement 20: TRUE
+  - 20. Most vans have an average speed above 52 kph.
+  - Explanation: 3/3 (100.0%) vans exceed 52 kph.

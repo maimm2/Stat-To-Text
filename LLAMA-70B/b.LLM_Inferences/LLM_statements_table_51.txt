@@ -1,0 +1,20 @@
+1. All individuals in the table have a cholesterol level greater than 170 mg/dL.
+2. There exists at least one individual with asthma who is 31 years old.
+3. Most individuals in the table have a systolic blood pressure greater than 120.
+4. If an individual has hypertension, then their systolic blood pressure is greater than 140.
+5. No individual in the table has a diastolic blood pressure less than 70.
+6. All individuals who are smokers have a BMI greater than 20.
+7. There exists at least one individual with diabetes who is 22 years old.
+8. Most individuals in the table have a BMI greater than 25.
+9. If an individual has arthritis, then their age is greater than 70.
+10. All individuals with a BMI less than 25 have a systolic blood pressure less than 130.
+11. There exists at least one individual with migraine who is 35 years old.
+12. No individual in the table has a cholesterol level less than 190 mg/dL.
+13. All individuals who are non-smokers have a BMI less than 32.
+14. Most individuals in the table have a diastolic blood pressure greater than 80.
+15. If an individual has asthma, then their systolic blood pressure is greater than 150.
+16. There exists at least one individual with hypertension who is 43 years old.
+17. All individuals with a systolic blood pressure greater than 150 have a cholesterol level greater than 200 mg/dL.
+18. No individual in the table has a BMI greater than 32 and is a non-smoker.
+19. Most individuals in the table have a systolic blood pressure less than 160.
+20. If an individual has diabetes, then their age is less than 60.

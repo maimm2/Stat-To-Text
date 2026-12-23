@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with wheat as the crop type have an acreage greater than 90.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one farm with rice as the crop type that has an irrigation hours per week of 20.
+  - Explanation: Found at least one applicable row.
+
+Statement 3: TRUE
+  - 3. Most farms with organic status 'yes' have a soil quality index greater than 70.
+  - Explanation: No violations found. Checked 9 applicable rows.
+
+Statement 4: FALSE
+  - 4. If a farm has a fertilizer usage of more than 900 kg, then its yield is greater than 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fertilizer_kg': 1017, 'yield_tons': 283.9}].
+
+Statement 5: TRUE
+  - 5. No farm with corn as the crop type has an irrigation hours per week of less than 10.
+  - Explanation: No violations found.
+
+Statement 6: TRUE
+  - 6. All farms with soybean as the crop type have an acreage less than 130.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with wheat as the crop type that has a yield of more than 420 tons.
+  - Explanation: Found at least one applicable row.
+
+Statement 8: FALSE
+  - 8. Most farms with a soil quality index greater than 75 have an organic status of 'yes'.
+  - Explanation: Found 3 violating rows. Violating rows: [{'soil_quality_index': 82.3, 'organic': 'no'}, {'soil_quality_index': 76.7, 'organic': 'no'}, {'soil_quality_index': 80.2, 'organic': 'no'}].
+
+Statement 9: TRUE
+  - 9. If a farm has an irrigation hours per week of more than 15, then its yield is greater than 280 tons.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 10: TRUE
+  - 10. All farms with rice as the crop type have a fertilizer usage of less than 1100 kg.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 11: FALSE
+  - 11. There exists at least one farm with an acreage of more than 130 that has a yield of less than 300 tons.
+  - Explanation: No applicable rows found.
+
+Statement 12: TRUE
+  - 12. Most farms with a yield of more than 320 tons have an irrigation hours per week of more than 12.
+  - Explanation: No violations found. Checked 9 applicable rows.
+
+Statement 13: FALSE
+  - 13. If a farm has a soil quality index of less than 70, then its yield is less than 350 tons.
+  - Explanation: Found 3 violating rows. Violating rows: [{'soil_quality_index': 68.0, 'yield_tons': 420.8}, {'soil_quality_index': 69.7, 'yield_tons': 367.2}, {'soil_quality_index': 68.9, 'yield_tons': 424.0}].
+
+Statement 14: FALSE
+  - 14. No farm with an organic status of 'no' has a soil quality index of more than 80.
+  - Explanation: Found 2 violating rows. Violating rows: [{'organic': 'no', 'soil_quality_index': 82.3}, {'organic': 'no', 'soil_quality_index': 80.2}].
+
+Statement 15: TRUE
+  - 15. All farms with a fertilizer usage of more than 800 kg have a yield of more than 280 tons.
+  - Explanation: No violations found. Checked 10 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one farm with corn as the crop type that has a yield of less than 310 tons.
+  - Explanation: Found at least one applicable row.
+
+Statement 17: FALSE
+  - 17. Most farms with an acreage of less than 100 have a yield of less than 300 tons.
+  - Explanation: Found 5 violating rows. Violating rows: [{'acreage': 93, 'yield_tons': 461.6}, {'acreage': 92, 'yield_tons': 345.6}, {'acreage': 96, 'yield_tons': 328.5}, {'acreage': 97, 'yield_tons': 424.0}, {'acreage': 85, 'yield_tons': 322.2}].
+
+Statement 18: TRUE
+  - 18. If a farm has a yield of more than 400 tons, then its irrigation hours per week is more than 14.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 19: TRUE
+  - 19. All farms with soybean as the crop type have a soil quality index of less than 80.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one farm with an irrigation hours per week of more than 19 that has a yield of more than 300 tons.
+  - Explanation: Found at least one applicable row.

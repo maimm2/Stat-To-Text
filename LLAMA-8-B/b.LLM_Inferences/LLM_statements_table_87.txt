@@ -1,0 +1,20 @@
+1. All individuals in the table are located in either residential, downtown, industrial, or park zones.
+2. There exists at least one individual in the table with an average temperature of 28.3 degrees Celsius.
+3. For all individuals in the table, if the zone is residential, then the average humidity is greater than 54.7%.
+4. Most individuals in the table have a foot traffic count greater than 500.
+5. If an individual is located in the downtown zone, then their average temperature is greater than 23.5 degrees Celsius.
+6. All individuals in the table have a power use of less than 500 kWh.
+7. There exists at least one individual in the table with a PM2.5 reading of 30.9.
+8. For all individuals in the table, if the zone is industrial, then the average humidity is greater than 58.8%.
+9. Most individuals in the table have a noise level of less than 75 dB.
+10. If an individual is located in the park zone, then their average temperature is greater than 22.8 degrees Celsius.
+11. All individuals in the table have a foot traffic count greater than 500.
+12. There exists at least one individual in the table with a power use of more than 300 kWh.
+13. For all individuals in the table, if the zone is residential, then the average temperature is less than 25.1 degrees Celsius.
+14. Most individuals in the table have a PM2.5 reading of less than 30.
+15. If an individual is located in the downtown zone, then their power use is less than 300 kWh.
+16. All individuals in the table have an average humidity of less than 65%.
+17. There exists at least one individual in the table with a noise level of more than 45 dB.
+18. For all individuals in the table, if the zone is industrial, then the power use is more than 200 kWh.
+19. Most individuals in the table have a foot traffic count of less than 1500.
+20. If an individual is located in the park zone, then their average humidity is less than 53.4%.

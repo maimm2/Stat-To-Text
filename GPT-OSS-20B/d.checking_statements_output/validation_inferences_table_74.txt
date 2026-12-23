@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households with monthly income greater than 9.0 k have rent less than 2.5 k.
+  - Explanation: All 5 households with income > 9.0 k have rent < 2.5 k.
+
+Statement 2: TRUE
+  - 2. Most households use fiber or cable internet.
+  - Explanation: 8 out of 15 households (53.33%) use fiber or cable.
+
+Statement 3: TRUE
+  - 3. There exists at least one household with utility cost exceeding 200.0.
+  - Explanation: 4 household(s) have utility cost > 200.0.
+
+Statement 4: TRUE
+  - 4. All households with household size 6 have monthly income at least 4.3 k.
+  - Explanation: All 3 households with size 6 have income >= 4.3 k.
+
+Statement 5: TRUE
+  - 5. There exists at least one suburban household with rent below 2.0 k.
+  - Explanation: 1 suburban household(s) have rent < 2.0 k.
+
+Statement 6: TRUE
+  - 6. All satellite households have at most three vehicles.
+  - Explanation: All 4 satellite households have <= 3 vehicles.
+
+Statement 7: TRUE
+  - 7. Most households have monthly income between 4.0 and 10.0 k.
+  - Explanation: 11 out of 15 households (73.33%) have income between 4.0 and 10.0 k.
+
+Statement 8: TRUE
+  - 8. There exists at least one household with rent exactly 0.8 k.
+  - Explanation: 2 household(s) have rent exactly 0.8 k.
+
+Statement 9: TRUE
+  - 9. All fiber households have monthly income no more than 10.9 k.
+  - Explanation: All 4 fiber households have income <= 10.9 k.
+
+Statement 10: TRUE
+  - 10. All single-person households have rent below 2.5 k.
+  - Explanation: All 3 single-person households have rent < 2.5 k.
+
+Statement 11: TRUE
+  - 11. There exists at least one household with no vehicles and dsl internet.
+  - Explanation: 1 household(s) have no vehicles and dsl internet.
+
+Statement 12: TRUE
+  - 12. All households with two vehicles have monthly income between 4.3 and 10.9 k.
+  - Explanation: All 4 households with two vehicles have income between 4.3 and 10.9 k.
+
+Statement 13: TRUE
+  - 13. There exists at least one household with utility cost below 90.
+  - Explanation: 2 household(s) have utility cost below 90.
+
+Statement 14: TRUE
+  - 14. All satellite households have rent below 2.5 k.
+  - Explanation: All 4 satellite households have rent < 2.5 k.
+
+Statement 15: TRUE
+  - 15. All households have fewer than four vehicles.
+  - Explanation: All 15 households have fewer than four vehicles.
+
+Statement 16: TRUE
+  - 16. All cable households have monthly income at least 4.3 k.
+  - Explanation: All 4 cable households have income >= 4.3 k.
+
+Statement 17: TRUE
+  - 17. There exists at least one rural household with vehicle count 3.
+  - Explanation: 2 rural household(s) have vehicle count 3.
+
+Statement 18: TRUE
+  - 18. All households with rent above 2.0 k have utility cost above 80.
+  - Explanation: All 7 households with rent > 2.0 k have utility cost > 80.
+
+Statement 19: TRUE
+  - 19. All households with monthly income below 5.0 k have rent below 2.5 k.
+  - Explanation: All 3 households with income < 5.0 k have rent < 2.5 k.
+
+Statement 20: FALSE
+  - 20. There exists at least one household with no vehicles and satellite internet.
+  - Explanation: No household has no vehicles and satellite internet.

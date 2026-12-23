@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All downtown sensors have average temperature between 21.8°C and 25.4°C.
+  - Explanation: All 5 downtown sensors satisfy the temperature range.
+
+Statement 2: TRUE
+  - 2. There exists at least one park sensor with PM2.5 above 30 µg/m³.
+  - Explanation: At least one park sensor has PM2.5 > 30.
+
+Statement 3: TRUE
+  - 3. Most sensors have foot traffic greater than 800.
+  - Explanation: 11/15 sensors (73.3%) have foot traffic > 800.
+
+Statement 4: TRUE
+  - 4. No industrial sensor has noise level below 60 dB.
+  - Explanation: All industrial sensors have noise >= 60 dB.
+
+Statement 5: TRUE
+  - 5. If a sensor is in the residential zone, its average humidity is at least 53.7%.
+  - Explanation: All 3 residential sensors have humidity >= 53.7%.
+
+Statement 6: TRUE
+  - 6. All park sensors have average temperature of at least 21.4°C.
+  - Explanation: All 4 park sensors meet the temperature minimum.
+
+Statement 7: TRUE
+  - 7. The sensor with the highest foot traffic is located in the downtown zone.
+  - Explanation: The highest foot traffic (1425) belongs to downtown sensor(s).
+
+Statement 8: TRUE
+  - 8. There exists at least one downtown sensor with power use below 150 kWh.
+  - Explanation: Found at least one downtown sensor with power < 150 kWh.
+
+Statement 9: TRUE
+  - 9. All sensors have average humidity between 50% and 64%.
+  - Explanation: Every sensor's humidity lies within 50-64%.
+
+Statement 10: TRUE
+  - 10. No sensor records a PM2.5 value below 9.6 µg/m³.
+  - Explanation: All sensors have PM2.5 >= 9.6.
+
+Statement 11: TRUE
+  - 11. If a sensor is in the downtown zone, its average temperature is at least 21.8°C.
+  - Explanation: All 5 downtown sensors meet the temperature minimum.
+
+Statement 12: TRUE
+  - 12. The residential zone has the highest average power use among all zones.
+  - Explanation: Average power use per zone: {'downtown': 224.16, 'industrial': 287.56666666666666, 'park': 215.45, 'residential': 291.03333333333336}. Highest is residential.
+
+Statement 13: TRUE
+  - 13. Most sensors have noise levels between 45 dB and 70 dB.
+  - Explanation: 12/15 sensors (80.0%) have noise between 45-70 dB.
+
+Statement 14: TRUE
+  - 14. All sensors with foot traffic above 1300 have power use below 350 kWh.
+  - Explanation: All 3 sensors with foot traffic >1300 meet power <350 kWh.
+
+Statement 15: TRUE
+  - 15. There exists at least one sensor where PM2.5 exceeds 30 µg/m³ and noise is above 65 dB.
+  - Explanation: Found a sensor with PM2.5 > 30 and noise > 65 dB.
+
+Statement 16: TRUE
+  - 16. No park sensor has foot traffic below 500.
+  - Explanation: All park sensors have foot traffic >= 500.
+
+Statement 17: TRUE
+  - 17. The average humidity in industrial zones is higher than in downtown zones.
+  - Explanation: Industrial avg humidity: 60.07, Downtown avg humidity: 58.16.
+
+Statement 18: TRUE
+  - 18. Most sensors have power use below 350 kWh.
+  - Explanation: 13/15 sensors (86.7%) have power use < 350 kWh.
+
+Statement 19: TRUE
+  - 19. If PM2.5 is above 30 µg/m³, the sensor is located in the downtown or park zone.
+  - Explanation: All 2 sensors with PM2.5 > 30 are in downtown or park.
+
+Statement 20: TRUE
+  - 20. The sensor with the highest noise level is located in the park zone.
+  - Explanation: The highest noise (75.6) belongs to park sensor(s).

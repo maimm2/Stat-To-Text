@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All corn farms have irrigation hours per week of at least 10.4 hours.
+  - Explanation: All 5 corn farms meet the minimum irrigation.
+
+Statement 2: TRUE
+  - 2. No wheat farm has irrigation hours per week above 13.2 hours.
+  - Explanation: All 2 wheat farms have irrigation ≤13.2.
+
+Statement 3: TRUE
+  - 3. Most farms (9 out of 15) are certified organic.
+  - Explanation: 9 organic out of 15 farms.
+
+Statement 4: TRUE
+  - 4. The farm with the highest soil quality index (82.0) is a corn farm (F098014) and it is organic.
+  - Explanation: Farm F098014 matches all conditions.
+
+Statement 5: TRUE
+  - 5. There exists at least one soybean farm with a yield exceeding 450 tons (F098001 with 459.8 tons).
+  - Explanation: Found 1 soybean farm(s) exceeding 450 tons (e.g., F098001).
+
+Statement 6: TRUE
+  - 6. Any farm using over 1000 kg of fertilizer is organic.
+  - Explanation: All 1 farms with >1000 kg fertilizer are organic.
+
+Statement 7: TRUE
+  - 7. The average yield of rice farms is approximately 358 tons, which is below 400 tons.
+  - Explanation: Average rice yield = 357.65 tons.
+
+Statement 8: TRUE
+  - 8. All organic farms have irrigation hours per week of at most 18.8 hours.
+  - Explanation: All 9 organic farms satisfy the irrigation limit.
+
+Statement 9: TRUE
+  - 9. No soybean farm has a soil quality index below 68.2.
+  - Explanation: All 4 soybean farms have soil quality ≥68.2.
+
+Statement 10: TRUE
+  - 10. Most corn farms (4 out of 5) have yields above 400 tons.
+  - Explanation: 4 out of 5 corn farms exceed 400 tons.
+
+Statement 11: TRUE
+  - 11. The farm with the smallest fertilizer application (621 kg) is a corn farm (F098005) and it is organic.
+  - Explanation: Farm F098005 matches all conditions.
+
+Statement 12: TRUE
+  - 12. All wheat farms have soil quality indices above 74.0.
+  - Explanation: All 2 wheat farms have soil quality >74.0.
+
+Statement 13: TRUE
+  - 13. There exists at least one organic rice farm with irrigation hours above 15 hours (F098011).
+  - Explanation: Found 1 farm(s) (e.g., F098011).
+
+Statement 14: TRUE
+  - 14. No farm with acreage greater than 140 acres is non‑organic.
+  - Explanation: All 2 large farms are organic.
+
+Statement 15: TRUE
+  - 15. If a farm’s yield is below 350 tons, it is a rice farm.
+  - Explanation: All 1 low‑yield farms are rice.
+
+Statement 16: TRUE
+  - 16. All farms with soil quality index above 80 are organic.
+  - Explanation: All 1 farms with SQ >80 are organic.
+
+Statement 17: TRUE
+  - 17. The median irrigation hours per week across all farms is 13.2 hours.
+  - Explanation: Median irrigation = 13.20 hours.
+
+Statement 18: FALSE
+  - 18. Most farms (12 out of 15) have soil quality indices of at least 70.0.
+  - Explanation: 11 out of 15 farms have SQ ≥70.0.
+
+Statement 19: TRUE
+  - 19. No soybean farm has irrigation hours exceeding 18.0 hours.
+  - Explanation: All 4 soybean farms meet the irrigation limit.
+
+Statement 20: TRUE
+  - 20. If a farm is non‑organic, its fertilizer usage is at most 918 kg.
+  - Explanation: All 6 non‑organic farms have fertilizer ≤918 kg.

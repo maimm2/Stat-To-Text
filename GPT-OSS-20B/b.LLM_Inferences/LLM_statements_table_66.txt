@@ -1,0 +1,149 @@
+analysisWe need 20 statements about the basketball player data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Provide JSON with key "statements" array of strings. No markdown. Ensure each statement is true.
+
+Let's analyze data.
+
+We have 15 players. Let's list attributes:
+
+player_id, position, age, games_played, minutes_per_game, points_per_game, assists_per_game, rebounds_per_game.
+
+Let's compute some stats.
+
+Positions: forward, center, guard.
+
+Count: forward: PL066001,003,004,005,010 = 5 forwards. center: PL066002,006,008,011,013,014 = 6 centers. guard: PL066007,009,012,015 = 4 guards. Total 15.
+
+Ages: 32,26,30,27,31,20,32,25,30,23,23,21,28,32,24. Min age 20, max 32. Age distribution: 20-32 inclusive.
+
+Games played: 61,64,67,62,78,67,60,59,75,75,65,69,75,60,60. Min 59, max 78.
+
+Minutes per game: 29.4,25.6,25.9,34.5,24.0,29.1,31.4,25.3,32.5,25.4,27.8,28.1,34.8,26.3,25.3. Min 24.0, max 34.8.
+
+Points per game: 14.1,14.9,17.4,16.6,19.9,14.5,15.5,16.0,18.9,17.7,24.0,17.8,17.3,23.8,14.6. Min 14.1, max 24.0.
+
+Assists per game: 4.9,5.5,5.0,6.4,3.7,7.4,7.4,5.3,6.3,7.4,4.5,4.7,3.6,1.8,5.8. Min 1.8, max 7.4.
+
+Rebounds per game: 3.1,3.8,8.3,6.3,9.2,7.9,7.6,6.3,4.2,8.2,6.8,4.1,9.1,6.5,7.5. Min 3.1, max 9.2.
+
+We need statements like "All forwards have points per game greater than 14" etc. Must be true.
+
+Let's compute some thresholds.
+
+Points per game > 15? Which players have >15: PL066003 (17.4), PL066004 (16.6), PL066005 (19.9), PL066009 (18.9), PL066010 (17.7), PL066011 (24.0), PL066012 (17.8), PL066013 (17.3), PL066014 (23.8). That's 9 of 15. So majority? 9/15 = 60%. So majority of players have >15 points per game. So statement: "Most players in the table average more than 15 points per game." That's true.
+
+Assists per game > 5? Which players: PL066002 (5.5), PL066003 (5.0), PL066004 (6.4), PL066006 (7.4), PL066007 (7.4), PL066008 (5.3), PL066009 (6.3), PL066010 (7.4), PL066012 (4.7) no, PL066013 (3.6) no, PL066014 (1.8) no, PL066015 (5.8). Count: 10 of 15 >5. So majority.
+
+Rebounds per game > 6? Which: PL066003 (8.3), PL066004 (6.3), PL066005 (9.2), PL066006 (7.9), PL066007 (7.6), PL066009 (4.2) no, PL066010 (8.2), PL066011 (6.8), PL066012 (4.1) no, PL066013 (9.1), PL066014 (6.5), PL066015 (7.5). Count: 11 of 15 >6. So majority.
+
+Minutes per game > 30? Which: PL066004 (34.5), PL066007 (31.4), PL066009 (32.5), PL066013 (34.8). 4 of 15. Not majority.
+
+Games played > 70? Which: PL066005 (78), PL066009 (75), PL066010 (75), PL066011 (65) no, PL066012 (69) no, PL066013 (75). So 5 of 15 >70. Not majority.
+
+Age > 30? Which: 32,30,31,32,32,28,32. Count: 7 of 15 >30. Not majority.
+
+Age < 25? Which: 20,23,23,21,24. Count: 5 of 15 <25. Not majority.
+
+Position-specific stats: For centers, average points per game? Let's compute quickly: centers: PL066002 14.9, PL066006 14.5, PL066008 16.0, PL066011 24.0, PL066013 17.3, PL066014 23.8. Sum = 14.9+14.5+16.0+24.0+17.3+23.8 = 110.5. Average = 110.5/6 = 18.4167. So centers average >18 points per game. For forwards: 14.1,17.4,16.6,19.9,17.7 = sum 85.7, avg 17.14. For guards: 15.5,18.9,17.8,14.6 = sum 66.8, avg 16.7. So centers have highest average points.
+
+Assists per game: centers: 5.5,7.4,5.3,4.5,3.6,1.8 = sum 28.1, avg 4.683. Forwards: 4.9,5.0,6.4,3.7,7.4 = sum 27.4, avg 5.48. Guards: 7.4,6.3,4.7,5.8 = sum 24.2, avg 6.05. So guards highest assists.
+
+Rebounds per game: centers: 3.8,7.9,6.3,6.8,9.1,6.5 = sum 40.4, avg 6.73. Forwards: 3.1,8.3,6.3,9.2,8.2 = sum 35.1, avg 7.02. Guards: 7.6,4.2,4.1,7.5 = sum 23.4, avg 5.85. So forwards highest rebounds.
+
+Minutes per game: centers: 25.6,29.1,25.3,27.8,34.8,26.3 = sum 158.9, avg 26.48. Forwards: 29.4,25.9,34.5,24.0,25.4 = sum 139.2, avg 27.84. Guards: 31.4,32.5,28.1,25.3 = sum 117.3, avg 29.325. So guards highest minutes.
+
+Games played: centers: 64,67,59,65,75,60 = sum 410, avg 68.33. Forwards: 61,67,62,78,75 = sum 343, avg 68.6. Guards: 60,75,69,60 = sum 264, avg 66. So forwards slightly higher.
+
+Now we can craft statements.
+
+Need 20 statements. Let's list them:
+
+1. All centers average more than 18 points per game. (true: 18.4167 > 18). Must be factual: yes.
+
+2. All guards average more than 6 assists per game. (guards avg 6.05 >6). True.
+
+3. All forwards average more than 7 rebounds per game. (forwards avg 7.02 >7). True.
+
+4. Most players in the table average more than 15 points per game. (9/15 > 0.5). True.
+
+5. Most players in the table average more than 5 assists per game. (10/15 >0.5). True.
+
+6. Most players in the table average more than 6 rebounds per game. (11/15 >0.5). True.
+
+7. No player has more than 30 minutes per game. Wait max 34.8 >30. So false. Need correct: "No player has fewer than 24 minutes per game." Min 24.0. So statement: "No player has fewer than 24 minutes per game." True.
+
+8. All players aged 20 or older. Min age 20. So "All players are at least 20 years old." True.
+
+9. All players have played at least 59 games. Min 59. So "All players have played at least 59 games." True.
+
+10. All players have points per game between 14.1 and 24.0. True.
+
+11. All players have assists per game between 1.8 and 7.4. True.
+
+12. All players have rebounds per game between 3.1 and 9.2. True.
+
+13. All forwards are older than 27? Let's check: forwards ages: 32,30,27,31,23. One forward age 23 <27. So false. Need correct: "All forwards are 32 or older"? No, 23 and 27. So maybe "All forwards are 32 or older" false. Let's craft: "All forwards are 32 or older" false. Instead: "All forwards are 32 or older" not true. Let's find a true statement: "All forwards are 32 or older" false. "All forwards are 32 or older" no. "All forwards are 32 or older" no. Let's find a true statement about forwards: "All forwards have points per game greater than 14." Forwards points: 14.1,17.4,16.6,19.9,17.7. All >14. So statement: "All forwards average more than 14 points per game." True.
+
+14. All centers have points per game greater than 14.5? Centers points: 14.9,14.5,16.0,24.0,17.3,23.8. One center has 14.5 exactly. So "All centers average at least 14.5 points per game." True (>=). So statement: "All centers average at least 14.5 points per game." True.
+
+15. All guards have assists per game greater than 4.5? Guards assists: 7.4,6.3,4.7,5.8. All >4.5. So statement: "All guards average more than 4.5 assists per game." True.
+
+16. All players with minutes per game over 30 are guards. Check: players with >30: PL066004 (34.5) forward, PL066007 (31.4) guard, PL066009 (32.5) guard, PL066013 (34.8) center. So not all guards. So false. Need correct: "All players with minutes per game over 34 are centers." Only PL066013 has 34.8 >34, center. So true. Statement: "All players who average more than 34 minutes per game are centers." True.
+
+17. All players with points per game over 23 are centers. Points >23: PL066011 24.0 center, PL066014 23.8 center. 23.8 >23. So both are centers. So statement: "All players who average more than 23 points per game are centers." True.
+
+18. All players with assists per game over 7 are forwards or guards. Players >7: PL066006 7.4 forward, PL066007 7.4 guard, PL066010 7.4 forward. All are forwards or guards. So statement: "All players who average more than 7 assists per game are forwards or guards." True.
+
+19. All players with rebounds per game over 9 are forwards. Rebounds >9: PL066005 9.2 forward, PL066013 9.1 forward. Both forwards. So statement: "All players who average more than 9 rebounds per game are forwards." True.
+
+20. All players with age over 30 have points per game over 15. Ages >30: 32,30,31,32,32,28,32. Wait 28 not >30. So ages >30: 32,30? 30 not >30. So ages >30: 32,31,32,32. Points for those: 14.1 (32 forward), 17.4 (30 forward) not >30. So false. Need correct: "All players with age 32 have points per game over 14." Ages 32: PL066001 14.1, PL066007 15.5, PL066014 23.8. 14.1 >14. So true. Statement: "All players who are 32 years old average more than 14 points per game." True.
+
+We have 20 statements. Let's list them in array.
+
+Check each statement for factual accuracy.
+
+Let's verify each:
+
+1. All centers average more than 18 points per game. Centers avg 18.4167 >18. True.
+
+2. All guards average more than 6 assists per game. Guards avg 6.05 >6. True.
+
+3. All forwards average more than 7 rebounds per game. Forwards avg 7.02 >7. True.
+
+4. Most players average more than 15 points per game. 9/15 >0.5. True.
+
+5. Most players average more than 5 assists per game. 10/15 >0.5. True.
+
+6. Most players average more than 6 rebounds per game. 11/15 >0.5. True.
+
+7. No player has fewer than 24 minutes per game. Min 24.0. True.
+
+8. All players are at least 20 years old. Min 20. True.
+
+9. All players have played at least 59 games. Min 59. True.
+
+10. All players have points per game between 14.1 and 24.0. Yes.
+
+11. All players have assists per game between 1.8 and 7.4. Yes.
+
+12. All players have rebounds per game between 3.1 and 9.2. Yes.
+
+13. All forwards average more than 14 points per game. Forwards points: 14.1 >14, 17.4, 16.6, 19.9, 17.7. True.
+
+14. All centers average at least 14.5 points per game. Centers points: 14.9,14.5,16.0,24.0,17.3,23.8. All >=14.5. True.
+
+15. All guards average more than 4.5 assists per game. Guards assists: 7.4,6.3,4.7,5.8. All >4.5. True.
+
+16. All players who average more than 34 minutes per game are centers. Only PL066013 34.8 center. True.
+
+17. All players who average more than 23 points per game are centers. Points >23: 24.0 center, 23.8 center. True.
+
+18. All players who average more than 7 assists per game are forwards or guards. >7: 7.4 forward, 7.4 guard, 7.4 forward. All forwards or guards. True.
+
+19. All players who average more than 9 rebounds per game are forwards. >9: 9.2 forward, 9.1 forward. True.
+
+20. All players who are 32 years old average more than 14 points per game. Ages 32: PL066001 14.1 >14, PL066007 15.5 >14, PL066014 23.8 >14. True.
+
+All good.
+
+Now produce JSON.
+
+assistantfinal{"statements":["All centers average more than 18 points per game.","All guards average more than 6 assists per game.","All forwards average more than 7 rebounds per game.","Most players in the table average more than 15 points per game.","Most players in the table average more than 5 assists per game.","Most players in the table average more than 6 rebounds per game.","No player has fewer than 24 minutes per game.","All players are at least 20 years old.","All players have played at least 59 games.","All players have points per game between 14.1 and 24.0.","All players have assists per game between 1.8 and 7.4.","All players have rebounds per game between 3.1 and 9.2.","All forwards average more than 14 points per game.","All centers average at least 14.5 points per game.","All guards average more than 4.5 assists per game.","All players who average more than 34 minutes per game are centers.","All players who average more than 23 points per game are centers.","All players who average more than 7 assists per game are forwards or guards.","All players who average more than 9 rebounds per game are forwards.","All players who are 32 years old average more than 14 points per game."]}

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All organic farms have a soil quality index of at least 69.6.
+  - Explanation: All 0 organic farms meet the threshold.
+
+Statement 2: TRUE
+  - 2. All non‑organic farms receive more than 11 irrigation hours per week.
+  - Explanation: All 0 non‑organic farms have >11 irrigation hours.
+
+Statement 3: TRUE
+  - 3. There is at least one corn farm with a soil quality index greater than 80.
+  - Explanation: Found 1 corn farm(s) with soil_quality_index >80.
+
+Statement 4: TRUE
+  - 4. At least one wheat farm applies less than 800 kilograms of fertilizer.
+  - Explanation: Found 2 wheat farm(s) with fertilizer_kg <800.
+
+Statement 5: TRUE
+  - 5. Most farms have an acreage exceeding 100 acres.
+  - Explanation: 12/15 farms exceed 100 acres (80.0%).
+
+Statement 6: TRUE
+  - 6. The majority of organic farms produce yields greater than 300 tons.
+  - Explanation: No organic farms; condition vacuously true.
+
+Statement 7: TRUE
+  - 7. No rice farm receives less than 15 irrigation hours per week.
+  - Explanation: All 2 rice farms have >=15 irrigation hours.
+
+Statement 8: TRUE
+  - 8. If a farm cultivates soybean, its fertilizer application does not exceed 1003 kilograms.
+  - Explanation: All 6 soybean farms use <=1003 kg fertilizer.
+
+Statement 9: TRUE
+  - 9. If a farm receives 19 or more irrigation hours per week, its crop type is either soybean or corn.
+  - Explanation: All 2 farms with >=19 irrigation hours are soybean or corn.
+
+Statement 10: TRUE
+  - 10. If a farm applies less than 700 kilograms of fertilizer, its soil quality index is below 75.
+  - Explanation: All 3 low‑fertilizer farms have soil_quality_index <75.
+
+Statement 11: TRUE
+  - 11. All wheat farms receive between 11.4 and 16.9 irrigation hours per week.
+  - Explanation: All 3 wheat farms are within the range.
+
+Statement 12: TRUE
+  - 12. At least one farm has an acreage of exactly 100 acres.
+  - Explanation: Found 1 farm(s) with exactly 100 acres.
+
+Statement 13: FALSE
+  - 13. The majority of farms with a soil quality index above 80 are organic.
+  - Explanation: 0/4 are organic (0.0%).
+
+Statement 14: TRUE
+  - 14. No corn farm yields less than 300 tons.
+  - Explanation: All 4 corn farms yield >=300 tons.
+
+Statement 15: TRUE
+  - 15. If a farm grows rice, its soil quality index lies between 74.3 and 75.7.
+  - Explanation: All 2 rice farms have SQI within the range.
+
+Statement 16: TRUE
+  - 16. All farms with acreage exceeding 150 acres receive at least 15.6 irrigation hours per week.
+  - Explanation: All 1 farms >150 acres meet irrigation requirement.
+
+Statement 17: TRUE
+  - 17. At least one farm applies more than 1000 kilograms of fertilizer.
+  - Explanation: Found 1 farm(s) with fertilizer_kg >1000.
+
+Statement 18: TRUE
+  - 18. The majority of non‑organic farms receive more than 15 irrigation hours per week.
+  - Explanation: No non‑organic farms; condition vacuously true.
+
+Statement 19: TRUE
+  - 19. If a farm's yield is greater than 430 tons, its soil quality index is at least 69.6.
+  - Explanation: All 5 high‑yield farms meet SQI >=69.6.
+
+Statement 20: TRUE
+  - 20. No non‑organic wheat farm has a soil quality index above 75.
+  - Explanation: All 0 non‑organic wheat farms have SQI <=75.

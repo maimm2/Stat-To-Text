@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. For all students with attendance rate of at least 95%, their test score is 79 or lower.
+  - Explanation: All 3 students with attendance ≥95% have scores ≤79.
+
+Statement 2: TRUE
+  - 2. No student who studies less than 3 hours per week scored above 80.
+  - Explanation: No low‑study student scored above 80.
+
+Statement 3: TRUE
+  - 3. Most students have attendance rates above 85%.
+  - Explanation: 14 out of 15 students (93.3%) have attendance >85%.
+
+Statement 4: TRUE
+  - 4. Every twelfth-grade student studies at least 5.9 hours per week.
+  - Explanation: All 4 twelfth‑graders study ≥5.9 hrs/week.
+
+Statement 5: TRUE
+  - 5. There is at least one club member who achieved a test score of 95 or higher.
+  - Explanation: 3 club member(s) scored ≥95.
+
+Statement 6: TRUE
+  - 6. No student who is not a club member has an attendance rate below 85%.
+  - Explanation: All non‑club members have attendance ≥85%.
+
+Statement 7: TRUE
+  - 7. The only student with a test score of 98 is in grade 11.
+  - Explanation: Exactly one student scored 98 and is in grade 11.
+
+Statement 8: FALSE
+  - 8. Any student who studies more than 11 hours per week has an attendance rate of at least 90%.
+  - Explanation: 2 student(s) violate (attendance: [86.0, 85.8]).
+
+Statement 9: TRUE
+  - 9. Every student with attendance exceeding 96% is a club member.
+  - Explanation: All 2 high‑attendance students are club members.
+
+Statement 10: TRUE
+  - 10. No ninth-grade student scored below 62 on the test.
+  - Explanation: All ninth‑graders scored ≥62.
+
+Statement 11: FALSE
+  - 11. The highest test score achieved by a club member is 96.
+  - Explanation: Highest club member score is 98.
+
+Statement 12: TRUE
+  - 12. Every student with attendance exceeding 95% studies fewer than 12 hours per week.
+  - Explanation: All 2 students with >95% attendance study <12 hrs.
+
+Statement 13: TRUE
+  - 13. At least one tenth-grade student scored below 70.
+  - Explanation: 2 tenth‑grader(s) scored below 70.
+
+Statement 14: TRUE
+  - 14. The students who scored exactly 65 are in grades 9, 10, and 12.
+  - Explanation: Students with score 65 are exactly in grades [np.int64(9), np.int64(10), np.int64(12)].
+
+Statement 15: TRUE
+  - 15. Every ninth-grade student has an attendance rate of at least 84.2%.
+  - Explanation: All 4 ninth‑graders have attendance ≥84.2%.
+
+Statement 16: TRUE
+  - 16. Any student who studies more than 10 hours per week has an attendance rate exceeding 85%.
+  - Explanation: All 4 students studying >10 hrs have attendance >85%.
+
+Statement 17: TRUE
+  - 17. There is at least one student whose attendance rate is exactly 90.2%.
+  - Explanation: 1 student(s) have attendance exactly 90.2%.
+
+Statement 18: TRUE
+  - 18. No club member scored below 62 on the test.
+  - Explanation: All club members scored ≥62.
+
+Statement 19: TRUE
+  - 19. The student who studies the fewest hours per week (2.8) achieved a test score of 75.
+  - Explanation: The minimum study hours is 2.8 and those student(s) scored 75.
+
+Statement 20: TRUE
+  - 20. There are more students who are club members than those who are not.
+  - Explanation: Club members: 15, non‑members: 0.

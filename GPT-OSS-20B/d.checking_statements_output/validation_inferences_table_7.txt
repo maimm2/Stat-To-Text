@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All industrial sensors have noise_db greater than 60 dB.
+  - Explanation: All 3 industrial sensors have noise_db > 60 dB.
+
+Statement 2: TRUE
+  - 2. All downtown sensors have avg_humidity at least 52.3%.
+  - Explanation: All 5 downtown sensors have avg_humidity >= 52.3%.
+
+Statement 3: TRUE
+  - 3. All park sensors have avg_temp_c at most 26°C.
+  - Explanation: All 4 park sensors have avg_temp_c <= 26°C.
+
+Statement 4: TRUE
+  - 4. All residential sensors have foot_traffic between 814 and 1252.
+  - Explanation: All 3 residential sensors have foot_traffic between 814 and 1252.
+
+Statement 5: TRUE
+  - 5. All industrial sensors have pm25 below 22 µg/m³.
+  - Explanation: All 3 industrial sensors have pm25 < 22 µg/m³.
+
+Statement 6: TRUE
+  - 6. All residential sensors record avg_temp_c below 25°C.
+  - Explanation: All 3 residential sensors have avg_temp_c < 25°C.
+
+Statement 7: FALSE
+  - 7. The sensor with the highest noise_db is SN007008, recording 71.3 dB.
+  - Explanation: Highest noise_db is 75.6 dB at sensor SN007012, not SN007008 with 71.3 dB.
+
+Statement 8: TRUE
+  - 8. The sensor with the lowest power_use_kwh is SN007015, at 136.2 kWh.
+  - Explanation: Sensor SN007015 has the lowest power_use_kwh of 136.2 kWh.
+
+Statement 9: TRUE
+  - 9. The sensor with the highest foot_traffic is SN007008, with 1425 people.
+  - Explanation: Sensor SN007008 has the highest foot_traffic of 1425 people.
+
+Statement 10: TRUE
+  - 10. The sensor with the lowest foot_traffic is SN007009, with 525 people.
+  - Explanation: Sensor SN007009 has the lowest foot_traffic of 525 people.
+
+Statement 11: TRUE
+  - 11. The sensor with the highest pm25 is SN007013, measuring 34.5 µg/m³.
+  - Explanation: Sensor SN007013 has the highest pm25 of 34.5 µg/m³.
+
+Statement 12: TRUE
+  - 12. The sensor with the lowest pm25 is SN007014, at 9.6 µg/m³.
+  - Explanation: Sensor SN007014 has the lowest pm25 of 9.6 µg/m³.
+
+Statement 13: TRUE
+  - 13. The sensor with the highest avg_humidity is SN007013, at 63.1%.
+  - Explanation: Sensor SN007013 has the highest avg_humidity of 63.1%.
+
+Statement 14: TRUE
+  - 14. The sensor with the lowest avg_humidity is SN007010, at 50.2%.
+  - Explanation: Sensor SN007010 has the lowest avg_humidity of 50.2%.
+
+Statement 15: TRUE
+  - 15. All park sensors have noise_db between 57.0 and 75.6 dB.
+  - Explanation: All 4 park sensors have noise_db between 57.0 and 75.6 dB.
+
+Statement 16: TRUE
+  - 16. All industrial sensors have power_use_kwh between 205.3 and 445.4 kWh.
+  - Explanation: All 3 industrial sensors have power_use_kwh between 205.3 and 445.4 kWh.
+
+Statement 17: TRUE
+  - 17. The average foot_traffic for downtown sensors is about 1019 people.
+  - Explanation: Average foot_traffic is 1018.6 people, within 5 of 1019.
+
+Statement 18: TRUE
+  - 18. The average power_use_kwh for residential sensors is about 291 kWh.
+  - Explanation: Average power_use_kwh is 291.0 kWh, within 5 of 291.
+
+Statement 19: TRUE
+  - 19. The highest avg_temp_c recorded is 26.0°C, observed by sensors SN007003 and SN007004.
+  - Explanation: Highest avg_temp_c is 26.0°C at sensors SN007003, SN007004.
+
+Statement 20: FALSE
+  - 20. The lowest avg_temp_c recorded is 21.2°C, observed by sensor SN007010.
+  - Explanation: Lowest avg_temp_c is 21.2°C at sensor(s) SN007011, not 21.2°C at SN007010.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All west region stores have monthly sales above 100k.
+  - Explanation: All 5 west stores have monthly sales > 100k.
+
+Statement 2: TRUE
+  - 2. All east region stores have avg basket size between 54 and 56.
+  - Explanation: All 3 east stores have avg basket size between 54 and 56.
+
+Statement 3: TRUE
+  - 3. Most stores have staff count greater than 10.
+  - Explanation: 14 out of 15 stores have staff count > 10.
+
+Statement 4: TRUE
+  - 4. No store has customer satisfaction below 3.5.
+  - Explanation: All stores have customer satisfaction >= 3.5.
+
+Statement 5: TRUE
+  - 5. If a store is in the north region, then its monthly sales are at least 110k.
+  - Explanation: All 4 north stores have monthly sales >= 110k.
+
+Statement 6: TRUE
+  - 6. If a store has staff count greater than 20, then its customer satisfaction is at most 4.6.
+  - Explanation: All 6 stores with staff > 20 have customer satisfaction <= 4.6.
+
+Statement 7: TRUE
+  - 7. All stores with customer satisfaction 4.6 have staff count of at least 12.
+  - Explanation: All 3 stores with satisfaction 4.6 have staff count >= 12.
+
+Statement 8: TRUE
+  - 8. No store has transactions less than 1490.
+  - Explanation: All stores have transactions >= 1490.
+
+Statement 9: FALSE
+  - 9. All stores with avg basket size above 60 have customer satisfaction above 4.4.
+  - Explanation: 2 store(s) with basket size > 60 violate the rule (satisfaction: 4.2, 3.9).
+
+Statement 10: TRUE
+  - 10. Most stores have avg basket size between 49 and 63.
+  - Explanation: 15 out of 15 stores have avg basket size between 49 and 63.
+
+Statement 11: TRUE
+  - 11. No store has staff count less than 10.
+  - Explanation: All stores have staff count >= 10.
+
+Statement 12: TRUE
+  - 12. If a store is in the west region, then its staff count is at most 25.
+  - Explanation: All 5 west stores have staff count <= 25.
+
+Statement 13: FALSE
+  - 13. If a store has monthly sales above 150k, then its transactions are above 2500.
+  - Explanation: 1 store(s) with sales > 150k violate the rule (transactions: 1871).
+
+Statement 14: FALSE
+  - 14. If a store has avg basket size below 50, then its monthly sales are below 140k.
+  - Explanation: 1 store(s) with basket size < 50 violate the rule (sales: 177.6).
+
+Statement 15: TRUE
+  - 15. All stores with customer satisfaction 4.2 have monthly sales below 140k.
+  - Explanation: All 3 stores with satisfaction 4.2 have sales < 140k.
+
+Statement 16: TRUE
+  - 16. No store has customer satisfaction above 4.6.
+  - Explanation: All stores have customer satisfaction <= 4.6.
+
+Statement 17: TRUE
+  - 17. All stores with region south have avg basket size at least 59.
+  - Explanation: All 3 south stores have avg basket size >= 59.
+
+Statement 18: TRUE
+  - 18. All stores with staff count 26 have monthly sales of 150.1 or 138.9.
+  - Explanation: All 2 stores with staff count 26 have monthly sales 150.1 or 138.9.
+
+Statement 19: TRUE
+  - 19. All stores with region east have monthly sales between 90 and 121k.
+  - Explanation: All 3 east stores have monthly sales between 90k and 121k.
+
+Statement 20: TRUE
+  - 20. All stores with staff count 11 have avg basket size 56.2 or 58.8.
+  - Explanation: All 2 stores with staff count 11 have avg basket size 56.2 or 58.8.

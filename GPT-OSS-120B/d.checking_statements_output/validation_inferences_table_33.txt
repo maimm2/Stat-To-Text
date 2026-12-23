@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All routes recorded under windy weather are for vans.
+  - Explanation: All 1 windy routes are vans.
+
+Statement 2: TRUE
+  - 2. No bus routes have a delay of less than 13 minutes.
+  - Explanation: No bus route has delay < 13 minutes.
+
+Statement 3: TRUE
+  - 3. The fastest truck (64.8 kph) is slower than the fastest bus (65.5 kph).
+  - Explanation: Fastest truck: 64.8 kph; Fastest bus: 65.5 kph.
+
+Statement 4: TRUE
+  - 4. All vans have a delay of at least 4 minutes.
+  - Explanation: All 4 vans have delay ≥ 4 minutes.
+
+Statement 5: TRUE
+  - 5. There exists at least one truck with fuel consumption below 15 liters.
+  - Explanation: 2 truck(s) have fuel consumption < 15 L.
+
+Statement 6: TRUE
+  - 6. The number of routes with rain weather is greater than the number with clear weather.
+  - Explanation: Rain routes: 7; Clear routes: 3.
+
+Statement 7: TRUE
+  - 7. All routes with distance less than 100 km are trucks.
+  - Explanation: All 1 routes <100 km are trucks.
+
+Statement 8: TRUE
+  - 8. No route recorded under clear weather has a delay exceeding 14 minutes.
+  - Explanation: No clear-weather route exceeds 14 minutes delay.
+
+Statement 9: TRUE
+  - 9. The van with the highest fuel usage (40.3 liters) also has the longest delay among vans (27 minutes).
+  - Explanation: Van max fuel: 40.3 L (delay 27 min); Max van delay: 27 min.
+
+Statement 10: TRUE
+  - 10. Trucks have, on average, higher fuel consumption than buses.
+  - Explanation: Avg truck fuel: 29.25 L; Avg bus fuel: 18.18 L.
+
+Statement 11: TRUE
+  - 11. The route with the greatest delay (29 minutes) occurred under rain weather.
+  - Explanation: Greatest delay: 29 min; Weather(s): rain.
+
+Statement 12: TRUE
+  - 12. All routes with average speed above 60 kph have a delay of at least 6 minutes.
+  - Explanation: All 6 fast routes have delay ≥ 6 minutes.
+
+Statement 13: TRUE
+  - 13. No van route has fuel consumption above 45 liters.
+  - Explanation: No van exceeds 45 L fuel consumption.
+
+Statement 14: FALSE
+  - 14. The total number of routes with cloudy weather equals the number of routes with clear weather.
+  - Explanation: Cloudy routes: 4; Clear routes: 3.
+
+Statement 15: TRUE
+  - 15. All trucks with fuel consumption above 40 liters have a delay of at least 10 minutes.
+  - Explanation: All 3 high‑fuel trucks have delay ≥ 10 minutes.
+
+Statement 16: TRUE
+  - 16. The bus with the lowest fuel usage (7.5 liters) still experienced a delay longer than 20 minutes.
+  - Explanation: Min bus fuel: 7.5 L; Corresponding delay(s): 22.
+
+Statement 17: TRUE
+  - 17. Every route that lists "cloudy" weather has a distance greater than 90 km.
+  - Explanation: All 4 cloudy routes have distance > 90 km.
+
+Statement 18: TRUE
+  - 18. There exists at least one van route where the average speed is below 50 kph.
+  - Explanation: 1 van(s) have avg speed < 50 kph.
+
+Statement 19: TRUE
+  - 19. All routes with a delay of exactly 6 minutes are trucks.
+  - Explanation: All 2 routes with 6‑minute delay are trucks.
+
+Statement 20: TRUE
+  - 20. The sum of delays for all bus routes exceeds 100 minutes.
+  - Explanation: Total bus delay: 109 minutes.

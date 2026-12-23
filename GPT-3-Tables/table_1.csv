@@ -1,0 +1,16 @@
+patient_id,diagnosis,age,bp_systolic,bp_diastolic,cholesterol_mg_dl,bmi,smoker
+PT001001,asthma,46,129,72,192,33.3,no
+PT001002,diabetes,62,143,82,223,22.5,yes
+PT001003,diabetes,68,147,87,198,31.0,no
+PT001004,arthritis,46,135,77,182,27.6,yes
+PT001005,hypertension,76,119,74,245,22.7,no
+PT001006,arthritis,25,136,82,241,34.4,no
+PT001007,arthritis,76,112,91,179,30.0,no
+PT001008,asthma,28,130,83,185,26.9,no
+PT001009,arthritis,69,123,86,178,32.7,no
+PT001010,arthritis,59,124,74,212,31.2,yes
+PT001011,arthritis,41,143,70,179,33.5,no
+PT001012,diabetes,24,127,98,237,33.8,yes
+PT001013,migraine,73,116,94,233,31.2,yes
+PT001014,migraine,56,122,78,232,32.7,no
+PT001015,diabetes,55,156,76,204,26.1,no

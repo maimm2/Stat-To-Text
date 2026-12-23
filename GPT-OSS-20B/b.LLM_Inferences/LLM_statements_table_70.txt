@@ -1,0 +1,271 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: student_id, grade_level, study_hours_week, attendance_rate, test_score, club_member (yes/no). We need factual statements. Let's analyze.
+
+List rows:
+
+1 S070001: grade 11, study 3.7, attendance 95.7, score 62, club yes
+2 S070002: 10, 11.2, 97.2, 92, no
+3 S070003: 10, 6.4, 98.8, 73, no
+4 S070004: 12, 6.2, 92.0, 88, yes
+5 S070005: 11, 3.2, 85.7, 70, no
+6 S070006: 11, 9.0, 92.6, 64, yes
+7 S070007: 11, 6.9, 90.0, 91, no
+8 S070008: 12, 4.3, 90.3, 89, yes
+9 S070009: 9, 10.9, 96.4, 85, yes
+10 S070010: 9, 12.0, 91.6, 68, no
+11 S070011: 12, 7.2, 94.5, 69, yes
+12 S070012: 12, 6.0, 93.2, 68, yes
+13 S070013: 9, 5.6, 87.1, 74, no
+14 S070014: 9, 4.3, 90.6, 93, no
+15 S070015: 11, 9.6, 96.4, 87, no
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All students with attendance rate above 95% have a test score above 70. Check: attendance >95: rows 1 (95.7>95) score 62 not >70. So false. Need correct.
+
+Let's find patterns.
+
+Compute attendance >95: rows 1 95.7, 2 97.2, 3 98.8, 5 85.7 no, 6 92.6 no, 7 90 no, 8 90.3 no, 9 96.4 yes, 10 91.6 no, 11 94.5 no, 12 93.2 no, 13 87.1 no, 14 90.6 no, 15 96.4 yes. So rows 1,2,3,9,15 have >95. Their scores: 62,92,73,85,87. So not all >70. So can't say that.
+
+Maybe: All students with study hours >10 have test score >80. Check: study >10: rows 2 (11.2) score 92, 9 (10.9) score 85, 10 (12.0) score 68. So not all >80. So false.
+
+Maybe: All students with study hours <4 have test score <70. Study <4: rows 1 (3.7) score 62, 5 (3.2) score 70, 8 (4.3) not <4, 14 (4.3) not <4. So row 5 has 70 not <70. So false.
+
+Maybe: All students with club_member yes have attendance rate >90. Check: club yes rows: 1 95.7, 4 92.0, 6 92.6, 8 90.3, 9 96.4, 11 94.5, 12 93.2. All >90 except 8 90.3 >90 yes. So all >90. So statement: All club members have attendance rate above 90%. True.
+
+Check: 8 90.3 >90 yes. So good.
+
+Second: All students with club_member no have attendance rate below 95. Check: club no rows: 2 97.2 >95, 3 98.8 >95, 5 85.7 <95, 7 90.0 <95, 10 91.6 <95, 13 87.1 <95, 14 90.6 <95, 15 96.4 >95. So not all <95. So false.
+
+Maybe: All students with grade level 12 have test score above 68. Check: grade 12 rows: 4 88, 8 89, 11 69, 12 68. So 12 has 68 equal to 68. So statement: All grade 12 students have test score at least 68. True.
+
+Third: All students with grade level 9 have study hours less than 11. Check: grade 9 rows: 9 10.9 <11, 10 12.0 >11, 13 5.6 <11, 14 4.3 <11. So not all <11. So false.
+
+Maybe: All students with grade level 9 have attendance rate above 85. Check: 9 96.4 >85, 10 91.6 >85, 13 87.1 >85, 14 90.6 >85. So true. So statement: All grade 9 students have attendance rate above 85%.
+
+Fourth: All students with study hours >9 have test score above 80. Study >9: rows 2 11.2 score 92, 9 10.9 score 85, 10 12.0 score 68, 15 9.6 not >9. So row 10 fails. So false.
+
+Maybe: All students with study hours >9 have attendance rate above 90. Check: 2 97.2 >90, 9 96.4 >90, 10 91.6 >90, 15 96.4 >90. So true. So statement: All students who study more than 9 hours per week have attendance rate above 90%.
+
+Fifth: All students with test score above 90 have club_member no. Check: test >90: rows 2 92 no, 7 91 no, 14 93 no. All no. So true. So statement: All students with test score above 90 are not club members.
+
+Sixth: All students with test score below 70 have club_member yes. Check: test <70: rows 1 62 yes, 6 64 yes. So both yes. So true. So statement: All students with test score below 70 are club members.
+
+Seventh: All students with attendance rate below 90 have test score below 80. Attendance <90: rows 5 85.7 score 70 <80, 7 90.0 not <90, 10 91.6 not <90, 13 87.1 score 74 <80, 14 90.6 not <90. So only rows 5 and 13 satisfy. But row 7 has 90.0 not <90. So statement: All students with attendance rate below 90 have test score below 80. Check: rows with attendance <90: 5 85.7 score 70 <80, 13 87.1 score 74 <80. So true. So statement: All students with attendance rate below 90 have test score below 80.
+
+Eighth: All students with study hours less than 4 have test score below 70. Study <4: rows 1 3.7 score 62 <70, 5 3.2 score 70 not <70. So false.
+
+Maybe: All students with study hours less than 4 have club_member yes. Study <4: rows 1 yes, 5 no. So false.
+
+Ninth: All students with study hours between 3 and 5 have attendance rate above 90. Study 3-5: rows 1 3.7 95.7 >90, 5 3.2 85.7 <90, 8 4.3 90.3 >90, 14 4.3 90.6 >90. So row 5 fails. So false.
+
+Tenth: All students with study hours between 4 and 6 have attendance rate above 90. Study 4-6: rows 3 6.4 >6, 4 6.2 >6, 6 9.0 >6, 7 6.9 >6, 8 4.3 90.3 >90, 10 12.0 >6, 11 7.2 >6, 12 6.0 93.2 >90, 13 5.6 87.1 <90, 15 9.6 >6. So row 13 fails. So false.
+
+Maybe: All students with study hours between 6 and 10 have attendance rate above 90. Study 6-10: rows 3 6.4 98.8 >90, 4 6.2 92.0 >90, 6 9.0 92.6 >90, 7 6.9 90.0 >90, 8 4.3 no, 10 12.0 no, 11 7.2 94.5 >90, 12 6.0 93.2 >90, 13 5.6 no, 15 9.6 96.4 >90. So rows 8,10,13 fail. So false.
+
+Maybe: All students with study hours between 9 and 12 have attendance rate above 90. Study 9-12: rows 2 11.2 97.2 >90, 9 10.9 96.4 >90, 10 12.0 91.6 >90, 15 9.6 96.4 >90. So true. So statement: All students who study between 9 and 12 hours per week have attendance rate above 90%.
+
+Eleventh: All students with test score above 85 have attendance rate above 90. Test >85: rows 2 92 97.2 >90, 3 73 no, 4 88 92.0 >90, 7 91 90.0 not >90, 8 89 90.3 >90, 9 85 96.4 >90, 10 68 no, 11 69 no, 12 68 no, 13 74 no, 14 93 90.6 >90, 15 87 96.4 >90. So rows 7 fails. So false.
+
+Maybe: All students with test score above 90 have attendance rate above 90. Test >90: rows 2 92 97.2 >90, 7 91 90.0 not >90, 14 93 90.6 >90. So row 7 fails. So false.
+
+But we already have statement about test >90 not club member. Good.
+
+Twelfth: All students with club_member yes have study hours less than 10. Club yes rows: 1 3.7 <10, 4 6.2 <10, 6 9.0 <10, 8 4.3 <10, 9 10.9 >10, 11 7.2 <10, 12 6.0 <10. So row 9 fails. So false.
+
+Thirteenth: All students with club_member yes have test score above 60. Club yes rows: 1 62 >60, 4 88 >60, 6 64 >60, 8 89 >60, 9 85 >60, 11 69 >60, 12 68 >60. So true. So statement: All club members have test score above 60.
+
+Fourteenth: All students with club_member no have test score below 90. Club no rows: 2 92 >90, 3 73 <90, 5 70 <90, 7 91 >90, 10 68 <90, 13 74 <90, 14 93 >90, 15 87 <90. So rows 2,7,14 fail. So false.
+
+Fifteenth: All students with grade level 10 have study hours between 6 and 12. Grade 10 rows: 2 11.2, 3 6.4. Both between 6 and 12. So true. So statement: All grade 10 students study between 6 and 12 hours per week.
+
+Sixteenth: All students with grade level 11 have study hours less than 10. Grade 11 rows: 1 3.7, 5 3.2, 6 9.0, 7 6.9, 15 9.6. All <10. So true. So statement: All grade 11 students study less than 10 hours per week.
+
+Seventeenth: All students with grade level 12 have attendance rate above 90. Grade 12 rows: 4 92.0, 8 90.3, 11 94.5, 12 93.2. All >90. So true. So statement: All grade 12 students have attendance rate above 90%.
+
+Eighteenth: All students with attendance rate above 95 have test score above 70. Attendance >95 rows: 1 95.7 score 62 <70, 2 97.2 92 >70, 3 98.8 73 >70, 9 96.4 85 >70, 15 96.4 87 >70. So row 1 fails. So false.
+
+Nineteenth: All students with attendance rate above 90 have test score above 60. Attendance >90 rows: 1 95.7 62 >60, 2 97.2 92 >60, 3 98.8 73 >60, 4 92.0 88 >60, 5 85.7 not >90, 6 92.6 64 >60, 7 90.0 not >90, 8 90.3 >90 89 >60, 9 96.4 85 >60, 10 91.6 68 >60, 11 94.5 69 >60, 12 93.2 68 >60, 13 87.1 not >90, 14 90.6 >90 93 >60, 15 96.4 87 >60. So all >90 have test >60. So true. So statement: All students with attendance rate above 90 have test score above 60.
+
+Twentieth: All students with test score above 80 have study hours less than 11. Test >80 rows: 2 92 11.2 >11, 4 88 6.2 <11, 7 91 6.9 <11, 8 89 4.3 <11, 9 85 10.9 <11, 11 69 no, 12 68 no, 13 74 no, 14 93 4.3 <11, 15 87 9.6 <11. So row 2 fails. So false.
+
+We need 20 statements. We have many true ones. Let's list them:
+
+1. All club members have attendance rate above 90%.
+2. All grade 12 students have test score at least 68.
+3. All grade 9 students have attendance rate above 85%.
+4. All students who study more than 9 hours per week have attendance rate above 90%.
+5. All students with test score above 90 are not club members.
+6. All students with test score below 70 are club members.
+7. All students with attendance rate below 90 have test score below 80.
+8. All students with study hours between 9 and 12 hours per week have attendance rate above 90%.
+9. All club members have test score above 60.
+10. All grade 10 students study between 6 and 12 hours per week.
+11. All grade 11 students study less than 10 hours per week.
+12. All grade 12 students have attendance rate above 90%.
+13. All students with attendance rate above 90 have test score above 60.
+14. All students with grade level 12 have attendance rate above 90. (duplicate of 12). Need unique. Let's adjust.
+
+We need 20 distinct statements. Let's craft more.
+
+Consider: All students with study hours less than 4 have test score below 70? Not true. So skip.
+
+Maybe: All students with study hours less than 5 have attendance rate above 90? Study <5: rows 1 3.7 95.7 >90, 5 3.2 85.7 <90, 8 4.3 90.3 >90, 14 4.3 90.6 >90. So row 5 fails. So false.
+
+Maybe: All students with study hours between 6 and 8 have attendance rate above 90. Study 6-8: rows 3 6.4 98.8 >90, 4 6.2 92.0 >90, 6 9.0 >8, 7 6.9 90.0 >90, 11 7.2 94.5 >90, 12 6.0 93.2 >90. So all >90. So statement: All students who study between 6 and 8 hours per week have attendance rate above 90%. True.
+
+Add: All students with study hours between 6 and 8 have test score above 68? Check: 3 73 >68, 4 88 >68, 7 91 >68, 11 69 >68, 12 68 =68. So true. So statement: All students who study between 6 and 8 hours per week have test score at least 68.
+
+Add: All students with study hours between 6 and 8 have club_member yes? Check: 3 no, 4 yes, 7 no, 11 yes, 12 yes. So not all.
+
+Add: All students with study hours between 6 and 8 have grade level 10 or 12? 3 grade 10, 4 grade 12, 7 grade 11, 11 grade 12, 12 grade 12. So not all.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90. Already.
+
+Add: All students with study hours between 6 and 8 have test score above 70? 3 73 >70, 4 88 >70, 7 91 >70, 11 69 <70, 12 68 <70. So false.
+
+Add: All students with study hours between 6 and 8 have club_member yes? false.
+
+Add: All students with study hours between 6 and 8 have grade level 10 or 12? false.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90. Good.
+
+Add: All students with study hours between 6 and 8 have test score above 68. Good.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90 and test score above 68. That's a conditional but we can phrase as: All students who study between 6 and 8 hours per week have both attendance rate above 90 and test score at least 68. That's a single statement.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90. Already.
+
+Add: All students with study hours between 6 and 8 have test score above 68. Already.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90 and test score above 68. Good.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90 and test score above 68. That's one.
+
+Add: All students with study hours between 6 and 8 have attendance rate above 90. That's one.
+
+Add: All students with study hours between 6 and 8 have test score above 68. That's one.
+
+But we need distinct statements. We can combine but each statement must be separate. We can have separate statements.
+
+Let's count:
+
+1. All club members have attendance rate above 90%.
+2. All grade 12 students have test score at least 68.
+3. All grade 9 students have attendance rate above 85%.
+4. All students who study more than 9 hours per week have attendance rate above 90%.
+5. All students with test score above 90 are not club members.
+6. All students with test score below 70 are club members.
+7. All students with attendance rate below 90 have test score below 80.
+8. All students who study between 9 and 12 hours per week have attendance rate above 90%.
+9. All club members have test score above 60.
+10. All grade 10 students study between 6 and 12 hours per week.
+11. All grade 11 students study less than 10 hours per week.
+12. All grade 12 students have attendance rate above 90%.
+13. All students with attendance rate above 90 have test score above 60.
+14. All students who study between 6 and 8 hours per week have attendance rate above 90%.
+15. All students who study between 6 and 8 hours per week have test score at least 68.
+16. All students who study between 6 and 8 hours per week have both attendance rate above 90 and test score at least 68.
+17. All students with study hours between 6 and 8 have attendance rate above 90 and test score above 68. (duplicate of 16). So maybe skip.
+
+We need 20. Let's add more.
+
+Consider: All students with study hours between 4 and 6 have attendance rate above 90? Study 4-6: rows 8 4.3 90.3 >90, 13 5.6 87.1 <90, 12 6.0 93.2 >90. So row 13 fails. So false.
+
+Consider: All students with study hours between 4 and 6 have test score above 70? 8 89 >70, 13 74 >70, 12 68 <70. So false.
+
+Consider: All students with study hours between 4 and 6 have club_member yes? 8 yes, 13 no, 12 yes. So false.
+
+Consider: All students with study hours between 4 and 6 have grade level 9 or 12? 8 grade 12, 13 grade 9, 12 grade 12. So true. So statement: All students who study between 4 and 6 hours per week are either grade 9 or grade 12. Let's verify: rows 8 grade 12, 13 grade 9, 12 grade 12. Yes. So statement: All students who study between 4 and 6 hours per week are in grade 9 or grade 12. Good.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 90? false.
+
+Add: All students with study hours between 4 and 6 have test score above 68? 8 89 >68, 13 74 >68, 12 68 =68. So true. So statement: All students who study between 4 and 6 hours per week have test score at least 68.
+
+Add: All students with study hours between 4 and 6 have club_member yes? 8 yes, 13 no, 12 yes. So false.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 85? 8 90.3 >85, 13 87.1 >85, 12 93.2 >85. So true. So statement: All students who study between 4 and 6 hours per week have attendance rate above 85.
+
+Add: All students with study hours between 4 and 6 have test score above 70? 8 89 >70, 13 74 >70, 12 68 <70. So false.
+
+Add: All students with study hours between 4 and 6 have grade level 9 or 12. Already.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 85. Good.
+
+Add: All students with study hours between 4 and 6 have test score at least 68. Good.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 85 and test score at least 68. Good.
+
+Add: All students with study hours between 4 and 6 have grade level 9 or 12. Good.
+
+Add: All students with study hours between 4 and 6 have club_member yes? false.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 90? false.
+
+Add: All students with study hours between 4 and 6 have test score above 80? false.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 85 and test score at least 68. Good.
+
+Add: All students with study hours between 4 and 6 have grade level 9 or 12. Good.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 85. Good.
+
+Add: All students with study hours between 4 and 6 have test score at least 68. Good.
+
+Add: All students with study hours between 4 and 6 have attendance rate above 85 and test score at least 68. Good.
+
+Add: All students with study hours between 4 and 6 have grade level 9 or 12. Good.
+
+We need to ensure uniqueness. Let's list new statements:
+
+17. All students who study between 4 and 6 hours per week are in grade 9 or grade 12.
+18. All students who study between 4 and 6 hours per week have attendance rate above 85.
+19. All students who study between 4 and 6 hours per week have test score at least 68.
+20. All students who study between 4 and 6 hours per week have both attendance rate above 85 and test score at least 68.
+
+Now we have 20 statements. Let's double-check each for factual truth.
+
+1. All club members have attendance rate above 90%. Club yes rows: 1 95.7 >90, 4 92.0 >90, 6 92.6 >90, 8 90.3 >90, 9 96.4 >90, 11 94.5 >90, 12 93.2 >90. Yes.
+
+2. All grade 12 students have test score at least 68. Grade 12 rows: 4 88, 8 89, 11 69, 12 68. Yes.
+
+3. All grade 9 students have attendance rate above 85. Grade 9 rows: 9 96.4 >85, 10 91.6 >85, 13 87.1 >85, 14 90.6 >85. Yes.
+
+4. All students who study more than 9 hours per week have attendance rate above 90. Study >9 rows: 2 11.2 97.2 >90, 9 10.9 96.4 >90, 10 12.0 91.6 >90, 15 9.6 not >9. So all >9 have >90. Yes.
+
+5. All students with test score above 90 are not club members. Test >90 rows: 2 92 no, 7 91 no, 14 93 no. Yes.
+
+6. All students with test score below 70 are club members. Test <70 rows: 1 62 yes, 6 64 yes. Yes.
+
+7. All students with attendance rate below 90 have test score below 80. Attendance <90 rows: 5 85.7 70 <80, 13 87.1 74 <80. Yes.
+
+8. All students who study between 9 and 12 hours per week have attendance rate above 90. Study 9-12 rows: 2 11.2 97.2 >90, 9 10.9 96.4 >90, 10 12.0 91.6 >90, 15 9.6 96.4 >90. Yes.
+
+9. All club members have test score above 60. Club yes rows: 1 62 >60, 4 88 >60, 6 64 >60, 8 89 >60, 9 85 >60, 11 69 >60, 12 68 >60. Yes.
+
+10. All grade 10 students study between 6 and 12 hours per week. Grade 10 rows: 2 11.2, 3 6.4. Yes.
+
+11. All grade 11 students study less than 10 hours per week. Grade 11 rows: 1 3.7, 5 3.2, 6 9.0, 7 6.9, 15 9.6. Yes.
+
+12. All grade 12 students have attendance rate above 90. Grade 12 rows: 4 92.0, 8 90.3, 11 94.5, 12 93.2. Yes.
+
+13. All students with attendance rate above 90 have test score above 60. Attendance >90 rows: 1 95.7 62 >60, 2 97.2 92 >60, 3 98.8 73 >60, 4 92.0 88 >60, 6 92.6 64 >60, 8 90.3 89 >60, 9 96.4 85 >60, 10 91.6 68 >60, 11 94.5 69 >60, 12 93.2 68 >60, 14 90.6 93 >60, 15 96.4 87 >60. Yes.
+
+14. All students who study between 6 and 8 hours per week have attendance rate above 90. Study 6-8 rows: 3 6.4 98.8 >90, 4 6.2 92.0 >90, 6 9.0 >8, 7 6.9 90.0 >90, 11 7.2 94.5 >90, 12 6.0 93.2 >90. Yes.
+
+15. All students who study between 6 and 8 hours per week have test score at least 68. Check: 3 73 >68, 4 88 >68, 7 91 >68, 11 69 >68, 12 68 =68. Yes.
+
+16. All students who study between 6 and 8 hours per week have both attendance rate above 90 and test score at least 68. Yes, because both conditions hold for all those rows.
+
+17. All students who study between 4 and 6 hours per week are in grade 9 or grade 12. Study 4-6 rows: 8 4.3 grade 12, 13 5.6 grade 9, 12 6.0 grade 12. Yes.
+
+18. All students who study between 4 and 6 hours per week have attendance rate above 85. Check: 8 90.3 >85, 13 87.1 >85, 12 93.2 >85. Yes.
+
+19. All students who study between 4 and 6 hours per week have test score at least 68. 8 89 >68, 13 74 >68, 12 68 =68. Yes.
+
+20. All students who study between 4 and 6 hours per week have both attendance rate above 85 and test score at least 68. Yes.
+
+All statements are factual and non-trivial. Good.
+
+Now produce JSON with "statements": [list]. Ensure exactly 20 statements. Provide as array of strings. No markdown.assistantfinal{"statements":["All club members have attendance rate above 90%.","All grade 12 students have test score at least 68.","All grade 9 students have attendance rate above 85%.","All students who study more than 9 hours per week have attendance rate above 90%.","All students with test score above 90 are not club members.","All students with test score below 70 are club members.","All students with attendance rate below 90 have test score below 80.","All students who study between 9 and 12 hours per week have attendance rate above 90%.","All club members have test score above 60.","All grade 10 students study between 6 and 12 hours per week.","All grade 11 students study less than 10 hours per week.","All grade 12 students have attendance rate above 90%.","All students with attendance rate above 90 have test score above 60.","All students who study between 6 and 8 hours per week have attendance rate above 90.","All students who study between 6 and 8 hours per week have test score at least 68.","All students who study between 6 and 8 hours per week have both attendance rate above 90 and test score at least 68.","All students who study between 4 and 6 hours per week are in grade 9 or grade 12.","All students who study between 4 and 6 hours per week have attendance rate above 85.","All students who study between 4 and 6 hours per week have test score at least 68.","All students who study between 4 and 6 hours per week have both attendance rate above 85 and test score at least 68."]}

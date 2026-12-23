@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - All urban households with internet type fiber have rent at most 2.4k.
+  - Explanation: All 3 matching households have rent ≤ 2.4k.
+
+Statement 2: TRUE
+  - All suburban households have household size 5.
+  - Explanation: All 2 suburban households have size 5.
+
+Statement 3: TRUE
+  - All rural households have vehicle count no greater than 3.
+  - Explanation: All 5 rural households have vehicle count ≤ 3.
+
+Statement 4: TRUE
+  - All households with internet type satellite have rent no more than 1.4k.
+  - Explanation: All 3 satellite households have rent ≤ 1.4k.
+
+Statement 5: TRUE
+  - All households with vehicle count 0 have internet type either cable or fiber.
+  - Explanation: All 4 zero‑vehicle households have cable or fiber.
+
+Statement 6: TRUE
+  - All households with household size 1 have utility cost above 84k.
+  - Explanation: All 4 size‑1 households have utility cost > 84k.
+
+Statement 7: TRUE
+  - All households with rent of 2.0k have internet type fiber.
+  - Explanation: All 1 households renting 2.0k use fiber.
+
+Statement 8: TRUE
+  - All households with internet type DSL are located in either rural or suburban regions.
+  - Explanation: No DSL households (vacuously true).
+
+Statement 9: TRUE
+  - All households with vehicle count 3 have monthly income at least 5.8k.
+  - Explanation: All 6 three‑vehicle households earn ≥ 5.8k.
+
+Statement 10: FALSE
+  - All households with household size 5 have internet type either fiber or DSL.
+  - Explanation: 1 size‑5 households have other internet types (e.g., dsl).
+
+Statement 11: TRUE
+  - There exists at least one rural household with internet type satellite.
+  - Explanation: At least one rural satellite household found.
+
+Statement 12: TRUE
+  - There exists at least one household with monthly income exactly 10.3k.
+  - Explanation: At least one household has income exactly 10.3k.
+
+Statement 13: TRUE
+  - There exists at least one urban household with vehicle count 2.
+  - Explanation: At least one urban household has 2 vehicles.
+
+Statement 14: TRUE
+  - There exists at least one household with vehicle count 0 and internet type cable.
+  - Explanation: At least one zero‑vehicle household uses cable.
+
+Statement 15: TRUE
+  - There exists at least one urban household with utility cost below 90k.
+  - Explanation: At least one urban household has utility cost < 90k.
+
+Statement 16: TRUE
+  - Most households have monthly income of at least 6k.
+  - Explanation: 10/15 households (66.7%) have income ≥ 6k.
+
+Statement 17: TRUE
+  - Most households have vehicle count of 0 or 3.
+  - Explanation: 10/15 households (66.7%) have 0 or 3 vehicles.
+
+Statement 18: TRUE
+  - Most households have internet type either fiber or cable.
+  - Explanation: 10/15 households (66.7%) use fiber or cable.
+
+Statement 19: TRUE
+  - Most households have rent less than 2.0k.
+  - Explanation: 12/15 households (80.0%) rent < 2.0k.
+
+Statement 20: TRUE
+  - If a household's size is 6, then its monthly income is at most 9.2k.
+  - Explanation: All 5 size‑6 households earn ≤ 9.2k.

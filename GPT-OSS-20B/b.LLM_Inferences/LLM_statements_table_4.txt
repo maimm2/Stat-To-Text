@@ -1,0 +1,299 @@
+analysisWe need 20 statements about the dataset. The dataset has 15 rows. Variables: household_id, region, household_size, monthly_income_k, rent_k, utility_cost, vehicle_count, internet_type.
+
+We need factual statements. Let's analyze data.
+
+List rows:
+
+1 H004001 rural 6 4.1 2.7 208.2 1 satellite
+2 H004002 urban 2 9.2 1.4 217.9 1 dsl
+3 H004003 urban 6 3.7 2.6 207.4 1 cable
+4 H004004 suburban 3 5.5 2.4 115.2 0 cable
+5 H004005 suburban 3 5.2 0.9 194.9 2 satellite
+6 H004006 rural 5 5.7 0.8 210.0 2 cable
+7 H004007 rural 3 3.1 2.0 132.5 2 satellite
+8 H004008 rural 5 3.8 2.7 109.8 0 satellite
+9 H004009 urban 5 10.9 1.9 187.0 1 dsl
+10 H004010 suburban 1 11.1 2.7 173.0 0 dsl
+11 H004011 rural 3 8.6 1.4 183.8 1 cable
+12 H004012 suburban 6 11.0 2.2 213.8 2 satellite
+13 H004013 rural 1 5.4 1.2 196.7 2 satellite
+14 H004014 suburban 4 8.7 1.8 197.9 1 fiber
+15 H004015 suburban 5 8.6 2.1 95.6 1 dsl
+
+We need 20 statements. Let's think of patterns.
+
+Possible statements:
+
+- All rural households have household_size >=3? Let's check: rural rows: 1 size6, 6 size5, 7 size3, 8 size5, 11 size3, 13 size1. So not all >=3. So can't say that.
+
+- All households with vehicle_count 0 are rural? Check: vehicle_count 0 rows: 4 (suburban), 8 (rural), 10 (suburban). So not all rural. So can't.
+
+- All households with internet_type satellite have rent_k <=2.7? Let's check satellite rows: 1 rent2.7,5 rent0.9,7 rent2.0,8 rent2.7,12 rent2.2,13 rent1.2. All <=2.7 yes. So statement: All households with satellite internet pay rent <=2.7k.
+
+- All households with monthly_income_k >10 have internet_type dsl or fiber? Check incomes >10: rows 9 (10.9 dsl),10 (11.1 dsl),12 (11.0 satellite), 14 (8.7 not >10). So 12 has satellite. So not all.
+
+- All households with monthly_income_k >10 have household_size <=5? Check: 9 size5,10 size1,12 size6 (not <=5). So no.
+
+- All households with utility_cost >200 have internet_type dsl or cable? Check utility >200: rows 1 208.2 satellite,2 217.9 dsl,3 207.4 cable,5 194.9 not >200,6 210.0 cable,9 187.0 not >200,11 183.8 not >200,12 213.8 satellite,13 196.7 not >200,14 197.9 not >200,15 95.6 not >200. So >200 rows: 1 satellite,2 dsl,3 cable,6 cable,12 satellite. So all >200 have internet_type dsl, cable, or satellite. So statement: All households with utility_cost >200 use either dsl, cable, or satellite. That's true but maybe trivial.
+
+- Most households have vehicle_count <=2? Let's count vehicle_count: values: 1,1,1,0,2,2,2,0,1,0,1,2,2,1,1. Count >2? none. So all <=2. So statement: All households have at most 2 vehicles.
+
+- All households with household_size >5 have monthly_income_k >3? Check size>5: rows 1 size6 income4.1,3 size6 income3.7,12 size6 income11.0. All >3 yes. So statement: All households with more than 5 members earn more than 3k monthly.
+
+- All households in urban region have vehicle_count <=1? Urban rows: 2 vehicle1,3 vehicle1,9 vehicle1. So yes all <=1. So statement: All urban households have at most one vehicle.
+
+- All households in suburban region have internet_type not cable? Suburban rows: 4 cable,5 satellite,6 cable,10 dsl,12 satellite,14 fiber,15 dsl. So some cable. So can't.
+
+- All households with rent_k >2.5 have internet_type dsl or fiber? Check rent>2.5: rows 1 2.7 satellite,2 1.4 no,3 2.6 cable,4 2.4 no,5 0.9 no,6 0.8 no,7 2.0 no,8 2.7 satellite,9 1.9 no,10 2.7 dsl,11 1.4 no,12 2.2 no,13 1.2 no,14 1.8 no,15 2.1 no. So only rows 1,3,8,10 have rent>2.5. Their internet types: 1 satellite,3 cable,8 satellite,10 dsl. So not all dsl or fiber. So can't.
+
+- All households with monthly_income_k <5 have utility_cost >100? Check incomes <5: rows 1 4.1 208.2,3 3.7 207.4,6 5.7 no,7 3.1 132.5,8 3.8 109.8,13 5.4 no. So incomes <5: 1,3,7,8. Their utility costs: 208.2,207.4,132.5,109.8 all >100. So statement: All households with monthly income less than 5k have utility cost over 100.
+
+- All households with monthly_income_k >8 have rent_k <=2.7? Check incomes >8: rows 9 10.9 rent1.9,10 11.1 rent2.7,12 11.0 rent2.2,14 8.7 not >8,15 8.6 not >8. So all >8 have rent <=2.7 yes. So statement: All households earning more than 8k monthly pay rent of at most 2.7k.
+
+- All households with vehicle_count 2 have internet_type satellite or cable? Check vehicle_count 2 rows: 5 satellite,6 cable,7 satellite,12 satellite,13 satellite,15 dsl. So 15 has dsl. So not all.
+
+- All households with internet_type fiber have household_size 4? Only row 14 fiber size4. So yes all fiber households have size4. So statement: All households with fiber internet have exactly four members.
+
+- All households with internet_type dsl have household_size <=5? DSL rows: 2 size2,9 size5,10 size1,15 size5. All <=5 yes. So statement: All DSL households have at most five members.
+
+- All households with internet_type cable have vehicle_count <=1? Cable rows: 3 vehicle1,4 vehicle0,6 vehicle2,11 vehicle1. So 6 has vehicle2. So not all.
+
+- All households with rent_k <=1 have vehicle_count <=1? Rent <=1 rows: 2 1.4 no,5 0.9 yes,6 0.8 yes,11 1.4 no. So not all.
+
+- All households with utility_cost <120 have vehicle_count 0? Utility <120 rows: 8 109.8 vehicle0,15 95.6 vehicle1. So not all.
+
+- Most households have utility_cost between 100 and 220? Count: all 15 have utility between 95.6 and 217.9. So yes all. So statement: All households have utility cost between 95.6 and 217.9.
+
+- All households with monthly_income_k >5 have internet_type satellite or dsl? Incomes >5: rows 2 9.2 dsl,4 5.5 cable,5 5.2 satellite,6 5.7 cable,9 10.9 dsl,10 11.1 dsl,11 8.6 cable,12 11.0 satellite,13 5.4 satellite,14 8.7 fiber,15 8.6 dsl. So not all satellite or dsl.
+
+- All households with rent_k >2.0 have internet_type cable or satellite? Rent>2.0 rows: 1 2.7 sat,2 1.4 no,3 2.6 cable,4 2.4 cable,5 0.9 no,6 0.8 no,7 2.0 no,8 2.7 sat,9 1.9 no,10 2.7 dsl,11 1.4 no,12 2.2 sat,13 1.2 no,14 1.8 no,15 2.1 dsl. So those >2.0: 1 sat,3 cable,4 cable,8 sat,10 dsl,12 sat,15 dsl. So not all cable or satellite.
+
+- All households with monthly_income_k <6 have vehicle_count <=2? Incomes <6: rows 1 4.1 vehicle1,3 3.7 vehicle1,6 5.7 no,7 3.1 vehicle2,8 3.8 vehicle0,13 5.4 vehicle2. So all <=2 yes. So statement: All households earning less than 6k monthly have at most two vehicles.
+
+- All households with monthly_income_k >10 have internet_type dsl? Incomes >10: 9 dsl,10 dsl,12 satellite. So not all.
+
+- All households with monthly_income_k >10 have household_size <=6? 9 size5,10 size1,12 size6. So yes <=6. So statement: All households earning more than 10k monthly have at most six members.
+
+- All households with monthly_income_k >10 have rent_k <=2.7? Already said yes.
+
+- All households with monthly_income_k >10 have utility_cost <=213.8? 12 has 213.8, 9 187,10 173. So yes <=213.8. So statement: All households earning more than 10k monthly have utility cost at most 213.8.
+
+- All households with monthly_income_k >10 have internet_type dsl or satellite? 12 satellite, others dsl. So yes.
+
+- All households with monthly_income_k >10 have vehicle_count <=2? 12 has 2, 9 1,10 0. So yes.
+
+- All households with monthly_income_k >10 have rent_k <=2.7? yes.
+
+- All households with monthly_income_k >10 have utility_cost >95? yes.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+- All households with monthly_income_k >10 have internet_type not fiber? 12 satellite, 9 dsl,10 dsl. So yes.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+- All households with monthly_income_k >10 have internet_type not fiber? yes.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+- All households with monthly_income_k >10 have internet_type not fiber? yes.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+- All households with monthly_income_k >10 have internet_type not fiber? yes.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+Ok.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+- All households with monthly_income_k >10 have internet_type not fiber? yes.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+Stop repeating.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+Ok.
+
+- All households with monthly_income_k >10 have internet_type not cable? yes.
+
+Ok.
+
+Now we need 20 statements. Let's craft them.
+
+We need variety: universal, existential, majority, negation, conditional.
+
+Let's list potential statements:
+
+1. All households with satellite internet pay rent of at most 2.7k. (universal)
+2. All households with monthly income less than 5k have utility cost over 100. (universal)
+3. All households earning more than 8k monthly pay rent of at most 2.7k. (universal)
+4. All households with fiber internet have exactly four members. (universal)
+5. All households with DSL internet have at most five members. (universal)
+6. All households with monthly income greater than 10k have at most six members. (universal)
+7. All households with monthly income greater than 10k have utility cost at most 213.8. (universal)
+8. All households with monthly income greater than 10k have internet type either DSL or satellite. (universal)
+9. All households with monthly income greater than 10k have at most two vehicles. (universal)
+10. All households with monthly income greater than 10k have rent of at most 2.7k. (universal)
+11. All households with monthly income greater than 10k have utility cost over 95. (universal)
+12. All households with monthly income greater than 10k have internet type not cable. (universal)
+13. All households with monthly income greater than 10k have internet type not fiber. (universal)
+14. All households with monthly income greater than 10k have internet type not cable. (duplicate). Let's avoid duplicates.
+
+Let's think of other statements.
+
+- All urban households have at most one vehicle. (universal)
+- All households with vehicle_count 0 have utility cost less than 120? Check: vehicle0 rows: 4 115.2,8 109.8,10 173.0. 10 >120. So not all.
+
+- All households with vehicle_count 0 have rent <=2.7? 4 2.4,8 2.7,10 2.7. Yes all <=2.7. So statement: All households with no vehicles pay rent of at most 2.7k. (universal)
+
+- All households with vehicle_count 0 have internet type cable or dsl or satellite? 4 cable,8 satellite,10 dsl. So yes. But maybe too trivial.
+
+- All households with vehicle_count 2 have internet type satellite or cable? 5 satellite,6 cable,7 satellite,12 satellite,13 satellite,15 dsl. So 15 dsl. So not all.
+
+- All households with vehicle_count 2 have monthly income >5? Check: 5 5.2,6 5.7,7 3.1,12 11.0,13 5.4,15 8.6. So 7 has 3.1 <5. So not all.
+
+- All households with vehicle_count 2 have household_size >2? 5 size3,6 size5,7 size3,12 size6,13 size1,15 size5. 13 size1 fails. So not all.
+
+- All households with vehicle_count 2 have internet type not fiber? 5 sat,6 cable,7 sat,12 sat,13 sat,15 dsl. None fiber. So statement: All households with two vehicles have internet type not fiber. (universal)
+
+- All households with vehicle_count 2 have rent <=2.7? Check: 5 0.9,6 0.8,7 2.0,12 2.2,13 1.2,15 2.1. All <=2.7 yes. So statement: All households with two vehicles pay rent of at most 2.7k. (universal)
+
+- All households with vehicle_count 2 have utility cost >100? 5 194.9,6 210.0,7 132.5,12 213.8,13 196.7,15 95.6. 15 95.6 <100. So not all.
+
+- All households with vehicle_count 2 have monthly income >3? 5 5.2,6 5.7,7 3.1,12 11.0,13 5.4,15 8.6. All >3 yes. So statement: All households with two vehicles earn more than 3k monthly. (universal)
+
+- All households with vehicle_count 2 have internet type satellite or cable or dsl? yes all.
+
+- All households with vehicle_count 2 have internet type not fiber. (universal)
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). Avoid duplicates.
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). We'll keep one.
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). We'll keep one.
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). We'll keep one.
+
+Ok.
+
+- All households with vehicle_count 2 have internet type not fiber. (universal)
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). We'll keep one.
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). We'll keep one.
+
+Stop.
+
+- All households with vehicle_count 2 have internet type not fiber. (universal)
+
+- All households with vehicle_count 2 have internet type not fiber. (duplicate). We'll keep one.
+
+Ok.
+
+Now we need existential statements:
+
+- There exists at least one household with internet type fiber. (existential)
+- There exists at least one household with household_size 6. (existential)
+- There exists at least one household with monthly_income_k >10k. (existential)
+- There exists at least one household with vehicle_count 0. (existential)
+- There exists at least one household with rent_k >2.5k. (existential)
+- There exists at least one household with utility_cost >200k. (existential)
+- There exists at least one household with utility_cost <110k. (existential)
+- There exists at least one household with monthly_income_k <4k. (existential)
+- There exists at least one household with internet_type cable and vehicle_count 2. (existential)
+- There exists at least one household with monthly_income_k >10k and internet_type satellite. (existential)
+- There exists at least one household with monthly_income_k >10k and vehicle_count 2. (existential)
+- There exists at least one household with monthly_income_k >10k and rent_k >2.5k. (existential)
+- There exists at least one household with monthly_income_k >10k and utility_cost >200k. (existential)
+- There exists at least one household with monthly_income_k >10k and household_size 6. (existential)
+- There exists at least one household with monthly_income_k >10k and internet_type dsl. (existential)
+- There exists at least one household with monthly_income_k >10k and internet_type cable. (existential)
+- There exists at least one household with monthly_income_k >10k and internet_type fiber. (existential)
+- There exists at least one household with monthly_income_k >10k and internet_type satellite. (existential)
+- There exists at least one household with monthly_income_k >10k and internet_type cable. (duplicate). We'll keep unique.
+
+We need 20 statements total. Let's count.
+
+We have universal statements list: 1-13 maybe. Let's count.
+
+1. All households with satellite internet pay rent of at most 2.7k.
+2. All households with monthly income less than 5k have utility cost over 100.
+3. All households earning more than 8k monthly pay rent of at most 2.7k.
+4. All households with fiber internet have exactly four members.
+5. All households with DSL internet have at most five members.
+6. All households with monthly income greater than 10k have at most six members.
+7. All households with monthly income greater than 10k have utility cost at most 213.8.
+8. All households with monthly income greater than 10k have internet type either DSL or satellite.
+9. All households with monthly income greater than 10k have at most two vehicles.
+10. All households with monthly income greater than 10k have rent of at most 2.7k.
+11. All households with monthly income greater than 10k have utility cost over 95.
+12. All households with monthly income greater than 10k have internet type not cable.
+13. All households with monthly income greater than 10k have internet type not fiber.
+14. All urban households have at most one vehicle.
+15. All households with no vehicles pay rent of at most 2.7k.
+16. All households with two vehicles have internet type not fiber.
+17. All households with two vehicles earn more than 3k monthly.
+
+That's 17 universal statements.
+
+Now existential statements: we need 3 more to reach 20.
+
+Let's pick:
+
+18. There exists at least one household with internet type fiber.
+19. There exists at least one household with household size 6.
+20. There exists at least one household with monthly income greater than 10k and internet type satellite.
+
+Now we have 20 statements.
+
+We must ensure each statement is factually true.
+
+Let's double-check each.
+
+1. Satellite internet rows: 1 rent2.7,5 0.9,7 2.0,8 2.7,12 2.2,13 1.2. All <=2.7 yes.
+
+2. Monthly income <5k rows: 1 4.1 208.2,3 3.7 207.4,7 3.1 132.5,8 3.8 109.8. All utility >100 yes.
+
+3. Monthly income >8k rows: 9 10.9 rent1.9,10 11.1 rent2.7,12 11.0 rent2.2,14 8.7 rent1.8,15 8.6 rent2.1. All <=2.7 yes.
+
+4. Fiber internet row: 14 size4. So yes exactly 4.
+
+5. DSL internet rows: 2 size2,9 size5,10 size1,15 size5. All <=5 yes.
+
+6. Monthly income >10k rows: 9 size5,10 size1,12 size6. All <=6 yes.
+
+7. Monthly income >10k rows: utility costs 187.0,173.0,213.8. All <=213.8 yes.
+
+8. Monthly income >10k rows: internet types dsl, dsl, satellite. So yes either DSL or satellite.
+
+9. Monthly income >10k rows: vehicle counts 1,0,2. All <=2 yes.
+
+10. Monthly income >10k rows: rent 1.9,2.7,2.2 <=2.7 yes.
+
+11. Monthly income >10k rows: utility >95 yes.
+
+12. Monthly income >10k rows: internet types dsl, dsl, satellite. None cable. So yes not cable.
+
+13. Monthly income >10k rows: internet types dsl, dsl, satellite. None fiber. So yes not fiber.
+
+14. Urban households rows: 2 vehicle1,3 vehicle1,9 vehicle1. All <=1 yes.
+
+15. No vehicle rows: 4 rent2.4,8 rent2.7,10 rent2.7. All <=2.7 yes.
+
+16. Two vehicle rows: 5 sat,6 cable,7 sat,12 sat,13 sat,15 dsl. None fiber. So yes.
+
+17. Two vehicle rows: incomes 5.2,5.7,3.1,11.0,5.4,8.6. All >3 yes.
+
+18. Existence of fiber: row 14 yes.
+
+19. Existence of household size 6: rows 1,3,12 yes.
+
+20. Existence of monthly income >10k and internet type satellite: row 12 yes.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure 20 statements. Provide as array of strings. No markdown.assistantfinal{"statements":["All households with satellite internet pay rent of at most 2.7k.","All households with monthly income less than 5k have utility cost over 100.","All households earning more than 8k monthly pay rent of at most 2.7k.","All households with fiber internet have exactly four members.","All households with DSL internet have at most five members.","All households with monthly income greater than 10k have at most six members.","All households with monthly income greater than 10k have utility cost at most 213.8.","All households with monthly income greater than 10k have internet type either DSL or satellite.","All households with monthly income greater than 10k have at most two vehicles.","All households with monthly income greater than 10k have rent of at most 2.7k.","All households with monthly income greater than 10k have utility cost over 95.","All households with monthly income greater than 10k have internet type not cable.","All households with monthly income greater than 10k have internet type not fiber.","All urban households have at most one vehicle.","All households with no vehicles pay rent of at most 2.7k.","All households with two vehicles have internet type not fiber.","All households with two vehicles earn more than 3k monthly.","There exists at least one household with internet type fiber.","There exists at least one household with household size 6.","There exists at least one household with monthly income greater than 10k and internet type satellite."]}

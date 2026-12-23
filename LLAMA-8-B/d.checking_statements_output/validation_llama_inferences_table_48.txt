@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with organic farming practices have a soil quality index greater than 70.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one farm that grows rice and has an irrigation hours per week of 20.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 3: FALSE
+  - 3. Most farms with a yield tons greater than 300 have an acreage greater than 100.
+  - Explanation: Found 6 violating rows. Violating rows: [{'yield_tons': 461.6, 'acreage': 93}, {'yield_tons': 345.6, 'acreage': 92}, {'yield_tons': 328.5, 'acreage': 96}, {'yield_tons': 367.2, 'acreage': 100}, {'yield_tons': 424.0, 'acreage': 97}, {'yield_tons': 322.2, 'acreage': 85}].
+
+Statement 4: TRUE
+  - 4. No farms with a soil quality index less than 70 use organic farming practices.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 5: TRUE
+  - 5. If a farm grows wheat, then its yield tons are greater than 300.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 6: FALSE
+  - 6. All farms with a fertilizer kg greater than 800 have a soil quality index greater than 70.
+  - Explanation: Found 2 violating rows. Violating rows: [{'fertilizer_kg': 836, 'soil_quality_index': 68.0}, {'fertilizer_kg': 882, 'soil_quality_index': 68.9}].
+
+Statement 7: TRUE
+  - 7. There exists at least one farm that grows soybean and has an irrigation hours per week of 11.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 8: FALSE
+  - 8. For all farms with a yield tons greater than 400, their acreage is greater than 130.
+  - Explanation: Found 2 violating rows. Violating rows: [{'yield_tons': 461.6, 'acreage': 93}, {'yield_tons': 424.0, 'acreage': 97}].
+
+Statement 9: TRUE
+  - 9. If a farm uses organic farming practices, then its fertilizer kg is less than 1000.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 10: FALSE
+  - 10. Most farms with a soil quality index greater than 75 have an irrigation hours per week greater than 15.
+  - Explanation: Found 3 violating rows. Violating rows: [{'soil_quality_index': 82.3, 'irrigation_hours_week': 13.1}, {'soil_quality_index': 76.7, 'irrigation_hours_week': 10.7}, {'soil_quality_index': 77.8, 'irrigation_hours_week': 11.0}].
+
+Statement 11: FALSE
+  - 11. No farms with a yield tons less than 300 have an acreage greater than 120.
+  - Explanation: Found 2 violating rows. Violating rows: [{'yield_tons': 291.3, 'acreage': 124}, {'yield_tons': 284.6, 'acreage': 127}].
+
+Statement 12: TRUE
+  - 12. If a farm grows rice, then its fertilizer kg is less than 900.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 13: FALSE
+  - 13. All farms with an acreage greater than 100 have a yield tons greater than 300.
+  - Explanation: Found 2 violating rows. Violating rows: [{'acreage': 124, 'yield_tons': 291.3}, {'acreage': 127, 'yield_tons': 284.6}].
+
+Statement 14: TRUE
+  - 14. There exists at least one farm that grows corn and has a soil quality index of 72.6.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 15: FALSE
+  - 15. For all farms with a fertilizer kg greater than 700, their soil quality index is greater than 70.
+  - Explanation: Found 2 violating rows. Violating rows: [{'fertilizer_kg': 836, 'soil_quality_index': 68.0}, {'fertilizer_kg': 882, 'soil_quality_index': 68.9}].
+
+Statement 16: FALSE
+  - 16. If a farm has an irrigation hours per week of 20, then it grows rice.
+  - Explanation: Found 1 violating rows. Violating rows: [{'irrigation_hours_week': 20.0, 'crop_type': 'rice'}].
+
+Statement 17: FALSE
+  - 17. Most farms with a yield tons greater than 350 have a soil quality index greater than 70.
+  - Explanation: Found 3 violating rows. Violating rows: [{'yield_tons': 420.8, 'soil_quality_index': 68.0}, {'yield_tons': 367.2, 'soil_quality_index': 69.7}, {'yield_tons': 424.0, 'soil_quality_index': 68.9}].
+
+Statement 18: FALSE
+  - 18. No farms with a soil quality index greater than 80 use non-organic farming practices.
+  - Explanation: Found 2 violating rows. Violating rows: [{'soil_quality_index': 82.3, 'organic': 'no'}, {'soil_quality_index': 80.2, 'organic': 'no'}].
+
+Statement 19: TRUE
+  - 19. If a farm grows soybean, then its yield tons are greater than 280.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 20: FALSE
+  - 20. All farms with a yield tons greater than 320 have an acreage greater than 90.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 322.2, 'acreage': 85}].

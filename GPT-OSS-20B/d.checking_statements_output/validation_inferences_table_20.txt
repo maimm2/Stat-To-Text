@@ -1,0 +1,56 @@
+
+Statement 1: TRUE
+  - 1. All students who are club members have an attendance_rate of at least 88%.
+  - Explanation: All 8 club members have attendance_rate >= 88%.
+
+Statement 2: TRUE
+  - 2. All students with study_hours_week greater than 10 have a test_score of at least 70.
+  - Explanation: All 3 students with study_hours_week > 10 have test_score >= 70.
+
+Statement 3: TRUE
+  - 3. All students with attendance_rate above 95% have a test_score below 80.
+  - Explanation: All 4 students with attendance_rate > 95% have test_score < 80.
+
+Statement 4: TRUE
+  - 4. All students in grade 12 have an attendance_rate of at least 93.5%.
+  - Explanation: All 4 grade 12 students have attendance_rate >= 93.5%.
+
+Statement 5: TRUE
+  - 5. All students in grade 9 have study_hours_week of at least 6.4.
+  - Explanation: All 2 grade 9 students have study_hours_week >= 6.4.
+
+Statement 6: TRUE
+  - 6. All students in grade 10 have an attendance_rate of at least 88.3%.
+  - Explanation: All 5 grade 10 students have attendance_rate >= 88.3%.
+
+Statement 7: TRUE
+  - 7. All students with club_member no have study_hours_week of at least 4.4.
+  - Explanation: All 7 non‑members have study_hours_week >= 4.4.
+
+Statement 8: TRUE
+  - 8. Most students have an attendance_rate above 90% (13 out of 15).
+  - Explanation: 13 out of 15 students have attendance_rate > 90%.
+
+Statement 9: TRUE
+  - 9. Most students have a test_score above 80% (9 out of 15).
+  - Explanation: 9 out of 15 students have test_score > 80%.
+
+Statement 10: FALSE
+  - 10. Most students have study_hours_week below 10 (11 out of 15).
+  - Explanation: 12 out of 15 students have study_hours_week < 10.
+
+Statement 11: TRUE
+  - 11. Most students are in grade 10 or 11 (9 out of 15).
+  - Explanation: 9 out of 15 students are in grade 10 or 11.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-OSS-20B/c.checking_statements/python_code_table_20.py", line 290, in <module>
+    main()
+  File "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-OSS-20B/c.checking_statements/python_code_table_20.py", line 286, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-OSS-20B/c.checking_statements/python_code_table_20.py", line 142, in stmt_12
+    max_row["club_member"].str.lower() == "no")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'str'

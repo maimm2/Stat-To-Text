@@ -1,0 +1,33 @@
+
+Statement 1: TRUE
+  - 1. All sensors in the table are located in either industrial, residential, park, or downtown zones.
+  - Explanation: All zones are valid: zone
+True    15
+Name: count, dtype: int64.
+
+Statement 2: TRUE
+  - 2. There exists at least one sensor in the table that measures an average temperature of 28.5 degrees Celsius.
+  - Explanation: Found a sensor with avg_temp_c = 28.5.
+
+Statement 3: FALSE
+  - 3. For all sensors in the table, if the zone is residential, then the average humidity is less than 65%.
+  - Explanation: Found 2 violating rows. Violating rows: [{'zone': 'residential', 'avg_humidity': 68.0}, {'zone': 'residential', 'avg_humidity': 65.2}].
+
+Statement 4: FALSE
+  - 4. Most sensors in the table are located in residential zones.
+  - Explanation: Most zones are not residential: {True: 15}.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 515, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_17.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 509, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_17.py", line 114, in stmt_5
+    preview = zones[(zones.eq("industrial") & zones.eq("downtown"))].to_dict(orient="records")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: Series.to_dict() got an unexpected keyword argument 'orient'

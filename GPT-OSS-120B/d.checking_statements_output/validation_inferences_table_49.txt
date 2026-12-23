@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All HR employees work at least 4 remote days per month.
+  - Explanation: All 5 HR employees have ≥4 remote days.
+
+Statement 2: TRUE
+  - 2. All employees with a performance rating of 4.7 earn at least 7.6 k per month.
+  - Explanation: All 2 employees with rating 4.7 earn ≥7.6k.
+
+Statement 3: TRUE
+  - 3. Every employee handling more than five active projects has a performance rating of 4.2 or lower.
+  - Explanation: All 3 employees with >5 projects have rating ≤4.2.
+
+Statement 4: TRUE
+  - 4. There exists at least one engineering employee whose monthly salary exceeds 10 k.
+  - Explanation: Found 2 engineering employee(s) with salary >10k.
+
+Statement 5: TRUE
+  - 5. There exists at least one finance employee with twelve or more remote work days per month.
+  - Explanation: Found 2 finance employee(s) with ≥12 remote days.
+
+Statement 6: TRUE
+  - 6. Most employees (12 out of 15) have a performance rating of 4.0 or higher.
+  - Explanation: 12 out of 15 employees have rating ≥4.0.
+
+Statement 7: TRUE
+  - 7. Most employees (11 out of 15) have at least five years of experience.
+  - Explanation: 11 out of 15 employees have ≥5 years experience.
+
+Statement 8: TRUE
+  - 8. If an employee works in marketing, then they are handling exactly two active projects.
+  - Explanation: All 1 marketing employees have exactly 2 active projects.
+
+Statement 9: TRUE
+  - 9. If an employee has twelve or more remote days in a month, then they belong to either the HR or finance department.
+  - Explanation: All 5 employees with ≥12 remote days are in HR or Finance.
+
+Statement 10: TRUE
+  - 10. All HR employees have a performance rating of at least 3.7.
+  - Explanation: All 5 HR employees have rating ≥3.7.
+
+Statement 11: TRUE
+  - 11. No operations employee has a performance rating above 4.6.
+  - Explanation: No operations employee exceeds rating 4.6.
+
+Statement 12: TRUE
+  - 12. No employee with fewer than three active projects has a performance rating above 4.5.
+  - Explanation: No employee with <3 projects exceeds rating 4.5.
+
+Statement 13: TRUE
+  - 13. There exists at least one employee with exactly six active projects and a performance rating of 4.0 or higher.
+  - Explanation: Found 2 employee(s) meeting the criteria.
+
+Statement 14: FALSE
+  - 14. All employees with more than nine years of experience earn a monthly salary below 7.0 k.
+  - Explanation: 1 violate (salaries: [8.8]).
+
+Statement 15: TRUE
+  - 15. All employees whose monthly salary is under 6.0 k have a performance rating below 4.0.
+  - Explanation: All 2 low‑salary employees have rating <4.0.
+
+Statement 16: TRUE
+  - 16. Every department represented in the table includes at least one employee with a performance rating of 4.0 or higher.
+  - Explanation: All departments have at least one employee with rating ≥4.0.
+
+Statement 17: TRUE
+  - 17. If an employee has exactly five active projects, then their number of remote days does not exceed 12.
+  - Explanation: All 4 employees with 5 projects have ≤12 remote days.
+
+Statement 18: TRUE
+  - 18. No finance employee works fewer than five remote days per month.
+  - Explanation: All finance employees have ≥5 remote days.
+
+Statement 19: TRUE
+  - 19. There exists at least one employee with exactly 4.5 years of experience and a performance rating above 4.0.
+  - Explanation: Found 1 employee(s) with 4.5 years experience and rating >4.0.
+
+Statement 20: TRUE
+  - 20. All employees with fourteen remote days per month belong to the HR department.
+  - Explanation: All 3 employees with 14 remote days are in HR.

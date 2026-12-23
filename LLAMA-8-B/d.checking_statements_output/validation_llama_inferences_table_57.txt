@@ -1,0 +1,50 @@
+
+Statement 1: FALSE
+  - 1. All sensors in the downtown zone have an average temperature between 22.5 and 25.5 degrees Celsius.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'downtown', 'avg_temp_c': 20.9}].
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 362, in na_logical_op
+    result = op(x, y)
+             ^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/roperator.py", line 54, in rand_
+    return operator.and_(right, left)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ufunc 'bitwise_and' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 376, in na_logical_op
+    result = libops.scalar_binop(x, y, op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ops.pyx", line 180, in pandas._libs.ops.scalar_binop
+ValueError: Buffer dtype mismatch, expected 'Python object' but got 'double'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_57.py", line 548, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_57.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_57.py", line 542, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_57.py", line 45, in stmt_2
+    viol = local[local["zone"] == "park" & local["avg_humidity"] > 60]
+                                  ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/common.py", line 76, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/arraylike.py", line 74, in __rand__
+    return self._logical_method(other, roperator.rand_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/series.py", line 6130, in _logical_method
+    res_values = ops.logical_op(lvalues, rvalues, op)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 454, in logical_op
+    res_values = na_logical_op(lvalues, rvalues, op)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 385, in na_logical_op
+    raise TypeError(
+TypeError: Cannot perform 'rand_' with a dtyped [float64] array and scalar of type [bool]

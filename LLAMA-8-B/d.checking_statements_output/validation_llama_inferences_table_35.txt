@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the table have a star level of 3 or higher.
+  - Explanation: All hotels have a star level of 3 or higher.
+
+Statement 2: TRUE
+  - 2. There exists at least one hotel in the table with a cancellation rate of 14.2 or higher.
+  - Explanation: There exists at least one hotel with a cancellation rate of 14.2 or higher.
+
+Statement 3: TRUE
+  - 3. For all hotels in the table, if the city is Austin, then the occupancy rate is 73.0 or higher.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 4: FALSE
+  - 4. Most hotels in the table have an average nightly rate of $150 or higher.
+  - Explanation: Most hotels have an average nightly rate less than $150. Violating rows: [{'hotel_id': 'HT035002', 'avg_nightly_rate': 111.0}, {'hotel_id': 'HT035005', 'avg_nightly_rate': 138.8}, {'hotel_id': 'HT035006', 'avg_nightly_rate': 148.2}, {'hotel_id': 'HT035008', 'avg_nightly_rate': 135.6}, {'hotel_id': 'HT035013', 'avg_nightly_rate': 140.3}].
+
+Statement 5: FALSE
+  - 5. If a hotel has a staff count of 30 or higher, then its star level is 5.
+  - Explanation: Found 7 violating rows. Violating rows: [{'hotel_id': 'HT035003', 'staff_count': 30, 'star_level': 3}, {'hotel_id': 'HT035004', 'staff_count': 36, 'star_level': 3}, {'hotel_id': 'HT035008', 'staff_count': 44, 'star_level': 3}, {'hotel_id': 'HT035009', 'staff_count': 41, 'star_level': 3}, {'hotel_id': 'HT035011', 'staff_count': 42, 'star_level': 3}, {'hotel_id': 'HT035012', 'staff_count': 39, 'star_level': 4}, {'hotel_id': 'HT035015', 'staff_count': 40, 'star_level': 3}].
+
+Statement 6: TRUE
+  - 6. All hotels in the table with a cancellation rate of 14.7 or higher have a star level of 3 or higher.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one hotel in the table with a booking month of 770 or higher.
+  - Explanation: There exists at least one hotel with a booking month of 770 or higher.
+
+Statement 8: TRUE
+  - 8. For all hotels in the table, if the city is Portland, then the average nightly rate is $135.6 or lower.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 9: TRUE
+  - 9. No hotels in the table have a cancellation rate of 8.6 or lower and a star level of 5.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 10: TRUE
+  - 10. If a hotel has a staff count of 22 or lower, then its star level is 5.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 11: FALSE
+  - 11. All hotels in the table with a booking month of 842 or higher have a cancellation rate of 9.5 or lower.
+  - Explanation: Found 5 violating rows. Violating rows: [{'hotel_id': 'HT035003', 'bookings_month': 870, 'cancellation_rate': 14.7}, {'hotel_id': 'HT035006', 'bookings_month': 897, 'cancellation_rate': 11.1}, {'hotel_id': 'HT035007', 'bookings_month': 887, 'cancellation_rate': 11.1}, {'hotel_id': 'HT035009', 'bookings_month': 912, 'cancellation_rate': 13.1}, {'hotel_id': 'HT035013', 'bookings_month': 854, 'cancellation_rate': 14.9}].
+
+Statement 12: TRUE
+  - 12. There exists at least one hotel in the table with an occupancy rate of 87.7 or higher.
+  - Explanation: There exists at least one hotel with an occupancy rate of 87.7 or higher.
+
+Statement 13: TRUE
+  - 13. For all hotels in the table, if the city is Denver, then the average nightly rate is $148.2 or lower.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 14: FALSE
+  - 14. Most hotels in the table have a star level of 3 or higher.
+  - Explanation: Most hotels have a star level less than 3. Violating rows: [].
+
+Statement 15: FALSE
+  - 15. If a hotel has a cancellation rate of 14.9 or higher, then its star level is 5.
+  - Explanation: Found 2 violating rows. Violating rows: [{'hotel_id': 'HT035010', 'cancellation_rate': 15.3, 'star_level': 3}, {'hotel_id': 'HT035015', 'cancellation_rate': 14.9, 'star_level': 3}].
+
+Statement 16: FALSE
+  - 16. All hotels in the table with a booking month of 705 or lower have a cancellation rate of 15.3 or higher.
+  - Explanation: Found 3 violating rows. Violating rows: [{'hotel_id': 'HT035012', 'bookings_month': 654, 'cancellation_rate': 8.7}, {'hotel_id': 'HT035014', 'bookings_month': 677, 'cancellation_rate': 11.1}, {'hotel_id': 'HT035015', 'bookings_month': 671, 'cancellation_rate': 14.9}].
+
+Statement 17: TRUE
+  - 17. There exists at least one hotel in the table with an occupancy rate of 74.6 or higher.
+  - Explanation: There exists at least one hotel with an occupancy rate of 74.6 or higher.
+
+Statement 18: TRUE
+  - 18. For all hotels in the table, if the city is Dallas, then the average nightly rate is $199.5 or lower.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 19: FALSE
+  - 19. No hotels in the table have a cancellation rate of 11.1 or higher and a star level of 3.
+  - Explanation: Found 4 violating rows. Violating rows: [{'hotel_id': 'HT035003', 'cancellation_rate': 14.7, 'star_level': 3}, {'hotel_id': 'HT035009', 'cancellation_rate': 13.1, 'star_level': 3}, {'hotel_id': 'HT035010', 'cancellation_rate': 15.3, 'star_level': 3}, {'hotel_id': 'HT035015', 'cancellation_rate': 14.9, 'star_level': 3}].
+
+Statement 20: FALSE
+  - 20. If a hotel has a staff count of 26 or lower, then its star level is 5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'hotel_id': 'HT035002', 'staff_count': 24, 'star_level': 4}].

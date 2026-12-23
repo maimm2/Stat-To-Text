@@ -1,0 +1,20 @@
+1. All employees in the finance department have a performance rating of 3.8 or higher.
+2. There exists at least one employee with 5 or more projects active.
+3. For all employees with a monthly salary of $9.4k or higher, their years of experience are 2.4 or higher.
+4. If an employee is in the engineering department, then they have 3 or more projects active.
+5. Most employees have a performance rating of 4.0 or higher.
+6. No employees in the marketing department have a performance rating of 4.9 or higher.
+7. If an employee has a monthly salary of $9.9k or higher, then they have 2 or more projects active.
+8. All employees with 2 or more projects active have a performance rating of 3.8 or higher.
+9. There exists at least one employee in the marketing department with a performance rating of 4.2 or higher.
+10. For all employees with a performance rating of 4.5 or higher, their monthly salary is $6.3k or higher.
+11. If an employee is in the engineering department, then they have a performance rating of 4.2 or higher.
+12. Every employee with a performance rating of 4.9 has 2 or more projects active.
+13. For all employees with 11 or more remote days per month, their performance rating is 3.8 or higher.
+14. No employees with a performance rating of 3.9 have 5 or more projects active.
+15. If an employee has a monthly salary of $8.6k or higher, then they have 3 or more projects active.
+16. All employees with 3 or more projects active have a performance rating of 4.0 or higher.
+17. There exists at least one employee with a performance rating of 4.4 or higher.
+18. For all employees in the marketing department, their years of experience are 1.6 or higher.
+19. If an employee has a monthly salary of $10.1k or higher, then they have 2 or more projects active.
+20. Most employees have a performance rating of 4.0 or higher.

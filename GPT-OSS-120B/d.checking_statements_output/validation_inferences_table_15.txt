@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 5-star hotels have an occupancy rate of at least 67.2%.
+  - Explanation: All 7 5‑star hotels meet the occupancy threshold.
+
+Statement 2: FALSE
+  - 2. There exists a hotel in Miami with a cancellation rate above 14%.
+  - Explanation: No Miami hotel exceeds 14% cancellation.
+
+Statement 3: TRUE
+  - 3. Most hotels have a cancellation rate of 13% or higher.
+  - Explanation: 60.0% of hotels meet the condition.
+
+Statement 4: TRUE
+  - 4. No hotel in Denver has bookings exceeding 900 in a month.
+  - Explanation: No Denver hotel exceeds 900 bookings.
+
+Statement 5: TRUE
+  - 5. If a hotel has a staff count of 46, then its star level is 5.
+  - Explanation: All 2 hotels with 46 staff are 5‑star.
+
+Statement 6: TRUE
+  - 6. If a hotel is in Seattle and has a star level of 3, then its average nightly rate is below $115.
+  - Explanation: No Seattle hotel with 3 stars, condition holds vacuously.
+
+Statement 7: TRUE
+  - 7. There exists at least one hotel with more than 900 bookings in a month.
+  - Explanation: At least one hotel exceeds 900 bookings.
+
+Statement 8: TRUE
+  - 8. All hotels in Dallas have a star level of 4.
+  - Explanation: No Dallas hotels in data, condition holds vacuously.
+
+Statement 9: TRUE
+  - 9. Most hotels with a staff count of 30 or more have an occupancy rate above 80%.
+  - Explanation: 62.5% of qualifying hotels meet the occupancy condition.
+
+Statement 10: FALSE
+  - 10. There is a hotel in Boston with a cancellation rate exceeding 15%.
+  - Explanation: No Boston hotel exceeds 15% cancellation.
+
+Statement 11: TRUE
+  - 11. All hotels with an average nightly rate above $220 have a star level of 5.
+  - Explanation: All 1 high‑rate hotels are 5‑star.
+
+Statement 12: TRUE
+  - 12. If a hotel's cancellation rate is below 9%, then its staff count is 25 or fewer.
+  - Explanation: All 1 low‑cancellation hotels have staff <=25.
+
+Statement 13: FALSE
+  - 13. There exists a hotel in Atlanta with a 5-star rating.
+  - Explanation: No Atlanta hotel is 5‑star.
+
+Statement 14: TRUE
+  - 14. All hotels in Seattle have a cancellation rate of at least 13%.
+  - Explanation: No Seattle hotels in data, condition holds vacuously.
+
+Statement 15: TRUE
+  - 15. No hotel has both an occupancy rate above 90% and a cancellation rate below 5%.
+  - Explanation: No hotel satisfies both conditions.
+
+Statement 16: TRUE
+  - 16. Most hotels have a star level of 4 or higher.
+  - Explanation: 86.7% of hotels have star_level >=4.
+
+Statement 17: TRUE
+  - 17. There is at least one hotel where the average nightly rate is below $120 and the cancellation rate is below 10%.
+  - Explanation: At least one hotel satisfies both low rate and low cancellation.
+
+Statement 18: TRUE
+  - 18. If a hotel is located in Portland, then its occupancy rate is below 90%.
+  - Explanation: No Portland hotels in data, condition holds vacuously.
+
+Statement 19: TRUE
+  - 19. All hotels with a star level of 3 have an average nightly rate below $150.
+  - Explanation: All 2 3‑star hotels have avg_nightly_rate < $150.
+
+Statement 20: TRUE
+  - 20. There exists a hotel with exactly 45 staff members.
+  - Explanation: At least one hotel has 45 staff members.

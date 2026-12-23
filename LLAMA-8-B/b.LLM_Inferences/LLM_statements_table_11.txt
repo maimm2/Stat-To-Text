@@ -1,0 +1,20 @@
+1. All patients with hypertension have a systolic blood pressure greater than 115 mmHg.
+2. There exists at least one patient with diabetes who is a smoker.
+3. For all patients with a BMI greater than 30, their cholesterol level is greater than 190 mg/dl.
+4. If a patient has arthritis, then their BMI is less than 32.5.
+5. Most patients with hypertension are not smokers.
+6. No patients with asthma have a BMI less than 22.4.
+7. If a patient is a smoker, then their age is less than 44.
+8. All patients with a cholesterol level greater than 220 mg/dl have a BMI greater than 29.2.
+9. There exists at least one patient with a systolic blood pressure greater than 155 mmHg.
+10. For all patients with a BMI between 20 and 25, their age is less than 40.
+11. If a patient has a systolic blood pressure greater than 125 mmHg, then they have hypertension.
+12. All patients with a BMI greater than 33 have a systolic blood pressure greater than 120 mmHg.
+13. There exists at least one patient with a diastolic blood pressure greater than 95 mmHg.
+14. For all patients with a cholesterol level greater than 200 mg/dl, their age is greater than 35.
+15. If a patient has a BMI greater than 30, then their systolic blood pressure is greater than 115 mmHg.
+16. Most patients with a BMI greater than 30 have a systolic blood pressure greater than 120 mmHg.
+17. No patients with a BMI less than 20 have a systolic blood pressure greater than 120 mmHg.
+18. If a patient has a systolic blood pressure greater than 140 mmHg, then they have hypertension.
+19. All patients with a BMI between 25 and 30 have a systolic blood pressure less than 130 mmHg.
+20. There exists at least one patient with a diastolic blood pressure less than 70 mmHg.

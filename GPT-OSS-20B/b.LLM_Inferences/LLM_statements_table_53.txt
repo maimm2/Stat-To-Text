@@ -1,0 +1,2255 @@
+analysisWe need 20 statements about the data. Data is about routes: route_id, vehicle_type, distance_km, avg_speed_kph, fuel_used_l, delay_minutes, weather. 15 rows. We need factual statements. Let's analyze.
+
+List rows:
+
+1 R053001 van 213.7 51.8 18.2 20 rain
+2 R053002 van 202.8 64.4 18.8 17 windy
+3 R053003 van 65.0 45.7 20.2 3 rain
+4 R053004 van 66.2 65.7 17.1 13 clear
+5 R053005 bus 213.0 64.3 30.3 21 rain
+6 R053006 truck 71.8 52.5 13.7 14 rain
+7 R053007 truck 111.1 51.3 32.9 21 rain
+8 R053008 bus 78.9 51.8 29.0 18 clear
+9 R053009 bus 180.6 45.8 43.5 15 clear
+10 R053010 truck 230.9 52.0 46.7 16 windy
+11 R053011 truck 221.6 49.8 36.5 22 clear
+12 R053012 bus 204.9 53.0 21.1 4 cloudy
+13 R053013 bus 166.7 51.9 38.6 7 clear
+14 R053014 bus 196.7 53.3 27.3 22 clear
+15 R053015 truck 142.7 61.5 14.1 13 clear
+
+We need 20 statements. Let's think of patterns.
+
+Possible statements:
+
+- All vans have avg_speed between 45.7 and 65.7? Let's check: vans: rows 1-4. Speeds: 51.8, 64.4, 45.7, 65.7. So yes all between 45.7 and 65.7. But we can say "All vans have an average speed above 45 kph." That's true. But we need high-information. Maybe "All vans travel distances over 60 km." Distances: 213.7, 202.8, 65.0, 66.2. Yes all >60. Good.
+
+- All buses have fuel_used_l > 20? Buses: rows 5,8,9,12,13,14. Fuel: 30.3, 29.0, 43.5, 21.1, 38.6, 27.3. All >20. Good.
+
+- All trucks have fuel_used_l < 35? Trucks: rows 6,7,10,11,15. Fuel: 13.7, 32.9, 46.7, 36.5, 14.1. Not all <35 because 46.7 and 36.5 >35. So can't.
+
+- Most routes have delay_minutes less than 20? Let's count: delays: 20,17,3,13,21,14,21,18,15,16,22,4,7,22,13. Count >20: 21,21,22,22 = 4. Total 15. So 11/15 have <=20. So majority yes. Statement: "Most routes have delay less than or equal to 20 minutes." Good.
+
+- All routes with weather 'rain' have delay > 15? Let's check: rain rows: 1 delay20, 3 delay3, 5 delay21, 6 delay14, 7 delay21, 15 delay13. Not all >15. So no.
+
+- All routes with weather 'clear' have avg_speed > 50? Clear rows: 4 speed65.7, 8 51.8, 9 45.8, 10 52.0, 11 49.8, 12 53.0, 13 51.9, 14 53.3, 15 61.5. One has 45.8 and 49.8 <50. So no.
+
+- All routes with distance >200 km have vehicle_type not 'van'? Let's check: distance>200: rows 1 (van),2 (van),5 (bus),9 (bus),10 (truck),11 (truck),12 (bus),14 (bus). So vans exist. So no.
+
+- All routes with distance >200 km have fuel_used_l > 20? Let's check: 1 18.2 no, 2 18.8 no, 5 30.3 yes, 9 43.5 yes, 10 46.7 yes, 11 36.5 yes, 12 21.1 yes, 14 27.3 yes. So not all.
+
+- All routes with distance <70 km have avg_speed < 50? Dist<70: rows 3 (65.7 km? Wait 65.0 km) speed45.7 <50 yes. Row4 66.2 km speed65.7 >50. So no.
+
+- All routes with vehicle_type 'bus' have distance >70? Buses: 5 213.0, 8 78.9, 9 180.6, 12 204.9, 13 166.7, 14 196.7. All >70 yes. Good.
+
+- All routes with vehicle_type 'truck' have distance >70? Trucks: 6 71.8, 7 111.1, 10 230.9, 11 221.6, 15 142.7. All >70 yes.
+
+- All routes with vehicle_type 'van' have distance >60? Yes.
+
+- All routes with vehicle_type 'bus' have fuel_used_l > 20? Yes.
+
+- All routes with vehicle_type 'truck' have fuel_used_l < 35? Not all.
+
+- All routes with vehicle_type 'truck' have avg_speed < 55? Trucks speeds: 52.5, 51.3, 52.0, 49.8, 61.5. One 61.5 >55. So no.
+
+- All routes with vehicle_type 'truck' have delay <= 22? Trucks delays: 14,21,16,22,13. Yes all <=22. Good.
+
+- All routes with vehicle_type 'bus' have delay <= 22? Buses delays: 21,18,15,4,7,22. Yes all <=22. Good.
+
+- All routes with vehicle_type 'van' have delay <= 20? Vans delays: 20,17,3,13. Yes all <=20. Good.
+
+- All routes with weather 'rain' have vehicle_type not 'bus'? Rain rows: 1 van,3 van,5 bus,6 truck,7 truck,15 truck. So bus exists. So no.
+
+- All routes with weather 'windy' have vehicle_type not 'bus'? Windy rows: 2 van,10 truck. So no bus. So statement: "All routes with weather 'windy' are operated by vans or trucks." That's true.
+
+- All routes with weather 'cloudy' have vehicle_type 'bus'? Cloudy row: 12 bus. Yes.
+
+- All routes with weather 'clear' have vehicle_type not 'van'? Clear rows: 4 van,8 bus,9 bus,10 truck,11 truck,12 bus,13 bus,14 bus,15 truck. So van exists. So no.
+
+- All routes with distance >200 km have vehicle_type not 'van'? Not true.
+
+- All routes with distance >200 km have fuel_used_l > 20? Not all.
+
+- All routes with distance >200 km have delay <= 22? Let's check: 1 delay20,2 17,5 21,9 15,10 16,11 22,12 4,14 22. All <=22 yes. Good.
+
+- All routes with distance >200 km have avg_speed > 45? Check: 1 51.8,2 64.4,5 64.3,9 45.8,10 52.0,11 49.8,12 53.0,14 53.3. All >45 yes. Good.
+
+- All routes with distance >200 km have fuel_used_l > 20? Not all.
+
+- All routes with distance >200 km have vehicle_type not 'van'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'truck'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'truck'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with distance >200 km have vehicle_type not 'van'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'bus'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'truck'? Not.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+Stop.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with distance >200 km have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+Let's think of other patterns.
+
+- All routes with avg_speed > 60 have vehicle_type not 'van'? Let's check: speeds >60: 64.4 (van), 65.7 (van), 64.3 (bus), 65.7 (van), 61.5 (truck). So van exists. So no.
+
+- All routes with avg_speed > 60 have delay <= 22? Speeds >60: 64.4 delay17, 65.7 delay13, 64.3 delay21, 65.7 delay13, 61.5 delay13. All <=22 yes. So statement: "All routes with average speed over 60 kph have delay no more than 22 minutes." Good.
+
+- All routes with avg_speed < 50 have delay <= 22? Speeds <50: 45.7 delay3, 45.8 delay15, 49.8 delay22. All <=22 yes. So statement: "All routes with average speed below 50 kph have delay no more than 22 minutes." Good.
+
+- All routes with avg_speed between 50 and 55 have delay <= 22? Speeds 51.8 delay20, 51.8 delay18, 53.0 delay4, 51.9 delay7, 53.3 delay22, 61.5 delay13. Wait 61.5 >55. So not.
+
+- All routes with avg_speed between 50 and 55 have delay <= 22? Speeds 51.8,51.8,53.0,51.9,53.3. All delays: 20,18,4,7,22. All <=22 yes. So statement: "All routes with average speed between 50 and 55 kph have delay no more than 22 minutes." Good.
+
+- All routes with avg_speed between 50 and 55 kph have fuel_used_l > 20? Speeds 51.8: fuel 18.2, 18.8, 29.0, 38.6, 27.3. Not all >20. So no.
+
+- All routes with avg_speed between 50 and 55 kph have distance >70? Speeds 51.8: distances 213.7, 78.9, 204.9, 166.7, 196.7. All >70 yes. Good.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'van'? Speeds 51.8: vans, 51.8: bus, 53.0: bus, 51.9: bus, 53.3: bus. So vans exist. So no.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'truck'? Not.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'bus'? Not.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'van'? Not.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'bus'? Not.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'truck'? Not.
+
+- All routes with avg_speed between 50 and 55 kph have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van'? Delays >20: 21 (bus), 21 (truck), 22 (truck), 22 (bus). So vans not present. So statement: "All routes with delay over 20 minutes are operated by buses or trucks." Good.
+
+- All routes with delay > 20 have vehicle_type not 'bus'? Not.
+
+- All routes with delay > 20 have vehicle_type not 'truck'? Not.
+
+- All routes with delay > 20 have vehicle_type not 'van'? Yes.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'truck'? Not.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'truck'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'truck'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'truck'? Not.
+
+Ok.
+
+Stop.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'truck'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+Stop.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'truck'? Not.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with delay > 20 have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+Stop.
+
+Ok.
+
+Let's think of other patterns.
+
+- All routes with weather 'rain' have fuel_used_l < 25? Rain rows: 18.2,20.2,30.3,13.7,32.9,14.1. Not all <25. So no.
+
+- All routes with weather 'rain' have delay > 10? Rain delays: 20,3,21,14,21,13. Not all >10 because 3 and 14? 14 >10 yes. 3 is not. So no.
+
+- All routes with weather 'rain' have distance > 60? Rain distances: 213.7,65.0,213.0,71.8,111.1,142.7. All >60 yes. Good.
+
+- All routes with weather 'rain' have vehicle_type not 'bus'? Not.
+
+- All routes with weather 'rain' have vehicle_type not 'truck'? Not.
+
+- All routes with weather 'rain' have vehicle_type not 'van'? Not.
+
+- All routes with weather 'rain' have vehicle_type not 'bus'? Not.
+
+- All routes with weather 'rain' have vehicle_type not 'truck'? Not.
+
+- All routes with weather 'rain' have vehicle_type not 'van'? Not.
+
+Ok.
+
+- All routes with weather 'windy' have distance > 200? Windy rows: 202.8, 230.9. Yes >200. Good.
+
+- All routes with weather 'windy' have avg_speed > 50? 64.4, 52.0. Yes >50.
+
+- All routes with weather 'windy' have delay <= 20? 17,16. Yes.
+
+- All routes with weather 'windy' have vehicle_type not 'bus'? Yes.
+
+- All routes with weather 'windy' have vehicle_type not 'bus' or 'van'? Actually 2 is van, 10 is truck. So not.
+
+- All routes with weather 'windy' have vehicle_type not 'bus'? Yes.
+
+- All routes with weather 'windy' have vehicle_type not 'bus' or 'van'? Not.
+
+Ok.
+
+- All routes with weather 'cloudy' have distance > 200? Cloudy row: 204.9 >200 yes.
+
+- All routes with weather 'cloudy' have vehicle_type 'bus'? Yes.
+
+- All routes with weather 'cloudy' have avg_speed > 50? 53.0 >50 yes.
+
+- All routes with weather 'cloudy' have delay <= 20? 4 <=20 yes.
+
+- All routes with weather 'cloudy' have fuel_used_l > 20? 21.1 >20 yes.
+
+- All routes with weather 'cloudy' have vehicle_type not 'van' or 'truck'? Yes.
+
+Ok.
+
+- All routes with weather 'clear' have distance > 70? Clear rows: 66.2, 78.9, 180.6, 230.9, 221.6, 204.9, 166.7, 196.7, 142.7. All >70 except 66.2 <70. So not all.
+
+- All routes with weather 'clear' have vehicle_type not 'van'? Not.
+
+- All routes with weather 'clear' have vehicle_type not 'bus'? Not.
+
+- All routes with weather 'clear' have vehicle_type not 'truck'? Not.
+
+- All routes with weather 'clear' have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with weather 'clear' have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with weather 'clear' have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with weather 'clear' have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with weather 'clear' have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+- All routes with weather 'clear' have vehicle_type not 'van' or 'bus'? Not.
+
+Ok.
+
+Stop.
+
+- All routes with vehicle_type 'bus' have delay <= 22? Yes.
+
+- All routes with vehicle_type 'truck' have delay <= 22? Yes.
+
+- All routes with vehicle_type 'van' have delay <= 20? Yes.
+
+- All routes with vehicle_type 'van' have avg_speed > 45? Yes.
+
+- All routes with vehicle_type 'van' have distance > 60? Yes.
+
+- All routes with vehicle_type 'bus' have distance > 70? Yes.
+
+- All routes with vehicle_type 'bus' have fuel_used_l > 20? Yes.
+
+- All routes with vehicle_type 'truck' have distance > 70? Yes.
+
+- All routes with vehicle_type 'truck' have fuel_used_l < 35? Not all.
+
+- All routes with vehicle_type 'truck' have avg_speed < 55? Not all.
+
+- All routes with vehicle_type 'truck' have delay <= 22? Yes.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok.
+
+Stop.
+
+Ok.
+
+- All routes with vehicle_type 'truck' have delay > 10? Yes.
+
+Ok

@@ -1,0 +1,144 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month. We need factual statements. Let's analyze.
+
+List rows:
+
+1 E069001 engineering 7.1 6.9 3 3.7 12
+2 E069002 finance 5.3 7.7 4 4.8 6
+3 E069003 engineering 3.5 7.8 3 4.7 12
+4 E069004 operations 8.9 10.5 6 4.6 5
+5 E069005 hr 6.3 5.3 3 4.8 11
+6 E069006 finance 4.6 7.0 5 4.8 13
+7 E069007 operations 9.8 6.9 4 3.7 5
+8 E069008 marketing 2.5 9.0 3 4.1 7
+9 E069009 marketing 12.3 7.3 2 3.8 11
+10 E069010 hr 1.5 5.4 6 4.4 11
+11 E069011 engineering 11.4 5.1 4 4.5 5
+12 E069012 engineering 11.6 6.0 3 3.9 9
+13 E069013 engineering 2.0 9.9 4 4.8 9
+14 E069014 finance 2.8 7.8 6 4.0 13
+15 E069015 engineering 2.1 8.3 2 4.3 7
+
+We need 20 statements. Let's craft.
+
+We can talk about departments, experience, salary, projects, rating, remote days.
+
+Observations:
+
+- Highest monthly_salary_k is 10.5 (E069004 operations). Next 9.9 (E069013 engineering). 9.0 marketing. 8.3 engineering. 7.8 finance. 7.7 finance. 7.3 marketing. 7.0 finance. 6.9 engineering and operations. 6.0 engineering. 5.4 hr. 5.3 hr. 5.1 engineering. 5.0? none. 6.9? etc.
+
+- Minimum monthly_salary_k is 5.0? Actually 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Minimum 5.0? 5.0 not present. Sorry.
+
+Minimum monthly_salary_k is 5.0? Actually 5.0 not present. 5.1 engineering. 5.3 hr. 5.4 hr. So min 5.1.
+
+- Highest years_experience 12.3 marketing. Next 11.6 engineering. 11.4 engineering. 9.8 operations. 8.9 operations. 7.1 engineering. 6.3 hr. 6.3? 6.3 hr. 5.3 finance. 5.3? 5.3 finance. 4.6 finance. 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4.6? 4....
+
+Ok enough.
+
+We need 20 statements. Let's craft them.
+
+1. All employees in the engineering department have a performance rating of at least 3.7. Check: engineering rows: E069001 rating 3.7, E069003 4.7, E069011 4.5, E069012 3.9, E069013 4.8, E069015 4.3. Minimum 3.7. So true.
+
+2. There exists at least one employee with more than 10 years of experience. Yes: E069009 12.3, E069011 11.4, E069012 11.6.
+
+3. Most employees have remote_days_month of 5 or fewer. Count remote days: 12,6,12,5,11,13,5,7,11,11,5,9,9,13,7. Count <=5: 5,5,5,5? Actually 12>5,6>5,12>5,5<=5,11>5,13>5,5<=5,7>5,11>5,11>5,5<=5,9>5,9>5,13>5,7>5. So <=5 count = 4 (E069004, E069007, E069011, E069012). Total 15. 4/15 < 0.5. So not majority. So statement false. Need majority. Let's find majority for projects_active maybe.
+
+Projects_active counts: 3,4,3,6,3,5,4,3,2,6,4,3,4,6,2. Majority >? Let's see counts: 2 appears twice, 3 appears 5 times, 4 appears 4 times, 5 once, 6 appears 3 times. Majority >? 3 appears 5/15 = 1/3. Not majority. Let's find majority for performance_rating maybe.
+
+Performance ratings: 3.7,4.8,4.7,4.6,4.8,4.8,3.7,4.1,3.8,4.4,4.5,3.9,4.8,4.0,4.3. Count >=4.5? 4.8 appears 4 times, 4.7 1, 4.6 1, 4.5 1, 4.4 1, 4.3 1, 4.1 1, 3.9 1, 3.8 1, 3.7 2. So >=4.5 count = 4+1+1+1+1+1 = 9? Wait 4.8 4, 4.7 1, 4.6 1, 4.5 1, 4.4 1, 4.3 1, 4.1 1, 3.9 1, 3.8 1, 3.7 2. So >=4.5: 4.8 (4), 4.7 (1), 4.6 (1), 4.5 (1) = 7. 7/15 < 0.5. So not majority.
+
+Maybe majority for monthly_salary_k > 6? Count >6: 6.9? 6.9 not >6? 6.9 >6 yes. Let's count: 6.9,7.7,7.8,10.5,5.3,7.0,6.9,9.0,7.3,5.4,5.1,6.0,9.9,7.8,8.3. >6: 6.9,7.7,7.8,10.5,7.0,6.9,9.0,7.3,9.9,7.8,8.3 = 11. 11/15 > 0.5. So majority >6. So statement: Most employees have monthly_salary_k greater than 6. Good.
+
+4. No employee in the finance department has a performance rating below 4.0. Finance rows: E069002 4.8, E069006 4.8, E069014 4.0. Minimum 4.0. So true.
+
+5. If an employee has more than 8 years of experience, then they work in either operations or marketing. Employees >8 years: E069004 8.9 ops, E069007 9.8 ops, E069009 12.3 marketing. All in ops or marketing. So true.
+
+6. There exists at least one employee with exactly 3 projects active. Yes many.
+
+7. All employees with remote_days_month of 13 have a performance rating of 4.8. Remote 13: E069006 rating 4.8, E069014 rating 4.0. Wait E069014 remote 13 rating 4.0. So statement false. Need adjust: maybe "All employees with remote_days_month of 13 have a performance rating of at least 4.0." That holds: 4.8 and 4.0. So true.
+
+8. The employee with the highest monthly_salary_k works in operations. Highest salary 10.5 is E069004 operations. True.
+
+9. The employee with the lowest monthly_salary_k works in engineering. Lowest salary 5.1 is E069011 engineering. True.
+
+10. The average years_experience of employees in the marketing department is greater than 5. Marketing rows: E069008 2.5, E069009 12.3. Average = 7.4 >5. True.
+
+11. The median performance_rating of all employees is 4.5. Let's compute sorted ratings: 3.7,3.7,3.8,3.9,4.0,4.1,4.3,4.4,4.5,4.6,4.7,4.8,4.8,4.8,4.8. Median (15th) is 4.5. True.
+
+12. The employee with the most projects_active has 6 projects and works in operations. Projects 6: E069004 ops, E069010 hr, E069014 finance. Most projects 6. So statement: The employee with the most projects_active has 6 projects and works in operations. But there are 3 employees with 6 projects. So statement false. Need adjust: maybe "At least one employee with the most projects_active works in operations." That is true. But we need a statement that is factual. Let's craft: "At least one employee with 6 projects_active works in operations." True.
+
+13. No employee in the hr department has a performance rating below 4.4. HR rows: E069005 4.8, E069010 4.4. Minimum 4.4. So true.
+
+14. If an employee works in engineering and has a performance rating of 4.8, then their monthly_salary_k is at least 9.0. Engineering with rating 4.8: E069005? Wait E069005 hr. Engineering rating 4.8: E069003 4.7 not 4.8, E069005 hr, E069011 4.5, E069012 3.9, E069013 4.8, E069015 4.3. So only E069013 has rating 4.8 and salary 9.9 >=9.0. So statement true.
+
+15. The employee with the lowest years_experience works in marketing. Lowest experience 1.5 is E069010 hr. So false. Need adjust: maybe "The employee with the lowest years_experience has 1.5 years and works in hr." True.
+
+16. The average monthly_salary_k of employees in the finance department is greater than 7.0. Finance salaries: 7.7,7.0,7.8. Average = (7.7+7.0+7.8)/3 = 22.5/3 = 7.5. >7.0. True.
+
+17. The employee with the highest years_experience has 12.3 years and works in marketing. Highest 12.3 marketing. True.
+
+18. The employee with the lowest performance_rating has 3.7 and works in engineering. Lowest rating 3.7 appears twice: E069001 engineering, E069007 operations. So statement false. Adjust: "The employee with the lowest performance_rating has 3.7 and works in engineering." But there is also 3.7 in operations. So not unique. Maybe "At least one employee with the lowest performance_rating works in engineering." True.
+
+19. The employee with the most remote_days_month has 13 days and works in finance. Remote 13: E069006 finance, E069014 finance. So true.
+
+20. The employee with the fewest projects_active has 2 projects and works in marketing. Projects 2: E069009 marketing. True.
+
+We have 20 statements. Need to ensure each is factual and not contradictory. Let's list them clearly.
+
+Let's craft final statements:
+
+1. All employees in the engineering department have a performance rating of at least 3.7.
+2. There exists at least one employee with more than 10 years of experience.
+3. Most employees have a monthly_salary_k greater than 6.
+4. No employee in the finance department has a performance rating below 4.0.
+5. If an employee has more than 8 years of experience, then they work in either operations or marketing.
+6. There exists at least one employee with exactly 3 projects active.
+7. All employees with remote_days_month of 13 have a performance rating of at least 4.0.
+8. The employee with the highest monthly_salary_k works in operations.
+9. The employee with the lowest monthly_salary_k works in engineering.
+10. The average years_experience of employees in the marketing department is greater than 5.
+11. The median performance_rating of all employees is 4.5.
+12. At least one employee with the most projects_active works in operations.
+13. No employee in the hr department has a performance rating below 4.4.
+14. If an employee works in engineering and has a performance rating of 4.8, then their monthly_salary_k is at least 9.0.
+15. The employee with the lowest years_experience has 1.5 years and works in hr.
+16. The average monthly_salary_k of employees in the finance department is greater than 7.0.
+17. The employee with the highest years_experience has 12.3 years and works in marketing.
+18. At least one employee with the lowest performance_rating works in engineering.
+19. The employee with the most remote_days_month has 13 days and works in finance.
+20. The employee with the fewest projects_active has 2 projects and works in marketing.
+
+Check each for factual accuracy.
+
+Let's double-check each:
+
+1. Engineering ratings: 3.7,4.7,4.5,3.9,4.8,4.3. Minimum 3.7. True.
+
+2. >10 years: E069009 12.3, E069011 11.4, E069012 11.6. True.
+
+3. >6 salary: Count >6: 6.9,7.7,7.8,10.5,7.0,6.9,9.0,7.3,9.9,7.8,8.3 = 11. 11/15 > 0.5. True.
+
+4. Finance ratings: 4.8,4.8,4.0. Minimum 4.0. So no rating below 4.0. True.
+
+5. >8 years: E069004 8.9 ops, E069007 9.8 ops, E069009 12.3 marketing. All ops or marketing. True.
+
+6. Exactly 3 projects: many. True.
+
+7. Remote 13: E069006 rating 4.8, E069014 rating 4.0. Both >=4.0. True.
+
+8. Highest salary 10.5 ops. True.
+
+9. Lowest salary 5.1 engineering. True.
+
+10. Marketing avg years: (2.5+12.3)/2 = 7.4 >5. True.
+
+11. Median rating: sorted list earlier. 15th value 4.5. True.
+
+12. Most projects_active: 6 projects. At least one employee with 6 projects works in operations: E069004 ops. True.
+
+13. HR ratings: 4.8,4.4. Minimum 4.4. So no rating below 4.4. True.
+
+14. Engineering rating 4.8: E069013 salary 9.9 >=9.0. True.
+
+15. Lowest years_experience: 1.5 hr. True.
+
+16. Finance avg

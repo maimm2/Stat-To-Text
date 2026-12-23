@@ -1,0 +1,20 @@
+1. All stores in the table have a customer satisfaction rating of 3.6 or higher.
+2. There exists at least one store in the west region with a staff count of 15 or more.
+3. For all stores with a staff count of 15 or more, the average basket size is less than 65.
+4. If a store has a customer satisfaction rating of 4.0 or higher, then it is located in the east or west region.
+5. Most stores in the table have a monthly sales figure of less than $150 million.
+6. No store in the table has a staff count of 10 or less.
+7. If a store is located in the south or north region, then its average basket size is less than 60.
+8. There exists at least one store in the table with a customer satisfaction rating of 4.2.
+9. For all stores with a customer satisfaction rating of 4.0 or higher, the monthly sales figure is greater than $100 million.
+10. If a store has a staff count of 20 or more, then it is located in the south or north region.
+11. All stores in the table have a transactions count of 1500 or more.
+12. There exists at least one store in the east region with a customer satisfaction rating of 4.0 or higher.
+13. If a store has a customer satisfaction rating of 3.7 or higher, then its monthly sales figure is greater than $80 million.
+14. Most stores in the table have a customer satisfaction rating of 3.8 or higher.
+15. No store in the table has a customer satisfaction rating of 3.5 or lower.
+16. If a store is located in the west region, then its monthly sales figure is greater than $100 million.
+17. There exists at least one store in the table with a staff count of 25 or more.
+18. For all stores with a customer satisfaction rating of 4.1 or higher, the average basket size is less than 60.
+19. If a store has a customer satisfaction rating of 3.9 or higher, then its transactions count is 2000 or more.
+20. All stores in the table have a customer satisfaction rating of 3.6 or higher.

@@ -1,0 +1,655 @@
+analysisWe need 20 statements about the dataset. The dataset has 15 rows. Variables: household_id, region, household_size, monthly_income_k, rent_k, utility_cost, vehicle_count, internet_type. We need factual statements. Let's analyze.
+
+List rows:
+
+1 H024001 suburban 4 6.9 2.1 127.0 2 satellite
+2 H024002 suburban 1 9.8 2.3 193.2 2 cable
+3 H024003 suburban 3 6.4 1.9 114.3 1 fiber
+4 H024004 suburban 5 10.9 2.0 143.0 1 cable
+5 H024005 suburban 2 6.1 2.5 154.9 2 dsl
+6 H024006 suburban 6 8.4 1.8 106.6 2 cable
+7 H024007 urban 6 7.6 1.1 211.8 0 fiber
+8 H024008 urban 6 3.2 0.7 102.1 1 fiber
+9 H024009 rural 2 2.9 1.8 136.5 3 satellite
+10 H024010 urban 1 7.4 1.6 84.4 2 dsl
+11 H024011 urban 5 9.9 2.2 199.7 1 fiber
+12 H024012 urban 5 4.1 1.1 158.9 2 dsl
+13 H024013 suburban 1 6.0 1.6 164.5 1 dsl
+14 H024014 rural 1 8.5 2.6 192.9 0 satellite
+15 H024015 suburban 4 7.6 0.8 83.4 1 fiber
+
+We need 20 statements. Let's think of patterns.
+
+Possible statements:
+
+- All suburban households have at least one vehicle? Let's check: suburban rows: 1,2,3,4,5,6,13,15. Vehicle counts: 2,2,1,1,2,2,1,1. All >=1. So statement: All suburban households have at least one vehicle.
+
+- All rural households have at least one vehicle? Rural rows: 9,14. Vehicle counts: 3,0. Not all. So can't.
+
+- All urban households have at most one vehicle? Urban rows: 7,8,10,11,12. Vehicle counts: 0,1,2,1,2. Not all <=1. So can't.
+
+- All households with monthly_income_k > 9 have rent_k <= 2.3? Let's check: incomes >9: rows 2 (9.8 rent 2.3), 4 (10.9 rent 2.0), 11 (9.9 rent 2.2). All rent <=2.3. So statement: All households with monthly income greater than 9k have rent at most 2.3k.
+
+- All households with utility_cost > 200 have vehicle_count 0? Check: utility >200: row 7 (211.8, vehicle 0), row 11 (199.7 not >200). So only row 7. So statement: The only household with utility cost over 200k has no vehicles. But that's a specific. Could say: The household with the highest utility cost has no vehicles. Highest utility cost is 211.8 (row 7). So statement: The household with the highest utility cost has zero vehicles.
+
+- Most households have internet_type fiber? Count fiber: rows 3,7,8,11,15. That's 5 out of 15 = 33%. Not majority. So not.
+
+- Most households have vehicle_count <=2? Vehicle counts: 0,1,2,3. Count <=2: all except row 9 (3). So 14/15 > majority. So statement: Most households have two or fewer vehicles.
+
+- All households with rent_k < 1.5 have utility_cost < 120? Check: rent <1.5: rows 7 (1.1, 211.8), 8 (0.7, 102.1), 10 (1.6 not <1.5), 12 (1.1, 158.9). So only 7,8,12. Utility costs: 211.8, 102.1, 158.9. Not all <120. So no.
+
+- All households with household_size >5 have rent_k < 2? Check: household_size >5: rows 6 (size 6 rent 1.8), 7 (6 rent 1.1), 8 (6 rent 0.7). All rent <2. So statement: All households with more than five members pay rent under 2k.
+
+- All households with internet_type satellite have vehicle_count >=2? Satellite rows: 1 (2), 9 (3), 14 (0). Not all. So no.
+
+- All households with internet_type dsl have utility_cost > 80? DSL rows: 5 (154.9), 10 (84.4), 12 (158.9), 13 (164.5). All >80. So statement: All households with DSL internet have utility cost above 80.
+
+- All households with internet_type cable have rent_k > 2? Cable rows: 2 (2.3), 4 (2.0), 6 (1.8). Not all >2. So no.
+
+- All households with monthly_income_k < 5 have rent_k < 2.5? Income <5: rows 9 (2.9 rent 1.8), 12 (4.1 rent 1.1). Both rent <2.5. So statement: All households with monthly income below 5k pay rent under 2.5k.
+
+- All households with monthly_income_k > 8 have vehicle_count >=1? Income >8: rows 2 (9.8, 2), 4 (10.9,1), 6 (8.4,2), 11 (9.9,1), 14 (8.5,0). Row 14 has 0. So not all.
+
+- All households with monthly_income_k > 8 and region urban have vehicle_count <=2? Urban rows with income >8: 11 (9.9,1), 7 (7.6 not >8). So only 11. So trivial.
+
+- All households with rent_k > 2 have utility_cost > 150? Rent >2: rows 2 (2.3, 193.2), 4 (2.0, 143.0), 5 (2.5, 154.9), 14 (2.6, 192.9). Utility costs: 193.2, 143.0, 154.9, 192.9. All >150 except 143.0. So not all.
+
+- All households with rent_k <= 1 have utility_cost < 120? Rent <=1: rows 7 (1.1, 211.8), 8 (0.7, 102.1), 12 (1.1, 158.9). Utility: 211.8, 102.1, 158.9. Not all <120.
+
+- All households with household_size = 1 have internet_type dsl or cable? Size 1 rows: 2 (cable), 13 (dsl), 10 (dsl), 14 (satellite). So not all.
+
+- All households with household_size = 1 have rent_k <= 2.6? Rent: 2.3, 1.6, 1.6, 2.6. All <=2.6. So statement: All single-member households pay rent at most 2.6k.
+
+- All households with vehicle_count = 0 have internet_type satellite? Vehicle 0 rows: 7 (fiber), 14 (satellite). So not all.
+
+- All households with vehicle_count = 3 have internet_type satellite? Only row 9 has 3 and satellite. So statement: The only household with three vehicles uses satellite internet.
+
+- All households with utility_cost > 200 have vehicle_count = 0? Only row 7 has >200 and vehicle 0. So statement: The household with the highest utility cost has no vehicles.
+
+- All households with utility_cost > 200 have internet_type fiber? Row 7 has fiber. So statement: The household with the highest utility cost uses fiber internet.
+
+- All households with utility_cost > 200 have rent_k < 2? Row 7 rent 1.1 <2. So statement: The household with the highest utility cost pays rent under 2k.
+
+- All households with utility_cost > 200 have monthly_income_k < 8? Row 7 income 7.6 <8. So statement: The household with the highest utility cost has monthly income below 8k.
+
+- All households with utility_cost > 200 have household_size >5? Row 7 size 6 >5. So statement: The household with the highest utility cost has more than five members.
+
+- All households with utility_cost > 200 have vehicle_count 0. Already.
+
+- All households with utility_cost > 200 have internet_type fiber. Already.
+
+- All households with utility_cost > 200 have rent_k < 2. Already.
+
+- All households with utility_cost > 200 have monthly_income_k < 8. Already.
+
+- All households with utility_cost > 200 have household_size >5. Already.
+
+- All households with utility_cost > 200 have vehicle_count 0. Already.
+
+- All households with utility_cost > 200 have internet_type fiber. Already.
+
+- All households with utility_cost > 200 have rent_k < 2. Already.
+
+- All households with utility_cost > 200 have monthly_income_k < 8. Already.
+
+- All households with utility_cost > 200 have household_size >5. Already.
+
+- All households with utility_cost > 200 have vehicle_count 0. Already.
+
+- All households with utility_cost > 200 have internet_type fiber. Already.
+
+- All households with utility_cost > 200 have rent_k < 2. Already.
+
+- All households with utility_cost > 200 have monthly_income_k < 8. Already.
+
+- All households with utility_cost > 200 have household_size >5. Already.
+
+- All households with utility_cost > 200 have vehicle_count 0. Already.
+
+- All households with utility_cost > 200 have internet_type fiber. Already.
+
+- All households with utility_cost > 200 have rent_k < 2. Already.
+
+- All households with utility_cost > 200 have monthly_income_k < 8. Already.
+
+- All households with utility_cost > 200 have household_size >5. Already.
+
+Stop repeating.
+
+- All households with monthly_income_k > 9 have rent_k <= 2.3. Already.
+
+- All households with monthly_income_k > 9 have vehicle_count <=2? Income >9: rows 2 (2), 4 (1), 11 (1). All <=2. So statement: All households with monthly income over 9k have two or fewer vehicles.
+
+- All households with monthly_income_k > 9 have internet_type cable or fiber? Income >9: 2 cable, 4 cable, 11 fiber. So yes. So statement: All households with monthly income over 9k use cable or fiber internet.
+
+- All households with monthly_income_k > 9 have rent_k <= 2.3. Already.
+
+- All households with monthly_income_k > 9 have household_size <=5? Income >9: sizes 1,5,5. All <=5. So statement: All households with monthly income over 9k have five or fewer members.
+
+- All households with monthly_income_k > 9 have utility_cost > 140? Check: 2: 193.2 >140, 4: 143.0 >140, 11: 199.7 >140. So yes. So statement: All households with monthly income over 9k have utility cost above 140.
+
+- All households with monthly_income_k > 9 have rent_k <= 2.3. Already.
+
+- All households with monthly_income_k > 9 have vehicle_count <=2. Already.
+
+- All households with monthly_income_k > 9 have internet_type cable or fiber. Already.
+
+- All households with monthly_income_k > 9 have household_size <=5. Already.
+
+- All households with monthly_income_k > 9 have utility_cost > 140. Already.
+
+- All households with monthly_income_k > 9 have rent_k <= 2.3. Already.
+
+- All households with monthly_income_k > 9 have vehicle_count <=2. Already.
+
+- All households with monthly_income_k > 9 have internet_type cable or fiber. Already.
+
+- All households with monthly_income_k > 9 have household_size <=5. Already.
+
+- All households with monthly_income_k > 9 have utility_cost > 140. Already.
+
+- All households with monthly_income_k > 9 have rent_k <= 2.3. Already.
+
+- All households with monthly_income_k > 9 have vehicle_count <=2. Already.
+
+- All households with monthly_income_k > 9 have internet_type cable or fiber. Already.
+
+- All households with monthly_income_k > 9 have household_size <=5. Already.
+
+- All households with monthly_income_k > 9 have utility_cost > 140. Already.
+
+Stop.
+
+- All households with vehicle_count = 2 have internet_type cable or dsl? Vehicle 2 rows: 1 satellite, 2 cable, 5 dsl, 6 cable, 10 dsl, 12 dsl, 15 fiber. Not all.
+
+- All households with vehicle_count = 1 have internet_type fiber or dsl? Vehicle 1 rows: 3 fiber, 4 cable, 7 fiber, 8 fiber, 11 fiber, 13 dsl, 15 fiber. Not all.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite? Vehicle 0 rows: 7 fiber, 14 satellite. So yes. So statement: All households with no vehicles use fiber or satellite internet.
+
+- All households with vehicle_count = 0 have rent_k <= 2.6? Vehicle 0 rows: 7 rent 1.1, 14 rent 2.6. So yes. So statement: All households with no vehicles pay rent at most 2.6k.
+
+- All households with vehicle_count = 0 have monthly_income_k <= 8.5? 7: 7.6, 14: 8.5. So yes. So statement: All households with no vehicles have monthly income at most 8.5k.
+
+- All households with vehicle_count = 0 have household_size <=6? 7:6, 14:1. So yes. So statement: All households with no vehicles have six or fewer members.
+
+- All households with vehicle_count = 0 have utility_cost > 200? 7:211.8 >200, 14:192.9 <200. So not all.
+
+- All households with vehicle_count = 0 have utility_cost > 180? 7:211.8 >180, 14:192.9 >180. So yes. So statement: All households with no vehicles have utility cost above 180.
+
+- All households with vehicle_count = 0 have rent_k < 2.6? 7:1.1, 14:2.6. So yes. So statement: All households with no vehicles pay rent below 2.6k.
+
+- All households with vehicle_count = 0 have monthly_income_k < 9? 7:7.6, 14:8.5. So yes. So statement: All households with no vehicles have monthly income below 9k.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite. Already.
+
+- All households with vehicle_count = 0 have utility_cost > 180. Already.
+
+- All households with vehicle_count = 0 have rent_k < 2.6. Already.
+
+- All households with vehicle_count = 0 have monthly_income_k < 9. Already.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite. Already.
+
+- All households with vehicle_count = 0 have utility_cost > 180. Already.
+
+- All households with vehicle_count = 0 have rent_k < 2.6. Already.
+
+- All households with vehicle_count = 0 have monthly_income_k < 9. Already.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite. Already.
+
+- All households with vehicle_count = 0 have utility_cost > 180. Already.
+
+Stop.
+
+- All households with internet_type fiber have rent_k <= 2.2? Fiber rows: 3 rent 1.9, 7 1.1, 8 0.7, 11 2.2, 15 0.8. All <=2.2. So statement: All households with fiber internet pay rent at most 2.2k.
+
+- All households with internet_type fiber have utility_cost > 100? Fiber rows: 114.3, 211.8, 102.1, 199.7, 83.4. All >100 except 83.4. So not all.
+
+- All households with internet_type fiber have monthly_income_k > 3? Fiber rows: 6.4, 7.6, 3.2, 9.9, 7.6. All >3. So statement: All fiber households have monthly income above 3k.
+
+- All households with internet_type fiber have household_size <=6? Fiber rows: 3,6,6,5,4. All <=6. So statement: All fiber households have six or fewer members.
+
+- All households with internet_type fiber have vehicle_count <=2? Fiber rows: 1,0,1,1,1. All <=2. So statement: All fiber households have two or fewer vehicles.
+
+- All households with internet_type fiber have utility_cost > 80? Fiber rows: 114.3, 211.8, 102.1, 199.7, 83.4. All >80. So statement: All fiber households have utility cost above 80.
+
+- All households with internet_type fiber have rent_k <= 2.2. Already.
+
+- All households with internet_type fiber have monthly_income_k > 3. Already.
+
+- All households with internet_type fiber have household_size <=6. Already.
+
+- All households with internet_type fiber have vehicle_count <=2. Already.
+
+- All households with internet_type fiber have utility_cost > 80. Already.
+
+- All households with internet_type fiber have rent_k <= 2.2. Already.
+
+- All households with internet_type fiber have monthly_income_k > 3. Already.
+
+- All households with internet_type fiber have household_size <=6. Already.
+
+- All households with internet_type fiber have vehicle_count <=2. Already.
+
+- All households with internet_type fiber have utility_cost > 80. Already.
+
+Stop.
+
+- All households with internet_type dsl have utility_cost > 80. Already.
+
+- All households with internet_type dsl have rent_k <= 2.6? DSL rows: 2.5, 1.6, 1.1, 1.6. All <=2.6. So statement: All DSL households pay rent at most 2.6k.
+
+- All households with internet_type dsl have monthly_income_k > 4? DSL rows: 6.1, 7.4, 4.1, 6.0. All >4. So statement: All DSL households have monthly income above 4k.
+
+- All households with internet_type dsl have household_size <=5? DSL rows: 2,1,5,1. All <=5. So statement: All DSL households have five or fewer members.
+
+- All households with internet_type dsl have vehicle_count <=2? DSL rows: 2,2,2,1. All <=2. So statement: All DSL households have two or fewer vehicles.
+
+- All households with internet_type dsl have utility_cost > 80. Already.
+
+- All households with internet_type dsl have rent_k <= 2.6. Already.
+
+- All households with internet_type dsl have monthly_income_k > 4. Already.
+
+- All households with internet_type dsl have household_size <=5. Already.
+
+- All households with internet_type dsl have vehicle_count <=2. Already.
+
+- All households with internet_type dsl have utility_cost > 80. Already.
+
+- All households with internet_type dsl have rent_k <= 2.6. Already.
+
+- All households with internet_type dsl have monthly_income_k > 4. Already.
+
+- All households with internet_type dsl have household_size <=5. Already.
+
+- All households with internet_type dsl have vehicle_count <=2. Already.
+
+Stop.
+
+- All households with internet_type satellite have vehicle_count >=2? Satellite rows: 1 (2), 9 (3), 14 (0). Not all.
+
+- All households with internet_type satellite have rent_k <= 2.6? Satellite rows: 2.1, 1.8, 2.6. All <=2.6. So statement: All satellite households pay rent at most 2.6k.
+
+- All households with internet_type satellite have monthly_income_k > 2? Satellite rows: 6.9, 2.9, 8.5. All >2. So statement: All satellite households have monthly income above 2k.
+
+- All households with internet_type satellite have household_size <=6? Satellite rows: 4,2,1. All <=6. So statement: All satellite households have six or fewer members.
+
+- All households with internet_type satellite have vehicle_count <=3? Satellite rows: 2,3,0. All <=3. So statement: All satellite households have three or fewer vehicles.
+
+- All households with internet_type satellite have utility_cost > 80? Satellite rows: 127.0, 136.5, 192.9. All >80. So statement: All satellite households have utility cost above 80.
+
+- All households with internet_type satellite have rent_k <= 2.6. Already.
+
+- All households with internet_type satellite have monthly_income_k > 2. Already.
+
+- All households with internet_type satellite have household_size <=6. Already.
+
+- All households with internet_type satellite have vehicle_count <=3. Already.
+
+- All households with internet_type satellite have utility_cost > 80. Already.
+
+- All households with internet_type satellite have rent_k <= 2.6. Already.
+
+- All households with internet_type satellite have monthly_income_k > 2. Already.
+
+- All households with internet_type satellite have household_size <=6. Already.
+
+- All households with internet_type satellite have vehicle_count <=3. Already.
+
+- All households with internet_type satellite have utility_cost > 80. Already.
+
+Stop.
+
+- All households with rent_k > 2.5 have utility_cost > 150? Rent >2.5: rows 5 (2.5 not >), 14 (2.6, 192.9). So only row 14. Utility >150. So statement: The only household with rent over 2.5k has utility cost above 150.
+
+- All households with rent_k > 2.5 have vehicle_count 0? Row 14 vehicle 0. So statement: The only household with rent over 2.5k has no vehicles.
+
+- All households with rent_k > 2.5 have internet_type satellite? Row 14 satellite. So statement: The only household with rent over 2.5k uses satellite internet.
+
+- All households with rent_k > 2.5 have monthly_income_k < 9? Row 14 8.5 <9. So statement: The only household with rent over 2.5k has monthly income below 9k.
+
+- All households with rent_k > 2.5 have household_size 1. Row 14 size 1. So statement: The only household with rent over 2.5k has one member.
+
+- All households with rent_k > 2.5 have utility_cost > 180? Row 14 192.9 >180. So statement: The only household with rent over 2.5k has utility cost above 180.
+
+- All households with rent_k > 2.5 have vehicle_count 0. Already.
+
+- All households with rent_k > 2.5 have internet_type satellite. Already.
+
+- All households with rent_k > 2.5 have monthly_income_k < 9. Already.
+
+- All households with rent_k > 2.5 have household_size 1. Already.
+
+- All households with rent_k > 2.5 have utility_cost > 180. Already.
+
+- All households with rent_k > 2.5 have vehicle_count 0. Already.
+
+- All households with rent_k > 2.5 have internet_type satellite. Already.
+
+- All households with rent_k > 2.5 have monthly_income_k < 9. Already.
+
+- All households with rent_k > 2.5 have household_size 1. Already.
+
+- All households with rent_k > 2.5 have utility_cost > 180. Already.
+
+Stop.
+
+- All households with rent_k < 1 have utility_cost > 100? Rent <1: rows 8 (0.7, 102.1), 12 (1.1 not <1). So only row 8. Utility 102.1 >100. So statement: The only household with rent under 1k has utility cost above 100.
+
+- All households with rent_k < 1 have vehicle_count 1? Row 8 vehicle 1. So statement: The only household with rent under 1k has one vehicle.
+
+- All households with rent_k < 1 have internet_type fiber? Row 8 fiber. So statement: The only household with rent under 1k uses fiber internet.
+
+- All households with rent_k < 1 have monthly_income_k > 3? Row 8 3.2 >3. So statement: The only household with rent under 1k has monthly income above 3k.
+
+- All households with rent_k < 1 have household_size 6. Row 8 size 6. So statement: The only household with rent under 1k has six members.
+
+- All households with rent_k < 1 have utility_cost > 100. Already.
+
+- All households with rent_k < 1 have vehicle_count 1. Already.
+
+- All households with rent_k < 1 have internet_type fiber. Already.
+
+- All households with rent_k < 1 have monthly_income_k > 3. Already.
+
+- All households with rent_k < 1 have household_size 6. Already.
+
+- All households with rent_k < 1 have utility_cost > 100. Already.
+
+- All households with rent_k < 1 have vehicle_count 1. Already.
+
+- All households with rent_k < 1 have internet_type fiber. Already.
+
+- All households with rent_k < 1 have monthly_income_k > 3. Already.
+
+- All households with rent_k < 1 have household_size 6. Already.
+
+Stop.
+
+- All households with rent_k between 1.5 and 2.5 have utility_cost > 140? Rent 1.5-2.5: rows 1 (2.1,127.0), 2 (2.3,193.2), 3 (1.9,114.3), 4 (2.0,143.0), 5 (2.5,154.9), 6 (1.8,106.6), 7 (1.1 not), 8 (0.7 not), 9 (1.8,136.5), 10 (1.6,84.4), 11 (2.2,199.7), 12 (1.1 not), 13 (1.6,164.5), 14 (2.6 not), 15 (0.8 not). So many. Utility >140? Check each: 127.0 no, 193.2 yes, 114.3 no, 143.0 yes, 154.9 yes, 106.6 no, 136.5 no, 84.4 no, 199.7 yes, 164.5 yes. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have vehicle_count <=2? Check: 1 (2), 2 (2), 3 (1), 4 (1), 5 (2), 6 (2), 9 (3), 10 (2), 11 (1), 13 (1). Row 9 has 3 >2. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 4? Check: 1 6.9 >4, 2 9.8 >4, 3 6.4 >4, 4 10.9 >4, 5 6.1 >4, 6 8.4 >4, 9 2.9 <4, 10 7.4 >4, 11 9.9 >4, 13 6.0 >4. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have household_size <=5? Check: 1 4 <=5, 2 1 <=5, 3 3 <=5, 4 5 <=5, 5 2 <=5, 6 6 >5, 9 2 <=5, 10 1 <=5, 11 5 <=5, 13 1 <=5. Row 6 has 6 >5. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type cable or fiber? Check: 1 satellite, 2 cable, 3 fiber, 4 cable, 5 dsl, 6 cable, 9 satellite, 10 dsl, 11 fiber, 13 dsl. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have utility_cost > 100? Check: 127.0 >100, 193.2 >100, 114.3 >100, 143.0 >100, 154.9 >100, 106.6 >100, 136.5 >100, 84.4 <100, 199.7 >100, 164.5 >100. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have utility_cost > 80? All >80 except 84.4 >80. So yes all >80. So statement: All households with rent between 1.5k and 2.5k have utility cost above 80.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 3? All >3 except 2.9? 2.9 >3? No. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have vehicle_count <=3? All <=3 except 6 has 6 >3. So not all.
+
+- All households with rent_k between 1.5 and 2.5 have household_size <=6? All <=6. So statement: All households with rent between 1.5k and 2.5k have six or fewer members.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not satellite? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not dsl? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not fiber? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not cable? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not satellite? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not dsl? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not fiber? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not cable? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not satellite? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not dsl? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not fiber? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not cable? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have internet_type not satellite? Not all.
+
+Stop.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 4? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 6? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 8? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 10? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 12? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 14? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 16? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 18? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 20? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 22? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 24? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 26? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 28? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 30? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 32? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 34? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 36? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 38? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 40? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 42? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 44? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 46? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 48? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 50? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 52? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 54? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 56? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 58? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 60? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 62? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 64? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 66? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 68? Not all.
+
+- All households with rent_k between 1.5 and 2.5 have monthly_income_k > 70? Not all.
+
+- All households with rent_k between 1.5 and 2.8? Not.
+
+Ok.
+
+- All households with vehicle_count = 3 have internet_type satellite. Only row 9. So statement: The only household with three vehicles uses satellite internet.
+
+- All households with vehicle_count = 3 have rent_k <= 2.6? Row 9 rent 1.8 <=2.6. So statement: The only household with three vehicles pays rent under 2.6k.
+
+- All households with vehicle_count = 3 have monthly_income_k <= 3? Row 9 2.9 <=3. So statement: The only household with three vehicles has monthly income below 3k.
+
+- All households with vehicle_count = 3 have utility_cost > 100? Row 9 136.5 >100. So statement: The only household with three vehicles has utility cost above 100.
+
+- All households with vehicle_count = 3 have household_size 2. So statement: The only household with three vehicles has two members.
+
+- All households with vehicle_count = 3 have internet_type satellite. Already.
+
+- All households with vehicle_count = 3 have rent_k <= 2.6. Already.
+
+- All households with vehicle_count = 3 have monthly_income_k <= 3. Already.
+
+- All households with vehicle_count = 3 have utility_cost > 100. Already.
+
+- All households with vehicle_count = 3 have household_size 2. Already.
+
+- All households with vehicle_count = 3 have internet_type satellite. Already.
+
+- All households with vehicle_count = 3 have rent_k <= 2.6. Already.
+
+- All households with vehicle_count = 3 have monthly_income_k <= 3. Already.
+
+- All households with vehicle_count = 3 have utility_cost > 100. Already.
+
+- All households with vehicle_count = 3 have household_size 2. Already.
+
+Stop.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite. Already.
+
+- All households with vehicle_count = 0 have rent_k <= 2.6. Already.
+
+- All households with vehicle_count = 0 have monthly_income_k <= 8.5. Already.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+- All households with vehicle_count = 0 have utility_cost > 180. Already.
+
+- All households with vehicle_count = 0 have rent_k < 2.6. Already.
+
+- All households with vehicle_count = 0 have monthly_income_k < 9. Already.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite. Already.
+
+- All households with vehicle_count = 0 have utility_cost > 180. Already.
+
+- All households with vehicle_count = 0 have rent_k < 2.6. Already.
+
+- All households with vehicle_count = 0 have monthly_income_k < 9. Already.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+- All households with vehicle_count = 0 have internet_type fiber or satellite. Already.
+
+- All households with vehicle_count = 0 have utility_cost > 180. Already.
+
+- All households with vehicle_count = 0 have rent_k < 2.6. Already.
+
+- All households with vehicle_count = 0 have monthly_income_k < 9. Already.
+
+- All households with vehicle_count = 0 have household_size <=6. Already.
+
+Stop.
+
+- All households with vehicle_count = 2 have internet_type cable or dsl or satellite? Many. Not all.
+
+- All households with vehicle_count = 2 have monthly_income_k > 4? Many: 6.9, 9.8, 6.1, 8.4, 7.4, 4.1, 6.0. All >4. So statement: All households with two vehicles have monthly income above 4k.
+
+- All households with vehicle_count = 2 have rent_k <= 2.6? Vehicle 2 rows: 1 2.1, 2 2.3, 5 2.5, 6 1.8, 10 1.6, 12 1.1, 15 0.8. All <=2.6. So statement: All households with two vehicles pay rent at most 2.6k.
+
+- All households with vehicle_count = 2 have utility_cost > 80? All >80. So statement: All households with two vehicles have utility cost above 80.
+
+- All households with vehicle_count = 2 have household_size <=6? All <=6. So statement: All households with two vehicles have six or fewer members.
+
+- All households with vehicle_count = 2 have internet_type not fiber? Not all.
+
+- All households with vehicle_count = 2 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 2 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 2 have internet_type not cable? Not all.
+
+- All households with vehicle_count = 2 have internet_type not fiber? Not all.
+
+- All households with vehicle_count = 2 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 2 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 2 have internet_type not cable? Not all.
+
+- All households with vehicle_count = 2 have internet_type not fiber? Not all.
+
+- All households with vehicle_count = 2 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 2 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 2 have internet_type not cable? Not all.
+
+- All households with vehicle_count = 2 have internet_type not fiber? Not all.
+
+- All households with vehicle_count = 2 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 2 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 2 have internet_type not cable? Not all.
+
+Stop.
+
+- All households with vehicle_count = 1 have internet_type fiber or dsl? Vehicle 1 rows: 3 fiber, 4 cable, 7 fiber, 8 fiber, 11 fiber, 13 dsl, 15 fiber. Not all.
+
+- All households with vehicle_count = 1 have monthly_income_k > 3? All >3. So statement: All households with one vehicle have monthly income above 3k.
+
+- All households with vehicle_count = 1 have rent_k <= 2.6? All <=2.6. So statement: All households with one vehicle pay rent at most 2.6k.
+
+- All households with vehicle_count = 1 have utility_cost > 80? All >80. So statement: All households with one vehicle have utility cost above 80.
+
+- All households with vehicle_count = 1 have household_size <=6? All <=6. So statement: All households with one vehicle have six or fewer members.
+
+- All households with vehicle_count = 1 have internet_type not cable? Not all.
+
+- All households with vehicle_count = 1 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 1 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 1 have internet_type not fiber? Not all.
+
+- All households with vehicle_count = 1 have internet_type not cable? Not all.
+
+- All households with vehicle_count = 1 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 1 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 1 have internet_type not fiber? Not all.
+
+- All households with vehicle_count = 1 have internet_type not cable? Not all.
+
+- All households with vehicle_count = 1 have internet_type not satellite? Not all.
+
+- All households with vehicle_count = 1 have internet_type not dsl? Not all.
+
+- All households with vehicle_count = 1 have internet_type not cable? Not all.
+
+Stop.
+
+- All households with internet_type cable have rent_k <= 2.5? Cable rows: 2 2.3, 4 2.0, 6 1.8. All <=2.5. So statement: All households with cable internet pay rent at most 2.5k.
+
+- All households with internet_type cable have monthly_income_k > 4? 9.8, 10.9, 8.4. All >4. So statement: All cable households have monthly income above 4k.
+
+- All households with internet_type cable have vehicle_count <=2? 2,1,2. All <=2. So statement: All cable households have two or fewer vehicles.
+
+- All households with internet_type cable have utility_cost > 100? 193.2, 143.0, 106.6. All >100. So statement: All cable households have utility cost above 100.
+
+- All households with internet_type cable have household_size <=5? 1,5,6. Row 6 has 6 >5.

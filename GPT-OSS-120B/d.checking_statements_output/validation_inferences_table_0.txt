@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All club members have an attendance rate of at least 86.4%.
+  - Explanation: All 11 club members meet the attendance threshold.
+
+Statement 2: TRUE
+  - 2. All non-club members study at least 5.8 hours per week.
+  - Explanation: All 4 non‑club members study ≥5.8 hrs/week.
+
+Statement 3: TRUE
+  - 3. All ninth-grade students study no more than 9.3 hours per week.
+  - Explanation: All 6 ninth‑graders study ≤9.3 hrs/week.
+
+Statement 4: TRUE
+  - 4. All twelfth-grade students have an attendance rate of 96.5% or lower.
+  - Explanation: All 2 twelfth‑graders have attendance ≤96.5%.
+
+Statement 5: TRUE
+  - 5. Every student who scored 94 or higher on the test is a club member.
+  - Explanation: All 2 students with score ≥94 are club members.
+
+Statement 6: TRUE
+  - 6. All students who study 2.5 hours per week or less achieved a test score of at least 76.
+  - Explanation: All 3 low‑study students scored ≥76.
+
+Statement 7: TRUE
+  - 7. No student with an attendance rate below 87% scored above 85 on the test.
+  - Explanation: All 1 students with attendance <87% scored ≤85.
+
+Statement 8: TRUE
+  - 8. Most students (7 out of 15) have an attendance rate above 90%.
+  - Explanation: Exactly 7 of the 15 students have attendance >90%.
+
+Statement 9: TRUE
+  - 9. More than half of the club members (6 out of 11) earned test scores greater than 80.
+  - Explanation: Exactly 6 of the 11 club members scored >80.
+
+Statement 10: TRUE
+  - 10. All eleventh-grade students have an attendance rate above 93%.
+  - Explanation: All 3 eleventh‑graders have attendance >93%.
+
+Statement 11: TRUE
+  - 11. Every tenth-grade student earned a test score of at least 79.
+  - Explanation: All 4 tenth‑graders scored ≥79.
+
+Statement 12: TRUE
+  - 12. All students who study more than 10 hours per week have an attendance rate above 89%.
+  - Explanation: All 4 students studying >10 hrs have attendance >89%.
+
+Statement 13: TRUE
+  - 13. Club members who study less than 3 hours per week received test scores ranging from 76 to 94.
+  - Explanation: 3 members satisfy the range (min 76, max 94).
+
+Statement 14: TRUE
+  - 14. There is exactly one student with a test score of 97.
+  - Explanation: Exactly one student scored 97.
+
+Statement 15: TRUE
+  - 15. At least one student studied more than 11 hours in a week.
+  - Explanation: Found at least one student with >11 hrs.
+
+Statement 16: TRUE
+  - 16. At least one student has an attendance rate below 87%.
+  - Explanation: Found at least one student with attendance <87%.
+
+Statement 17: TRUE
+  - 17. No non-club member has a test score below 67.
+  - Explanation: All 4 non‑club members have scores ≥67.
+
+Statement 18: TRUE
+  - 18. All students with a study‑hour count of 9.3 or higher have attendance rates above 89%.
+  - Explanation: All 5 students studying ≥9.3 hrs have attendance >89%.
+
+Statement 19: TRUE
+  - 19. The majority of students (10 out of 15) have test scores of 80 or higher.
+  - Explanation: Exactly 10 of the 15 students have scores ≥80.
+
+Statement 20: TRUE
+  - 20. Club members study on average more than 7 hours per week.
+  - Explanation: Club members average 7.02 hrs/week.

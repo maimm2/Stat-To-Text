@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All students who study more than 11 hours per week have a test score of at least 78.
+  - Explanation: 1 students violate the rule (study hours: 11.2, test scores: 65).
+
+Statement 2: TRUE
+  - 2. There exists at least one student with a study hour of exactly 2.8.
+  - Explanation: At least one student has exactly 2.8 study hours.
+
+Statement 3: TRUE
+  - 3. Most students have a club membership of yes.
+  - Explanation: 11 out of 15 students (>73.33%) are club members.
+
+Statement 4: TRUE
+  - 4. No student studies less than 2 hours per week.
+  - Explanation: All students study at least 2 hours per week.
+
+Statement 5: TRUE
+  - 5. If a student is in grade 12, then their attendance rate is at least 85.3.
+  - Explanation: All 4 grade 12 students have attendance ≥85.3.
+
+Statement 6: TRUE
+  - 6. All students with an attendance rate above 95 have a club membership of yes.
+  - Explanation: All 2 students with attendance >95 are club members.
+
+Statement 7: TRUE
+  - 7. There exists at least one student whose test score is 98.
+  - Explanation: At least one student has a test score of 98.
+
+Statement 8: TRUE
+  - 8. Most students study between 5 and 12 hours per week.
+  - Explanation: 12 out of 15 students (>80.00%) study between 5 and 12 hours.
+
+Statement 9: TRUE
+  - 9. No student has a test score below 60.
+  - Explanation: All students have test scores ≥60.
+
+Statement 10: TRUE
+  - 10. If a student is a club member, then their attendance rate is at least 84.2.
+  - Explanation: All 11 club members have attendance ≥84.2.
+
+Statement 11: TRUE
+  - 11. All students with a study hour less than 3.5 are club members.
+  - Explanation: All 3 students with <3.5 study hours are club members.
+
+Statement 12: TRUE
+  - 12. There exists at least one student in grade 9 whose test score is 95.
+  - Explanation: At least one grade 9 student has a test score of 95.
+
+Statement 13: TRUE
+  - 13. Most students in grade 11 have a test score above 70.
+  - Explanation: 4 out of 5 grade 11 students (>80.00%) have test scores >70.
+
+Statement 14: TRUE
+  - 14. No student in grade 10 has a study hour greater than 10.
+  - Explanation: All grade 10 students study ≤10 hours.
+
+Statement 15: TRUE
+  - 15. If a student studies more than 9 hours per week, then their attendance rate is at least 85.3.
+  - Explanation: All 6 students with >9 study hours have attendance ≥85.3.
+
+Statement 16: TRUE
+  - 16. There exists at least one student with attendance rate exactly 88.6.
+  - Explanation: At least one student has an attendance rate of 88.6.
+
+Statement 17: TRUE
+  - 17. There exists at least one student with a test score of 65 and club membership of yes.
+  - Explanation: At least one student has a test score of 65 and is a club member.
+
+Statement 18: TRUE
+  - 18. Most students have an attendance rate below 90.
+  - Explanation: 8 out of 15 students (>53.33%) have attendance <90.
+
+Statement 19: TRUE
+  - 19. No student has a study hour greater than 12.
+  - Explanation: All students study ≤12 hours.
+
+Statement 20: TRUE
+  - 20. If a student is in grade 9, then their study hour is at most 11.5.
+  - Explanation: All grade 9 students study ≤11.5 hours.

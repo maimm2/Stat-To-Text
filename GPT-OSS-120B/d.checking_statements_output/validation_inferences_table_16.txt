@@ -1,0 +1,23 @@
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_16.py", line 292, in <module>
+    main()
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_16.py", line 288, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_16.py", line 11, in stmt_1
+    guards = df[df["position"].str.lower() == "guard"]
+                ^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/.venv/lib/python3.12/site-packages/pandas/core/generic.py", line 6206, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/.venv/lib/python3.12/site-packages/pandas/core/accessor.py", line 230, in __get__
+    return self._accessor(obj)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/.venv/lib/python3.12/site-packages/pandas/core/strings/accessor.py", line 194, in __init__
+    self._inferred_dtype = self._validate(data)
+                           ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/.venv/lib/python3.12/site-packages/pandas/core/strings/accessor.py", line 248, in _validate
+    raise AttributeError(
+AttributeError: Can only use .str accessor with string values, not floating. Did you mean: 'std'?

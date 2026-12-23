@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All individuals in the table have a systolic blood pressure between 112 and 151 mmHg.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one individual with a diagnosis of hypertension who is a smoker.
+  - Explanation: Found at least one individual with hypertension who is a smoker.
+
+Statement 3: FALSE
+  - 3. For all individuals with a diagnosis of arthritis, their age is greater than 22 years.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'arthritis', 'age': 22}].
+
+Statement 4: TRUE
+  - 4. If an individual has a diagnosis of asthma, then their age is less than 38 years.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 5: FALSE
+  - 5. Most individuals in the table have a cholesterol level greater than 200 mg/dL.
+  - Explanation: Most individuals do not have a cholesterol level greater than 200 mg/dL.
+
+Statement 6: TRUE
+  - 6. No individual in the table has a diastolic blood pressure greater than 97 mmHg and is a smoker.
+  - Explanation: No individuals have a diastolic blood pressure greater than 97 mmHg and are smokers.
+
+Statement 7: FALSE
+  - 7. All individuals with a BMI greater than 33 have a diagnosis of either diabetes or hypertension.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bmi': 33.9, 'diagnosis': 'arthritis'}].
+
+Statement 8: TRUE
+  - 8. There exists at least one individual with a diagnosis of migraine who is a smoker.
+  - Explanation: Found at least one individual with migraine who is a smoker.
+
+Statement 9: FALSE
+  - 9. For all individuals with a systolic blood pressure greater than 140 mmHg, their diastolic blood pressure is greater than 75 mmHg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bp_systolic': 151, 'bp_diastolic': 72}].
+
+Statement 10: TRUE
+  - 10. If an individual has a diagnosis of arthritis, then their BMI is less than 34.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 11: TRUE
+  - 11. Most individuals in the table have a systolic blood pressure greater than 120 mmHg.
+  - Explanation: Most individuals have a systolic blood pressure greater than 120 mmHg.
+
+Statement 12: TRUE
+  - 12. No individual in the table has a cholesterol level less than 175 mg/dL and is a smoker.
+  - Explanation: No individuals have a cholesterol level less than 175 mg/dL and are smokers.
+
+Statement 13: FALSE
+  - 13. All individuals with a diagnosis of hypertension have a systolic blood pressure greater than 140 mmHg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'hypertension', 'bp_systolic': 119}].
+
+Statement 14: TRUE
+  - 14. There exists at least one individual with a diagnosis of asthma who has a BMI less than 25.
+  - Explanation: Found at least one individual with asthma who has a BMI less than 25.
+
+Statement 15: FALSE
+  - 15. For all individuals with a diastolic blood pressure greater than 85 mmHg, their systolic blood pressure is greater than 130 mmHg.
+  - Explanation: Found 4 violating rows. Violating rows: [{'bp_diastolic': 92, 'bp_systolic': 114}, {'bp_diastolic': 89, 'bp_systolic': 120}, {'bp_diastolic': 89, 'bp_systolic': 119}, {'bp_diastolic': 89, 'bp_systolic': 121}].
+
+Statement 16: TRUE
+  - 16. If an individual is a smoker, then their BMI is greater than 22.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 17: TRUE
+  - 17. Most individuals in the table have a diastolic blood pressure greater than 75 mmHg.
+  - Explanation: Most individuals have a diastolic blood pressure greater than 75 mmHg.
+
+Statement 18: FALSE
+  - 18. No individual in the table has a systolic blood pressure less than 120 mmHg and has a diagnosis of hypertension.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bp_systolic': 119, 'diagnosis': 'hypertension'}].
+
+Statement 19: TRUE
+  - 19. All individuals with a cholesterol level greater than 240 mg/dL have a diagnosis of either arthritis or asthma.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one individual with a diagnosis of diabetes who has a BMI greater than 33.
+  - Explanation: Found at least one individual with diabetes who has a BMI greater than 33.

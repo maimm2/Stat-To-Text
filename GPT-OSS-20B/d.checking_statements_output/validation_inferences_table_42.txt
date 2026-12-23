@@ -1,0 +1,12 @@
+
+Statement 1: FALSE
+  - 1. statement1
+  - Explanation: Statement not defined.
+
+Statement 2: FALSE
+  - 2. statement2
+  - Explanation: Statement not defined.
+
+Statement 3: FALSE
+  - 3. Ellipsis
+  - Explanation: Statement not defined.

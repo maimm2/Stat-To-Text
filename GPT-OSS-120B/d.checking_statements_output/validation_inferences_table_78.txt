@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. For all wheat farms, soil quality index is at least 72.9.
+  - Explanation: All 4 wheat farms satisfy the condition.
+
+Statement 2: TRUE
+  - 2. For all corn farms, irrigation hours per week are between 14.4 and 17.4 inclusive.
+  - Explanation: All 3 corn farms satisfy the irrigation range.
+
+Statement 3: TRUE
+  - 3. All soybean farms have acreage under 150 acres.
+  - Explanation: All 6 soybean farms have acreage < 150.
+
+Statement 4: TRUE
+  - 4. All rice farms have yield below 430 tons.
+  - Explanation: All 2 rice farms have yield < 430.
+
+Statement 5: TRUE
+  - 5. Any farm using more than 1000 kg of fertilizer is a wheat farm and is not organic.
+  - Explanation: All 1 farms with >1000 kg fertilizer are wheat and non‑organic.
+
+Statement 6: TRUE
+  - 6. Any farm with soil quality index above 80 is a wheat farm and is organic.
+  - Explanation: All 1 farms with SQI > 80 are wheat and organic.
+
+Statement 7: TRUE
+  - 7. No rice farm is organic.
+  - Explanation: All 2 rice farms are non‑organic.
+
+Statement 8: TRUE
+  - 8. No corn farm has soil quality index below 73.
+  - Explanation: All 3 corn farms have SQI >= 73.
+
+Statement 9: TRUE
+  - 9. Most farms have soil quality index greater than 70.
+  - Explanation: 13/15 farms (86.7%) have SQI > 70.
+
+Statement 10: TRUE
+  - 10. Most farms are non-organic.
+  - Explanation: 9/15 farms (60.0%) are non‑organic.
+
+Statement 11: TRUE
+  - 11. Most wheat farms have yield above 350 tons.
+  - Explanation: 3/4 wheat farms (75.0%) have yield > 350.
+
+Statement 12: TRUE
+  - 12. Most corn farms use more than 700 kg of fertilizer.
+  - Explanation: 2/3 corn farms (66.7%) use >700 kg fertilizer.
+
+Statement 13: TRUE
+  - 13. There exists at least one organic corn farm.
+  - Explanation: At least one organic corn farm found.
+
+Statement 14: TRUE
+  - 14. There exists at least one wheat farm with yield above 440 tons.
+  - Explanation: At least one wheat farm with yield > 440 found.
+
+Statement 15: TRUE
+  - 15. There exists at least one soybean farm with soil quality index below 70.
+  - Explanation: At least one soybean farm with SQI < 70 found.
+
+Statement 16: TRUE
+  - 16. There exists at least one farm using less than 600 kg of fertilizer.
+  - Explanation: At least one farm uses <600 kg fertilizer.
+
+Statement 17: TRUE
+  - 17. There exists at least one wheat farm with irrigation less than 12 hours per week.
+  - Explanation: At least one wheat farm irrigates <12 hrs/week.
+
+Statement 18: TRUE
+  - 18. There exists at least one farm where yield per acre exceeds 3.5 tons.
+  - Explanation: At least one farm has yield/acre > 3.5 tons.
+
+Statement 19: FALSE
+  - 19. If a farm's fertilizer usage is below 800 kg, then its soil quality index is at least 72.
+  - Explanation: 1 farms violate (SQI: [69.5]).
+
+Statement 20: TRUE
+  - 20. If a farm is wheat, then its irrigation hours are at least 11.7 per week.
+  - Explanation: All 4 wheat farms irrigate >=11.7 hrs/week.

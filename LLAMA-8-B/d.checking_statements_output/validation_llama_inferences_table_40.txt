@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a grade level between 9 and 12.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table who is a club member.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. For all students with a test score above 80, their attendance rate is above 90.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 83, 'attendance_rate': 89.0}].
+
+Statement 4: TRUE
+  - 4. Most students in the table have a study hours per week between 3 and 10.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: TRUE
+  - 5. No students in the table have a test score below 60.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: FALSE
+  - 6. If a student is in grade level 10, then their study hours per week are above 5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 10, 'study_hours_week': 2.8}].
+
+Statement 7: FALSE
+  - 7. All students who are club members have a test score above 80.
+  - Explanation: Found 2 violating rows. Violating rows: [{'club_member': 'yes', 'test_score': 65}, {'club_member': 'yes', 'test_score': 76}].
+
+Statement 8: FALSE
+  - 8. There exists at least one student in the table who is not a club member.
+  - Explanation: Found 6 violating rows. Violating rows: [{'club_member': 'yes'}, {'club_member': 'no'}, {'club_member': 'no'}, {'club_member': 'no'}, {'club_member': 'no'}, {'club_member': 'yes'}, {'club_member': 'yes'}, {'club_member': 'yes'}, {'club_member': 'no'}, {'club_member': 'yes'}, {'club_member': 'no'}, {'club_member': 'no'}, {'club_member': 'no'}, {'club_member': 'yes'}, {'club_member': 'no'}].
+
+Statement 9: FALSE
+  - 9. For all students with a grade level above 10, their attendance rate is above 90.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 12, 'attendance_rate': 89.6}].
+
+Statement 10: TRUE
+  - 10. Most students in the table have a test score above 80.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: FALSE
+  - 11. If a student has a study hours per week above 9, then their test score is above 80.
+  - Explanation: Found 2 violating rows. Violating rows: [{'study_hours_week': 10.6, 'test_score': 69}, {'study_hours_week': 11.5, 'test_score': 65}].
+
+Statement 12: FALSE
+  - 12. All students with a test score above 90 have a study hours per week above 5.
+  - Explanation: Found 2 violating rows. Violating rows: [{'test_score': 98, 'study_hours_week': 2.8}, {'test_score': 97, 'study_hours_week': 3.0}].
+
+Statement 13: TRUE
+  - 13. There exists at least one student in the table who has a study hours per week below 3.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 14: TRUE
+  - 14. For all students with a grade level of 9, their attendance rate is above 85.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 15: FALSE
+  - 15. No students in the table have a study hours per week above 11.
+  - Explanation: Found 1 violating rows. Violating rows: [{'study_hours_week': 7.1}, {'study_hours_week': 9.5}, {'study_hours_week': 7.1}, {'study_hours_week': 2.8}, {'study_hours_week': 10.6}, {'study_hours_week': 3.0}, {'study_hours_week': 9.9}, {'study_hours_week': 11.5}, {'study_hours_week': 5.3}, {'study_hours_week': 3.1}, {'study_hours_week': 5.6}, {'study_hours_week': 2.5}, {'study_hours_week': 4.5}, {'study_hours_week': 6.6}, {'study_hours_week': 2.5}].
+
+Statement 16: FALSE
+  - 16. If a student is in grade level 12, then their attendance rate is above 90.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 12, 'attendance_rate': 89.6}].
+
+Statement 17: FALSE
+  - 17. All students who have a test score above 90 are in grade level 10 or 12.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 97, 'grade_level': 9}].
+
+Statement 18: FALSE
+  - 18. There exists at least one student in the table who is not in grade level 10 or 12.
+  - Explanation: Found 7 violating rows. Violating rows: [{'grade_level': 10}, {'grade_level': 9}, {'grade_level': 9}, {'grade_level': 10}, {'grade_level': 9}, {'grade_level': 9}, {'grade_level': 9}, {'grade_level': 12}, {'grade_level': 12}, {'grade_level': 12}, {'grade_level': 11}, {'grade_level': 9}, {'grade_level': 9}, {'grade_level': 10}, {'grade_level': 12}].
+
+Statement 19: FALSE
+  - 19. For all students with a study hours per week above 9, their test score is above 80.
+  - Explanation: Found 2 violating rows. Violating rows: [{'study_hours_week': 10.6, 'test_score': 69}, {'study_hours_week': 11.5, 'test_score': 65}].
+
+Statement 20: TRUE
+  - 20. Most students in the table have an attendance rate above 90.
+  - Explanation: No violations found. Checked 15 rows.

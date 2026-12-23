@@ -1,0 +1,20 @@
+1. All hotels in the table have an occupancy rate between 66.3% and 86.6%.
+2. There exists at least one hotel in the table with an average nightly rate greater than $225.
+3. For all hotels with a star level of 5, their average nightly rate is greater than $173.
+4. If a hotel is located in Seattle, then its staff count is greater than 28.
+5. Most hotels in the table have a cancellation rate between 9% and 15%.
+6. No hotel in the table has a staff count greater than 46 and an occupancy rate less than 78%.
+7. All hotels with a bookings month greater than 900 have a star level of 5.
+8. There exists at least one hotel in the table with an occupancy rate less than 70% and a staff count less than 30.
+9. For all hotels with a star level of 4, their average nightly rate is less than $195.
+10. If a hotel is located in Atlanta, then its average nightly rate is greater than $110.
+11. Every hotel with a bookings month greater than 800 has a cancellation rate greater than 9%.
+12. For all hotels with a staff count greater than 35, their occupancy rate is greater than 80%.
+13. There exists at least one hotel in the table with a star level of 3 and an occupancy rate greater than 85%.
+14. No hotel in the table has a cancellation rate less than 8% and a bookings month greater than 700.
+15. All hotels with an average nightly rate greater than $200 have a star level of 5.
+16. Most hotels in the table have a staff count between 25 and 40.
+17. If a hotel is located in Portland, then its occupancy rate is greater than 68%.
+18. There exists at least one hotel in the table with a bookings month greater than 900 and a cancellation rate less than 12%.
+19. For all hotels with a star level of 5, their staff count is greater than 25.
+20. Every hotel with an occupancy rate greater than 80% has a bookings month greater than 600.

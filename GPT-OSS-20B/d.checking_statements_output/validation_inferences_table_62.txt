@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All west stores have monthly sales between 98.9 and 125.6 thousand dollars.
+  - Explanation: All 4 west stores have monthly sales between 98.9 and 125.6 thousand dollars.
+
+Statement 2: TRUE
+  - 2. All east stores have monthly sales at least 78.1 thousand dollars.
+  - Explanation: All 3 east stores have monthly sales >= 78.1 thousand dollars.
+
+Statement 3: TRUE
+  - 3. There exists at least one store with customer satisfaction of 4.8.
+  - Explanation: Found 1 store(s) with customer satisfaction 4.8.
+
+Statement 4: TRUE
+  - 4. Most stores have staff count greater than 15.
+  - Explanation: 10 out of 15 stores have staff count > 15, which is more than half.
+
+Statement 5: TRUE
+  - 5. No store has customer satisfaction below 3.6.
+  - Explanation: All stores have customer satisfaction >= 3.6.
+
+Statement 6: TRUE
+  - 6. If a store is in the west region, then its monthly sales are at most 125.6 thousand dollars.
+  - Explanation: All 4 west stores have monthly sales <= 125.6 thousand dollars.
+
+Statement 7: TRUE
+  - 7. If a store has staff count greater than 20, then its customer satisfaction is at least 3.6.
+  - Explanation: All 4 stores with staff count > 20 have customer satisfaction >= 3.6.
+
+Statement 8: TRUE
+  - 8. All north stores have monthly sales above 70 thousand dollars.
+  - Explanation: All 5 north stores have monthly sales > 70 thousand dollars.
+
+Statement 9: TRUE
+  - 9. There exists at least one store with transactions of 1747.
+  - Explanation: Found 1 store(s) with 1747 transactions.
+
+Statement 10: TRUE
+  - 10. All stores with avg basket size above 60 have staff count at least 11.
+  - Explanation: All 8 stores with avg basket size > 60 have staff count >= 11.
+
+Statement 11: TRUE
+  - 11. All stores with staff count less than 12 have monthly sales below 120 thousand dollars.
+  - Explanation: All 1 stores with staff count < 12 have monthly sales < 120 thousand dollars.
+
+Statement 12: TRUE
+  - 12. All stores with customer satisfaction above 4.5 have staff count at least 16.
+  - Explanation: All 2 stores with customer satisfaction > 4.5 have staff count >= 16.
+
+Statement 13: TRUE
+  - 13. Most stores have customer satisfaction above 3.8.
+  - Explanation: 11 out of 15 stores have customer satisfaction > 3.8, which is more than half.
+
+Statement 14: TRUE
+  - 14. All stores with avg basket size below 60 have monthly sales below 180 thousand dollars.
+  - Explanation: All 7 stores with avg basket size < 60 have monthly sales < 180 thousand dollars.
+
+Statement 15: TRUE
+  - 15. All stores with staff count above 20 have transactions above 1700.
+  - Explanation: All 4 stores with staff count > 20 have transactions > 1700.
+
+Statement 16: TRUE
+  - 16. There exists at least one store with avg basket size of 49.1.
+  - Explanation: Found 1 store(s) with avg basket size 49.1.
+
+Statement 17: TRUE
+  - 17. All stores with monthly sales below 100 thousand dollars have staff count less than 20.
+  - Explanation: All 3 stores with monthly sales < 100 thousand dollars have staff count < 20.
+
+Statement 18: TRUE
+  - 18. No store has staff count below 11.
+  - Explanation: All stores have staff count >= 11.
+
+Statement 19: TRUE
+  - 19. All stores with avg basket size above 60 have monthly sales above 70 thousand dollars.
+  - Explanation: All 8 stores with avg basket size > 60 have monthly sales > 70 thousand dollars.
+
+Statement 20: TRUE
+  - 20. All stores with staff count above 20 have avg basket size below 65.
+  - Explanation: All 4 stores with staff count > 20 have avg basket size < 65.

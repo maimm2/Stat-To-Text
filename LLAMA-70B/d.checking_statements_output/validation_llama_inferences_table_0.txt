@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a study hours per week value between 2.3 and 11.9 hours.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table whose attendance rate is greater than 96%.
+  - Explanation: Found 2 students with attendance rate greater than 96%. Example rows: [{'attendance_rate': 97.8}, {'attendance_rate': 96.5}].
+
+Statement 3: TRUE
+  - 3. For all students in grade level 9, their test score is less than 95.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 4: TRUE
+  - 4. If a student is in grade level 12, then their attendance rate is greater than 86%.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 5: TRUE
+  - 5. Most students in the table have a test score less than 90.
+  - Explanation: Most students have a test score less than 90.
+
+Statement 6: TRUE
+  - 6. No student in the table has a study hours per week value greater than 12 hours.
+  - Explanation: No students have a study hours per week value greater than 12 hours.
+
+Statement 7: TRUE
+  - 7. All students who are club members have an attendance rate greater than 86%.
+  - Explanation: No violations found. Checked 11 applicable rows.
+
+Statement 8: TRUE
+  - 8. There exists at least one student in the table whose test score is greater than 90 and is not a club member.
+  - Explanation: Found 2 students with test score greater than 90 and not a club member. Example rows: [{'test_score': 91, 'club_member': 'no'}, {'test_score': 91, 'club_member': 'no'}].
+
+Statement 9: TRUE
+  - 9. For all students in grade level 10, their study hours per week value is greater than 5 hours.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 10: TRUE
+  - 10. If a student has a study hours per week value greater than 9 hours, then their attendance rate is greater than 89%.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 11: TRUE
+  - 11. Most students in the table have an attendance rate greater than 87%.
+  - Explanation: Most students have an attendance rate greater than 87%.
+
+Statement 12: TRUE
+  - 12. No student in the table has a test score greater than 97 and is in grade level 9.
+  - Explanation: No students have a test score greater than 97 and are in grade level 9.
+
+Statement 13: TRUE
+  - 13. All students who are not club members have a test score less than 92.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 14: TRUE
+  - 14. There exists at least one student in the table whose attendance rate is greater than 94% and is in grade level 10.
+  - Explanation: Found 1 students with attendance rate greater than 94% and in grade level 10. Example rows: [{'attendance_rate': 94.9, 'grade_level': 10}].
+
+Statement 15: TRUE
+  - 15. For all students in grade level 11, their study hours per week value is greater than 10 hours.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 16: TRUE
+  - 16. If a student is in grade level 12, then their study hours per week value is less than 8 hours.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 17: TRUE
+  - 17. Most students in the table have a study hours per week value less than 10 hours.
+  - Explanation: Most students have a study hours per week value less than 10 hours.
+
+Statement 18: TRUE
+  - 18. No student in the table has a test score less than 62 and is a club member.
+  - Explanation: No students have a test score less than 62 and are a club member.
+
+Statement 19: TRUE
+  - 19. All students who have a study hours per week value less than 3 hours are in grade level 9.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 20: FALSE
+  - 20. There exists at least one student in the table whose attendance rate is greater than 96% and has a test score greater than 90.
+  - Explanation: No students found with attendance rate greater than 96% and test score greater than 90.

@@ -1,0 +1,6 @@
+
+[ERROR] Script exited with code 1
+  File "/content/drive/MyDrive/PhD2020/Year6/Spring2026/RA2026/July_Final_Setup_Results/GPT-OSS-20B/c.checking_statements/python_code_table_40.py", line 1
+    I’m missing the list of statements to evaluate. Could you please provide them?
+     ^
+SyntaxError: invalid character '’' (U+2019)

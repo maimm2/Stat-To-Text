@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All corn farms have soil quality index of at least 72.3.
+  - Explanation: All 5 corn farms have soil quality index >= 72.3.
+
+Statement 2: TRUE
+  - 2. All soybean farms have irrigation hours per week of no more than 15.5.
+  - Explanation: All 5 soybean farms have irrigation hours <= 15.5.
+
+Statement 3: TRUE
+  - 3. All wheat farms have irrigation hours per week of at least 12.6.
+  - Explanation: All 3 wheat farms have irrigation hours >= 12.6.
+
+Statement 4: TRUE
+  - 4. All rice farms have irrigation hours per week of at least 14.8.
+  - Explanation: All 2 rice farms have irrigation hours >= 14.8.
+
+Statement 5: TRUE
+  - 5. All farms with organic certification have soil quality index of at least 72.4.
+  - Explanation: All 7 organic farms have soil quality index >= 72.4.
+
+Statement 6: TRUE
+  - 6. All farms without organic certification have soil quality index of no more than 81.6.
+  - Explanation: All 8 non‑organic farms have soil quality index <= 81.6.
+
+Statement 7: TRUE
+  - 7. All soybean farms have fertilizer application of no more than 1009 kg.
+  - Explanation: All 5 soybean farms have fertilizer <= 1009 kg.
+
+Statement 8: TRUE
+  - 8. All farms with yield greater than 400 tons have fertilizer application of at least 575 kg.
+  - Explanation: All 6 farms with yield > 400 tons have fertilizer >= 575 kg.
+
+Statement 9: TRUE
+  - 9. All farms with irrigation hours per week of at least 12 have fertilizer application of at least 567 kg.
+  - Explanation: All 12 farms with irrigation >= 12 have fertilizer >= 567 kg.
+
+Statement 10: TRUE
+  - 10. Most farms have soil quality index of at least 75.
+  - Explanation: 53.3% of farms have soil quality index >= 75.
+
+Statement 11: TRUE
+  - 11. Most farms have irrigation hours per week of no more than 15.
+  - Explanation: 66.7% of farms have irrigation hours <= 15.
+
+Statement 12: TRUE
+  - 12. There exists at least one corn farm with irrigation hours per week of 16.6.
+  - Explanation: At least one corn farm has irrigation hours of 16.6.
+
+Statement 13: TRUE
+  - 13. There exists at least one soybean farm with fertilizer application of 1009 kg.
+  - Explanation: At least one soybean farm has fertilizer application of 1009 kg.
+
+Statement 14: TRUE
+  - 14. If a farm is organic certified, then its irrigation hours per week are no more than 18.7.
+  - Explanation: All 7 organic farms have irrigation hours <= 18.7.
+
+Statement 15: TRUE
+  - 15. If a farm has soil quality index of at least 80, then its irrigation hours per week are at least 11.7.
+  - Explanation: All 5 farms with soil quality >= 80 have irrigation hours >= 11.7.
+
+Statement 16: TRUE
+  - 16. All farms with crop type soybean have acreage of no more than 142 acres.
+  - Explanation: All 5 soybean farms have acreage <= 142.
+
+Statement 17: TRUE
+  - 17. All farms with crop type corn have acreage of no more than 143 acres.
+  - Explanation: All 5 corn farms have acreage <= 143.
+
+Statement 18: TRUE
+  - 18. All farms with crop type wheat have acreage of no more than 126 acres.
+  - Explanation: All 3 wheat farms have acreage <= 126.
+
+Statement 19: TRUE
+  - 19. All farms with crop type rice have acreage of no more than 138 acres.
+  - Explanation: All 2 rice farms have acreage <= 138.
+
+Statement 20: TRUE
+  - 20. All farms with fertilizer application of 800 kg or less have soil quality index of at least 67.8.
+  - Explanation: All 6 farms with fertilizer <= 800 kg have soil quality index >= 67.8.

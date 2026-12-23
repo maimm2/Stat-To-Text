@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in finance have at most 10.6 years of experience.
+  - Explanation: All 0 finance employees have <=10.6 years.
+
+Statement 2: TRUE
+  - 2. There exists at least one employee with more than 10 years of experience.
+  - Explanation: 5 employee(s) have >10 years of experience.
+
+Statement 3: TRUE
+  - 3. Most employees have a performance rating above 4.0.
+  - Explanation: 11 out of 15 employees have rating >4.0.
+
+Statement 4: TRUE
+  - 4. No employee in operations has a monthly salary below 7k.
+  - Explanation: All 0 operations employees have salary >=7k.
+
+Statement 5: TRUE
+  - 5. All employees in marketing have a monthly salary between 9k and 10.5k.
+  - Explanation: All 0 marketing employees have salary between 9k and 10.5k.
+
+Statement 6: TRUE
+  - 6. There exists at least one employee who works more than 13 remote days per month.
+  - Explanation: 4 employee(s) work >13 remote days per month.
+
+Statement 7: TRUE
+  - 7. If an employee works more than 5 projects, then their performance rating is at least 3.8.
+  - Explanation: All employees with >5 projects have rating >=3.8.
+
+Statement 8: TRUE
+  - 8. All employees with a salary above 10k have at least 4 projects.
+  - Explanation: All employees with salary >10k have >=4 projects.
+
+Statement 9: FALSE
+  - 9. The employee with the highest experience (11.9) works in marketing.
+  - Explanation: Highest experience is 11.9 but employee(s) work in marketing.
+
+Statement 10: FALSE
+  - 10. The employee with the lowest salary (4.9k) works in finance.
+  - Explanation: Lowest salary is 4.9 but employee(s) work in finance.
+
+Statement 11: TRUE
+  - 11. All employees in engineering have a performance rating of 4.1 or lower.
+  - Explanation: All 0 engineering employees have rating <=4.1.
+
+Statement 12: TRUE
+  - 12. Most employees have at least 6 remote days per month.
+  - Explanation: 11 out of 15 employees have >=6 remote days.
+
+Statement 13: TRUE
+  - 13. No employee in hr has a performance rating above 4.5.
+  - Explanation: All 0 HR employees have rating <=4.5.
+
+Statement 14: FALSE
+  - 14. The employee with the highest salary (10.5k) works in operations.
+  - Explanation: Highest salary is 10.5 but employee(s) work in operations.
+
+Statement 15: TRUE
+  - 15. All employees with more than 10 years of experience have a performance rating of at least 4.1.
+  - Explanation: All employees with >10 years have rating >=4.1.
+
+Statement 16: FALSE
+  - 16. There exists at least one employee who works in finance and has a remote days count of 13.
+  - Explanation: No finance employee has 13 remote days.
+
+Statement 17: TRUE
+  - 17. If an employee works in marketing, then their monthly salary is at least 9k.
+  - Explanation: All 0 marketing employees have salary >=9k.
+
+Statement 18: TRUE
+  - 18. All employees with a performance rating of 4.0 or lower have at most 6 projects.
+  - Explanation: All 4 low-rated employees have <=6 projects.
+
+Statement 19: FALSE
+  - 19. The employees with the most projects (6) work in marketing, engineering, finance, and hr.
+  - Explanation: 4 employees with 6 projects work in disallowed departments (departments: marketing, engineering, finance, hr).
+
+Statement 20: TRUE
+  - 20. No employee in finance has a monthly salary above 9k.
+  - Explanation: All 0 finance employees have salary <=9k.

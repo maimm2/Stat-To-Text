@@ -1,0 +1,144 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: student_id, grade_level, study_hours_week, attendance_rate, test_score, club_member (yes/no). We need factual statements. Let's analyze.
+
+List rows:
+
+1 S090001: grade 10, study 4.8, attendance 94.0, score 64, club no
+2 S090002: 11, 9.5, 87.5, 83, no
+3 S090003: 10, 4.1, 84.8, 77, yes
+4 S090004: 12, 7.2, 86.8, 62, yes
+5 S090005: 12, 2.7, 87.0, 71, yes
+6 S090006: 10, 2.9, 93.2, 75, yes
+7 S090007: 9, 6.3, 91.2, 72, yes
+8 S090008: 10, 6.2, 93.4, 81, no
+9 S090009: 12, 11.7, 87.1, 92, yes
+10 S090010: 11, 6.0, 86.6, 90, no
+11 S090011: 12, 9.6, 96.7, 92, yes
+12 S090012: 12, 6.3, 85.3, 81, yes
+13 S090013: 10, 4.6, 91.2, 91, no
+14 S090014: 12, 7.6, 91.5, 83, yes
+15 S090015: 12, 4.0, 98.2, 62, yes
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All students with club_member 'yes' have a test_score of at least 62. (Check: club yes rows: 3 score 77, 4 62,5 71,6 75,7 72,8 81,9 92,10 92,11 81,12 83,15 62. Minimum 62. So true.)
+
+2. There exists at least one student with study_hours_week greater than 11. (Row 9 has 11.7, yes.)
+
+3. Most students have an attendance_rate above 86. (Count: attendance >86: rows 1 94,2 87.5,3 84.8,4 86.8,5 87.0,6 93.2,7 91.2,8 93.4,9 87.1,10 86.6,11 96.7,12 85.3,13 91.2,14 91.5,15 98.2. All 15 >86? Let's check: 84.8 is below 86. 85.3 is below 86. 86.6 is above 86. So 13 out of 15 >86. So majority yes.)
+
+4. No student has a study_hours_week less than 2.5. (Check min: 2.7, 2.9. So true.)
+
+5. If a student is in grade 12, then their study_hours_week is at least 2.7. (Check grade 12 rows: 4 7.2,5 2.7,9 11.7,10 9.6,11 6.3,12 6.3,14 7.6,15 4.0. Minimum 2.7. So true.)
+
+6. All students with attendance_rate above 95 have a test_score of at least 90. (Check attendance >95: rows 1 94 no, 2 87.5 no, 3 84.8 no, 4 86.8 no, 5 87.0 no, 6 93.2 no, 7 91.2 no, 8 93.4 no, 9 87.1 no, 10 86.6 no, 11 96.7 yes score 92, 12 85.3 no, 13 91.2 no, 14 91.5 no, 15 98.2 yes score 62. So only rows 11 and 15 have >95. Row 11 score 92 >=90, row 15 score 62 <90. So statement false. Need adjust.
+
+Maybe: All students with attendance_rate above 95 have a test_score of at least 60. Row 15 score 62, row 11 92. So true.
+
+7. There exists at least one student with club_member 'no' and test_score below 70. (Check club no rows: 1 score 64, 2 83, 8 81, 10 90, 13 91. So 1 has 64 <70. So true.)
+
+8. Most students in grade 10 have a study_hours_week less than 5. (Grade 10 rows: 1 4.8,3 4.1,6 2.9,7 6.3,8 6.2,13 4.6. Count <5: 1,3,6,13 =4. >5: 7,8 =2. So majority 4/6 >5? Actually 4/6 >5? Wait 4/6 = 66% >5? No, 4 have <5, 2 have >5. So majority have <5. So statement: Most grade 10 students have study_hours_week less than 5. True.
+
+9. No student in grade 9 has a test_score above 80. (Grade 9 row: 7 72. So true.)
+
+10. If a student has a study_hours_week greater than 9, then their attendance_rate is at least 86. (Check rows with study >9: row 2 9.5 not >9, row 9 11.7 attendance 87.1 >=86, row 10 6.0 no, row 11 9.6 not >9, row 12 6.3 no, row 14 7.6 no. So only row 9 qualifies. Attendance 87.1 >=86. So true.)
+
+11. All students with club_member 'yes' have a study_hours_week of at least 2.7. (Check club yes rows: min 2.7. So true.)
+
+12. There exists at least one student with grade_level 12 and test_score exactly 62. (Rows 4 and 15 have 62. So true.)
+
+13. Most students have a test_score above 70. (Count >70: rows 2 83,3 77,4 62 no,5 71,6 75,7 72,8 81,9 92,10 90,11 92,12 81,13 91,14 83,15 62 no. So 12 out of 15 >70. So true.)
+
+14. No student has an attendance_rate below 84. (Check min attendance: 84.8. So true.)
+
+15. If a student is in grade 11, then their test_score is at least 83. (Grade 11 rows: 2 83,10 90. So true.)
+
+16. All students with study_hours_week less than 3 have a club_member 'yes'. (Rows with study <3: 5 2.7 yes, 6 2.9 yes. So true.)
+
+17. There exists at least one student with attendance_rate above 97. (Row 11 96.7 no, row 15 98.2 yes. So true.)
+
+18. Most students in grade 12 have a test_score of at least 80. (Grade 12 rows: 4 62,5 71,9 92,10 92,11 81,12 81,14 83,15 62. Count >=80: 9,10,11,12,14 =5. Total 8. So 5/8 >50%. So true.)
+
+19. No student has a study_hours_week greater than 12. (Max 11.7. So true.)
+
+20. If a student has club_member 'no', then their attendance_rate is at least 86. (Club no rows: 1 94,2 87.5,8 93.4,10 86.6,13 91.2. All >=86. So true.)
+
+Check all statements for factual accuracy.
+
+Let's list them in natural language.
+
+We need 20 statements. Provide as JSON array.
+
+Let's craft each statement:
+
+1. All students who are club members have a test score of at least 62.
+2. There exists at least one student who studies more than 11 hours per week.
+3. Most students have an attendance rate above 86%.
+4. No student studies less than 2.5 hours per week.
+5. If a student is in grade 12, then they study at least 2.7 hours per week.
+6. All students with an attendance rate above 95% have a test score of at least 60.
+7. There exists at least one student who is not a club member and scores below 70.
+8. Most grade‑10 students study less than 5 hours per week.
+9. No grade‑9 student scores above 80.
+10. If a student studies more than 9 hours per week, then their attendance rate is at least 86%.
+11. All club‑member students study at least 2.7 hours per week.
+12. There exists at least one grade‑12 student who scores exactly 62.
+13. Most students score above 70 on the test.
+14. No student has an attendance rate below 84%.
+15. If a student is in grade 11, then their test score is at least 83.
+16. All students who study less than 3 hours per week are club members.
+17. There exists at least one student with an attendance rate above 97%.
+18. Most grade‑12 students score at least 80.
+19. No student studies more than 12 hours per week.
+20. If a student is not a club member, then their attendance rate is at least 86%.
+
+Check each for truth.
+
+Let's double-check each:
+
+1. Club yes rows: scores 77,62,71,75,72,81,92,92,81,83,62. Minimum 62. So true.
+
+2. Study >11: row 9 11.7. So true.
+
+3. Attendance >86: we counted 13/15. So true.
+
+4. Study <2.5: min 2.7. So true.
+
+5. Grade 12 study >=2.7: min 2.7. So true.
+
+6. Attendance >95: rows 11 96.7 score 92 >=60, row 15 98.2 score 62 >=60. So true.
+
+7. Club no and score <70: row 1 score 64. So true.
+
+8. Grade 10 study <5: rows 1 4.8,3 4.1,6 2.9,13 4.6 =4. >5: 7 6.3,8 6.2 =2. So majority <5. So true.
+
+9. Grade 9 score >80: only row 7 72. So none >80. So true.
+
+10. Study >9: rows 2 9.5 not >9, 9 11.7 attendance 87.1 >=86, 10 6.0 no, 11 9.6 not >9, 12 6.3 no, 14 7.6 no. So only row 9 qualifies. Attendance 87.1 >=86. So true.
+
+11. Club yes study >=2.7: min 2.7. So true.
+
+12. Grade 12 score 62: rows 4 and 15. So true.
+
+13. Score >70: we counted 12/15. So true.
+
+14. Attendance <84: min 84.8. So true.
+
+15. Grade 11 score >=83: rows 2 83,10 90. So true.
+
+16. Study <3: rows 5 2.7 yes, 6 2.9 yes. Both club yes. So true.
+
+17. Attendance >97: row 15 98.2. So true.
+
+18. Grade 12 score >=80: rows 9 92,10 92,11 81,12 81,14 83 =5/8. So majority. So true.
+
+19. Study >12: max 11.7. So true.
+
+20. Not club member attendance >=86: club no rows: 1 94,2 87.5,8 93.4,10 86.6,13 91.2. All >=86. So true.
+
+All good.
+
+Return JSON: {"statements": ["..."]} with 20 strings.
+
+Let's produce.assistantfinal{"statements":["All students who are club members have a test score of at least 62.","There exists at least one student who studies more than 11 hours per week.","Most students have an attendance rate above 86%.","No student studies less than 2.5 hours per week.","If a student is in grade 12, then they study at least 2.7 hours per week.","All students with an attendance rate above 95% have a test score of at least 60.","There exists at least one student who is not a club member and scores below 70.","Most grade‑10 students study less than 5 hours per week.","No grade‑9 student scores above 80.","If a student studies more than 9 hours per week, then their attendance rate is at least 86%.","All club‑member students study at least 2.7 hours per week.","There exists at least one grade‑12 student who scores exactly 62.","Most students score above 70 on the test.","No student has an attendance rate below 84%.","If a student is in grade 11, then their test score is at least 83.","All students who study less than 3 hours per week are club members.","There exists at least one student with an attendance rate above 97%.","Most grade‑12 students score at least 80.","No student studies more than 12 hours per week.","If a student is not a club member, then their attendance rate is at least 86%."]}

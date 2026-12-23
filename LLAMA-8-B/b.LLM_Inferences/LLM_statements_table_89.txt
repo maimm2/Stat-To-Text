@@ -1,0 +1,20 @@
+1. All employees in the marketing department have a performance rating of 3.7 or less.
+2. There exists at least one employee with 6 or more projects active.
+3. For all employees with a monthly salary of $6.2k or less, the number of remote days per month is 5 or less.
+4. If an employee is in the finance department, then their monthly salary is $5.9k or more.
+5. Most employees have a performance rating of 4.0 or more.
+6. No employees in the hr department have a performance rating of 4.1 or more.
+7. If an employee has 2 or fewer projects active, then their monthly salary is $6.0k or less.
+8. All employees with a performance rating of 4.8 or more have 10 or more remote days per month.
+9. There exists at least one employee in the marketing department with 9 or more remote days per month.
+10. For all employees with a monthly salary of $7.0k or more, the number of remote days per month is 10 or more.
+11. If an employee is in the engineering department, then their years of experience are 4.9 or more.
+12. Every employee with a performance rating of 4.3 or more has 5 or more remote days per month.
+13. For all employees with 3 or fewer projects active, the number of remote days per month is 10 or more.
+14. No employees with a performance rating of 4.0 or less have 6 or more projects active.
+15. If an employee has a monthly salary of $5.1k or less, then their years of experience are 9.3 or more.
+16. Most employees have a performance rating of 4.0 or more.
+17. There exists at least one employee in the finance department with a performance rating of 4.8 or more.
+18. For all employees with 2 or more projects active, the number of remote days per month is 4 or less.
+19. If an employee is in the marketing department, then their years of experience are 5.3 or more.
+20. All employees with a performance rating of 4.9 or more have 14 or more remote days per month.

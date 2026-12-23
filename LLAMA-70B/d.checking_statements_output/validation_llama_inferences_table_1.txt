@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All individuals in the table have a systolic blood pressure between 112 and 156 mmHg.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one individual with a diagnosis of asthma who is a non-smoker.
+  - Explanation: Found at least one individual with asthma who is a non-smoker.
+
+Statement 3: TRUE
+  - 3. For all individuals with a diagnosis of diabetes, their cholesterol level is greater than 190 mg/dL.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 4: TRUE
+  - 4. If an individual has a diagnosis of hypertension, then their age is greater than 70 years.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 5: TRUE
+  - 5. Most individuals in the table have a BMI greater than 25.
+  - Explanation: Most individuals have a BMI greater than 25.
+
+Statement 6: TRUE
+  - 6. No individual in the table has a diastolic blood pressure greater than 98 mmHg and is a non-smoker.
+  - Explanation: No individuals have a diastolic blood pressure greater than 98 mmHg and are non-smokers.
+
+Statement 7: TRUE
+  - 7. All individuals with a BMI less than 25 have a diagnosis of diabetes or hypertension.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 8: TRUE
+  - 8. There exists at least one individual with a diagnosis of arthritis who is a smoker.
+  - Explanation: Found at least one individual with arthritis who is a smoker.
+
+Statement 9: TRUE
+  - 9. For all individuals with a systolic blood pressure greater than 140 mmHg, their age is greater than 40 years.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 10: TRUE
+  - 10. If an individual has a diagnosis of migraine, then their cholesterol level is greater than 230 mg/dL.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 11: TRUE
+  - 11. Most individuals in the table with a diagnosis of arthritis are non-smokers.
+  - Explanation: Most individuals with arthritis are non-smokers.
+
+Statement 12: TRUE
+  - 12. All individuals with a cholesterol level less than 180 mg/dL have a diagnosis of arthritis.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 13: TRUE
+  - 13. There exists at least one individual with a diagnosis of diabetes who is a smoker and has a BMI greater than 30.
+  - Explanation: Found at least one individual with diabetes who is a smoker and has a BMI greater than 30.
+
+Statement 14: FALSE
+  - 14. No individual in the table has a systolic blood pressure less than 120 mmHg and is a smoker.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bp_systolic': 116, 'smoker': 'yes'}].
+
+Statement 15: FALSE
+  - 15. For all individuals with a BMI greater than 30, their age is greater than 40 years.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bmi': 34.4, 'age': 25}, {'bmi': 33.8, 'age': 24}].
+
+Statement 16: TRUE
+  - 16. If an individual has a diagnosis of asthma, then their age is less than 50 years.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 17: TRUE
+  - 17. Most individuals in the table with a diagnosis of diabetes have a cholesterol level greater than 200 mg/dL.
+  - Explanation: Most individuals with diabetes have a cholesterol level greater than 200 mg/dL.
+
+Statement 18: FALSE
+  - 18. All individuals with a diastolic blood pressure greater than 80 mmHg have a systolic blood pressure greater than 120 mmHg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bp_diastolic': 91, 'bp_systolic': 112}, {'bp_diastolic': 94, 'bp_systolic': 116}].
+
+Statement 19: FALSE
+  - 19. There exists at least one individual with a diagnosis of arthritis who has a BMI less than 30 and is a non-smoker.
+  - Explanation: No individuals with arthritis who have a BMI less than 30 and are non-smokers found.
+
+Statement 20: FALSE
+  - 20. For all individuals with a cholesterol level greater than 240 mg/dL, their age is greater than 50 years.
+  - Explanation: Found 1 violating rows. Violating rows: [{'cholesterol_mg_dl': 241, 'age': 25}].

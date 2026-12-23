@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. No wheat farm in the table is certified organic.
+  - Explanation: No wheat farms are organic.
+
+Statement 2: TRUE
+  - 2. All wheat farms have a soil quality index between 68.0 and 82.3.
+  - Explanation: All wheat farms' soil quality indices lie within 68.0‑82.3.
+
+Statement 3: TRUE
+  - 3. Wheat farms have a higher average total yield (375 tons) than rice farms (about 334 tons).
+  - Explanation: Wheat avg yield = 375.00 tons; Rice avg yield = 334.13 tons.
+
+Statement 4: TRUE
+  - 4. Rice farms receive more irrigation hours per week on average (≈16.7 h) than wheat farms (≈13.5 h).
+  - Explanation: Rice avg irrigation = 16.73 h; Wheat avg irrigation = 13.45 h.
+
+Statement 5: TRUE
+  - 5. Every farm irrigated 19 hours or more per week is organic.
+  - Explanation: All 3 farms with ≥19 h irrigation are organic.
+
+Statement 6: TRUE
+  - 6. The only corn farm (F048006) is organic and has a soil quality index of 72.6.
+  - Explanation: Corn farm F048006 is organic with soil quality index 72.6.
+
+Statement 7: TRUE
+  - 7. Most farms (9 of 15) are certified organic.
+  - Explanation: 9 organic farms out of 15 total.
+
+Statement 8: TRUE
+  - 8. All organic farms use less than 1,000 kg of fertilizer, while two non‑organic farms use more than 1,000 kg.
+  - Explanation: Organic farms <1000 kg: True; Non‑organic >1000 kg count: 2.
+
+Statement 9: TRUE
+  - 9. The highest yield per acre (about 5 tons per acre) is achieved by the organic rice farm F048002.
+  - Explanation: Max yield/acre = 4.96 (farm F048002).
+
+Statement 10: TRUE
+  - 10. Organic farms have an average soil quality index of ≈73.5, slightly lower than the ≈74.9 average for non‑organic farms.
+  - Explanation: Organic avg = 73.54; Non‑organic avg = 74.85.
+
+Statement 11: TRUE
+  - 11. The farm with the highest soil quality index (82.3) is a non‑organic wheat farm (F048001).
+  - Explanation: Highest SQI = 82.3 (farm F048001, organic=False).
+
+Statement 12: TRUE
+  - 12. The lowest soil quality index (68.0) belongs to a non‑organic wheat farm (F048003).
+  - Explanation: Lowest SQI = 68.0 (farm F048003, organic=False).
+
+Statement 13: TRUE
+  - 13. Soybean farms have an average total yield (≈323 tons) lower than wheat farms but higher than the single corn farm (302.8 tons).
+  - Explanation: Soy avg = 323.15; Wheat avg = 375.00; Corn avg = 302.80.
+
+Statement 14: TRUE
+  - 14. All rice farms have irrigation hours per week between 10.9 and 20.0.
+  - Explanation: All rice farms satisfy the irrigation range.
+
+Statement 15: TRUE
+  - 15. Every organic farm’s soil quality index lies between 69.7 and 78.5.
+  - Explanation: All organic farms' SQI within 69.7‑78.5.
+
+Statement 16: TRUE
+  - 16. The average acreage of organic farms (≈108 acres) is slightly lower than that of non‑organic farms (≈109 acres).
+  - Explanation: Organic avg acreage = 108.44; Non‑organic avg acreage = 109.33.
+
+Statement 17: TRUE
+  - 17. The three farms with irrigation above 19 hours per week are all rice or soybean and are organic.
+  - Explanation: 3 farms >19 h: IDs=F048002, F048009, F048011, crops={'rice', 'soybean'}, all organic=True.
+
+Statement 18: TRUE
+  - 18. Organic farms together use about 7,300 kg of fertilizer, which exceeds the ≈5,250 kg used by non‑organic farms.
+  - Explanation: Organic total = 7299 kg; Non‑organic total = 5249 kg.
+
+Statement 19: TRUE
+  - 19. Rice farms have the highest average yield per acre (≈3.5 tons/acre), surpassing wheat (≈3.26) and soybean (≈2.82).
+  - Explanation: Avg yield/acre: {'corn': 2.162857142857143, 'rice': 3.6063275936586847, 'soybean': 2.865202112526414, 'wheat': 3.339608749276219}.
+
+Statement 20: TRUE
+  - 20. The farm with the greatest acreage (140 acres) is the organic corn farm F048006.
+  - Explanation: Max acreage = 140 (farm F048006, organic=True).

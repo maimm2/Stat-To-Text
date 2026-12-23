@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with wheat as the crop type have an acreage of less than 150 acres.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one farm with corn as the crop type that has an irrigation hours per week of more than 19 hours.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'corn', 'irrigation_hours_week': 19.8}].
+
+Statement 3: TRUE
+  - 3. Most farms with organic farming have a soil quality index of more than 70.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 4: FALSE
+  - 4. If a farm has a fertilizer usage of more than 900 kg, then it has a yield of more than 350 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'fertilizer_kg': 1024, 'yield_tons': 324.0}, {'fertilizer_kg': 1024, 'yield_tons': 245.6}].
+
+Statement 5: FALSE
+  - 5. No farm with soybean as the crop type has an irrigation hours per week of more than 17 hours.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'soybean', 'irrigation_hours_week': 17.2}].
+
+Statement 6: TRUE
+  - 6. All farms with a soil quality index of more than 80 have a yield of more than 300 tons.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with wheat as the crop type that has an acreage of more than 100 acres.
+  - Explanation: Found 3 violating rows. Violating rows: [{'crop_type': 'wheat', 'acreage': 116}, {'crop_type': 'wheat', 'acreage': 146}, {'crop_type': 'wheat', 'acreage': 123}].
+
+Statement 8: TRUE
+  - 8. Most farms with non-organic farming have a soil quality index of more than 80.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 9: FALSE
+  - 9. If a farm has an irrigation hours per week of more than 15 hours, then it has a yield of more than 250 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'irrigation_hours_week': 17.2, 'yield_tons': 245.6}].
+
+Statement 10: TRUE
+  - 10. All farms with corn as the crop type have a fertilizer usage of more than 600 kg.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one farm with soybean as the crop type that has a yield of less than 250 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'soybean', 'yield_tons': 245.6}].
+
+Statement 12: TRUE
+  - 12. Most farms with organic farming have a fertilizer usage of less than 1000 kg.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 13: TRUE
+  - 13. If a farm has a soil quality index of more than 75, then it has a yield of more than 200 tons.
+  - Explanation: No violations found. Checked 9 applicable rows.
+
+Statement 14: TRUE
+  - 14. No farm with wheat as the crop type has a fertilizer usage of more than 1000 kg.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 15: FALSE
+  - 15. All farms with an acreage of more than 120 acres have a yield of more than 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'acreage': 150, 'yield_tons': 247.0}].
+
+Statement 16: TRUE
+  - 16. There exists at least one farm with corn as the crop type that has a soil quality index of less than 80.
+  - Explanation: Found 3 violating rows. Violating rows: [{'crop_type': 'corn', 'soil_quality_index': 68.5}, {'crop_type': 'corn', 'soil_quality_index': 77.4}, {'crop_type': 'corn', 'soil_quality_index': 76.8}].
+
+Statement 17: TRUE
+  - 17. Most farms with non-organic farming have a yield of more than 300 tons.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 18: TRUE
+  - 18. If a farm has a yield of more than 400 tons, then it has an acreage of more than 100 acres.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 19: TRUE
+  - 19. All farms with soybean as the crop type have an irrigation hours per week of less than 18 hours.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one farm with wheat as the crop type that has a fertilizer usage of less than 700 kg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'crop_type': 'wheat', 'fertilizer_kg': 668}, {'crop_type': 'wheat', 'fertilizer_kg': 689}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the finance department earn between 8.6k and 9.4k monthly.
+  - Explanation: No finance employees to check.
+
+Statement 2: TRUE
+  - 2. All employees in the engineering department have less than nine years of experience.
+  - Explanation: No engineering employees to check.
+
+Statement 3: TRUE
+  - 3. All employees who work more than ten remote days per month have a performance rating of at least 3.8.
+  - Explanation: All 7 employees with >10 remote days have rating ≥3.8.
+
+Statement 4: TRUE
+  - 4. Most employees are involved in fewer than five projects.
+  - Explanation: 73.3% of employees have <5 projects.
+
+Statement 5: TRUE
+  - 5. There exists at least one employee earning more than 10k monthly.
+  - Explanation: Found 2 employees earning >10k.
+
+Statement 6: TRUE
+  - 6. All marketing employees earn less than 10.5k monthly.
+  - Explanation: No marketing employees to check.
+
+Statement 7: FALSE
+  - 7. All employees with a performance rating above 4.5 work more than nine remote days per month.
+  - Explanation: 1 employees with rating >4.5 violate remote days rule (IDs: ['E029008']).
+
+Statement 8: TRUE
+  - 8. There exists at least one employee involved in more than five projects.
+  - Explanation: Found 2 employees with >5 projects.
+
+Statement 9: TRUE
+  - 9. All employees with less than two years of experience earn less than 10k monthly.
+  - Explanation: All 4 employees with <2 years earn <10k.
+
+Statement 10: TRUE
+  - 10. All employees earning more than 9k monthly have less than 13 years of experience.
+  - Explanation: All 4 employees earning >9k have <13 years experience.
+
+Statement 11: TRUE
+  - 11. All employees in the operations department earn between 6.5k and 7k monthly.
+  - Explanation: No operations employees to check.
+
+Statement 12: TRUE
+  - 12. All employees who work five remote days per month earn less than 9k monthly.
+  - Explanation: All 3 employees with 5 remote days earn <9k.
+
+Statement 13: FALSE
+  - 13. All employees involved in two projects earn between 6.2k and 9.4k monthly.
+  - Explanation: 1 employees with 2 projects violate salary range (IDs: ['E029012']).
+
+Statement 14: TRUE
+  - 14. All employees with a performance rating of 4.2 work no more than ten remote days per month.
+  - Explanation: All 3 employees with rating 4.2 work ≤10 remote days.
+
+Statement 15: FALSE
+  - 15. All employees earning between 8.6k and 9.4k monthly work between eleven and thirteen remote days per month.
+  - Explanation: 2 employees with salary 8.6k-9.4k violate remote days rule (IDs: ['E029005', 'E029007']).
+
+Statement 16: TRUE
+  - 16. All employees involved in three projects earn between 5.3k and 10.3k monthly.
+  - Explanation: All 4 employees with 3 projects earn between 5.3k and 10.3k.
+
+Statement 17: TRUE
+  - 17. All employees with experience between 8.5 and 10 years are involved in at most five projects.
+  - Explanation: All 4 employees with 8.5-10 years experience have ≤5 projects.
+
+Statement 18: TRUE
+  - 18. All employees earning between 6.2k and 6.9k monthly are involved in at most five projects.
+  - Explanation: All 3 employees with salary 6.2k-6.9k have ≤5 projects.
+
+Statement 19: TRUE
+  - 19. All employees who work six remote days per month earn between 5.3k and 10.3k monthly.
+  - Explanation: All 2 employees with 6 remote days earn between 5.3k and 10.3k.
+
+Statement 20: FALSE
+  - 20. All employees with a performance rating of 4.5 work either eleven or thirteen remote days per month.
+  - Explanation: 1 employees with rating 4.5 violate remote days rule (IDs: ['E029004']).

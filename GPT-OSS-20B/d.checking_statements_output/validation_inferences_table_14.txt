@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All rural households have at least four members.
+  - Explanation: All 5 rural households have at least 4 members.
+
+Statement 2: TRUE
+  - 2. All urban households have at most three vehicles.
+  - Explanation: All 5 urban households have at most 3 vehicles.
+
+Statement 3: TRUE
+  - 3. All households with monthly income at least 10k have rent at most 2.6k.
+  - Explanation: All 6 households with income ≥10k have rent ≤2.6k.
+
+Statement 4: TRUE
+  - 4. All households with monthly income at least 10k have at most six members.
+  - Explanation: All 6 households with income ≥10k have ≤6 members.
+
+Statement 5: FALSE
+  - 5. All households with vehicle count of three use satellite or fiber internet.
+  - Explanation: 2 households violate the rule (internet types: dsl, cable).
+
+Statement 6: TRUE
+  - 6. All households with vehicle count of two use dsl or fiber internet.
+  - Explanation: All 4 households with 2 vehicles use dsl or fiber.
+
+Statement 7: TRUE
+  - 7. All households with vehicle count of one use dsl or fiber internet.
+  - Explanation: All 2 households with 1 vehicle use dsl or fiber.
+
+Statement 8: TRUE
+  - 8. All households with internet type satellite have at most three vehicles.
+  - Explanation: All 4 satellite households have ≤3 vehicles.
+
+Statement 9: TRUE
+  - 9. All households with internet type fiber have at most three vehicles.
+  - Explanation: All 3 fiber households have ≤3 vehicles.
+
+Statement 10: TRUE
+  - 10. All households with internet type cable have at most three vehicles.
+  - Explanation: All 3 cable households have ≤3 vehicles.
+
+Statement 11: TRUE
+  - 11. All households with internet type dsl have at most five members.
+  - Explanation: All 5 dsl households have ≤5 members.
+
+Statement 12: TRUE
+  - 12. All households with monthly income at most 3.5k have exactly two vehicles.
+  - Explanation: All 2 households with income ≤3.5k have exactly 2 vehicles.
+
+Statement 13: TRUE
+  - 13. If a household's rent exceeds 2.5k, then its utility cost is at least 107k.
+  - Explanation: All 4 households with rent >2.5k have utility cost ≥107k.
+
+Statement 14: TRUE
+  - 14. All households with rent at most 1.2k have utility cost at most 170k.
+  - Explanation: All 2 households with rent ≤1.2k have utility cost ≤170k.
+
+Statement 15: TRUE
+  - 15. All households with rent at most 1.2k have at most six members.
+  - Explanation: All 2 households with rent ≤1.2k have ≤6 members.
+
+Statement 16: TRUE
+  - 16. All households with rent at most 1.2k have internet type satellite or cable.
+  - Explanation: All 2 households with rent ≤1.2k use satellite or cable.
+
+Statement 17: TRUE
+  - 17. All households with rent at most 1.2k have at most three vehicles.
+  - Explanation: All 2 households with rent ≤1.2k have ≤3 vehicles.
+
+Statement 18: TRUE
+  - 18. Most households have rent at most 2.6k.
+  - Explanation: 86.7% of households have rent ≤2.6k.
+
+Statement 19: TRUE
+  - 19. No household has more than three vehicles.
+  - Explanation: All households have ≤3 vehicles.
+
+Statement 20: TRUE
+  - 20. There exists at least one household with monthly income exceeding 11k.
+  - Explanation: 1 household(s) have income >11k.

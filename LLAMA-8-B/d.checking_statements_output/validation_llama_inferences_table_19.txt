@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the operations department have a performance rating of 4.1 or higher.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one employee with 6 or more projects active.
+  - Explanation: Found 12 violating rows. Violating rows: [{'employee_id': 'E019001', 'projects_active': 3}, {'employee_id': 'E019002', 'projects_active': 2}, {'employee_id': 'E019004', 'projects_active': 5}, {'employee_id': 'E019005', 'projects_active': 4}, {'employee_id': 'E019006', 'projects_active': 3}, {'employee_id': 'E019008', 'projects_active': 5}, {'employee_id': 'E019009', 'projects_active': 3}, {'employee_id': 'E019010', 'projects_active': 4}, {'employee_id': 'E019011', 'projects_active': 3}, {'employee_id': 'E019012', 'projects_active': 4}, {'employee_id': 'E019013', 'projects_active': 4}, {'employee_id': 'E019014', 'projects_active': 5}].
+
+Statement 3: FALSE
+  - 3. Most employees have a monthly salary of $5.9k or less.
+  - Explanation: Found 12 violating rows. Violating rows: [{'employee_id': 'E019002', 'monthly_salary_k': 6.7}, {'employee_id': 'E019003', 'monthly_salary_k': 6.2}, {'employee_id': 'E019004', 'monthly_salary_k': 10.1}, {'employee_id': 'E019005', 'monthly_salary_k': 10.1}, {'employee_id': 'E019006', 'monthly_salary_k': 8.2}, {'employee_id': 'E019007', 'monthly_salary_k': 7.5}, {'employee_id': 'E019008', 'monthly_salary_k': 10.7}, {'employee_id': 'E019009', 'monthly_salary_k': 9.3}, {'employee_id': 'E019011', 'monthly_salary_k': 10.2}, {'employee_id': 'E019012', 'monthly_salary_k': 10.7}, {'employee_id': 'E019013', 'monthly_salary_k': 9.1}, {'employee_id': 'E019015', 'monthly_salary_k': 6.4}].
+
+Statement 4: TRUE
+  - 4. No employees in the hr department have more than 3 projects active.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 5: TRUE
+  - 5. If an employee is in the operations department, then they have a performance rating of 4.1 or higher.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 6: TRUE
+  - 6. All employees with 11 or more years of experience have a monthly salary of $9.3k or more.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 7: FALSE
+  - 7. There exists at least one employee in the finance department with a performance rating of 4.0 or higher.
+  - Explanation: Found 3 violating rows. Violating rows: [{'employee_id': 'E019004', 'department': 'finance', 'performance_rating': 4.0}, {'employee_id': 'E019012', 'department': 'finance', 'performance_rating': 4.4}, {'employee_id': 'E019014', 'department': 'finance', 'performance_rating': 4.4}].
+
+Statement 8: FALSE
+  - 8. Most employees have a performance rating of 4.0 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E019002', 'performance_rating': 3.8}].
+
+Statement 9: TRUE
+  - 9. No employees with a performance rating of 4.3 have less than 3 projects active.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 10: FALSE
+  - 10. If an employee has a monthly salary of $10.1k or more, then they have 5 or more projects active.
+  - Explanation: Found 3 violating rows. Violating rows: [{'employee_id': 'E019005', 'monthly_salary_k': 10.1, 'projects_active': 4}, {'employee_id': 'E019011', 'monthly_salary_k': 10.2, 'projects_active': 3}, {'employee_id': 'E019012', 'monthly_salary_k': 10.7, 'projects_active': 4}].
+
+Statement 11: TRUE
+  - 11. All employees with 2 or fewer projects active have a performance rating of 3.8 or lower.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 12: FALSE
+  - 12. There exists at least one employee with a remote workday count of 13 or more.
+  - Explanation: Found 3 violating rows. Violating rows: [{'employee_id': 'E019007', 'remote_days_month': 13}, {'employee_id': 'E019011', 'remote_days_month': 13}, {'employee_id': 'E019014', 'remote_days_month': 14}].
+
+Statement 13: FALSE
+  - 13. Most employees have a remote workday count of 10 or less.
+  - Explanation: Found 6 violating rows. Violating rows: [{'employee_id': 'E019001', 'remote_days_month': 12}, {'employee_id': 'E019007', 'remote_days_month': 13}, {'employee_id': 'E019010', 'remote_days_month': 12}, {'employee_id': 'E019011', 'remote_days_month': 13}, {'employee_id': 'E019012', 'remote_days_month': 12}, {'employee_id': 'E019014', 'remote_days_month': 14}].
+
+Statement 14: TRUE
+  - 14. If an employee is in the engineering department, then they have a performance rating of 4.0 or higher.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 15: FALSE
+  - 15. All employees with a performance rating of 4.4 have 4 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E019009', 'performance_rating': 4.4, 'projects_active': 3}].
+
+Statement 16: FALSE
+  - 16. There exists at least one employee in the operations department with a remote workday count of 12 or more.
+  - Explanation: Found 2 violating rows. Violating rows: [{'employee_id': 'E019001', 'department': 'operations', 'remote_days_month': 12}, {'employee_id': 'E019010', 'department': 'operations', 'remote_days_month': 12}].
+
+Statement 17: TRUE
+  - 17. No employees with a performance rating of 4.1 have more than 6 projects active.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 18: FALSE
+  - 18. If an employee has 6 or more projects active, then they have a performance rating of 4.1 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E019007', 'projects_active': 6, 'performance_rating': 4.0}].
+
+Statement 19: FALSE
+  - 19. All employees with a monthly salary of $9.3k or more have 3 or fewer projects active.
+  - Explanation: Found 4 violating rows. Violating rows: [{'employee_id': 'E019004', 'monthly_salary_k': 10.1, 'projects_active': 5}, {'employee_id': 'E019005', 'monthly_salary_k': 10.1, 'projects_active': 4}, {'employee_id': 'E019008', 'monthly_salary_k': 10.7, 'projects_active': 5}, {'employee_id': 'E019012', 'monthly_salary_k': 10.7, 'projects_active': 4}].
+
+Statement 20: FALSE
+  - 20. Most employees have a performance rating of 4.3 or higher.
+  - Explanation: Found 7 violating rows. Violating rows: [{'employee_id': 'E019002', 'performance_rating': 3.8}, {'employee_id': 'E019003', 'performance_rating': 4.1}, {'employee_id': 'E019004', 'performance_rating': 4.0}, {'employee_id': 'E019006', 'performance_rating': 4.1}, {'employee_id': 'E019007', 'performance_rating': 4.0}, {'employee_id': 'E019008', 'performance_rating': 4.1}, {'employee_id': 'E019011', 'performance_rating': 4.1}].

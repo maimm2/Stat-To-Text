@@ -1,0 +1,20 @@
+1. All players in the table are either forwards, centers, or guards.
+2. There exists at least one forward in the table who has played more than 70 games.
+3. For all players with more than 70 games played, their minutes per game are greater than 25.
+4. Most players in the table have played fewer than 75 games.
+5. No player in the table has played fewer than 61 games and has a points per game average of less than 10.
+6. If a player is a center, then their rebounds per game average is greater than 7.
+7. There exists at least one guard in the table who has a points per game average of more than 16.
+8. For all players with an age of 29 or more, their games played are greater than 60.
+9. Most players in the table have an age of 28 or less.
+10. If a player is a forward, then their assists per game average is less than 7.
+11. There exists at least one player in the table who has played more than 70 games and has a points per game average of more than 16.
+12. For all players with a points per game average of more than 20, their age is less than 32.
+13. No player in the table has played more than 78 games and has a rebounds per game average of less than 8.
+14. If a player is a guard, then their minutes per game average is greater than 25.
+15. There exists at least one player in the table who has played fewer than 61 games and has a points per game average of more than 14.
+16. For all players with a minutes per game average of more than 30, their games played are greater than 60.
+17. Most players in the table have a points per game average of less than 17.
+18. If a player is a center, then their assists per game average is less than 7.
+19. There exists at least one player in the table who has played more than 70 games and has a rebounds per game average of more than 9.
+20. For all players with a rebounds per game average of more than 11, their age is less than 30.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All vehicles in the data have a distance traveled of less than 250 km.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one bus that traveled more than 150 km.
+  - Explanation: Found at least one bus that traveled more than 150 km.
+
+Statement 3: TRUE
+  - 3. Most trucks in the data have an average speed of less than 55 kph.
+  - Explanation: Most trucks have an average speed of less than 55 kph.
+
+Statement 4: TRUE
+  - 4. If a vehicle is a van, then its fuel used is greater than 20 liters.
+  - Explanation: No vans have fuel used of 20 liters or less.
+
+Statement 5: FALSE
+  - 5. No buses in the data have a delay of more than 25 minutes.
+  - Explanation: Found 0 buses with a delay of more than 25 minutes. Violating rows: [].
+
+Statement 6: FALSE
+  - 6. All vehicles that traveled in clear weather have an average speed of less than 60 kph.
+  - Explanation: Found 1 vehicles that traveled in clear weather with average speed of 60 kph or more. Violating rows: [{'weather': 'clear', 'avg_speed_kph': 62.4}].
+
+Statement 7: TRUE
+  - 7. There exists at least one truck that used more than 50 liters of fuel.
+  - Explanation: Found at least one truck that used more than 50 liters of fuel.
+
+Statement 8: TRUE
+  - 8. Most vehicles in the data have a delay of less than 20 minutes.
+  - Explanation: Most vehicles have a delay of less than 20 minutes.
+
+Statement 9: TRUE
+  - 9. If a vehicle is a bus, then its distance traveled is greater than 100 km.
+  - Explanation: No buses have a distance traveled of 100 km or less.
+
+Statement 10: TRUE
+  - 10. All vehicles that used more than 40 liters of fuel have a distance traveled of more than 150 km.
+  - Explanation: No vehicles that used more than 40 liters of fuel have a distance traveled of 150 km or less.
+
+Statement 11: FALSE
+  - 11. No vans in the data have an average speed of less than 50 kph.
+  - Explanation: Found 1 vans with an average speed of less than 50 kph. Violating rows: [{'vehicle_type': 'van', 'avg_speed_kph': 49.3}].
+
+Statement 12: TRUE
+  - 12. There exists at least one vehicle that traveled in windy weather.
+  - Explanation: Found at least one vehicle that traveled in windy weather.
+
+Statement 13: TRUE
+  - 13. Most trucks in the data have a fuel used of less than 40 liters.
+  - Explanation: Most trucks have a fuel used of less than 40 liters.
+
+Statement 14: FALSE
+  - 14. If a vehicle is a bus, then its average speed is greater than 50 kph.
+  - Explanation: Found 1 buses with an average speed of 50 kph or less. Violating rows: [{'vehicle_type': 'bus', 'avg_speed_kph': 49.3}].
+
+Statement 15: FALSE
+  - 15. All vehicles that have a delay of more than 15 minutes have a distance traveled of more than 100 km.
+  - Explanation: Found 1 vehicles with a delay of more than 15 minutes and a distance traveled of 100 km or less. Violating rows: [{'delay_minutes': 20, 'distance_km': 98.9}].
+
+Statement 16: TRUE
+  - 16. There exists at least one vehicle that used less than 10 liters of fuel.
+  - Explanation: Found at least one vehicle that used less than 10 liters of fuel.
+
+Statement 17: FALSE
+  - 17. No vehicles in the data have an average speed of more than 65 kph.
+  - Explanation: Found 0 vehicles with an average speed of more than 65 kph. Violating rows: [].
+
+Statement 18: TRUE
+  - 18. Most vehicles in the data have a fuel used of less than 30 liters.
+  - Explanation: Most vehicles have a fuel used of less than 30 liters.
+
+Statement 19: TRUE
+  - 19. If a vehicle is a truck, then its distance traveled is greater than 90 km.
+  - Explanation: No trucks have a distance traveled of 90 km or less.
+
+Statement 20: FALSE
+  - 20. All vehicles that traveled in rainy weather have a delay of less than 30 minutes.
+  - Explanation: Found 0 vehicles that traveled in rainy weather with a delay of 30 minutes or more. Violating rows: [].

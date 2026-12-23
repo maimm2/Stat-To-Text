@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All stores in the north region have an average customer satisfaction rating of 4.2 or less.
+  - Explanation: Found 2 violating rows. Violating rows: [{'region': 'north', 'customer_satisfaction': 3.7}, {'region': 'north', 'customer_satisfaction': 4.2}, {'region': 'north', 'customer_satisfaction': 4.7}, {'region': 'north', 'customer_satisfaction': 4.2}, {'region': 'north', 'customer_satisfaction': 4.3}].
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the west region with monthly sales over 160k.
+  - Explanation: Found at least one applicable row.
+
+Statement 3: TRUE
+  - 3. Most stores with staff counts over 20 have customer satisfaction ratings of 4.0 or higher.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 4: TRUE
+  - 4. If a store is in the south region, then its average basket size is between 49 and 58.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 5: TRUE
+  - 5. No store in the east region has a staff count of less than 12.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 6: FALSE
+  - 6. All stores with monthly sales over 150k have an average basket size of 50 or more.
+  - Explanation: Found 2 violating rows. Violating rows: [{'monthly_sales_k': 163.2, 'avg_basket_size': 49.9}, {'monthly_sales_k': 156.5, 'avg_basket_size': 49.0}].
+
+Statement 7: TRUE
+  - 7. There exists at least one store in the north region with a customer satisfaction rating of 4.7.
+  - Explanation: Found at least one applicable row.
+
+Statement 8: TRUE
+  - 8. Most stores with average basket sizes over 60 have staff counts of 12 or more.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 9: TRUE
+  - 9. If a store has a staff count of 25 or more, then its monthly sales are over 140k.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 10: FALSE
+  - 10. All stores in the west region have an average customer satisfaction rating of 4.0 or higher.
+  - Explanation: Found 2 violating rows. Violating rows: [{'region': 'west', 'customer_satisfaction': 3.7}, {'region': 'west', 'customer_satisfaction': 4.0}, {'region': 'west', 'customer_satisfaction': 3.7}, {'region': 'west', 'customer_satisfaction': 4.3}].
+
+Statement 11: TRUE
+  - 11. There exists at least one store in the south region with a staff count of 22 or more.
+  - Explanation: Found at least one applicable row.
+
+Statement 12: TRUE
+  - 12. Most stores with customer satisfaction ratings of 4.2 or higher have staff counts of 12 or more.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 13: TRUE
+  - 13. If a store is in the east region, then its monthly sales are over 140k.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 14: TRUE
+  - 14. No store with a staff count of less than 10 has monthly sales over 150k.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 15: TRUE
+  - 15. All stores with average basket sizes of 50 or less have staff counts of 15 or more.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one store in the north region with a staff count of 17 or more.
+  - Explanation: Found at least one applicable row.
+
+Statement 17: TRUE
+  - 17. Most stores with monthly sales over 120k have customer satisfaction ratings of 3.9 or higher.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 18: TRUE
+  - 18. If a store has a customer satisfaction rating of 4.7, then it is in the north or south region.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 19: FALSE
+  - 19. All stores with staff counts of 12 or more have average basket sizes of 50 or more.
+  - Explanation: Found 3 violating rows. Violating rows: [{'staff_count': 23, 'avg_basket_size': 49.9}, {'staff_count': 25, 'avg_basket_size': 49.0}, {'staff_count': 15, 'avg_basket_size': 49.6}].
+
+Statement 20: TRUE
+  - 20. There exists at least one store in the west region with a staff count of 23 or more.
+  - Explanation: Found at least one applicable row.

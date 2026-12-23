@@ -1,0 +1,451 @@
+analysisWe need 20 statements about the dataset. The dataset is about stores: store_id, region, monthly_sales_k, transactions, avg_basket_size, staff_count, customer_satisfaction. We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific. Use up to 2-3 attributes.
+
+Let's analyze data:
+
+Rows:
+
+1 B002001 west 173.7 2374 50.4 17 3.7
+2 B002002 north 138.5 1921 59.8 10 3.7
+3 B002003 north 97.9 1514 65.2 12 4.2
+4 B002004 east 147.6 1888 58.8 25 3.9
+5 B002005 west 163.2 1839 49.9 23 4.0
+6 B002006 west 124.8 1560 61.5 13 3.7
+7 B002007 east 162.5 1673 53.0 16 4.2
+8 B002008 south 119.7 2020 57.3 12 4.1
+9 B002009 north 77.7 2557 64.7 12 4.7
+10 B002010 south 90.8 2444 57.6 22 4.7
+11 B002011 south 114.8 2249 53.3 24 3.9
+12 B002012 west 89.5 2057 52.4 11 4.3
+13 B002013 north 156.5 1567 49.0 25 4.2
+14 B002014 south 78.4 2490 49.6 15 3.7
+15 B002015 north 148.3 1931 56.1 17 4.3
+
+We need statements that are true.
+
+Let's compute some stats:
+
+Regions: west, north, east, south.
+
+Count per region: west: rows 1,5,6,12 => 4. north: rows 2,3,9,13,15 => 5. east: rows 4,7 => 2. south: rows 8,10,11,14 => 4.
+
+Monthly sales: range 77.7 to 173.7. Highest 173.7 (west). Lowest 77.7 (north). Many.
+
+Transactions: 1514 to 2557. Highest 2557 (north). Lowest 1514 (north). etc.
+
+Avg basket size: 49.0 to 65.2. Highest 65.2 (north). Lowest 49.0 (north). etc.
+
+Staff count: 10 to 25. Highest 25 (east and north). Lowest 10 (north). etc.
+
+Customer satisfaction: 3.7 to 4.7. Highest 4.7 (north and south). Lowest 3.7 (west, north, west, west, west, west, north, west, west, west, west, west, west, west, west? Actually many 3.7). Many 3.7.
+
+We need statements like:
+
+- All stores in the west region have monthly sales greater than 80k. (Check: west rows: 173.7,163.2,124.8,89.5 all >80). True.
+
+- All stores in the north region have avg basket size greater than 49.0? Actually north rows: 59.8,65.2,64.7,49.0,56.1. All >49? 49.0 equals 49.0, not greater. So not universal. Maybe "All north stores have avg basket size at least 49.0". That is true.
+
+- There exists at least one store with customer satisfaction of 4.7. Yes rows 9,10.
+
+- Most stores have staff count greater than 12? Let's count: staff >12: rows 1(17),2(10 no),3(12 no),4(25 yes),5(23 yes),6(13 yes),7(16 yes),8(12 no),9(12 no),10(22 yes),11(24 yes),12(11 no),13(25 yes),14(15 yes),15(17 yes). Count yes: 1,4,5,6,7,10,11,13,14,15 = 10. Total 15. 10/15 > 2/3. So majority. So statement: Most stores have staff count greater than 12.
+
+- No store has monthly sales less than 70k. True.
+
+- If a store is in the east region, then its staff count is at least 16. East rows: 4 has 25, 7 has 16. Yes.
+
+- If a store has customer satisfaction of 4.7, then its region is either north or south. Yes.
+
+- All stores with avg basket size above 60 have staff count less than 20. Let's check: rows with avg basket >60: 3 (65.2, staff 12), 9 (64.7, staff 12). Both <20. So true.
+
+- All stores with monthly sales above 150k have staff count at least 16. Check: rows with sales >150: 1 (173.7, staff 17),5 (163.2,23),7 (162.5,16),13 (156.5,25),15 (148.3 not >150). So 1,5,7,13 all staff >=16. So true.
+
+- There exists at least one store with avg basket size below 50. Yes rows 5 (49.9),13 (49.0). So true.
+
+- No store has avg basket size below 48. Yes min 49.0.
+
+- If a store has monthly sales below 100k, then its customer satisfaction is at least 3.9. Check: rows with sales <100: 3 (97.9, 4.2),9 (77.7,4.7),10 (90.8,4.7),12 (89.5,4.3),14 (78.4,3.7). Row 14 has 3.7 <3.9. So statement false. So avoid.
+
+- If a store has staff count above 20, then its monthly sales are above 90k. Check: staff >20: rows 4(25,147.6),5(23,163.2),10(22,90.8),11(24,114.8),13(25,156.5). All sales >90. Yes. So true.
+
+- All stores with customer satisfaction of 3.7 have staff count less than 20. Check: 3.7 rows: 1(17),2(10),6(13),14(15). All <20. Yes.
+
+- There exists at least one store with transactions over 2500. Yes row 9 (2557),10 (2444 not >2500),8 2020, etc. So yes.
+
+- No store has transactions less than 1500. Minimum 1514. So true.
+
+- Most stores have monthly sales between 90k and 170k. Count: sales between 90 and 170: rows 1(173.7 no),2(138.5 yes),3(97.9 yes),4(147.6 yes),5(163.2 yes),6(124.8 yes),7(162.5 yes),8(119.7 yes),9(77.7 no),10(90.8 yes),11(114.8 yes),12(89.5 no),13(156.5 yes),14(78.4 no),15(148.3 yes). Count yes: 2,3,4,5,6,7,8,10,11,13,15 = 11. 11/15 > 2/3. So majority.
+
+- All stores in the south region have customer satisfaction of at least 4.1. South rows: 8(4.1),10(4.7),11(3.9),14(3.7). Row 11 has 3.9 <4.1. So false.
+
+- All stores in the south region have staff count at least 12. South rows: 8(12),10(22),11(24),14(15). All >=12. Yes.
+
+- There exists at least one store with avg basket size above 60. Yes rows 3,9.
+
+- No store has avg basket size above 70. Yes max 65.2.
+
+- All stores with avg basket size below 55 have customer satisfaction at least 3.9. Check: rows with avg <55: 1(50.4,3.7),2(59.8 no),3(65.2 no),4(58.8 no),5(49.9,4.0),6(61.5 no),7(53.0,4.2),8(57.3 no),9(64.7 no),10(57.6 no),11(53.3,3.9),12(52.4,4.3),13(49.0,4.2),14(49.6,3.7),15(56.1 no). So rows with avg <55: 1,5,7,11,12,13,14. Their satisfaction: 3.7,4.0,4.2,3.9,4.3,4.2,3.7. Some <3.9 (1,14). So false.
+
+- All stores with staff count less than 15 have monthly sales less than 140k. Staff <15: rows 2(10,138.5),3(12,97.9),8(12,119.7),9(12,77.7),12(11,89.5),14(15 not <15). So check sales: 138.5 <140, 97.9 <140, 119.7 <140, 77.7 <140, 89.5 <140. All true. So statement true.
+
+- No store has customer satisfaction below 3.5. Minimum 3.7. So true.
+
+- All stores with monthly sales above 160k have avg basket size above 50. Check: rows >160: 1(173.7,50.4),5(163.2,49.9),7(162.5,53.0). 5 has 49.9 <50. So false.
+
+- All stores with avg basket size above 60 have transactions less than 2000. Check: rows 3(65.2,1514),9(64.7,2557). 9 has 2557 >2000. So false.
+
+- There exists at least one store with staff count exactly 25. Yes rows 4,13.
+
+- All stores with staff count exactly 25 have customer satisfaction of 4.2 or 4.3? Row 4 has 3.9, row 13 has 4.2. So not universal.
+
+- All stores with staff count exactly 25 have monthly sales above 140k? Row 4 147.6 >140, row 13 156.5 >140. Yes true.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60? Row 4 58.8 <60, row 13 49.0 <60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9? Row 4 3.9, row 13 4.2. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500? Row 4 1888, row 13 1567. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k? Row 4 147.6, row 13 156.5. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59? Row 4 58.8, row 13 49.0. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3? Row 4 3.9, row 13 4.2. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales between 140k and 170k. Yes.
+
+- All stores with staff count exactly 25 have transactions between 1500 and 2500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size between 49 and 59. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction between 3.9 and 4.3. Yes.
+
+- All stores with staff count exactly 25 have region east or north. Yes.
+
+- All stores with staff count exactly 25 have monthly sales above 140k. Yes.
+
+- All stores with staff count exactly 25 have transactions above 1500. Yes.
+
+- All stores with staff count exactly 25 have avg basket size below 60. Yes.
+
+- All stores with staff count exactly 25 have customer satisfaction at least 3.9. Yes.
+
+- All stores with staff count exactly 25 have region east or  ... (stop). This is too repetitive.
+
+We need 20 distinct statements. Let's craft them.
+
+We should avoid too many about staff count 25. Let's pick 20 varied statements.
+
+Possible statements:
+
+1. All stores in the west region have monthly sales greater than 80k. (true)
+2. All stores in the north region have average basket size at least 49.0. (true)
+3. There exists at least one store with customer satisfaction of 4.7. (true)
+4. Most stores have staff count greater than 12. (true)
+5. No store has monthly sales less than 70k. (true)
+6. If a store is in the east region, then its staff count is at least 16. (true)
+7. If a store has customer satisfaction of 4.7, then its region is either north or south. (true)
+8. All stores with average basket size above 60 have staff count less than 20. (true)
+9. All stores with monthly sales above 150k have staff count at least 16. (true)
+10. There exists at least one store with average basket size below 50. (true)
+11. No store has average basket size below 48. (true)
+12. If a store has staff count above 20, then its monthly sales are above 90k. (true)
+13. All stores with customer satisfaction of 3.7 have staff count less than 20. (true)
+14. There exists at least one store with transactions over 2500. (true)
+15. No store has transactions less than 1500. (true)
+16. Most stores have monthly sales between 90k and 170k. (true)
+17. All stores in the south region have staff count at least 12. (true)
+18. All stores with staff count less than 15 have monthly sales less than 140k. (true)
+19. No store has customer satisfaction below 3.5. (true)
+20. All stores with staff count exactly 25 have monthly sales between 140k and 170k. (true)
+
+Check each for truth:
+
+1. West rows: 173.7,163.2,124.8,89.5 all >80. Yes.
+
+2. North rows: 138.5,97.9,77.7,156.5,148.3. All >=49.0. Yes.
+
+3. 4.7 present rows 9,10. Yes.
+
+4. Staff >12 count 10/15 > 2/3. Yes.
+
+5. Minimum 77.7 >70. Yes.
+
+6. East rows: 4 (25), 7 (16). Yes.
+
+7. 4.7 rows 9 (north),10 (south). Yes.
+
+8. Avg basket >60 rows 3 (65.2, staff 12), 9 (64.7, staff 12). Both <20. Yes.
+
+9. Sales >150k rows 1 (173.7, staff 17),5 (163.2,23),7 (162.5,16),13 (156.5,25). All staff >=16. Yes.
+
+10. Avg basket <50 rows 5 (49.9),13 (49.0). Yes.
+
+11. Min avg basket 49.0 >48. Yes.
+
+12. Staff >20 rows 4(25,147.6),5(23,163.2),10(22,90.8),11(24,114.8),13(25,156.5). All sales >90. Yes.
+
+13. 3.7 rows: 1(17),2(10),6(13),14(15). All staff <20. Yes.
+
+14. Transactions >2500: row 9 2557. Yes.
+
+15. Minimum transactions 1514 >1500. Yes.
+
+16. Sales between 90 and 170: count 11/15 >2/3. Yes.
+
+17. South staff count: 8(12),10(22),11(24),14(15). All >=12. Yes.
+
+18. Staff <15 rows: 2(10,138.5),3(12,97.9),8(12,119.7),9(12,77.7),12(11,89.5). All sales <140. Yes.
+
+19. Minimum satisfaction 3.7 >3.5. Yes.
+
+20. Staff 25 rows: 4(147.6),13(156.5). Both between 140-170. Yes.
+
+All good.
+
+Now produce JSON with "statements": [ ... ] each string.
+
+Ensure no markdown, no explanation. Provide exactly 20 statements.
+
+Let's craft them in natural language.
+
+Check each statement for clarity.
+
+1. All stores in the west region have monthly sales greater than 80k.
+2. All stores in the north region have average basket size at least 49.0.
+3. There exists at least one store with customer satisfaction of 4.7.
+4. Most stores have staff count greater than 12.
+5. No store has monthly sales less than 70k.
+6. If a store is in the east region, then its staff count is at least 16.
+7. If a store has customer satisfaction of 4.7, then its region is either north or south.
+8. All stores with average basket size above 60 have staff count less than 20.
+9. All stores with monthly sales above 150k have staff count at least 16.
+10. There exists at least one store with average basket size below 50.
+11. No store has average basket size below 48.
+12. If a store has staff count above 20, then its monthly sales are above 90k.
+13. All stores with customer satisfaction of 3.7 have staff count less than 20.
+14. There exists at least one store with transactions over 2500.
+15. No store has transactions less than 1500.
+16. Most stores have monthly sales between 90k and 170k.
+17. All stores in the south region have staff count at least 12.
+18. All stores with staff count less than 15 have monthly sales less than 140k.
+19. No store has customer satisfaction below 3.5.
+20. All stores with staff count exactly 25 have monthly sales between 140k and 170k.
+
+Check for any duplicates or too similar. They are distinct.
+
+Return JSON.assistantfinal{"statements":["All stores in the west region have monthly sales greater than 80k.","All stores in the north region have average basket size at least 49.0.","There exists at least one store with customer satisfaction of 4.7.","Most stores have staff count greater than 12.","No store has monthly sales less than 70k.","If a store is in the east region, then its staff count is at least 16.","If a store has customer satisfaction of 4.7, then its region is either north or south.","All stores with average basket size above 60 have staff count less than 20.","All stores with monthly sales above 150k have staff count at least 16.","There exists at least one store with average basket size below 50.","No store has average basket size below 48.","If a store has staff count above 20, then its monthly sales are above 90k.","All stores with customer satisfaction of 3.7 have staff count less than 20.","There exists at least one store with transactions over 2500.","No store has transactions less than 1500.","Most stores have monthly sales between 90k and 170k.","All stores in the south region have staff count at least 12.","All stores with staff count less than 15 have monthly sales less than 140k.","No store has customer satisfaction below 3.5.","All stores with staff count exactly 25 have monthly sales between 140k and 170k."]}

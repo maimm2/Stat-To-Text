@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All stores in the north region have a monthly sales value of over 86.4 thousand.
+  - Explanation: Found 6 violating rows. Violating rows: [{'region': 'north', 'monthly_sales_k': 114.7}, {'region': 'north', 'monthly_sales_k': 147.2}, {'region': 'north', 'monthly_sales_k': 123.6}, {'region': 'north', 'monthly_sales_k': 170.2}, {'region': 'north', 'monthly_sales_k': 155.0}, {'region': 'north', 'monthly_sales_k': 86.4}].
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the west region with a customer satisfaction rating of 4.7.
+  - Explanation: Found at least one applicable row.
+
+Statement 3: TRUE
+  - 3. Most stores in the west region have a staff count of 20 or less.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 4: TRUE
+  - 4. If a store is in the east region, then its monthly sales value is over 170 thousand.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 5: TRUE
+  - 5. No store in the north region has a customer satisfaction rating below 3.6.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 6: TRUE
+  - 6. All stores with a staff count of 25 or more are located in the west or north region.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one store in the west region with an average basket size of over 66.
+  - Explanation: Found at least one applicable row.
+
+Statement 8: TRUE
+  - 8. Most stores in the north region have a monthly sales value of over 114 thousand.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 9: TRUE
+  - 9. If a store has a customer satisfaction rating of 4.8, then it is located in the west region.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 10: TRUE
+  - 10. All stores with a monthly sales value of over 170 thousand have a staff count of 17 or more.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one store in the north region with a transactions count of over 2000.
+  - Explanation: Found at least one applicable row.
+
+Statement 12: TRUE
+  - 12. No store in the west region has a customer satisfaction rating below 3.6.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 13: TRUE
+  - 13. Most stores in the west region have an average basket size of over 48.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 14: TRUE
+  - 14. If a store is in the south region, then its monthly sales value is below 95 thousand.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 15: TRUE
+  - 15. All stores with a staff count of 15 or less are located in the north or west region.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one store in the west region with a monthly sales value of over 140 thousand.
+  - Explanation: Found at least one applicable row.
+
+Statement 17: FALSE
+  - 17. Most stores in the north region have a customer satisfaction rating of 4.3 or higher.
+  - Explanation: Found 6 violating rows. Violating rows: [{'region': 'north', 'customer_satisfaction': 4.3}, {'region': 'north', 'customer_satisfaction': 4.6}, {'region': 'north', 'customer_satisfaction': 3.6}, {'region': 'north', 'customer_satisfaction': 4.0}, {'region': 'north', 'customer_satisfaction': 4.6}, {'region': 'north', 'customer_satisfaction': 3.8}].
+
+Statement 18: FALSE
+  - 18. If a store has a transactions count of over 2000, then its monthly sales value is over 110 thousand.
+  - Explanation: Found 1 violating rows. Violating rows: [{'transactions': 2152, 'monthly_sales_k': 110.0}].
+
+Statement 19: FALSE
+  - 19. All stores with an average basket size of over 64 are located in the south or west region.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'north', 'avg_basket_size': 67.0}].
+
+Statement 20: TRUE
+  - 20. There exists at least one store in the north region with a customer satisfaction rating of 4.6.
+  - Explanation: Found at least one applicable row.

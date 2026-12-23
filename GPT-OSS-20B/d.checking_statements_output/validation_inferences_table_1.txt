@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with diagnosis asthma have age between 28 and 46.
+  - Explanation: All 2 asthma patients are aged 28-46.
+
+Statement 2: TRUE
+  - 2. There exists at least one patient with diagnosis hypertension whose systolic blood pressure is below 120.
+  - Explanation: Found 1 hypertension patients with systolic BP < 120.
+
+Statement 3: TRUE
+  - 3. Most patients with diagnosis arthritis have BMI greater than 30.
+  - Explanation: 66.7% of arthritis patients have BMI > 30.
+
+Statement 4: TRUE
+  - 4. No patient with diagnosis migraine has cholesterol less than 200 mg/dl.
+  - Explanation: No migraine patient has cholesterol < 200.
+
+Statement 5: TRUE
+  - 5. If a patient is a smoker, then their BMI is less than 34.
+  - Explanation: All 5 smokers have BMI < 34.
+
+Statement 6: TRUE
+  - 6. All patients with age over 70 have systolic BP less than 140.
+  - Explanation: All 3 patients over 70 have systolic BP < 140.
+
+Statement 7: TRUE
+  - 7. There exists at least one patient with BMI less than 25.
+  - Explanation: Found 2 patients with BMI < 25.
+
+Statement 8: TRUE
+  - 8. Most patients with diagnosis diabetes have systolic BP greater than 140.
+  - Explanation: 75.0% of diabetes patients have systolic BP > 140.
+
+Statement 9: TRUE
+  - 9. All patients with diagnosis arthritis have diastolic BP less than 95.
+  - Explanation: All 6 arthritis patients have diastolic BP < 95.
+
+Statement 10: TRUE
+  - 10. If a patient has BMI over 33, then their age is less than 60.
+  - Explanation: All 4 patients with BMI > 33 have age < 60.
+
+Statement 11: TRUE
+  - 11. All patients with diagnosis migraine are older than 50.
+  - Explanation: All 2 migraine patients are older than 50.
+
+Statement 12: TRUE
+  - 12. There exists at least one patient with systolic BP between 120 and 130.
+  - Explanation: Found 6 patients with systolic BP between 120 and 130.
+
+Statement 13: TRUE
+  - 13. No patient with cholesterol over 240 is a smoker.
+  - Explanation: No patient with cholesterol > 240 is a smoker.
+
+Statement 14: TRUE
+  - 14. If a patient has age between 25 and 35, then their BMI is at least 26.
+  - Explanation: All 2 patients aged 25-35 have BMI >= 26.
+
+Statement 15: TRUE
+  - 15. All patients with diagnosis diabetes have cholesterol less than 240.
+  - Explanation: All 4 diabetes patients have cholesterol < 240.
+
+Statement 16: TRUE
+  - 16. There exists at least one patient with diastolic BP above 90.
+  - Explanation: Found 3 patients with diastolic BP > 90.
+
+Statement 17: TRUE
+  - 17. Most patients with diagnosis arthritis have a smoker status of no.
+  - Explanation: 66.7% of arthritis patients have smoker status 'no'.
+
+Statement 18: TRUE
+  - 18. If a patient has diagnosis diabetes, then their age is less than 70.
+  - Explanation: All 4 diabetes patients have age < 70.
+
+Statement 19: TRUE
+  - 19. There exists at least one patient with BMI over 34.
+  - Explanation: Found 1 patients with BMI > 34.
+
+Statement 20: TRUE
+  - 20. All patients with diagnosis hypertension have cholesterol greater than 200.
+  - Explanation: All 1 hypertension patients have cholesterol > 200.

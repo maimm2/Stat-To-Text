@@ -1,0 +1,20 @@
+1. All students in the table are between 9 and 12 grade levels.
+2. There exists at least one student in the table who is a club member.
+3. For all students with a test score of 76 or less, their attendance rate is 88.3 or higher.
+4. Most students in the table have a study hours per week of 2.3 or less.
+5. No students in the table have a test score of 100.
+6. If a student is in 9th grade, then their study hours per week are 2.3 or less.
+7. All students who are club members have a test score of 67 or less.
+8. There exists at least one student in the table who is not a club member.
+9. For all students with a test score of 94 or higher, their attendance rate is 87.4 or higher.
+10. Most students in the table have a test score of 76 or less.
+11. If a student is in 10th or 11th grade, then their study hours per week are 9.2 or more.
+12. All students who are in 9th grade have a study hours per week of 2.3 or less.
+13. There exists at least one student in the table who is in 12th grade.
+14. For all students with a study hours per week of 10.3 or more, their test score is 85 or higher.
+15. No students in the table have a study hours per week of 18 or more.
+16. If a student is a club member, then their test score is 67 or less.
+17. All students who are in 10th or 11th grade have a study hours per week of 9.2 or more.
+18. There exists at least one student in the table who is not in 9th grade.
+19. For all students with a test score of 97 or higher, their attendance rate is 93.9 or higher.
+20. Most students in the table have a study hours per week of 2.3 or less.

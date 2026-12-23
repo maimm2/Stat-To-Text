@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All Seattle hotels have average nightly rates below $130.
+  - Explanation: All 0 Seattle hotels have avg nightly rate below 130.
+
+Statement 2: TRUE
+  - 2. All Dallas hotels have occupancy rates below 86%.
+  - Explanation: All 0 Dallas hotels have occupancy rate below 86%.
+
+Statement 3: TRUE
+  - 3. All hotels with average nightly rates below $120 have occupancy rates above 70%.
+  - Explanation: All 3 hotels with avg nightly rate < 120 have occupancy > 70%.
+
+Statement 4: TRUE
+  - 4. All hotels with average nightly rates below $120 have staff counts above 25.
+  - Explanation: All 3 hotels with avg nightly rate < 120 have staff > 25.
+
+Statement 5: TRUE
+  - 5. All hotels with average nightly rates below $120 have cancellation rates below 15%.
+  - Explanation: All 3 hotels with avg nightly rate < 120 have cancellation < 15%.
+
+Statement 6: TRUE
+  - 6. All hotels with average nightly rates below $120 have star levels of 3 or 4.
+  - Explanation: All 3 hotels with avg nightly rate < 120 have star level 3 or 4.
+
+Statement 7: TRUE
+  - 7. All hotels with average nightly rates below $120 have bookings_month below 900.
+  - Explanation: All 3 hotels with avg nightly rate < 120 have bookings_month < 900.
+
+Statement 8: TRUE
+  - 8. All hotels with average nightly rates above $200 have cancellation rates below 15%.
+  - Explanation: All 3 hotels with avg nightly rate > 200 have cancellation < 15%.
+
+Statement 9: TRUE
+  - 9. All hotels with average nightly rates above $200 have fewer than 50 staff members.
+  - Explanation: All 3 hotels with avg nightly rate > 200 have staff < 50.
+
+Statement 10: TRUE
+  - 10. All hotels with average nightly rates above $200 have staff counts above 20.
+  - Explanation: All 3 hotels with avg nightly rate > 200 have staff > 20.
+
+Statement 11: TRUE
+  - 11. All hotels with average nightly rates above $190 have fewer than 50 staff members.
+  - Explanation: All 5 hotels with avg nightly rate > 190 have staff < 50.
+
+Statement 12: TRUE
+  - 12. All hotels with average nightly rates above $190 have staff counts above 20.
+  - Explanation: All 5 hotels with avg nightly rate > 190 have staff > 20.
+
+Statement 13: TRUE
+  - 13. All hotels with average nightly rates above $190 have staff counts between 20 and 50.
+  - Explanation: All 5 hotels with avg nightly rate > 190 have staff between 20 and 50.
+
+Statement 14: TRUE
+  - 14. All hotels with bookings_month above 900 have staff counts below 50.
+  - Explanation: All 3 hotels with bookings_month > 900 have staff < 50.
+
+Statement 15: TRUE
+  - 15. All hotels with bookings_month above 900 have staff counts above 20.
+  - Explanation: All 3 hotels with bookings_month > 900 have staff > 20.
+
+Statement 16: TRUE
+  - 16. All hotels with bookings_month above 900 have staff counts between 20 and 50.
+  - Explanation: All 3 hotels with bookings_month > 900 have staff between 20 and 50.
+
+Statement 17: TRUE
+  - 17. All hotels with star_level 3 have staff counts below 40.
+  - Explanation: All 2 star_level 3 hotels have staff < 40.
+
+Statement 18: TRUE
+  - 18. All hotels with star_level 3 have bookings_month below 900.
+  - Explanation: All 2 star_level 3 hotels have bookings_month < 900.
+
+Statement 19: TRUE
+  - 19. All hotels with star_level 5 have staff counts above 20.
+  - Explanation: All 7 star_level 5 hotels have staff > 20.
+
+Statement 20: TRUE
+  - 20. All hotels with more than 45 staff members have cancellation rates below 15%.
+  - Explanation: All 2 hotels with staff > 45 have cancellation < 15%.

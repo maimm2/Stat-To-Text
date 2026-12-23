@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 5-star hotels have an average nightly rate of at least $135.5.
+  - Explanation: All 6 5-star hotels have avg nightly rate ≥ 135.5.
+
+Statement 2: FALSE
+  - 2. No 3-star hotel has an average nightly rate exceeding $200.
+  - Explanation: 1 3-star hotels exceed 200 (rates: 212.4).
+
+Statement 3: TRUE
+  - 3. Among 5-star hotels, the Boston hotel (HT075012) has the highest occupancy rate of 82.7%.
+  - Explanation: HT075012 occupancy 82.7% is the maximum among 5-star hotels.
+
+Statement 4: TRUE
+  - 4. Most hotels have a cancellation rate below 12%.
+  - Explanation: 8 of 15 hotels (53.3%) have cancellation <12%.
+
+Statement 5: TRUE
+  - 5. All hotels in Austin have a staff count of at least 28.
+  - Explanation: All 0 Austin hotels meet staff ≥28.
+
+Statement 6: FALSE
+  - 6. At least one Portland hotel has an occupancy rate above 70%.
+  - Explanation: No Portland hotel exceeds 70% occupancy.
+
+Statement 7: TRUE
+  - 7. The Chicago 5-star hotel (HT075010) has a higher average nightly rate ($147.7) than the Chicago 4-star hotel (HT075011) which has $138.5.
+  - Explanation: HT075010 rate 147.7 > HT075011 rate 138.5 as expected.
+
+Statement 8: TRUE
+  - 8. All hotels with an occupancy rate above 80% have a cancellation rate below 15%.
+  - Explanation: All 3 hotels with occupancy >80% have cancellation <15%.
+
+Statement 9: TRUE
+  - 9. The Miami hotel (HT075009) has the lowest number of bookings per month (641) among all hotels.
+  - Explanation: HT075009 bookings 641 is the minimum.
+
+Statement 10: FALSE
+  - 10. The average nightly rate of Boston hotels is $187.7.
+  - Explanation: No Boston hotels found.
+
+Statement 11: TRUE
+  - 11. All 4-star hotels have an occupancy rate below 77%.
+  - Explanation: All 2 4-star hotels have occupancy <77%.
+
+Statement 12: TRUE
+  - 12. All hotels with a staff count of 30 have an occupancy rate above 65%.
+  - Explanation: All 4 hotels with staff=30 have occupancy >65%.
+
+Statement 13: TRUE
+  - 13. The hotel with the highest average nightly rate is the Boston 5-star hotel (HT075012) at $216.4.
+  - Explanation: HT075012 rate 216.4 matches the maximum 216.4.
+
+Statement 14: FALSE
+  - 14. There exists at least one hotel in Phoenix with a cancellation rate above 12%.
+  - Explanation: No Phoenix hotel exceeds 12% cancellation.
+
+Statement 15: TRUE
+  - 15. Most 5-star hotels have an occupancy rate above 70%.
+  - Explanation: 5 of 6 5-star hotels have occupancy >70% (83.3%).
+
+Statement 16: FALSE
+  - 16. Both the Dallas and Miami hotels have a star level of 3.
+  - Explanation: Dallas or Miami hotel not found.
+
+Statement 17: TRUE
+  - 17. No hotel in Austin has a cancellation rate below 10%.
+  - Explanation: All 0 Austin hotels have cancellation ≥10%.
+
+Statement 18: TRUE
+  - 18. If a hotel has a star level of 5, then its bookings per month are at least 640.
+  - Explanation: All 6 5-star hotels have bookings ≥640.
+
+Statement 19: FALSE
+  - 19. The combined staff count of Chicago hotels is 84.
+  - Explanation: Combined staff = 0.
+
+Statement 20: FALSE
+  - 20. The average occupancy rate of Phoenix hotels is 71.55%.
+  - Explanation: No Phoenix hotels found.

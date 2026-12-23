@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. For all arthritis patients, systolic blood pressure is between 114 and 124 mmHg.
+  - Explanation: All 4 arthritis patients have systolic BP in [114,124].
+
+Statement 2: TRUE
+  - 2. There exists at least one patient with cholesterol above 230 mg/dL.
+  - Explanation: Found 2 patient(s) with cholesterol > 230.
+
+Statement 3: TRUE
+  - 3. Most patients in the table are smokers.
+  - Explanation: 8/15 patients are smokers (53.3%).
+
+Statement 4: TRUE
+  - 4. No diabetes patient has a diastolic blood pressure greater than 84 mmHg.
+  - Explanation: All 2 diabetes patients have diastolic BP ≤ 84.
+
+Statement 5: TRUE
+  - 5. If a patient is a smoker, then their cholesterol is at least 167 mg/dL.
+  - Explanation: All 8 smokers have cholesterol ≥ 167.
+
+Statement 6: TRUE
+  - 6. For all patients aged 22, the diagnosis is migraine.
+  - Explanation: All 1 patients aged 22 are diagnosed with migraine.
+
+Statement 7: TRUE
+  - 7. There exists at least one migraine patient with a systolic blood pressure of 150 mmHg.
+  - Explanation: Found 1 migraine patient(s) with systolic BP = 150.
+
+Statement 8: TRUE
+  - 8. All hypertension patients have a systolic blood pressure above 140 mmHg.
+  - Explanation: All 2 hypertension patients have systolic BP > 140.
+
+Statement 9: TRUE
+  - 9. No smoker has a BMI less than 21.
+  - Explanation: All 8 smokers have BMI ≥ 21.
+
+Statement 10: TRUE
+  - 10. If a patient is diagnosed with asthma, then their cholesterol is below 200 mg/dL.
+  - Explanation: All 2 asthma patients have cholesterol < 200.
+
+Statement 11: TRUE
+  - 11. All patients older than 70 have a diagnosis of diabetes.
+  - Explanation: All 2 patients >70 are diagnosed with diabetes.
+
+Statement 12: TRUE
+  - 12. There exists at least one patient with a BMI over 30 who is not a smoker.
+  - Explanation: Found 2 patient(s) with BMI > 30 and not smokers.
+
+Statement 13: TRUE
+  - 13. All migraine patients have a systolic blood pressure of at least 114 mmHg.
+  - Explanation: All 5 migraine patients have systolic BP ≥ 114.
+
+Statement 14: TRUE
+  - 14. All patients with a cholesterol level of 167 mg/dL have a diagnosis of hypertension or migraine.
+  - Explanation: All 2 patients with cholesterol 167 have correct diagnoses.
+
+Statement 15: TRUE
+  - 15. If a patient’s BMI is between 24 and 26, then they are a smoker.
+  - Explanation: All 3 patients with BMI 24‑26 are smokers.
+
+Statement 16: TRUE
+  - 16. All patients with a diastolic blood pressure of 85 mmHg have a diagnosis of asthma or migraine.
+  - Explanation: All 2 patients with diastolic BP 85 have correct diagnoses.
+
+Statement 17: TRUE
+  - 17. No patient with a systolic blood pressure of 114 mmHg has a diagnosis of diabetes.
+  - Explanation: All 2 patients with systolic BP 114 are not diabetic.
+
+Statement 18: TRUE
+  - 18. All patients with cholesterol above 230 mg/dL have a diagnosis of arthritis or migraine.
+  - Explanation: All 2 high‑cholesterol patients have correct diagnoses.
+
+Statement 19: TRUE
+  - 19. If a patient is older than 60, then their systolic blood pressure is at least 117 mmHg.
+  - Explanation: All 6 patients >60 have systolic BP ≥ 117.
+
+Statement 20: TRUE
+  - 20. All patients with a BMI under 23 have a diagnosis of arthritis or migraine.
+  - Explanation: All 4 patients with BMI <23 have correct diagnoses.

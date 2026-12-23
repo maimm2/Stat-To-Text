@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All asthma patients are non-smokers.
+  - Explanation: All 2 asthma patients are non‑smokers.
+
+Statement 2: TRUE
+  - 2. Most arthritis patients are non-smokers.
+  - Explanation: 66.7% of 6 arthritis patients are non‑smokers.
+
+Statement 3: TRUE
+  - 3. There exists at least one diabetes patient who is a smoker.
+  - Explanation: Found 2 diabetes patient(s) who smoke.
+
+Statement 4: TRUE
+  - 4. No hypertension patient is a smoker.
+  - Explanation: All hypertension patients are non‑smokers.
+
+Statement 5: TRUE
+  - 5. If a patient is a smoker, their cholesterol level is at least 182 mg/dL.
+  - Explanation: All 5 smokers have cholesterol ≥182.
+
+Statement 6: TRUE
+  - 6. All patients with BMI greater than 33 have cholesterol of at least 179 mg/dL.
+  - Explanation: All 4 high‑BMI patients meet the cholesterol threshold.
+
+Statement 7: TRUE
+  - 7. No patient with cholesterol below 180 mg/dL is a smoker.
+  - Explanation: All low‑cholesterol patients are non‑smokers.
+
+Statement 8: FALSE
+  - 8. All patients aged 70 or older have cholesterol above 230 mg/dL.
+  - Explanation: 1 senior patient(s) have cholesterol ≤230 (ids: PT001007).
+
+Statement 9: TRUE
+  - 9. All patients with systolic blood pressure above 140 have either diabetes or arthritis.
+  - Explanation: All 4 high‑systolic patients have diabetes or arthritis.
+
+Statement 10: TRUE
+  - 10. There exists at least one patient with BMI between 20 and 25 who is a smoker.
+  - Explanation: Found 1 smoker(s) with BMI 20‑25.
+
+Statement 11: TRUE
+  - 11. No patient with BMI below 25 has diastolic blood pressure above 90.
+  - Explanation: All 2 low‑BMI patients have diastolic ≤90.
+
+Statement 12: TRUE
+  - 12. All patients with cholesterol above 240 mg/dL are non-smokers.
+  - Explanation: All 2 high‑cholesterol patients are non‑smokers.
+
+Statement 13: TRUE
+  - 13. Most patients with BMI over 30 are non-smokers.
+  - Explanation: 66.7% of 9 BMI>30 patients are non‑smokers.
+
+Statement 14: TRUE
+  - 14. If a patient is diagnosed with migraine, their systolic blood pressure is below 130.
+  - Explanation: All 2 migraine patients have systolic <130.
+
+Statement 15: TRUE
+  - 15. All patients with diastolic blood pressure of 70 are diagnosed with arthritis.
+  - Explanation: All 1 patients with DBP=70 have arthritis.
+
+Statement 16: TRUE
+  - 16. No smoker has a BMI below 22.5.
+  - Explanation: All 5 smokers have BMI ≥22.5.
+
+Statement 17: FALSE
+  - 17. Most patients older than 60 have cholesterol above 200 mg/dL.
+  - Explanation: 50.0% of 6 patients >60 have cholesterol >200.
+
+Statement 18: TRUE
+  - 18. All patients with diastolic blood pressure of 91 are non-smokers.
+  - Explanation: All 1 patients with DBP=91 are non‑smokers.
+
+Statement 19: TRUE
+  - 19. If a patient is non-smoker, their diastolic blood pressure is at most 91.
+  - Explanation: All 10 non‑smokers have diastolic ≤91.
+
+Statement 20: TRUE
+  - 20. All patients with cholesterol exactly 179 mg/dL are non-smokers.
+  - Explanation: All 2 patients with cholesterol 179 are non‑smokers.

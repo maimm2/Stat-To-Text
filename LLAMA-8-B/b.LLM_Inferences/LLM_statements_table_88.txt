@@ -1,0 +1,20 @@
+1. All farms with organic practices have a soil quality index above 68.9.
+2. There exists at least one farm that grows rice and uses irrigation for more than 16 hours per week.
+3. Most farms with a yield of over 400 tons have a soil quality index above 70.0.
+4. No farms with a soil quality index below 68.0 grow soybean.
+5. If a farm grows corn, then it has a yield of over 300 tons.
+6. All farms with a yield of over 400 tons use irrigation for more than 13 hours per week.
+7. There exists at least one farm that grows wheat and has a soil quality index above 78.0.
+8. For all farms with a soil quality index above 70.0, the crop type is either corn or wheat.
+9. Most farms with a yield of over 300 tons have a soil quality index above 70.0.
+10. If a farm grows rice, then it has a fertilizer application of over 700 kg.
+11. All farms with a yield of over 400 tons have a fertilizer application of over 700 kg.
+12. There exists at least one farm that grows soybean and has a soil quality index above 68.0.
+13. For all farms with a soil quality index above 70.0, the irrigation hours per week are more than 13.
+14. No farms with a soil quality index below 68.0 grow corn.
+15. If a farm grows wheat, then it has a yield of over 300 tons.
+16. All farms with a yield of over 400 tons have a soil quality index above 70.0.
+17. There exists at least one farm that grows rice and has a fertilizer application of over 700 kg.
+18. For all farms with a yield of over 400 tons, the crop type is either corn, wheat, or soybean.
+19. Most farms with a soil quality index above 70.0 have a yield of over 300 tons.
+20. If a farm grows soybean, then it has a fertilizer application of over 500 kg.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All downtown sensors have an average temperature between 20.9°C and 25.5°C.
+  - Explanation: All 3 downtown sensors have avg temp between 20.9 and 25.5.
+
+Statement 2: TRUE
+  - 2. All industrial sensors have an average humidity below 56%.
+  - Explanation: All 2 industrial sensors have avg humidity below 56%.
+
+Statement 3: TRUE
+  - 3. All park sensors have a PM2.5 concentration between 20.9 µg/m³ and 24.9 µg/m³.
+  - Explanation: All 5 park sensors have PM2.5 between 20.9 and 24.9.
+
+Statement 4: TRUE
+  - 4. All residential sensors have a noise level between 41.0 dB and 60.7 dB.
+  - Explanation: All 5 residential sensors have noise between 41.0 and 60.7 dB.
+
+Statement 5: TRUE
+  - 5. All industrial sensors record foot traffic above 800 people.
+  - Explanation: All 2 industrial sensors have foot traffic > 800.
+
+Statement 6: TRUE
+  - 6. Most sensors have an average temperature below 26°C.
+  - Explanation: 80% of sensors have avg temp below 26°C.
+
+Statement 7: TRUE
+  - 7. If a sensor is located in a park, then its average humidity is above 50%.
+  - Explanation: All 5 park sensors have avg humidity > 50%.
+
+Statement 8: TRUE
+  - 8. If a sensor is located in a residential zone, then its foot traffic exceeds 400 people.
+  - Explanation: All 5 residential sensors have foot traffic > 400.
+
+Statement 9: TRUE
+  - 9. If a sensor is located in an industrial zone, then its PM2.5 concentration is at least 11.6 µg/m³.
+  - Explanation: All 2 industrial sensors have PM2.5 ≥ 11.6.
+
+Statement 10: TRUE
+  - 10. If a sensor is located in downtown, then its noise level is above 60 dB.
+  - Explanation: All 3 downtown sensors have noise > 60 dB.
+
+Statement 11: TRUE
+  - 11. If a sensor is located in downtown, then its power usage is either below 200 kWh or above 300 kWh.
+  - Explanation: All 3 downtown sensors have power usage < 200 or > 300 kWh.
+
+Statement 12: TRUE
+  - 12. If a sensor is located in a park, then its noise level is below 65 dB.
+  - Explanation: All 5 park sensors have noise < 65 dB.
+
+Statement 13: TRUE
+  - 13. If a sensor is located in an industrial zone, then its average temperature is below 21.5°C.
+  - Explanation: All 2 industrial sensors have avg temp < 21.5°C.
+
+Statement 14: TRUE
+  - 14. If a sensor is located in a residential zone, then its average temperature exceeds 22°C.
+  - Explanation: All 5 residential sensors have avg temp > 22°C.
+
+Statement 15: TRUE
+  - 15. If a sensor is located in a residential zone, then its average humidity exceeds 50%.
+  - Explanation: All 5 residential sensors have avg humidity > 50%.
+
+Statement 16: TRUE
+  - 16. If a sensor is located in a residential zone, then its power usage is below 440 kWh.
+  - Explanation: All 5 residential sensors have power usage < 440 kWh.
+
+Statement 17: TRUE
+  - 17. There exists at least one industrial sensor with a PM2.5 concentration above 25 µg/m³.
+  - Explanation: Found 1 industrial sensor(s) with PM2.5 > 25 µg/m³.
+
+Statement 18: TRUE
+  - 18. There exists at least one residential sensor with power usage above 400 kWh.
+  - Explanation: Found 1 residential sensor(s) with power usage > 400 kWh.
+
+Statement 19: TRUE
+  - 19. No industrial sensor has a noise level above 45 dB.
+  - Explanation: All 2 industrial sensors have noise ≤ 45 dB.
+
+Statement 20: TRUE
+  - 20. No downtown sensor has a PM2.5 concentration above 25.3 µg/m³.
+  - Explanation: All 3 downtown sensors have PM2.5 ≤ 25.3 µg/m³.

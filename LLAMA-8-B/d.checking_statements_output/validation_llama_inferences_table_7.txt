@@ -1,0 +1,50 @@
+
+Statement 1: FALSE
+  - 1. All sensors in the downtown zone have an average temperature between 24.5 and 25.1 degrees Celsius.
+  - Explanation: Found 2 violating rows. Violating rows: [{'zone': 'downtown', 'avg_temp_c': 25.4}, {'zone': 'downtown', 'avg_temp_c': 21.8}].
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 362, in na_logical_op
+    result = op(x, y)
+             ^^^^^^^^
+TypeError: unsupported operand type(s) for &: 'float' and 'bool'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 544, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_7.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 538, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_7.py", line 46, in stmt_2
+    viol = local[local["zone"] == "residential"] & (local["avg_humidity"] > 58.8)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/common.py", line 76, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/arraylike.py", line 70, in __and__
+    return self._logical_method(other, operator.and_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/frame.py", line 7913, in _arith_method
+    new_data = self._dispatch_frame_op(other, op, axis=axis)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/frame.py", line 7956, in _dispatch_frame_op
+    bm = self._mgr.operate_blockwise(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/internals/managers.py", line 1511, in operate_blockwise
+    return operate_blockwise(self, other, array_op)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/internals/ops.py", line 65, in operate_blockwise
+    res_values = array_op(lvals, rvals)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 454, in logical_op
+    res_values = na_logical_op(lvalues, rvalues, op)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/ops/array_ops.py", line 369, in na_logical_op
+    result = libops.vec_binop(x.ravel(), y.ravel(), op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ops.pyx", line 252, in pandas._libs.ops.vec_binop
+  File "ops.pyx", line 245, in pandas._libs.ops.vec_binop
+TypeError: unsupported operand type(s) for &: 'float' and 'bool'

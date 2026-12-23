@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All industrial sensors have avg_temp_c above 20.
+  - Explanation: All 4 industrial sensors have avg_temp_c > 20.
+
+Statement 2: TRUE
+  - 2. All industrial sensors have noise_db above 48.
+  - Explanation: All 4 industrial sensors have noise_db > 48.
+
+Statement 3: TRUE
+  - 3. All residential sensors have pm25 above 25.
+  - Explanation: All 4 residential sensors have pm25 > 25.
+
+Statement 4: TRUE
+  - 4. All park sensors have avg_temp_c below 25.
+  - Explanation: All 2 park sensors have avg_temp_c < 25.
+
+Statement 5: TRUE
+  - 5. All sensors with avg_temp_c above 27 have foot_traffic above 1000.
+  - Explanation: All 3 sensors with avg_temp_c > 27 have foot_traffic > 1000.
+
+Statement 6: FALSE
+  - 6. All sensors with pm25 below 12 have noise_db below 60.
+  - Explanation: 1 sensors with pm25 < 12 violate the rule (noise_db: 63.1).
+
+Statement 7: FALSE
+  - 7. All sensors with avg_humidity above 60 have noise_db below 70.
+  - Explanation: 1 sensors with avg_humidity > 60 violate the rule (noise_db: 74.9).
+
+Statement 8: TRUE
+  - 8. All sensors with noise_db below 60 have avg_humidity above 50.
+  - Explanation: All 8 sensors with noise_db < 60 have avg_humidity > 50.
+
+Statement 9: TRUE
+  - 9. All sensors with pm25 above 30 have avg_humidity above 50.
+  - Explanation: All 4 sensors with pm25 > 30 have avg_humidity > 50.
+
+Statement 10: TRUE
+  - 10. All sensors with pm25 above 30 have noise_db below 70.
+  - Explanation: All 4 sensors with pm25 > 30 have noise_db < 70.
+
+Statement 11: TRUE
+  - 11. All sensors with avg_temp above 27 have noise_db below 70.
+  - Explanation: All 3 sensors with avg_temp_c > 27 have noise_db < 70.
+
+Statement 12: TRUE
+  - 12. All sensors with avg_temp above 27 have power_use_kwh above 200.
+  - Explanation: All 3 sensors with avg_temp_c > 27 have power_use_kwh > 200.
+
+Statement 13: TRUE
+  - 13. All sensors with pm25 above 30 have avg_temp above 20.
+  - Explanation: All 4 sensors with pm25 > 30 have avg_temp_c > 20.
+
+Statement 14: TRUE
+  - 14. All sensors with noise_db above 70 have avg_temp below 25.
+  - Explanation: All 3 sensors with noise_db > 70 have avg_temp_c < 25.
+
+Statement 15: TRUE
+  - 15. All sensors with foot_traffic above 1200 have power_use_kwh above 200.
+  - Explanation: All 3 sensors with foot_traffic > 1200 have power_use_kwh > 200.
+
+Statement 16: TRUE
+  - 16. There exists at least one sensor in the industrial zone with noise_db above 70.
+  - Explanation: At least one industrial sensor has noise_db > 70.
+
+Statement 17: TRUE
+  - 17. There exists at least one sensor in the residential zone with foot_traffic above 1300.
+  - Explanation: At least one residential sensor has foot_traffic > 1300.
+
+Statement 18: TRUE
+  - 18. Most sensors have noise_db below 70.
+  - Explanation: 80.0% of sensors have noise_db < 70.
+
+Statement 19: TRUE
+  - 19. No residential sensor has avg_temp below 22.
+  - Explanation: No residential sensor has avg_temp_c < 22.
+
+Statement 20: TRUE
+  - 20. If a sensor has noise_db above 70, then its avg_humidity is below 65.
+  - Explanation: All sensors with noise_db > 70 have avg_humidity < 65.

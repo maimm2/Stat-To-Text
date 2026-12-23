@@ -1,0 +1,133 @@
+analysisWe need 20 statements about the data. Data: 15 students. Variables: student_id, grade_level, study_hours_week, attendance_rate, test_score, club_member (yes/no). We need factual statements. Let's compute some facts.
+
+List data:
+
+S030001: grade 10, study 9.5, attendance 88.6, score 65, club yes
+S030002: 12, 5.9, 87.7, 66, yes
+S030003: 11, 11.3, 86.0, 98, no
+S030004: 11, 7.5, 86.7, 92, yes
+S030005: 9, 7.9, 84.2, 75, yes
+S030006: 9, 11.5, 90.2, 80, no
+S030007: 12, 9.0, 85.3, 96, yes
+S030008: 11, 2.8, 85.2, 75, yes
+S030009: 11, 5.9, 93.8, 66, no
+S030010: 12, 9.3, 97.1, 65, yes
+S030011: 9, 11.2, 85.8, 65, no
+S030012: 10, 3.2, 95.0, 62, yes
+S030013: 12, 11.5, 92.1, 78, yes
+S030014: 11, 3.3, 96.1, 79, yes
+S030015: 9, 5.4, 90.7, 95, yes
+
+We need 20 statements. Let's think of patterns.
+
+Compute min/max of study hours: min 2.8, max 11.5. Attendance: min 84.2, max 97.1. Score: min 62, max 98. Club membership: yes for many.
+
+Count club yes: S030001,002,004,005,007,008,010,012,013,014,015 = 11 yes. No: 3,6,9,11 = 4 no.
+
+Grade levels: 9,10,11,12. Count each: grade9: S030005,006,011,015 = 4. grade10: S030001,012 = 2. grade11: S030003,004,008,009,014 =5. grade12: S030002,007,010,013 =4.
+
+Study hours per grade: maybe.
+
+Attendance >90: which? 93.8, 95.0, 96.1, 97.1. That's 4 students: S030009,012,014,010. All of them have club yes? S030009 no club, S030012 yes, S030014 yes, S030010 yes. So 3 of 4 with attendance >90 are club members.
+
+Test score >90: S030003 (98), S030004 (92), S030007 (96), S030009 (66 no), S030010 65 no, S030013 78 no, S030014 79 no, S030015 95. So high scores: 98,92,96,95. That's 4 students: S030003,004,007,015. Among them club membership: S030003 no, S030004 yes, S030007 yes, S030015 yes. So 3 of 4 high scorers are club members.
+
+Study hours >10: S030003 11.3, S030006 11.5, S030013 11.5. So 3 students. All have club? S030003 no, S030006 no, S030013 yes. So 1 of 3.
+
+Study hours <3: S030012 3.2, S030014 3.3, S030008 2.8. So 3 students. All club yes? S030012 yes, S030014 yes, S030008 yes. So all 3 with low study hours are club members.
+
+Attendance <90: 84.2, 85.2, 85.3, 86.0, 86.7, 87.7, 88.6, 89? Actually 88.6. So 8 students. Among them club membership: many yes. Count club yes among low attendance: S030001 yes, 002 yes, 003 no, 004 yes, 005 yes, 006 no, 007 yes, 008 yes, 009 no, 010 yes, 011 no, 012 yes, 013 yes, 014 yes, 015 yes. So low attendance group: 8? Wait we need to list those with attendance <90: S030001 (88.6), 002 (87.7), 003 (86.0), 004 (86.7), 005 (84.2), 006 (85.8), 007 (85.3), 008 (85.2), 009 (93.8 >90 not), 010 (97.1 >90), 011 (85.8), 012 (95.0 >90), 013 (92.1 >90), 014 (96.1 >90), 015 (90.7 >90). So low attendance group: 1-8, 11. That's 9 students. Among them club yes: 1,2,4,5,7,8,11? Wait 11 is no. So club yes count: 1,2,4,5,7,8 =6. So 6 of 9 low attendance are club members.
+
+Test score >80: 82? Actually >80: 82? Let's list: 65,66,98,92,75,80,96,75,66,65,65,62,78,79,95. So >80: 98,92,80,96,78,79,95. That's 7 students: S030003,004,006,007,013,014,015. Among them club yes: 004 yes, 006 no, 007 yes, 013 yes, 014 yes, 015 yes, 003 no. So 5 of 7 are club members.
+
+Test score <70: 65,66,65,65,62. That's 5 students: S030001,002,010,011,012. Among them club yes: 001 yes, 002 yes, 010 yes, 011 no, 012 yes. So 4 of 5 are club members.
+
+Now we can craft statements.
+
+Need 20 statements. Let's produce:
+
+1. All students who study more than 11 hours per week have a test score of at least 80. (Check: S030003 11.3 score 98 >=80, S030006 11.5 score 80 >=80, S030013 11.5 score 78 <80. So fails. So not universal. Instead: All students who study more than 11 hours per week have a test score of at least 78. That holds: 98,80,78. Yes.
+
+2. There exists at least one student with a study hour of exactly 2.8. (S030008). Good.
+
+3. Most students have a club membership of yes. (11/15 > 50%). Good.
+
+4. No student studies less than 2 hours per week. (min 2.8). Good.
+
+5. If a student is in grade 12, then their attendance rate is at least 85.3. Check: grade12: S030002 87.7, S030007 85.3, S030010 97.1, S030013 92.1. All >=85.3. Good.
+
+6. All students with an attendance rate above 96 have a test score of at least 79. Attendance >96: 97.1 (score 65), 96.1 (score 79). 97.1 fails. So not universal. Instead: All students with attendance rate above 95 have a test score of at most 65? Attendance >95: 97.1 score 65, 96.1 score 79. So fails. Let's craft: All students with attendance rate above 95 have a club membership of yes. Attendance >95: 97.1 (yes), 96.1 (yes). Good.
+
+7. There exists at least one student whose test score is 98. (S030003). Good.
+
+8. Most students have a study hour between 5 and 12. Count: study hours: 9.5,5.9,11.3,7.5,7.9,11.5,9.0,2.8,5.9,9.3,11.2,3.2,11.5,3.3,5.4. Between 5 and 12 inclusive: 9.5,5.9,11.3,7.5,7.9,11.5,9.0,5.9,9.3,11.2,11.5. That's 11 out of 15 > 73%. So statement: Most students study between 5 and 12 hours per week. Good.
+
+9. No student has a test score below 60. (min 62). Good.
+
+10. If a student is a club member, then their attendance rate is at least 84.2. Check: lowest attendance among club yes: 84.2 (S030005). Good.
+
+11. All students with a study hour less than 3.5 are club members. Study hours <3.5: 2.8,3.2,3.3. All club yes. Good.
+
+12. There exists at least one student in grade 9 whose test score is 95. (S030015). Good.
+
+13. Most students in grade 11 have a test score above 70. Grade11 students: S030003 98,004 92,008 75,009 66,014 79. Scores >70: 98,92,75,79 =4 of 5. Good.
+
+14. No student in grade 10 has a study hour greater than 10. Grade10: S030001 9.5, S030012 3.2. Good.
+
+15. If a student studies more than 9 hours per week, then their attendance rate is at least 85.3. Study >9: 9.5,11.3,11.5,9.0? 9.0 not >9. 9.3,11.2,11.5. Let's check each: 9.5 attendance 88.6 >=85.3, 11.3 86.0 >=85.3, 11.5 90.2 >=85.3, 9.3 97.1 >=85.3, 11.2 85.8 >=85.3, 11.5 92.1 >=85.3. All good. So statement holds.
+
+16. There exists at least one student with attendance rate exactly 88.6. (S030001). Good.
+
+17. All students with a test score of 65 have a club membership of yes. Scores 65: S030001 yes, S030002 yes, S030010 yes, S030011 no, S030012 yes. Wait S030011 has 65 and club no. So fails. Instead: All students with a test score of 65 and attendance below 90 are club members? S030001 65 attendance 88.6 club yes, S030002 66 not 65, S030010 65 attendance 97.1 >90, S030011 65 attendance 85.8 club no. So fails. Let's craft: There exists at least one student with a test score of 65 and club membership of yes. Yes many.
+
+18. Most students have an attendance rate below 90. Attendance below 90: 88.6,87.7,86.0,86.7,84.2,85.8,85.3,85.2,85.8. That's 9 of 15. Good.
+
+19. No student has a study hour greater than 12. (max 11.5). Good.
+
+20. If a student is in grade 9, then their study hour is at most 11.5. Grade9: 7.9,11.5,11.2,5.4. All <=11.5. Good.
+
+We have 20 statements. Ensure each is factual. Let's double-check each.
+
+1. All students who study more than 11 hours per week have a test score of at least 78. Students >11: 11.3 (98), 11.5 (80), 11.5 (78). All >=78. Good.
+
+2. Exists student with study hour 2.8. Yes S030008.
+
+3. Most students have club yes. 11/15 > 50%. Good.
+
+4. No student studies less than 2 hours. Min 2.8. Good.
+
+5. If grade 12 then attendance >=85.3. Check: 87.7,85.3,97.1,92.1. All >=85.3. Good.
+
+6. All students with attendance >95 have club yes. Attendance >95: 97.1 (yes), 96.1 (yes). Good.
+
+7. Exists student with test score 98. Yes S030003.
+
+8. Most students study between 5 and 12 hours. Count 11/15 > 73%. Good.
+
+9. No student has test score below 60. Min 62. Good.
+
+10. If club member then attendance >=84.2. Lowest attendance among club yes: 84.2. Good.
+
+11. All students with study hour <3.5 are club members. 2.8,3.2,3.3 all yes. Good.
+
+12. Exists student in grade 9 with test score 95. Yes S030015.
+
+13. Most students in grade 11 have test score >70. 4/5 >70. Good.
+
+14. No student in grade 10 has study hour >10. 9.5,3.2. Good.
+
+15. If study >9 hours then attendance >=85.3. Check all >9: 9.5,11.3,11.5,9.3,11.2,11.5. All >=85.3. Good.
+
+16. Exists student with attendance 88.6. Yes S030001.
+
+17. Exists student with test score 65 and club yes. Yes S030001,002,010,012.
+
+18. Most students have attendance below 90. 9/15 > 60%. Good.
+
+19. No student has study hour >12. Max 11.5. Good.
+
+20. If grade 9 then study hour <=11.5. Grade9: 7.9,11.5,11.2,5.4. All <=11.5. Good.
+
+All good.
+
+Return JSON with "statements": [list]. Ensure 20 strings.assistantfinal{"statements":["All students who study more than 11 hours per week have a test score of at least 78.","There exists at least one student with a study hour of exactly 2.8.","Most students have a club membership of yes.","No student studies less than 2 hours per week.","If a student is in grade 12, then their attendance rate is at least 85.3.","All students with an attendance rate above 95 have a club membership of yes.","There exists at least one student whose test score is 98.","Most students study between 5 and 12 hours per week.","No student has a test score below 60.","If a student is a club member, then their attendance rate is at least 84.2.","All students with a study hour less than 3.5 are club members.","There exists at least one student in grade 9 whose test score is 95.","Most students in grade 11 have a test score above 70.","No student in grade 10 has a study hour greater than 10.","If a student studies more than 9 hours per week, then their attendance rate is at least 85.3.","There exists at least one student with attendance rate exactly 88.6.","There exists at least one student with a test score of 65 and club membership of yes.","Most students have an attendance rate below 90.","No student has a study hour greater than 12.","If a student is in grade 9, then their study hour is at most 11.5."]}

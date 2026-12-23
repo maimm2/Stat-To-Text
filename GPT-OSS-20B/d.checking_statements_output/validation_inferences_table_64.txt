@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households with satellite internet have at least one vehicle.
+  - Explanation: All 3 satellite households have at least one vehicle.
+
+Statement 2: TRUE
+  - 2. All households with fiber internet have rent less than 2.5.
+  - Explanation: All 6 fiber households have rent less than 2.5.
+
+Statement 3: TRUE
+  - 3. All households with fiber internet have utility cost greater than 80.
+  - Explanation: All 6 fiber households have utility cost greater than 80.
+
+Statement 4: TRUE
+  - 4. All households with monthly income greater than 8 have rent less than 3.
+  - Explanation: All 7 households with income > 8 have rent less than 3.
+
+Statement 5: TRUE
+  - 5. All households with monthly income greater than 8 have utility cost less than 200.
+  - Explanation: All 7 households with income > 8 have utility cost less than 200.
+
+Statement 6: FALSE
+  - 6. All households with monthly income greater than 8 have rent greater than 1.
+  - Explanation: 1 households with income > 8 violate the rule (rent values: 0.8).
+
+Statement 7: FALSE
+  - 7. All households with monthly income greater than 8 have region urban or rural.
+  - Explanation: 1 households with income > 8 violate the rule (regions: suburban).
+
+Statement 8: TRUE
+  - 8. All households with monthly income less than 5 have utility cost greater than 80.
+  - Explanation: All 3 households with income < 5 have utility cost greater than 80.
+
+Statement 9: TRUE
+  - 9. All households with monthly income less than 5 have vehicle count 0 or 2.
+  - Explanation: All 3 households with income < 5 have vehicle count 0 or 2.
+
+Statement 10: TRUE
+  - 10. All households with monthly income less than 5 have rent at most 2.0.
+  - Explanation: All 3 households with income < 5 have rent at most 2.0.
+
+Statement 11: TRUE
+  - 11. All households with vehicle count 0 have internet type cable or fiber.
+  - Explanation: All 4 households with 0 vehicles have internet type cable or fiber.
+
+Statement 12: TRUE
+  - 12. All households with vehicle count 0 have rent at most 2.0.
+  - Explanation: All 4 households with 0 vehicles have rent at most 2.0.
+
+Statement 13: TRUE
+  - 13. All households with vehicle count 0 have utility cost greater than 80.
+  - Explanation: All 4 households with 0 vehicles have utility cost greater than 80.
+
+Statement 14: TRUE
+  - 14. All households with vehicle count 1 have monthly income between 5.8 and 8.6.
+  - Explanation: All 3 households with 1 vehicle have monthly income between 5.8 and 8.6.
+
+Statement 15: TRUE
+  - 15. All households with vehicle count 1 have rent less than 2.0.
+  - Explanation: All 3 households with 1 vehicle have rent less than 2.0.
+
+Statement 16: TRUE
+  - 16. All households with vehicle count 2 have monthly income between 3.9 and 6.3.
+  - Explanation: All 2 households with 2 vehicles have monthly income between 3.9 and 6.3.
+
+Statement 17: TRUE
+  - 17. All households with vehicle count 2 have rent less than 2.0.
+  - Explanation: All 2 households with 2 vehicles have rent less than 2.0.
+
+Statement 18: TRUE
+  - 18. All households with vehicle count 3 have monthly income greater than 5.
+  - Explanation: All 6 households with 3 vehicles have monthly income greater than 5.
+
+Statement 19: TRUE
+  - 19. All households with vehicle count 3 have rent less than 3.
+  - Explanation: All 6 households with 3 vehicles have rent less than 3.
+
+Statement 20: TRUE
+  - 20. Most households have fewer than three vehicles.
+  - Explanation: 60.0% of households have fewer than three vehicles.

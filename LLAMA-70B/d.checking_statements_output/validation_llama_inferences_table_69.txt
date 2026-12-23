@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the engineering department have a monthly salary greater than $5k.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one employee in the finance department with a performance rating of 4.8.
+  - Explanation: Found at least one matching row. Matching rows: [{'department': 'finance', 'performance_rating': 4.0}].
+
+Statement 3: FALSE
+  - 3. Most employees with more than 5 years of experience have a monthly salary greater than $7k.
+  - Explanation: Found 5 violating rows. Violating rows: [{'years_experience': 7.1, 'monthly_salary_k': 6.9}, {'years_experience': 6.3, 'monthly_salary_k': 5.3}, {'years_experience': 9.8, 'monthly_salary_k': 6.9}, {'years_experience': 11.4, 'monthly_salary_k': 5.1}, {'years_experience': 11.6, 'monthly_salary_k': 6.0}].
+
+Statement 4: TRUE
+  - 4. If an employee is in the operations department, then they have more than 8 years of experience.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 5: FALSE
+  - 5. No employee in the marketing department has more than 12 years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'marketing', 'years_experience': 12.3}].
+
+Statement 6: FALSE
+  - 6. All employees with a performance rating of 4.8 have a monthly salary greater than $7k.
+  - Explanation: Found 2 violating rows. Violating rows: [{'performance_rating': 4.8, 'monthly_salary_k': 5.3}, {'performance_rating': 4.8, 'monthly_salary_k': 7.0}].
+
+Statement 7: FALSE
+  - 7. There exists at least one employee in the hr department with a monthly salary less than $6k.
+  - Explanation: No matching rows found. Checked 2 applicable rows.
+
+Statement 8: TRUE
+  - 8. Most employees with a monthly salary greater than $9k have less than 4 years of experience.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 9: FALSE
+  - 9. If an employee has more than 10 years of experience, then they are in the engineering department.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 12.3, 'department': 'marketing'}].
+
+Statement 10: TRUE
+  - 10. All employees with a monthly salary greater than $10k have more than 8 years of experience.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one employee in the finance department with a monthly salary greater than $7k.
+  - Explanation: Found at least one matching row. Matching rows: [{'department': 'finance', 'monthly_salary_k': 7.0}].
+
+Statement 12: TRUE
+  - 12. No employee in the engineering department has a monthly salary less than $5k.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 13: TRUE
+  - 13. Most employees with a performance rating of 4.5 or higher have more than 5 years of experience.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 14: TRUE
+  - 14. If an employee is in the operations department, then they have a monthly salary greater than $6k.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 15: TRUE
+  - 15. All employees with a monthly salary greater than $9k have a performance rating of 4.0 or higher.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 16: FALSE
+  - 16. There exists at least one employee in the marketing department with a monthly salary greater than $7k.
+  - Explanation: No matching rows found. Checked 2 applicable rows.
+
+Statement 17: FALSE
+  - 17. Most employees with more than 10 years of experience have a monthly salary greater than $7k.
+  - Explanation: Found 2 violating rows. Violating rows: [{'years_experience': 11.4, 'monthly_salary_k': 5.1}, {'years_experience': 11.6, 'monthly_salary_k': 6.0}].
+
+Statement 18: FALSE
+  - 18. If an employee has a monthly salary greater than $8k, then they have more than 2 years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'monthly_salary_k': 9.9, 'years_experience': 2.0}].
+
+Statement 19: TRUE
+  - 19. No employee in the hr department has more than 12 years of experience.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 20: TRUE
+  - 20. All employees with a performance rating of 3.7 or lower have less than 10 years of experience.
+  - Explanation: No violations found. Checked 2 applicable rows.

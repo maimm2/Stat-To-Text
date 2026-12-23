@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients diagnosed with hypertension are aged 43 or older.
+  - Explanation: All 3 hypertension patients are aged 43 or older.
+
+Statement 2: TRUE
+  - 2. All asthma patients have systolic blood pressure of at least 119 mmHg.
+  - Explanation: All 4 asthma patients have systolic BP >= 119 mmHg.
+
+Statement 3: TRUE
+  - 3. All diabetes patients have cholesterol levels no higher than 244 mg/dL.
+  - Explanation: All 5 diabetes patients have cholesterol <= 244 mg/dL.
+
+Statement 4: TRUE
+  - 4. All smokers have BMI of 31.6 or less.
+  - Explanation: All 9 smokers have BMI <= 31.6.
+
+Statement 5: FALSE
+  - 5. All patients with BMI over 30 have cholesterol levels above 200 mg/dL.
+  - Explanation: 1 patients with BMI > 30 violate the rule (cholesterol: 170).
+
+Statement 6: TRUE
+  - 6. All asthma patients are smokers.
+  - Explanation: All 4 asthma patients are smokers.
+
+Statement 7: TRUE
+  - 7. There exists a migraine patient younger than 40 years.
+  - Explanation: At least one migraine patient is younger than 40.
+
+Statement 8: TRUE
+  - 8. There exists an asthma patient older than 70 years.
+  - Explanation: At least one asthma patient is older than 70.
+
+Statement 9: TRUE
+  - 9. More than half of the patients are smokers.
+  - Explanation: 60.0% of patients are smokers.
+
+Statement 10: FALSE
+  - 10. Almost all patients have cholesterol levels above 200 mg/dL.
+  - Explanation: 73.3% of patients have cholesterol > 200 mg/dL, which is less than 95%.
+
+Statement 11: TRUE
+  - 11. There exists a hypertension patient who smokes.
+  - Explanation: At least one hypertension patient is a smoker.
+
+Statement 12: TRUE
+  - 12. There exists a diabetes patient who smokes.
+  - Explanation: At least one diabetes patient is a smoker.
+
+Statement 13: TRUE
+  - 13. There exists a hypertension patient older than 60 years.
+  - Explanation: At least one hypertension patient is older than 60.
+
+Statement 14: TRUE
+  - 14. There exists an asthma patient younger than 35 years.
+  - Explanation: At least one asthma patient is younger than 35.
+
+Statement 15: TRUE
+  - 15. There exists an asthma patient with BMI below 25.
+  - Explanation: At least one asthma patient has BMI below 25.
+
+Statement 16: TRUE
+  - 16. There exists a hypertension patient with BMI over 28.
+  - Explanation: At least one hypertension patient has BMI over 28.
+
+Statement 17: TRUE
+  - 17. There exists a diabetes patient with cholesterol above 240 mg/dL.
+  - Explanation: At least one diabetes patient has cholesterol above 240 mg/dL.
+
+Statement 18: TRUE
+  - 18. There exists an asthma patient with cholesterol below 180 mg/dL.
+  - Explanation: At least one asthma patient has cholesterol below 180 mg/dL.
+
+Statement 19: TRUE
+  - 19. There exists a hypertension patient with systolic blood pressure over 150 mmHg.
+  - Explanation: At least one hypertension patient has systolic BP over 150 mmHg.
+
+Statement 20: TRUE
+  - 20. There exists a migraine patient with BMI over 30.
+  - Explanation: At least one migraine patient has BMI over 30.

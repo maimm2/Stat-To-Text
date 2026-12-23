@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players in the table have played at least 62 games.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one center who has played more than 75 games.
+  - Explanation: Found at least one center who has played more than 75 games.
+
+Statement 3: TRUE
+  - 3. Most players in the table have an average of more than 20 points per game.
+  - Explanation: Most players have an average of more than 20 points per game.
+
+Statement 4: FALSE
+  - 4. If a player is a center, then they have played more than 30 minutes per game.
+  - Explanation: Found 1 violating rows. Violating rows: [{'position': 'center', 'minutes_per_game': 27.6}].
+
+Statement 5: FALSE
+  - 5. No player in the table has played less than 24 minutes per game.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 6: FALSE
+  - 6. All players who are 30 years old or more have an average of more than 15 points per game.
+  - Explanation: Found 1 violating rows. Violating rows: [{'age': 30, 'points_per_game': 15.0}].
+
+Statement 7: FALSE
+  - 7. There exists at least one guard who has an average of more than 20 assists per game.
+  - Explanation: No guard has an average of more than 20 assists per game.
+
+Statement 8: TRUE
+  - 8. Most players in the table have an average of more than 4 rebounds per game.
+  - Explanation: Most players have an average of more than 4 rebounds per game.
+
+Statement 9: TRUE
+  - 9. If a player is a forward, then they have an average of more than 2 assists per game.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 10: FALSE
+  - 10. All players who have played more than 70 games have an average of more than 10 rebounds per game.
+  - Explanation: Found 7 violating rows. Violating rows: [{'games_played': 75, 'rebounds_per_game': 4.5}, {'games_played': 77, 'rebounds_per_game': 3.1}, {'games_played': 77, 'rebounds_per_game': 6.9}, {'games_played': 75, 'rebounds_per_game': 9.5}, {'games_played': 73, 'rebounds_per_game': 4.4}, {'games_played': 78, 'rebounds_per_game': 9.0}, {'games_played': 77, 'rebounds_per_game': 6.6}].
+
+Statement 11: TRUE
+  - 11. There exists at least one player who has an average of more than 25 points per game.
+  - Explanation: Found at least one player who has an average of more than 25 points per game.
+
+Statement 12: FALSE
+  - 12. No player in the table has an average of more than 12 assists per game.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 13: TRUE
+  - 13. All players who are 25 years old or less have an average of more than 10 points per game.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 14: TRUE
+  - 14. Most players in the table have an average of more than 20 minutes per game.
+  - Explanation: Most players have an average of more than 20 minutes per game.
+
+Statement 15: TRUE
+  - 15. If a player is a center, then they have an average of more than 3 rebounds per game.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one player who has played more than 75 games and has an average of more than 20 points per game.
+  - Explanation: Found at least one player who has played more than 75 games and has an average of more than 20 points per game.
+
+Statement 17: TRUE
+  - 17. All players who have an average of more than 20 points per game have played more than 60 games.
+  - Explanation: No violations found. Checked 9 applicable rows.
+
+Statement 18: FALSE
+  - 18. No player in the table has an average of less than 10 points per game.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 19: TRUE
+  - 19. Most players in the table have an average of more than 2 assists per game.
+  - Explanation: Most players have an average of more than 2 assists per game.
+
+Statement 20: TRUE
+  - 20. If a player is a guard, then they have an average of more than 20 points per game.
+  - Explanation: No violations found. Checked 4 applicable rows.

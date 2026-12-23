@@ -1,0 +1,20 @@
+1. All hotels in the table have a star level of 3 or higher.
+2. There exists at least one hotel in the table with a cancellation rate of 15.1%.
+3. For all hotels in Austin, the average nightly rate is greater than $150.
+4. Most hotels in the table have a staff count of 30 or less.
+5. No hotels in the table have a cancellation rate of 0%.
+6. If a hotel is in Austin, then its occupancy rate is greater than 70%.
+7. For all hotels with a star level of 4 or higher, the average nightly rate is greater than $150.
+8. There exists at least one hotel in the table with a booking month of 790.
+9. For all hotels in Seattle, the average nightly rate is greater than $150.
+10. Most hotels in the table have a cancellation rate of 10% or less.
+11. If a hotel has a cancellation rate of 15.1%, then its occupancy rate is greater than 79.6%.
+12. For all hotels with a staff count of 30 or less, the average nightly rate is greater than $150.
+13. There exists at least one hotel in the table with a star level of 5.
+14. For all hotels in Austin, the average nightly rate is greater than $150.
+15. No hotels in the table have a cancellation rate of 12.9% and a staff count of 40.
+16. If a hotel is in Dallas, then its occupancy rate is greater than 77.5%.
+17. For all hotels with a cancellation rate of 9.0%, the average nightly rate is greater than $130.
+18. There exists at least one hotel in the table with a booking month of 940.
+19. For all hotels in Miami, the average nightly rate is greater than $150.
+20. Most hotels in the table have a staff count of 26 or less.

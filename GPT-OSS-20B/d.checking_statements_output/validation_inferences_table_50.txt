@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All club members have attendance rate of at least 84.5%.
+  - Explanation: All 0 club members meet the attendance threshold.
+
+Statement 2: TRUE
+  - 2. All grade 12 students have attendance rate of at least 84.5%.
+  - Explanation: All 4 grade 12 students meet the attendance threshold.
+
+Statement 3: TRUE
+  - 3. All grade 12 students study at most 9 hours per week.
+  - Explanation: All 4 grade 12 students study at most 9 hours.
+
+Statement 4: TRUE
+  - 4. All grade 12 students score at least 67.
+  - Explanation: All 4 grade 12 students score at least 67.
+
+Statement 5: TRUE
+  - 5. All grade 9 students score at least 93.
+  - Explanation: All 3 grade 9 students score at least 93.
+
+Statement 6: TRUE
+  - 6. All grade 11 students score at least 79.
+  - Explanation: All 3 grade 11 students score at least 79.
+
+Statement 7: TRUE
+  - 7. All students with test score of 70 or less are not club members.
+  - Explanation: All 3 students with score ≤70 are not club members.
+
+Statement 8: TRUE
+  - 8. All students with test score of 90 or higher study at most 8.2 hours per week.
+  - Explanation: All 6 students with score ≥90 study at most 8.2 hours.
+
+Statement 9: TRUE
+  - 9. All students who study at least 8.2 hours per week have attendance rate of at least 84.5%.
+  - Explanation: All 5 students studying ≥8.2 hours have attendance ≥84.5%.
+
+Statement 10: TRUE
+  - 10. All students who study at least 8.5 hours per week score at most 80.
+  - Explanation: All 4 students studying ≥8.5 hours score ≤80.
+
+Statement 11: TRUE
+  - 11. All students who study at least 9 hours per week score at most 93.
+  - Explanation: All 3 students studying ≥9 hours score ≤93.
+
+Statement 12: TRUE
+  - 12. All students who study at least 8 hours per week have attendance rate of at least 84.5%.
+  - Explanation: All 5 students studying ≥8 hours have attendance ≥84.5%.
+
+Statement 13: TRUE
+  - 13. All students with attendance rate of at least 95% score at least 80.
+  - Explanation: All 4 students with attendance ≥95% score ≥80.
+
+Statement 14: TRUE
+  - 14. All students with attendance rate of 90% or less score at most 97.
+  - Explanation: All 7 students with attendance ≤90% score ≤97.
+
+Statement 15: TRUE
+  - 15. All students with attendance rate of 88.4% or less score at most 97.
+  - Explanation: All 7 students with attendance ≤88.4% score ≤97.
+
+Statement 16: TRUE
+  - 16. There exists at least one student with attendance rate of 95% or higher who is not a club member.
+  - Explanation: Found 4 student(s) with attendance ≥95% who are not club members.
+
+Statement 17: TRUE
+  - 17. There exists at least one student who studies more than 8 hours per week and scores below 80.
+  - Explanation: Found 3 student(s) studying >8 hours and scoring <80.
+
+Statement 18: FALSE
+  - 18. There exists at least one club member who studies fewer than 4 hours per week.
+  - Explanation: No club member studies <4 hours.
+
+Statement 19: TRUE
+  - 19. There exists at least one grade 10 student with attendance below 88.
+  - Explanation: Found 1 grade 10 student(s) with attendance <88%.
+
+Statement 20: TRUE
+  - 20. There exists at least one grade 10 student with test score below 70.
+  - Explanation: Found 1 grade 10 student(s) with test score <70.

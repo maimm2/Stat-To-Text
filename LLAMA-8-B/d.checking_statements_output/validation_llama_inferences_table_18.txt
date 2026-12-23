@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with soybean crops have an acreage greater than 86.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one farm with a soil quality index greater than 80.
+  - Explanation: Found 11 violating rows. Violating rows: [{'farm_id': 'F018002', 'soil_quality_index': 73.7}, {'farm_id': 'F018003', 'soil_quality_index': 74.5}, {'farm_id': 'F018004', 'soil_quality_index': 74.0}, {'farm_id': 'F018006', 'soil_quality_index': 70.4}, {'farm_id': 'F018007', 'soil_quality_index': 77.1}, {'farm_id': 'F018009', 'soil_quality_index': 71.5}, {'farm_id': 'F018010', 'soil_quality_index': 75.7}, {'farm_id': 'F018011', 'soil_quality_index': 74.3}, {'farm_id': 'F018012', 'soil_quality_index': 76.6}, {'farm_id': 'F018013', 'soil_quality_index': 75.2}, {'farm_id': 'F018014', 'soil_quality_index': 69.6}].
+
+Statement 3: FALSE
+  - 3. Most farms with irrigation hours per week greater than 15 have a yield tons greater than 385.8.
+  - Explanation: Found 4 violating rows. Violating rows: [{'farm_id': 'F018007', 'irrigation_hours_week': 15.6, 'yield_tons': 311.6}, {'farm_id': 'F018008', 'irrigation_hours_week': 19.9, 'yield_tons': 382.4}, {'farm_id': 'F018009', 'irrigation_hours_week': 16.9, 'yield_tons': 255.0}, {'farm_id': 'F018010', 'irrigation_hours_week': 15.2, 'yield_tons': 385.6}].
+
+Statement 4: FALSE
+  - 4. No farms with organic farming have a fertilizer kg greater than 829.
+  - Explanation: Found 2 violating rows. Violating rows: [{'farm_id': 'F018001', 'organic': 'yes', 'fertilizer_kg': 873}, {'farm_id': 'F018009', 'organic': 'yes', 'fertilizer_kg': 855}].
+
+Statement 5: FALSE
+  - 5. If a farm has a soil quality index greater than 74.5, then it has a yield tons greater than 278.7.
+  - Explanation: Found 1 violating rows. Violating rows: [{'farm_id': 'F018005', 'soil_quality_index': 81.5, 'yield_tons': 278.7}].
+
+Statement 6: FALSE
+  - 6. All farms with a yield tons greater than 385.8 have an irrigation hours week greater than 11.4.
+  - Explanation: Found 1 violating rows. Violating rows: [{'farm_id': 'F018013', 'yield_tons': 459.6, 'irrigation_hours_week': 11.0}].
+
+Statement 7: FALSE
+  - 7. There exists at least one farm with a crop type of wheat and an acreage of 136.
+  - Explanation: Found 14 violating rows. Violating rows: [{'farm_id': 'F018001', 'crop_type': 'soybean', 'acreage': 129}, {'farm_id': 'F018002', 'crop_type': 'soybean', 'acreage': 120}, {'farm_id': 'F018003', 'crop_type': 'wheat', 'acreage': 86}, {'farm_id': 'F018004', 'crop_type': 'corn', 'acreage': 140}, {'farm_id': 'F018006', 'crop_type': 'soybean', 'acreage': 136}, {'farm_id': 'F018007', 'crop_type': 'corn', 'acreage': 150}, {'farm_id': 'F018008', 'crop_type': 'corn', 'acreage': 154}, {'farm_id': 'F018009', 'crop_type': 'wheat', 'acreage': 80}, {'farm_id': 'F018010', 'crop_type': 'rice', 'acreage': 149}, {'farm_id': 'F018011', 'crop_type': 'rice', 'acreage': 101}, {'farm_id': 'F018012', 'crop_type': 'corn', 'acreage': 126}, {'farm_id': 'F018013', 'crop_type': 'soybean', 'acreage': 114}, {'farm_id': 'F018014', 'crop_type': 'soybean', 'acreage': 100}, {'farm_id': 'F018015', 'crop_type': 'soybean', 'acreage': 119}].
+
+Statement 8: FALSE
+  - 8. For all farms with a fertilizer kg greater than 626, their soil quality index is greater than 70.4.
+  - Explanation: Found 2 violating rows. Violating rows: [{'farm_id': 'F018006', 'fertilizer_kg': 688, 'soil_quality_index': 70.4}, {'farm_id': 'F018014', 'fertilizer_kg': 686, 'soil_quality_index': 69.6}].
+
+Statement 9: FALSE
+  - 9. If a farm has a crop type of soybean, then it has an irrigation hours week greater than 11.0.
+  - Explanation: Found 1 violating rows. Violating rows: [{'farm_id': 'F018013', 'crop_type': 'soybean', 'irrigation_hours_week': 11.0}].
+
+Statement 10: FALSE
+  - 10. Most farms with a soil quality index greater than 70 have a yield tons greater than 385.8.
+  - Explanation: Found 7 violating rows. Violating rows: [{'farm_id': 'F018004', 'soil_quality_index': 74.0, 'yield_tons': 385.8}, {'farm_id': 'F018005', 'soil_quality_index': 81.5, 'yield_tons': 278.7}, {'farm_id': 'F018007', 'soil_quality_index': 77.1, 'yield_tons': 311.6}, {'farm_id': 'F018008', 'soil_quality_index': 80.1, 'yield_tons': 382.4}, {'farm_id': 'F018009', 'soil_quality_index': 71.5, 'yield_tons': 255.0}, {'farm_id': 'F018010', 'soil_quality_index': 75.7, 'yield_tons': 385.6}, {'farm_id': 'F018012', 'soil_quality_index': 76.6, 'yield_tons': 336.4}].
+
+Statement 11: TRUE
+  - 11. No farms with a crop type of rice have a fertilizer kg greater than 881.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 12: FALSE
+  - 12. If a farm has an acreage of 150, then it has a yield tons greater than 311.6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'farm_id': 'F018007', 'acreage': 150, 'yield_tons': 311.6}].
+
+Statement 13: FALSE
+  - 13. All farms with a yield tons greater than 385.6 have an irrigation hours week greater than 15.2.
+  - Explanation: Found 3 violating rows. Violating rows: [{'farm_id': 'F018004', 'yield_tons': 385.8, 'irrigation_hours_week': 11.6}, {'farm_id': 'F018013', 'yield_tons': 459.6, 'irrigation_hours_week': 11.0}, {'farm_id': 'F018015', 'yield_tons': 435.1, 'irrigation_hours_week': 14.3}].
+
+Statement 14: FALSE
+  - 14. There exists at least one farm with a soil quality index of 80.8.
+  - Explanation: Found 14 violating rows. Violating rows: [{'farm_id': 'F018002', 'soil_quality_index': 73.7}, {'farm_id': 'F018003', 'soil_quality_index': 74.5}, {'farm_id': 'F018004', 'soil_quality_index': 74.0}, {'farm_id': 'F018005', 'soil_quality_index': 81.5}, {'farm_id': 'F018006', 'soil_quality_index': 70.4}, {'farm_id': 'F018007', 'soil_quality_index': 77.1}, {'farm_id': 'F018008', 'soil_quality_index': 80.1}, {'farm_id': 'F018009', 'soil_quality_index': 71.5}, {'farm_id': 'F018010', 'soil_quality_index': 75.7}, {'farm_id': 'F018011', 'soil_quality_index': 74.3}, {'farm_id': 'F018012', 'soil_quality_index': 76.6}, {'farm_id': 'F018013', 'soil_quality_index': 75.2}, {'farm_id': 'F018014', 'soil_quality_index': 69.6}, {'farm_id': 'F018015', 'soil_quality_index': 81.0}].
+
+Statement 15: FALSE
+  - 15. For all farms with a fertilizer kg greater than 790, their soil quality index is greater than 73.7.
+  - Explanation: Found 2 violating rows. Violating rows: [{'farm_id': 'F018002', 'fertilizer_kg': 829, 'soil_quality_index': 73.7}, {'farm_id': 'F018009', 'fertilizer_kg': 855, 'soil_quality_index': 71.5}].
+
+Statement 16: FALSE
+  - 16. If a farm has a crop type of corn, then it has an irrigation hours week greater than 11.6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'farm_id': 'F018004', 'crop_type': 'corn', 'irrigation_hours_week': 11.6}].
+
+Statement 17: FALSE
+  - 17. Most farms with a soil quality index greater than 70 have a yield tons greater than 385.8.
+  - Explanation: Found 7 violating rows. Violating rows: [{'farm_id': 'F018004', 'soil_quality_index': 74.0, 'yield_tons': 385.8}, {'farm_id': 'F018005', 'soil_quality_index': 81.5, 'yield_tons': 278.7}, {'farm_id': 'F018007', 'soil_quality_index': 77.1, 'yield_tons': 311.6}, {'farm_id': 'F018008', 'soil_quality_index': 80.1, 'yield_tons': 382.4}, {'farm_id': 'F018009', 'soil_quality_index': 71.5, 'yield_tons': 255.0}, {'farm_id': 'F018010', 'soil_quality_index': 75.7, 'yield_tons': 385.6}, {'farm_id': 'F018012', 'soil_quality_index': 76.6, 'yield_tons': 336.4}].
+
+Statement 18: TRUE
+  - 18. No farms with a crop type of soybean have a fertilizer kg greater than 1003.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 19: FALSE
+  - 19. If a farm has a soil quality index greater than 69.6, then it has a yield tons greater than 347.6.
+  - Explanation: Found 4 violating rows. Violating rows: [{'farm_id': 'F018005', 'soil_quality_index': 81.5, 'yield_tons': 278.7}, {'farm_id': 'F018007', 'soil_quality_index': 77.1, 'yield_tons': 311.6}, {'farm_id': 'F018009', 'soil_quality_index': 71.5, 'yield_tons': 255.0}, {'farm_id': 'F018012', 'soil_quality_index': 76.6, 'yield_tons': 336.4}].
+
+Statement 20: FALSE
+  - 20. All farms with a yield tons greater than 385.8 have an irrigation hours week greater than 11.4.
+  - Explanation: Found 1 violating rows. Violating rows: [{'farm_id': 'F018013', 'yield_tons': 459.6, 'irrigation_hours_week': 11.0}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All suburban households have rent_k of at least 0.8 thousand dollars.
+  - Explanation: All 8 suburban households have rent_k ≥ 0.8.
+
+Statement 2: TRUE
+  - 2. All rural households use satellite internet.
+  - Explanation: All 2 rural households use satellite.
+
+Statement 3: TRUE
+  - 3. All households with fiber internet have rent_k no greater than 2.2 thousand dollars.
+  - Explanation: All 5 fiber households have rent_k ≤ 2.2.
+
+Statement 4: TRUE
+  - 4. All households with monthly_income_k of 9.0 thousand dollars or more have rent_k of at least 2.0 thousand dollars.
+  - Explanation: All 3 high‑income households have rent_k ≥ 2.0.
+
+Statement 5: TRUE
+  - 5. There exists at least one urban household that owns zero vehicles.
+  - Explanation: Found 1 matching household(s).
+
+Statement 6: TRUE
+  - 6. There exists at least one suburban household with a utility cost below 90 thousand dollars.
+  - Explanation: Found 1 matching household(s).
+
+Statement 7: TRUE
+  - 7. There exists at least one household with exactly three vehicles.
+  - Explanation: Found 1 household(s) with three vehicles.
+
+Statement 8: FALSE
+  - 8. There exists at least one household with DSL internet and rent_k greater than 2.0 thousand dollars.
+  - Explanation: No DSL household with rent_k > 2.0 found.
+
+Statement 9: TRUE
+  - 9. There exists at least one household where the utility cost exceeds 200 thousand dollars.
+  - Explanation: Found 1 household(s) with utility_cost > 200.
+
+Statement 10: FALSE
+  - 10. Most households (more than half) have either fiber or DSL internet.
+  - Explanation: 5 out of 15 households have fiber/DSL (33.3%).
+
+Statement 11: TRUE
+  - 11. Most households have at least one vehicle.
+  - Explanation: 13 out of 15 households have ≥1 vehicle (86.7%).
+
+Statement 12: TRUE
+  - 12. Most suburban households have rent_k above 1.5 thousand dollars.
+  - Explanation: 7 out of 8 suburban households have rent_k > 1.5 (87.5%).
+
+Statement 13: TRUE
+  - 13. If a household is urban, then its utility cost is at least 84.4 thousand dollars.
+  - Explanation: All 5 urban households have utility_cost ≥ 84.4.
+
+Statement 14: TRUE
+  - 14. If a household has two vehicles, then its internet type is not fiber.
+  - Explanation: All 6 households with two vehicles do not use fiber.
+
+Statement 15: TRUE
+  - 15. If a household's rent_k is below 1.0 thousand dollars, then its internet type is fiber.
+  - Explanation: All 2 low‑rent households use fiber.
+
+Statement 16: TRUE
+  - 16. If a household's monthly_income_k is below 5.0 thousand dollars, then the household is located in either the urban or rural region.
+  - Explanation: All 3 low‑income households are urban or rural.
+
+Statement 17: TRUE
+  - 17. No suburban household has zero vehicles.
+  - Explanation: All 8 suburban households have at least one vehicle.
+
+Statement 18: TRUE
+  - 18. No rural household uses cable internet.
+  - Explanation: No rural household uses cable.
+
+Statement 19: TRUE
+  - 19. No household with three vehicles uses fiber internet.
+  - Explanation: No three‑vehicle household uses fiber.
+
+Statement 20: TRUE
+  - 20. All households with satellite internet have a utility cost of at least 127 thousand dollars.
+  - Explanation: All 3 satellite households have utility_cost ≥ 127.

@@ -1,0 +1,26 @@
+
+Statement 1: FALSE
+  - 1. All hotels have a star level of either 3 or 4.
+  - Explanation: Found hotels with star level not in [3, 4]. Violating rows: [{'star_level': 4}, {'star_level': 3}, {'star_level': 3}, {'star_level': 3}, {'star_level': 3}, {'star_level': 3}, {'star_level': 4}, {'star_level': 3}, {'star_level': 4}, {'star_level': 3}, {'star_level': 4}, {'star_level': 4}, {'star_level': 5}, {'star_level': 4}, {'star_level': 4}].
+
+Statement 2: TRUE
+  - 2. There exists at least one hotel in the table with a cancellation rate of 14.5.
+  - Explanation: There exists at least one hotel with a cancellation rate of 14.5.
+
+Statement 3: TRUE
+  - 3. For all hotels in the table, if the city is seattle, then the staff count is less than 37.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_65.py", line 522, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_65.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_65.py", line 516, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_65.py", line 91, in stmt_4
+    truth = bool(local["occupancy_rate"] > 65).all()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 1577, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().

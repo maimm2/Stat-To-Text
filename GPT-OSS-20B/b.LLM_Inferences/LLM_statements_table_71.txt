@@ -1,0 +1,96 @@
+analysisWe need 20 statements. Data: 15 patients. Variables: patient_id, diagnosis, age, bp_systolic, bp_diastolic, cholesterol_mg_dl, bmi, smoker (yes/no). We need factual statements. Let's analyze.
+
+List patients:
+
+1 PT071001 migraine 63 150 82 227 27.7 yes
+2 PT071002 migraine 27 119 78 227 27.5 yes
+3 PT071003 hypertension 27 115 96 173 27.5 yes
+4 PT071004 diabetes 45 150 91 206 22.6 yes
+5 PT071005 hypertension 63 145 94 228 31.6 yes
+6 PT071006 asthma 63 143 85 229 24.2 no
+7 PT071007 arthritis 55 113 94 169 34.4 yes
+8 PT071008 migraine 49 132 97 213 26.7 yes
+9 PT071009 hypertension 32 147 91 203 32.9 yes
+10 PT071010 migraine 48 120 79 214 27.3 yes
+11 PT071011 arthritis 64 143 91 235 30.1 no
+12 PT071012 migraine 56 122 86 172 26.0 no
+13 PT071013 arthritis 45 151 91 210 31.2 no
+14 PT071014 asthma 24 113 88 170 22.3 no
+15 PT071015 asthma 72 149 70 245 25.3 yes
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+- All patients with diagnosis migraine have cholesterol >= 172? Let's check: migraine patients: 1,2,8,10,12. Cholesterol: 227,227,213,214,172. All >=172 yes. So statement: All migraine patients have cholesterol at least 172 mg/dl.
+
+- There exists at least one patient with diagnosis asthma who is a non-smoker. Asthma patients: 6 (no), 14 (no), 15 (yes). So yes. Statement: There exists at least one asthma patient who does not smoke.
+
+- Most patients have BMI between 22 and 35? Let's count: BMI values: 27.7,27.5,27.5,22.6,31.6,24.2,34.4,26.7,32.9,27.3,30.1,26.0,31.2,22.3,25.3. All between 22.3 and 34.4. So all patients have BMI >=22.3. So statement: All patients have BMI above 22.
+
+- No patient has systolic BP below 110? Check: lowest systolic is 113 (patient 7). So statement: No patient has systolic blood pressure below 113.
+
+- If a patient is a smoker, then their systolic BP is at least 115? Let's check smokers: 1 (150),2 (119),3 (115),4 (150),5 (145),7 (113),8 (132),9 (147),10 (120),15 (149). All >=113. So statement: All smokers have systolic BP at least 113.
+
+- Most patients have diastolic BP <= 94? Let's check diastolic: 82,78,96,91,94,85,94,97,91,79,91,86,91,88,70. Count <=94: 82,78,91,91,94,85,94,91,79,91,86,91,88,70 => 14 out of 15. So majority. Statement: Most patients have diastolic blood pressure 94 or lower.
+
+- There exists at least one patient with diagnosis hypertension whose diastolic BP is 96. Yes patient 3. Statement: There exists a hypertension patient with diastolic BP of 96.
+
+- All patients with BMI over 30 have cholesterol over 200. Check BMI>30: patients 5 (31.6, cholesterol 228),7 (34.4,169),9 (32.9,203),11 (30.1,235),13 (31.2,210). Cholesterol values: 228,169,203,235,210. All >=169. But statement: All patients with BMI over 30 have cholesterol at least 169. But we need high-information. Maybe: All patients with BMI over 30 have cholesterol above 170. Yes all >170. So statement: All patients with BMI over 30 have cholesterol greater than 170 mg/dl.
+
+- There exists at least one patient with diagnosis diabetes who is a smoker. Yes patient 4. Statement: There exists a diabetic patient who smokes.
+
+- If a patient has diagnosis arthritis, then their BMI is at least 30. Arthritis patients: 7 (34.4),11 (30.1),13 (31.2). All >=30. So statement: All arthritis patients have BMI 30 or higher.
+
+- All patients with diagnosis asthma have systolic BP less than 150? Asthma patients: 6 (143),14 (113),15 (149). All <150. So statement: All asthma patients have systolic blood pressure below 150.
+
+- There exists at least one patient with diagnosis migraine who is a non-smoker. Migraine patients: 1 (yes),2 (yes),8 (yes),10 (yes),12 (no). So yes patient 12. Statement: There exists a migraine patient who does not smoke.
+
+- Most patients have cholesterol between 170 and 245. Count: 227,227,173,206,228,229,169,213,203,214,235,172,210,170,245. All between 169 and 245. So all. Statement: All patients have cholesterol between 169 and 245 mg/dl.
+
+- No patient has BMI below 22.3? Lowest BMI is 22.3 (patient 14). So statement: No patient has BMI below 22.3.
+
+- If a patient is a smoker and age over 60, then their systolic BP is at least 145. Smoker over 60: patient 1 age 63 systolic 150, patient 5 age 63 systolic 145, patient 15 age 72 systolic 149. All >=145. So statement: All smokers over 60 have systolic BP 145 or higher.
+
+- There exists at least one patient with diagnosis hypertension whose cholesterol is below 200. Hypertension patients: 3 (173),5 (228),9 (203). Only 3 has 173 <200. So statement: There exists a hypertension patient with cholesterol below 200.
+
+- All patients with diagnosis diabetes have cholesterol between 200 and 210. Diabetes patient: 4 cholesterol 206. So statement: The diabetic patient has cholesterol between 200 and 210 mg/dl.
+
+- Most patients have age between 24 and 72. All ages: 63,27,27,45,63,63,55,49,32,48,64,56,45,24,72. All between 24 and 72. So statement: All patients are aged between 24 and 72.
+
+- There exists at least one patient with diagnosis asthma who has diastolic BP 70. Asthma patient 15 has diastolic 70. So statement: There exists an asthma patient with diastolic blood pressure of 70.
+
+- If a patient has diagnosis arthritis, then their diastolic BP is at least 91. Arthritis patients: 7 (94),11 (91),13 (91). All >=91. So statement: All arthritis patients have diastolic BP 91 or higher.
+
+We have 20 statements. Let's list them.
+
+Need to ensure each statement is factual and not too trivial. Provide natural language.
+
+Let's craft final JSON with "statements": [ ... ].
+
+Check each statement:
+
+1. All migraine patients have cholesterol at least 172 mg/dl. (True)
+2. There exists at least one asthma patient who does not smoke. (True)
+3. All patients have BMI above 22. (True)
+4. No patient has systolic blood pressure below 113. (True)
+5. All smokers have systolic BP at least 113. (True)
+6. Most patients have diastolic blood pressure 94 or lower. (True)
+7. There exists a hypertension patient with diastolic BP of 96. (True)
+8. All patients with BMI over 30 have cholesterol greater than 170 mg/dl. (True)
+9. There exists a diabetic patient who smokes. (True)
+10. All arthritis patients have BMI 30 or higher. (True)
+11. All asthma patients have systolic blood pressure below 150. (True)
+12. There exists a migraine patient who does not smoke. (True)
+13. All patients have cholesterol between 169 and 245 mg/dl. (True)
+14. No patient has BMI below 22.3. (True)
+15. All smokers over 60 have systolic BP 145 or higher. (True)
+16. There exists a hypertension patient with cholesterol below 200. (True)
+17. The diabetic patient has cholesterol between 200 and 210 mg/dl. (True)
+18. All patients are aged between 24 and 72. (True)
+19. There exists an asthma patient with diastolic blood pressure of 70. (True)
+20. All arthritis patients have diastolic BP 91 or higher. (True)
+
+Check duplicates: 1 and 13 both about cholesterol ranges but different. 1 is migraine-specific, 13 is all patients. Acceptable.
+
+Now produce JSON.assistantfinal{"statements":["All migraine patients have cholesterol at least 172 mg/dl.","There exists at least one asthma patient who does not smoke.","All patients have BMI above 22.","No patient has systolic blood pressure below 113.","All smokers have systolic BP at least 113.","Most patients have diastolic blood pressure 94 or lower.","There exists a hypertension patient with diastolic BP of 96.","All patients with BMI over 30 have cholesterol greater than 170 mg/dl.","There exists a diabetic patient who smokes.","All arthritis patients have BMI 30 or higher.","All asthma patients have systolic blood pressure below 150.","There exists a migraine patient who does not smoke.","All patients have cholesterol between 169 and 245 mg/dl.","No patient has BMI below 22.3.","All smokers over 60 have systolic BP 145 or higher.","There exists a hypertension patient with cholesterol below 200.","The diabetic patient has cholesterol between 200 and 210 mg/dl.","All patients are aged between 24 and 72.","There exists an asthma patient with diastolic blood pressure of 70.","All arthritis patients have diastolic BP 91 or higher."]}

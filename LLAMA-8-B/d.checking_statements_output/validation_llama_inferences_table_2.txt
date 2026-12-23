@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the table have a customer satisfaction rating of 3.7 or higher.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the north region with a staff count of 10 or less.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 3: FALSE
+  - 3. For all stores in the table, if the region is east, then the monthly sales are greater than 147.6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'east', 'monthly_sales_k': 147.6}].
+
+Statement 4: TRUE
+  - 4. Most stores in the table have a customer satisfaction rating of 3.7.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: FALSE
+  - 5. No stores in the table have a staff count of 25 or more.
+  - Explanation: Found 2 violating rows. Violating rows: [{'staff_count': 17}, {'staff_count': 10}, {'staff_count': 12}, {'staff_count': 25}, {'staff_count': 23}, {'staff_count': 13}, {'staff_count': 16}, {'staff_count': 12}, {'staff_count': 12}, {'staff_count': 22}, {'staff_count': 24}, {'staff_count': 11}, {'staff_count': 25}, {'staff_count': 15}, {'staff_count': 17}].
+
+Statement 6: FALSE
+  - 6. If a store is in the west region, then the average basket size is less than 50.4.
+  - Explanation: Found 3 violating rows. Violating rows: [{'region': 'west', 'avg_basket_size': 50.4}, {'region': 'west', 'avg_basket_size': 61.5}, {'region': 'west', 'avg_basket_size': 52.4}].
+
+Statement 7: FALSE
+  - 7. All stores in the table have a customer satisfaction rating of 3.7 or 4.2.
+  - Explanation: Found 8 violating rows. Violating rows: [{'customer_satisfaction': 3.7}, {'customer_satisfaction': 3.7}, {'customer_satisfaction': 4.2}, {'customer_satisfaction': 3.9}, {'customer_satisfaction': 4.0}, {'customer_satisfaction': 3.7}, {'customer_satisfaction': 4.2}, {'customer_satisfaction': 4.1}, {'customer_satisfaction': 4.7}, {'customer_satisfaction': 4.7}, {'customer_satisfaction': 3.9}, {'customer_satisfaction': 4.3}, {'customer_satisfaction': 4.2}, {'customer_satisfaction': 3.7}, {'customer_satisfaction': 4.3}].
+
+Statement 8: TRUE
+  - 8. There exists at least one store in the south region with a customer satisfaction rating of 4.1.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 9: FALSE
+  - 9. For all stores in the table, if the staff count is 12 or less, then the region is north or south.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 11, 'region': 'west'}].
+
+Statement 10: TRUE
+  - 10. Most stores in the table have a customer satisfaction rating of 3.7 or 4.2.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: TRUE
+  - 11. If a store has a customer satisfaction rating of 4.2, then the region is north or east.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 12: TRUE
+  - 12. All stores in the table have a customer satisfaction rating of 3.7 or higher.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 13: TRUE
+  - 13. There exists at least one store in the west region with a customer satisfaction rating of 4.0.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 14: FALSE
+  - 14. For all stores in the table, if the region is south, then the customer satisfaction rating is 3.7 or 4.7.
+  - Explanation: Found 2 violating rows. Violating rows: [{'region': 'south', 'customer_satisfaction': 4.1}, {'region': 'south', 'customer_satisfaction': 3.9}].
+
+Statement 15: TRUE
+  - 15. Most stores in the table have a customer satisfaction rating of 3.7 or 4.2.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 16: FALSE
+  - 16. If a store is in the north region, then the average basket size is greater than 49.0.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'north', 'avg_basket_size': 49.0}].
+
+Statement 17: FALSE
+  - 17. All stores in the table have a customer satisfaction rating of 3.7 or 4.2.
+  - Explanation: Found 8 violating rows. Violating rows: [{'customer_satisfaction': 3.7}, {'customer_satisfaction': 3.7}, {'customer_satisfaction': 4.2}, {'customer_satisfaction': 3.9}, {'customer_satisfaction': 4.0}, {'customer_satisfaction': 3.7}, {'customer_satisfaction': 4.2}, {'customer_satisfaction': 4.1}, {'customer_satisfaction': 4.7}, {'customer_satisfaction': 4.7}, {'customer_satisfaction': 3.9}, {'customer_satisfaction': 4.3}, {'customer_satisfaction': 4.2}, {'customer_satisfaction': 3.7}, {'customer_satisfaction': 4.3}].
+
+Statement 18: TRUE
+  - 18. There exists at least one store in the east region with a customer satisfaction rating of 3.9.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 19: FALSE
+  - 19. For all stores in the table, if the staff count is 25 or more, then the region is east.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 25, 'region': 'north'}].
+
+Statement 20: TRUE
+  - 20. Most stores in the table have a customer satisfaction rating of 3.7 or 4.2.
+  - Explanation: No violations found. Checked 15 rows.

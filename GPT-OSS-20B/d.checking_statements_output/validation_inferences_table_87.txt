@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All residential sensors have avg_temp_c below 26°C.
+  - Explanation: All 4 residential sensors have avg_temp_c below 26°C.
+
+Statement 2: TRUE
+  - 2. All downtown sensors have noise_db above 45 dB.
+  - Explanation: All 5 downtown sensors have noise_db above 45 dB.
+
+Statement 3: TRUE
+  - 3. All industrial sensors have pm25 below 30 µg/m3.
+  - Explanation: All 2 industrial sensors have pm25 below 30 µg/m3.
+
+Statement 4: TRUE
+  - 4. All park sensors have avg_humidity below 54%.
+  - Explanation: All 4 park sensors have avg_humidity below 54%.
+
+Statement 5: TRUE
+  - 5. The sensor with the highest foot_traffic is SN087003 in the industrial zone.
+  - Explanation: Sensor SN087003 in industrial zone has the highest foot_traffic.
+
+Statement 6: TRUE
+  - 6. The sensor with the lowest power_use_kwh is SN087012 in the downtown zone.
+  - Explanation: Sensor SN087012 in downtown zone has the lowest power_use_kwh.
+
+Statement 7: TRUE
+  - 7. All sensors in the park zone have noise_db less than 76 dB.
+  - Explanation: All 4 park sensors have noise_db less than 76 dB.
+
+Statement 8: TRUE
+  - 8. The average pm25 across all sensors is less than 30 µg/m3.
+  - Explanation: Average pm25 is 23.66 µg/m3, which is less than 30 µg/m3.
+
+Statement 9: TRUE
+  - 9. The sensor with the highest avg_temp_c is SN087008 in the park zone.
+  - Explanation: Sensor SN087008 in park zone has the highest avg_temp_c.
+
+Statement 10: FALSE
+  - 10. The sensor with the lowest avg_temp_c is SN087010 in the industrial zone.
+  - Explanation: Sensor SN087001 in residential zone has the lowest avg_temp_c, not SN087010 in industrial zone.
+
+Statement 11: TRUE
+  - 11. All sensors with noise_db above 70 dB are in downtown or park zones.
+  - Explanation: All 3 sensors with noise_db > 70 dB are in downtown or park zones.
+
+Statement 12: TRUE
+  - 12. The average foot_traffic for residential sensors is less than 1100.
+  - Explanation: Average foot_traffic for residential sensors is 992.00, which is less than 1100.
+
+Statement 13: TRUE
+  - 13. The average foot_traffic for downtown sensors is less than 1100.
+  - Explanation: Average foot_traffic for downtown sensors is 852.80, which is less than 1100.
+
+Statement 14: TRUE
+  - 14. The average foot_traffic for industrial sensors is less than 1200.
+  - Explanation: Average foot_traffic for industrial sensors is 963.00, which is less than 1200.
+
+Statement 15: TRUE
+  - 15. The average power_use_kwh for park sensors is greater than 250 kWh.
+  - Explanation: Average power_use_kwh for park sensors is 309.08 kWh, which is greater than 250 kWh.
+
+Statement 16: TRUE
+  - 16. The average power_use_kwh for residential sensors is less than 400 kWh.
+  - Explanation: Average power_use_kwh for residential sensors is 327.43 kWh, which is less than 400 kWh.
+
+Statement 17: TRUE
+  - 17. The sensor with the highest noise_db is SN087007 in the downtown zone.
+  - Explanation: Sensor SN087007 in downtown zone has the highest noise_db.
+
+Statement 18: TRUE
+  - 18. The sensor with the lowest noise_db is SN087015 in the park zone.
+  - Explanation: Sensor SN087015 in park zone has the lowest noise_db.
+
+Statement 19: TRUE
+  - 19. All sensors with pm25 above 30 µg/m3 are in residential or park zones.
+  - Explanation: All 3 sensors with pm25 > 30 µg/m3 are in residential or park zones.
+
+Statement 20: TRUE
+  - 20. The sensor with the highest avg_humidity is SN087012 in the downtown zone.
+  - Explanation: Sensor SN087012 in downtown zone has the highest avg_humidity.

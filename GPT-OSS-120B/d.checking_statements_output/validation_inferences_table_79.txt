@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All HR employees have at least 5.8 years of experience.
+  - Explanation: All 0 HR employees have ≥5.8 years experience.
+
+Statement 2: TRUE
+  - 2. No engineering employee has a performance rating below 3.8.
+  - Explanation: All 5 engineering employees have rating ≥3.8.
+
+Statement 3: TRUE
+  - 3. There is at least one finance employee whose monthly salary exceeds 7.0 k.
+  - Explanation: 2 finance employee(s) earn >7.0 k.
+
+Statement 4: TRUE
+  - 4. Most employees work remotely at least 10 days per month.
+  - Explanation: 9/15 employees work remotely ≥10 days.
+
+Statement 5: TRUE
+  - 5. Every employee with a performance rating of 4.6 or higher earns a monthly salary of at least 7.3 k.
+  - Explanation: All 5 qualifying employees earn ≥7.3 k.
+
+Statement 6: FALSE
+  - 6. The highest‑paid employee (10.1 k) works in HR and has a performance rating of 4.6.
+  - Explanation: Highest salary = 10.1 k; conditions not all met.
+
+Statement 7: TRUE
+  - 7. At least one finance employee is assigned to six active projects.
+  - Explanation: 1 finance employee(s) have 6 active projects.
+
+Statement 8: TRUE
+  - 8. All marketing employees have a performance rating of 4.5 or higher.
+  - Explanation: All 1 marketing employees meet the rating threshold.
+
+Statement 9: FALSE
+  - 9. Among engineers, the staff member with 14 remote days also handles the most projects (six).
+  - Explanation: 1 engineer(s) with 14 remote days do not have 6 projects.
+
+Statement 10: TRUE
+  - 10. All employees with less than three years of experience have a performance rating of at least 4.2.
+  - Explanation: All 4 low‑experience employees meet the rating threshold.
+
+Statement 11: TRUE
+  - 11. The operations employee is assigned to exactly six active projects.
+  - Explanation: All 1 operations employee(s) have exactly 6 active projects.
+
+Statement 12: TRUE
+  - 12. There is at least one employee who works remotely exactly nine days per month.
+  - Explanation: 2 employee(s) work remotely exactly 9 days.
+
+Statement 13: TRUE
+  - 13. Every employee earning more than 9 k per month has a performance rating of at least 4.0.
+  - Explanation: All 4 high‑salary employees meet the rating threshold.
+
+Statement 14: FALSE
+  - 14. HR employees have the highest average performance rating of all departments.
+  - Explanation: HR average -inf vs highest 4.70.
+
+Statement 15: TRUE
+  - 15. More employees have a performance rating of 4.4 than have a rating of 3.9.
+  - Explanation: 2 employees rating 4.4 vs 1 rating 3.9.
+
+Statement 16: TRUE
+  - 16. All employees with six active projects have at least six remote days per month.
+  - Explanation: All 4 employees with 6 projects have ≥6 remote days.
+
+Statement 17: TRUE
+  - 17. No finance employee earns a monthly salary above 8 k.
+  - Explanation: All 4 finance employees earn ≤8 k.
+
+Statement 18: TRUE
+  - 18. The employee with the lowest performance rating (3.8) works in engineering and has 14 remote days.
+  - Explanation: Lowest rating is 3.8, employee(s) in engineering with 14 remote days.
+
+Statement 19: TRUE
+  - 19. Four of the five departments have at least one employee with a performance rating of 4.6 or higher.
+  - Explanation: Departments with ≥4.6 rating: ['marketing', 'hr', 'finance', 'operations'] (4 out of 5).
+
+Statement 20: TRUE
+  - 20. Employees with more than ten years of experience earn monthly salaries between 5.5 k and 10.1 k.
+  - Explanation: All 3 experienced employees earn within the range.

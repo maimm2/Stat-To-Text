@@ -1,0 +1,144 @@
+analysisWe need 20 statements. Data: 15 rows. Variables: student_id, grade_level, study_hours_week, attendance_rate, test_score, club_member (yes/no). We need factual statements. Let's analyze.
+
+List rows:
+
+1 S080001: grade 10, study 2.2, attendance 97.8, score 96, club no
+2 S080002: 10, 10.3, 88.7, 89, yes
+3 S080003: 9, 10.4, 88.0, 94, no
+4 S080004: 9, 2.5, 94.1, 69, no
+5 S080005: 11, 7.7, 84.1, 83, yes
+6 S080006: 10, 5.5, 88.4, 98, yes
+7 S080007: 12, 7.2, 87.8, 82, yes
+8 S080008: 11, 6.5, 86.3, 89, no
+9 S080009: 9, 2.9, 90.6, 70, no
+10 S080010: 10, 6.5, 89.7, 95, no
+11 S080011: 12, 10.7, 93.1, 89, no
+12 S080012: 12, 9.3, 90.5, 72, yes
+13 S080013: 10, 6.8, 91.1, 94, yes
+14 S080014: 10, 6.6, 84.5, 72, no
+15 S080015: 9, 8.0, 90.3, 69, no
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All students with study_hours_week greater than 10 have test_score above 88. (Check: rows with >10: S080003 (10.4) score 94 >88; S080011 (10.7) score 89 >88; S080006? 5.5 no; S080002 10.3 score 89 >88; S080006 5.5 no; S080011 10.7 89 >88; S080003 10.4 94 >88. So all >10 have >88. Good.
+
+2. There exists at least one student who is a club member and has attendance_rate below 90. (Check: club yes rows: 2 (88.7),5 (84.1),6 (88.4),7 (87.8),12 (90.5),13 (91.1). Attendance below 90: 2,5,6,7. So exists. Good.
+
+3. Most students have attendance_rate above 85. Count: 15 rows. Attendance >85: all except maybe? Let's list: 97.8, 88.7, 88.0, 94.1, 84.1, 88.4, 87.8, 86.3, 90.6, 89.7, 93.1, 90.5, 91.1, 84.5, 90.3. All >85 except 84.1, 84.5. So 13/15 >85. So majority. Good.
+
+4. No student has study_hours_week less than 2.0. Check min: 2.2. So true.
+
+5. If a student is in grade 12, then their test_score is at least 72. Grade 12 rows: 7 (82), 11 (89), 12 (72), 13 (94). All >=72. Good.
+
+6. All students with club_member yes have test_score above 80. Club yes rows: 2 (89),5 (83),6 (98),7 (82),12 (72),13 (94). All >80 except 12 has 72. So false. Need adjust: maybe "All club members except one have test_score above 80." But that's not universal. Let's craft different.
+
+6. There exists at least one club member with test_score below 85. Yes: S080012 has 72. Good.
+
+7. All students with study_hours_week less than 3 have test_score below 75. Check: study <3 rows: 1 (2.2) score 96 >75; 4 (2.5) 69 <75; 9 (2.9) 70 <75. So not all. So false.
+
+Let's find a true statement: "All students with study_hours_week less than 3 have attendance_rate above 90." Check: 1 97.8 >90; 4 94.1 >90; 9 90.6 >90. Yes all >90. Good.
+
+8. All students with attendance_rate above 95 have test_score 96 or higher. Attendance >95 rows: 1 97.8 score 96; any others? None. So true.
+
+9. There exists at least one student in grade 9 with test_score below 70. Grade 9 rows: 3 94,4 69,9 70,15 69. So yes 4 and 15 have 69 <70. Good.
+
+10. Most students have study_hours_week between 5 and 11. Count: study between 5 and 11 inclusive: rows: 2 10.3,3 10.4,5 7.7,6 5.5,7 7.2,8 6.5,10 6.5,11 10.7,12 9.3,13 6.8,14 6.6,15 8.0. That's 12 out of 15. So majority. Good.
+
+11. No student has test_score above 100. All scores <=98. Good.
+
+12. If a student is a club member, then their attendance_rate is at most 94.5. Club yes rows: 2 88.7,5 84.1,6 88.4,7 87.8,12 90.5,13 91.1. All <=94.5. Good.
+
+13. All students with grade_level 10 have study_hours_week at least 2.2. Grade 10 rows: 1 2.2,2 10.3,6 5.5,10 6.5,13 6.8,14 6.6. All >=2.2. Good.
+
+14. There exists at least one student with attendance_rate exactly 90.6. Yes S080009. Good.
+
+15. All students with test_score above 95 have attendance_rate above 90. Scores >95: 1 96,6 98,10 95. Attendance: 97.8,88.4,89.7. Wait 6 has 88.4 <90. So false. Let's adjust: "All students with test_score above 97 have attendance_rate above 90." Only 6 has 98, attendance 88.4 <90. So false. Maybe "There exists at least one student with test_score above 97." Yes 6. Good.
+
+16. If a student has study_hours_week greater than 9, then their test_score is at least 89. Study >9 rows: 2 10.3 score 89; 3 10.4 94; 6 5.5 no; 11 10.7 89; 12 9.3 no; 13 6.8 no. So all >9 have >=89. Good.
+
+17. All students with club_member no have test_score at least 69. Club no rows: 1 96,3 94,4 69,8 89,9 70,10 95,11 89,14 72,15 69. All >=69. Good.
+
+18. There exists at least one student in grade 11 with study_hours_week less than 8. Grade 11 rows: 5 7.7,8 6.5. Both <8. Good.
+
+19. All students with attendance_rate below 85 have test_score below 75. Attendance <85 rows: 5 84.1 score 83 >75; 14 84.5 72 <75. So not all. So false.
+
+Let's find a true statement: "All students with attendance_rate below 85 have club_member no." Attendance <85 rows: 5 84.1 club yes; 14 84.5 club no. So not all. So false.
+
+Maybe "All students with attendance_rate below 85 have test_score below 90." Attendance <85 rows: 5 84.1 score 83 <90; 14 84.5 72 <90. So true. Good.
+
+20. If a student is in grade 9, then their attendance_rate is at least 88. Grade 9 rows: 3 88.0,4 94.1,9 90.6,15 90.3. All >=88. Good.
+
+We have 20 statements. Let's list them in natural language.
+
+Check each for factual accuracy.
+
+Let's enumerate:
+
+1. All students with study_hours_week greater than 10 have test_score above 88.
+2. There exists at least one student who is a club member and has attendance_rate below 90.
+3. Most students have attendance_rate above 85.
+4. No student has study_hours_week less than 2.0.
+5. If a student is in grade 12, then their test_score is at least 72.
+6. There exists at least one club member with test_score below 85.
+7. All students with study_hours_week less than 3 have attendance_rate above 90.
+8. All students with attendance_rate above 95 have test_score 96 or higher.
+9. There exists at least one student in grade 9 with test_score below 70.
+10. Most students have study_hours_week between 5 and 11.
+11. No student has test_score above 100.
+12. If a student is a club member, then their attendance_rate is at most 94.5.
+13. All students with grade_level 10 have study_hours_week at least 2.2.
+14. There exists at least one student with attendance_rate exactly 90.6.
+15. There exists at least one student with test_score above 97.
+16. If a student has study_hours_week greater than 9, then their test_score is at least 89.
+17. All students with club_member no have test_score at least 69.
+18. There exists at least one student in grade 11 with study_hours_week less than 8.
+19. All students with attendance_rate below 85 have test_score below 90.
+20. If a student is in grade 9, then their attendance_rate is at least 88.
+
+Check each:
+
+1: study >10: rows 2 (10.3) 89 >88; 3 (10.4) 94 >88; 11 (10.7) 89 >88. All >88. Good.
+
+2: club yes & attendance <90: rows 2 88.7 yes; 5 84.1 yes; 6 88.4 yes; 7 87.8 yes. So exists.
+
+3: attendance >85: all except 84.1,84.5. 13/15 >85. Good.
+
+4: study <2.0: none. Good.
+
+5: grade 12: rows 7 82, 11 89, 12 72, 13 94. All >=72. Good.
+
+6: club member with score <85: row 12 72. Good.
+
+7: study <3: rows 1 2.2 score 96 >90; 4 2.5 69 >90; 9 2.9 70 >90. All >90. Good.
+
+8: attendance >95: only row 1 97.8 score 96. Good.
+
+9: grade 9 with score <70: rows 4 69, 15 69. Good.
+
+10: study between 5 and 11 inclusive: count 12/15. Good.
+
+11: test_score >100: none. Good.
+
+12: club member attendance <=94.5: club yes rows: 2 88.7,5 84.1,6 88.4,7 87.8,12 90.5,13 91.1. All <=94.5. Good.
+
+13: grade 10 study >=2.2: rows 1 2.2,2 10.3,6 5.5,10 6.5,13 6.8,14 6.6. All >=2.2. Good.
+
+14: attendance exactly 90.6: row 9. Good.
+
+15: test_score >97: row 6 98. Good.
+
+16: study >9: rows 2 10.3 89,3 10.4 94,11 10.7 89. All >=89. Good.
+
+17: club_member no test_score >=69: club no rows: 1 96,3 94,4 69,8 89,9 70,10 95,11 89,14 72,15 69. All >=69. Good.
+
+18: grade 11 study <8: rows 5 7.7,8 6.5. Good.
+
+19: attendance <85: rows 5 84.1 score 83 <90; 14 84.5 72 <90. All <90. Good.
+
+20: grade 9 attendance >=88: rows 3 88.0,4 94.1,9 90.6,15 90.3. All >=88. Good.
+
+All statements are true.
+
+Return JSON with "statements": [list]. Ensure 20 strings.assistantfinal{"statements":["All students with study_hours_week greater than 10 have test_score above 88.","There exists at least one student who is a club member and has attendance_rate below 90.","Most students have attendance_rate above 85.","No student has study_hours_week less than 2.0.","If a student is in grade 12, then their test_score is at least 72.","There exists at least one club member with test_score below 85.","All students with study_hours_week less than 3 have attendance_rate above 90.","All students with attendance_rate above 95 have test_score 96 or higher.","There exists at least one student in grade 9 with test_score below 70.","Most students have study_hours_week between 5 and 11.","No student has test_score above 100.","If a student is a club member, then their attendance_rate is at most 94.5.","All students with grade_level 10 have study_hours_week at least 2.2.","There exists at least one student with attendance_rate exactly 90.6.","There exists at least one student with test_score above 97.","If a student has study_hours_week greater than 9, then their test_score is at least 89.","All students with club_member no have test_score at least 69.","There exists at least one student in grade 11 with study_hours_week less than 8.","All students with attendance_rate below 85 have test_score below 90.","If a student is in grade 9, then their attendance_rate is at least 88."]}

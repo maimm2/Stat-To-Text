@@ -1,0 +1,119 @@
+analysisWe need 20 statements about the dataset. The dataset is about farms: farm_id, crop_type, acreage, yield_tons, irrigation_hours_week, fertilizer_kg, soil_quality_index, organic (yes/no). We need factual statements. Must be 20 statements. Each statement must be verifiable. Use natural language. Avoid trivial or redundant. Provide variety: universal, existential, majority, negation, conditional. Must be 20 statements. Provide JSON with key "statements" and array of strings.
+
+Let's analyze data.
+
+List farms:
+
+F068001: rice, 117 acres, yield 329.9, irrigation 9.6, fertilizer 736, soil 72.8, organic no
+F068002: wheat, 97, 405.1, 14.6, 772, 79.6, no
+F068003: corn, 124, 405.3, 14.3, 987, 76.3, yes
+F068004: corn, 96, 311.7, 20.9, 828, 82.3, yes
+F068005: rice, 81, 246.5, 16.8, 699, 73.7, no
+F068006: corn, 95, 285.9, 13.9, 843, 74.9, no
+F068007: soybean, 133, 368.0, 14.8, 573, 79.4, yes
+F068008: soybean, 108, 455.3, 19.1, 801, 69.4, no
+F068009: rice, 92, 353.2, 17.4, 685, 67.9, no
+F068010: rice, 78, 376.8, 13.7, 806, 76.0, no
+F068011: rice, 85, 327.1, 17.9, 568, 80.2, yes
+F068012: wheat, 88, 315.3, 19.6, 629, 72.9, yes
+F068013: soybean, 116, 337.3, 20.0, 742, 68.2, no
+F068014: wheat, 135, 287.6, 16.7, 951, 68.9, yes
+F068015: soybean, 110, 426.9, 17.4, 714, 71.6, no
+
+We need 20 statements.
+
+Let's think of patterns.
+
+1. All farms with crop type corn have irrigation hours greater than 13.9? Let's check: corn farms: F068003 irrigation 14.3, F068004 20.9, F068006 13.9. So F068006 has 13.9 exactly. So not all >13.9. Maybe "All corn farms have irrigation hours at least 13.9" yes because 13.9 is equal. So statement: "All corn farms have irrigation hours of at least 13.9 per week." That's true.
+
+2. There exists at least one farm with organic = yes and fertilizer less than 600? Let's check organic yes farms: F068003 fertilizer 987, F068004 828, F068007 573, F068011 568, F068012 629, F068014 951. The lowest is 568 (F068011). So yes exists. Statement: "There exists at least one organic farm that uses less than 600 kg of fertilizer." True.
+
+3. Most farms have soil quality index above 70? Let's count: soil quality >70: F068001 72.8, F068002 79.6, F068003 76.3, F068004 82.3, F068005 73.7, F068006 74.9, F068007 79.4, F068008 69.4 (not >70), F068009 67.9 (not), F068010 76.0, F068011 80.2, F068012 72.9, F068013 68.2 (not), F068014 68.9 (not), F068015 71.6. Count >70: 12 out of 15. So majority. Statement: "Most farms have a soil quality index above 70." Good.
+
+4. No farm has yield less than 250 tons? Let's check yields: 329.9, 405.1, 405.3, 311.7, 246.5, 285.9, 368.0, 455.3, 353.2, 376.8, 327.1, 315.3, 337.3, 287.6, 426.9. The lowest is 246.5. So no farm has yield less than 250? Actually 246.5 is less than 250. So statement false. Need correct. Maybe "No farm has yield less than 240 tons." That would be true because lowest 246.5 >240. So statement: "No farm has a yield of less than 240 tons." Good.
+
+5. If a farm is wheat, then its acreage is less than 140 acres. Wheat farms: 97, 88, 135. 135 >140? No 135 <140. So true. Statement: "All wheat farms have acreage less than 140 acres." Good.
+
+6. There exists at least one rice farm with irrigation hours greater than 17.5. Rice farms: 9.6, 16.8, 17.4, 13.7, 17.9. Only 17.9 >17.5. So yes. Statement: "There exists at least one rice farm that irrigates more than 17.5 hours per week." Good.
+
+7. If a farm uses more than 900 kg of fertilizer, then its soil quality index is above 75. Check farms with fertilizer >900: F068003 987 (soil 76.3 >75), F068006 843 no, F068012 629 no, F068014 951 (soil 68.9 <75). So fails. So not universal. Maybe "If a farm uses more than 950 kg of fertilizer, then its soil quality index is above 70." Only >950: F068003 987 (soil 76.3 >70), F068014 951 (soil 68.9 <70). So fails. Maybe "If a farm uses more than 950 kg of fertilizer, then its irrigation hours are at least 14." F068003 14.3, F068014 16.7. So true. Statement: "All farms that use more than 950 kg of fertilizer irrigate at least 14 hours per week." Good.
+
+8. Most farms with organic = yes have fertilizer less than 800 kg. Organic yes farms: 987, 828, 573, 568, 629, 951. Count <800: 573, 568, 629 = 3 out of 6. That's 50%. Not majority. Maybe "At least half of the organic farms use less than 800 kg of fertilizer." That's true. But we need majority? The requirement says majority/frequency claims: "Most X have property Y". We can use "At least half" but maybe better to use "At least half". But we can also use "At least one" etc. Let's craft: "At least half of the organic farms use less than 800 kg of fertilizer." That's true.
+
+9. No corn farm has soil quality index below 70. Corn farms soil: 76.3, 82.3, 74.9. All >70. So statement: "No corn farm has a soil quality index below 70." Good.
+
+10. If a farm is soybean, then its yield is at least 337 tons. Soybean farms: 368.0, 455.3, 337.3, 426.9. All >=337.3. So true. Statement: "All soybean farms produce at least 337 tons of yield." Good.
+
+11. There exists at least one farm with irrigation hours less than 10. Rice F068001 9.6. So yes. Statement: "There exists at least one farm that irrigates less than 10 hours per week." Good.
+
+12. If a farm has acreage greater than 120 acres, then its yield is at least 300 tons. Farms >120 acres: F068003 124 acres yield 405.3, F068007 133 acres yield 368.0, F068014 135 acres yield 287.6 (less than 300). So fails. Maybe "If a farm has acreage greater than 120 acres, then its irrigation hours are at least 14." Check: 124 -> 14.3, 133 -> 14.8, 135 -> 16.7. True. Statement: "All farms with acreage over 120 acres irrigate at least 14 hours per week." Good.
+
+13. Most farms with irrigation hours above 15 have fertilizer less than 800 kg. Farms with irrigation >15: F068002 14.6 no, >15: 14.6 not >15. Let's list >15: F068004 20.9 (fert 828), F068005 16.8 (699), F068006 13.9 no, F068007 14.8 no, F068008 19.1 (801), F068009 17.4 (685), F068010 13.7 no, F068011 17.9 (568), F068012 19.6 (629), F068013 20.0 (742), F068014 16.7 (951), F068015 17.4 (714). So >15: 20.9, 16.8, 19.1, 17.4, 17.9, 19.6, 20.0, 16.7, 17.4. Fertilizer values: 828, 699, 801, 685, 568, 629, 742, 951, 714. Count <800: 699, 685, 568, 629, 742, 714 = 6 out of 9. So majority. Statement: "Most farms that irrigate more than 15 hours per week use less than 800 kg of fertilizer." Good.
+
+14. No farm has both organic = yes and soil quality index below 70. Check organic yes farms: 76.3, 82.3, 79.4, 80.2, 72.9, 68.9. One is 68.9 <70. So fails. So cannot.
+
+Maybe "No farm has both irrigation hours above 20 and fertilizer less than 600 kg." Check: irrigation >20: only F068004 20.9, fertilizer 828 >600. So true. Statement: "No farm irrigates more than 20 hours per week while using less than 600 kg of fertilizer." Good.
+
+15. If a farm is rice, then its yield is at least 327 tons. Rice farms yields: 329.9, 246.5, 353.2, 376.8, 327.1. The lowest 246.5 <327. So fails. Maybe "At least one rice farm has yield less than 250 tons." Yes 246.5. So statement: "There exists at least one rice farm with yield below 250 tons." Good.
+
+16. All farms with soil quality index above 80 have irrigation hours less than 21. Soil >80: 79.6 no, 82.3 yes, 80.2 yes, 79.4 no, 72.9 no, 68.9 no. So >80: 82.3 (F068004 irrigation 20.9 <21), 80.2 (F068011 irrigation 17.9 <21). So true. Statement: "All farms with soil quality index above 80 irrigate less than 21 hours per week." Good.
+
+17. There exists at least one farm with fertilizer between 700 and 800 kg and irrigation hours between 13 and 15. Check: F068001 fertilizer 736, irrigation 9.6 no. F068002 772, 14.6 yes. F068003 987 no. F068004 828 no. F068005 699 no. F068006 843 no. F068007 573 no. F068008 801 no. F068009 685 no. F068010 806 no. F068011 568 no. F068012 629 no. F068013 742, 20.0 no. F068014 951 no. F068015 714, 17.4 no. So only F068002 fits: fertilizer 772 (between 700-800), irrigation 14.6 (between 13-15). So statement: "There exists at least one farm that uses between 700 and 800 kg of fertilizer and irrigates between 13 and 15 hours per week." Good.
+
+18. If a farm has acreage less than 90 acres, then its yield is less than 400 tons. Farms <90 acres: 81, 97 no, 96 no, 95 no, 108 no, 92 no, 78, 85, 88, 116 no, 110 no. So <90: 81 (yield 246.5 <400), 78 (376.8 <400), 85 (327.1 <400), 88 (315.3 <400). All <400. So true. Statement: "All farms with acreage below 90 acres produce less than 400 tons of yield." Good.
+
+19. No farm has both fertilizer above 950 kg and soil quality index below 70. Fertilizer >950: 987 (soil 76.3), 951 (soil 68.9). 68.9 <70. So fails. Maybe "No farm has fertilizer above 950 kg and irrigation hours below 14." Check: 987 irrigation 14.3 >14, 951 irrigation 16.7 >14. So true. Statement: "No farm uses more than 950 kg of fertilizer while irrigating less than 14 hours per week." Good.
+
+20. Most farms with organic = no have fertilizer greater than 700 kg. Organic no farms: 736, 772, 699, 843, 801, 685, 806, 629, 801, 742, 951, 714. Count >700: 736, 772, 843, 801, 806, 801, 742, 951, 714 = 9 out of 12. So majority. Statement: "Most farms that are not organic use more than 700 kg of fertilizer." Good.
+
+We have 20 statements. Let's list them.
+
+Check each for factual accuracy.
+
+Let's enumerate:
+
+1. All corn farms have irrigation hours of at least 13.9 per week. (True: 14.3, 20.9, 13.9)
+
+2. There exists at least one organic farm that uses less than 600 kg of fertilizer. (True: F068011 568)
+
+3. Most farms have a soil quality index above 70. (12/15 >70)
+
+4. No farm has a yield of less than 240 tons. (Lowest 246.5 >240)
+
+5. All wheat farms have acreage less than 140 acres. (97, 88, 135 <140)
+
+6. There exists at least one rice farm that irrigates more than 17.5 hours per week. (F068011 17.9)
+
+7. All farms that use more than 950 kg of fertilizer irrigate at least 14 hours per week. (987 14.3, 951 16.7)
+
+8. At least half of the organic farms use less than 800 kg of fertilizer. (3/6)
+
+9. No corn farm has a soil quality index below 70. (All >70)
+
+10. All soybean farms produce at least 337 tons of yield. (368, 455, 337.3, 426.9)
+
+11. There exists at least one farm that irrigates less than 10 hours per week. (F068001 9.6)
+
+12. All farms with acreage over 120 acres irrigate at least 14 hours per week. (124 14.3, 133 14.8, 135 16.7)
+
+13. Most farms that irrigate more than 15 hours per week use less than 800 kg of fertilizer. (6/9)
+
+14. No farm irrigates more than 20 hours per week while using less than 600 kg of fertilizer. (Only >20 is 20.9 with 828 >600)
+
+15. There exists at least one rice farm with yield below 250 tons. (246.5)
+
+16. All farms with soil quality index above 80 irrigate less than 21 hours per week. (82.3 20.9, 80.2 17.9)
+
+17. There exists at least one farm that uses between 700 and 800 kg of fertilizer and irrigates between 13 and 15 hours per week. (F068002 772, 14.6)
+
+18. All farms with acreage below 90 acres produce less than 400 tons of yield. (81 246.5, 78 376.8, 85 327.1, 88 315.3)
+
+19. No farm uses more than 950 kg of fertilizer while irrigating less than 14 hours per week. (987 14.3, 951 16.7)
+
+20. Most farms that are not organic use more than 700 kg of fertilizer. (9/12)
+
+All good.
+
+Now produce JSON.
+
+assistantfinal{"statements":["All corn farms have irrigation hours of at least 13.9 per week.","There exists at least one organic farm that uses less than 600 kg of fertilizer.","Most farms have a soil quality index above 70.","No farm has a yield of less than 240 tons.","All wheat farms have acreage less than 140 acres.","There exists at least one rice farm that irrigates more than 17.5 hours per week.","All farms that use more than 950 kg of fertilizer irrigate at least 14 hours per week.","At least half of the organic farms use less than 800 kg of fertilizer.","No corn farm has a soil quality index below 70.","All soybean farms produce at least 337 tons of yield.","There exists at least one farm that irrigates less than 10 hours per week.","All farms with acreage over 120 acres irrigate at least 14 hours per week.","Most farms that irrigate more than 15 hours per week use less than 800 kg of fertilizer.","No farm irrigates more than 20 hours per week while using less than 600 kg of fertilizer.","There exists at least one rice farm with yield below 250 tons.","All farms with soil quality index above 80 irrigate less than 21 hours per week.","There exists at least one farm that uses between 700 and 800 kg of fertilizer and irrigates between 13 and 15 hours per week.","All farms with acreage below 90 acres produce less than 400 tons of yield.","No farm uses more than 950 kg of fertilizer while irrigating less than 14 hours per week.","Most farms that are not organic use more than 700 kg of fertilizer."]}

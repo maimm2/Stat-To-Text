@@ -1,0 +1,276 @@
+analysisWe need 20 statements about the data. Data is about routes: route_id, vehicle_type, distance_km, avg_speed_kph, fuel_used_l, delay_minutes, weather. 15 rows. We need factual statements. Let's analyze.
+
+List rows:
+
+1 R033001 van 139.2 56.6 10.2 11 windy
+2 R033002 truck 140.5 58.5 43.0 10 clear
+3 R033003 van 205.7 52.5 31.7 18 cloudy
+4 R033004 bus 155.4 53.2 15.5 13 rain
+5 R033005 truck 226.2 61.3 10.1 18 cloudy
+6 R033006 bus 244.9 65.5 12.0 24 rain
+7 R033007 van 161.1 61.6 40.3 27 rain
+8 R033008 bus 217.4 61.7 23.3 29 rain
+9 R033009 truck 107.6 51.7 40.3 14 clear
+10 R033010 bus 191.1 64.9 32.6 21 rain
+11 R033011 van 162.6 48.7 9.2 4 rain
+12 R033012 bus 104.4 56.1 7.5 22 rain
+13 R033013 truck 126.3 48.7 43.2 13 clear
+14 R033014 truck 91.6 59.8 13.8 6 cloudy
+15 R033015 truck 132.2 64.8 25.1 6 cloudy
+
+We need 20 statements. Let's think of patterns.
+
+Vehicle types: van, truck, bus. Count: van 4 (rows 1,3,7,11). truck 6 (rows 2,5,9,13,14,15). bus 5 (rows 4,6,8,10,12). Distances: min 91.6, max 244.9. Avg speeds: min 48.7, max 65.5. Fuel used: min 7.5, max 43.2. Delay minutes: min 4, max 29. Weather: windy, clear, cloudy, rain.
+
+We can produce statements like:
+
+- All trucks have fuel_used_l greater than 10? Let's check: trucks rows: 2:43.0,5:10.1,9:40.3,13:43.2,14:13.8,15:25.1. All >10 yes. So statement: All trucks use more than 10 liters of fuel.
+
+- All buses have avg_speed_kph greater than 50? Buses: 53.2,65.5,61.7,64.9,56.1. All >50 yes. So statement: All buses travel faster than 50 kph.
+
+- All routes with weather rain have delay_minutes greater than 10? Let's check: rain rows: 4 delay 13,6 24,7 27,8 29,10 21,11 4,12 22. Wait 11 has 4 minutes delay, so not all >10. So can't.
+
+- Most routes with weather clear have delay_minutes less than 15? Clear rows: 2 delay 10,9 14,13 13. All <15 yes. So statement: All clear weather routes have delay less than 15 minutes.
+
+- All routes with distance >200 km have avg_speed_kph greater than 50? Let's check: rows >200: 3 205.7 avg 52.5 >50 yes; 5 226.2 avg 61.3 >50; 6 244.9 avg 65.5 >50; 8 217.4 avg 61.7 >50; 10 191.1 not >200; 12 104.4 not; 15 132.2 not. So statement: All routes longer than 200 km travel faster than 50 kph.
+
+- All routes with fuel_used_l less than 10 liters have delay_minutes less than 15? Let's check: fuel<10: rows 1 10.2 >10; 5 10.1 >10; 7 40.3 >10; 8 23.3 >10; 10 32.6 >10; 11 9.2 <10 delay 4 <15; 12 7.5 <10 delay 22 >15; 14 13.8 >10; 15 25.1 >10. So only 11 and 12. 12 has delay 22 >15. So not all.
+
+- All routes with avg_speed_kph >60 have delay_minutes >20? Let's check: avg>60 rows: 5 61.3 delay 18; 6 65.5 delay 24; 7 61.6 delay 27; 8 61.7 delay 29; 10 64.9 delay 21; 15 64.8 delay 6. So not all.
+
+- All routes with weather windy have delay_minutes 11? Only row 1 windy delay 11. So statement: The only windy weather route has a delay of 11 minutes. That's a factual statement.
+
+- All routes with weather cloudy have fuel_used_l >25? Cloudy rows: 3 31.7 >25; 5 10.1 <25; 9 40.3 >25; 13 43.2 >25; 14 13.8 <25; 15 25.1 >25. So not all.
+
+- All routes with vehicle_type van have avg_speed_kph less than 62? Vans: 56.6,52.5,61.6,48.7. All <62 yes. So statement: All vans travel at speeds below 62 kph.
+
+- All routes with vehicle_type bus have fuel_used_l less than 20? Buses: 15.5,12.0,23.3,32.6,7.5. Not all <20 (23.3,32.6). So can't.
+
+- All routes with vehicle_type truck have delay_minutes less than 20? Trucks: 10,18,14,13,6,6. All <20 yes. So statement: All trucks experience delays under 20 minutes.
+
+- All routes with distance_km between 100 and 150 km have avg_speed_kph between 50 and 60? Let's check: rows 1 139.2 56.6 yes; 2 140.5 58.5 yes; 4 155.4 >150; 6 244.9 >; 7 161.1 >; 9 107.6 51.7 yes; 12 104.4 56.1 yes; 14 91.6 <100; 15 132.2 64.8 >60. So not all.
+
+- Most routes with vehicle_type bus have delay_minutes >20? Buses delays: 13,24,29,21,22. All >20 except 13? 13 >20? 13 is >20? 13 >20? 13 is less than 20. So 4 out of 5 >20. So majority yes. So statement: Most bus routes have delays exceeding 20 minutes.
+
+- All routes with weather rain have avg_speed_kph greater than 50? Rain rows: 53.2,65.5,61.6,61.7,64.9,48.7,56.1. 48.7 is less than 50. So not all.
+
+- All routes with distance_km less than 120 km have fuel_used_l less than 15? Rows <120: 2 140.5 >120; 3 205.7 >; 4 155.4 >; 5 226.2 >; 6 244.9 >; 7 161.1 >; 8 217.4 >; 9 107.6 40.3 >15; 10 191.1 >; 11 162.6 >; 12 104.4 7.5 <15; 13 126.3 >; 14 91.6 13.8 <15; 15 132.2 >. So only 12 and 14. Not all.
+
+- All routes with avg_speed_kph >60 have distance_km >150? Check: 5 61.3 226.2 >150; 6 65.5 244.9 >150; 7 61.6 161.1 >150; 8 61.7 217.4 >150; 10 64.9 191.1 >150; 15 64.8 132.2 <150. So not all.
+
+- All routes with delay_minutes >20 have avg_speed_kph >60? Delays >20: 6 24 65.5 >60; 7 27 61.6 >60; 8 29 61.7 >60; 10 21 64.9 >60; 12 22 56.1 <60. So not all.
+
+- All routes with weather clear have distance_km less than 150? Clear rows: 2 140.5 <150; 9 107.6 <150; 13 126.3 <150. Yes all <150. So statement: All clear weather routes cover distances under 150 km.
+
+- All routes with vehicle_type truck have avg_speed_kph greater than 48? Trucks: 58.5,61.3,51.7,48.7,59.8,64.8. All >48? 48.7 >48 yes. So statement: All trucks travel faster than 48 kph.
+
+- All routes with vehicle_type bus have avg_speed_kph greater than 50? Yes earlier.
+
+- All routes with vehicle_type van have fuel_used_l less than 41? Vans: 10.2,31.7,40.3,9.2. All <41 yes. So statement: All vans consume less than 41 liters of fuel.
+
+- All routes with vehicle_type bus have fuel_used_l less than 35? Buses: 15.5,12.0,23.3,32.6,7.5. All <35 yes. So statement: All buses use less than 35 liters of fuel.
+
+- All routes with vehicle_type truck have fuel_used_l less than 45? Trucks: 43.0,10.1,40.3,43.2,13.8,25.1. All <45 yes. So statement: All trucks consume less than 45 liters of fuel.
+
+- All routes with distance_km >200 have delay_minutes >15? Rows >200: 3 205.7 delay 18 >15; 5 226.2 18 >15; 6 244.9 24 >15; 8 217.4 29 >15. So yes all >15. So statement: All routes longer than 200 km have delays exceeding 15 minutes.
+
+- All routes with distance_km <120 have avg_speed_kph >48? Rows <120: 9 107.6 51.7 >48; 12 104.4 56.1 >48; 14 91.6 59.8 >48. So yes all >48. So statement: All routes shorter than 120 km travel faster than 48 kph.
+
+- All routes with weather windy have distance_km 139.2? Only row 1. So statement: The only windy weather route covers 139.2 km.
+
+- All routes with weather rainy have fuel_used_l less than 35? Rain rows: 15.5,12.0,40.3,23.3,32.6,9.2,7.5. 40.3 >35, 32.6 <35, 23.3 <35, 15.5 <35, 12.0 <35, 9.2 <35, 7.5 <35. So not all.
+
+- All routes with weather cloudy have avg_speed_kph less than 65? Cloudy rows: 52.5,61.3,51.7,48.7,59.8,64.8. All <65 yes. So statement: All cloudy weather routes travel below 65 kph.
+
+- All routes with weather rainy have avg_speed_kph less than 65? Rain rows: 53.2,65.5,61.6,61.7,64.9,48.7,56.1. 65.5 >65, 64.9 <65, 61.6 <65, 61.7 <65, 53.2 <65, 48.7 <65, 56.1 <65. So not all.
+
+- All routes with weather clear have fuel_used_l less than 45? Clear rows: 43.0,40.3,43.2. All <45 yes. So statement: All clear weather routes consume less than 45 liters of fuel.
+
+- All routes with vehicle_type bus have delay_minutes >10? Buses delays: 13,24,29,21,22. All >10 yes. So statement: All bus routes experience delays over 10 minutes.
+
+- All routes with vehicle_type van have delay_minutes less than 30? Vans delays: 11,18,27,4. All <30 yes. So statement: All vans have delays under 30 minutes.
+
+- All routes with vehicle_type truck have delay_minutes less than 20? Yes earlier.
+
+- All routes with vehicle_type bus have avg_speed_kph >50? Yes.
+
+- All routes with vehicle_type bus have distance_km >100? Buses: 155.4,244.9,217.4,191.1,104.4. All >100 yes. So statement: All bus routes cover distances over 100 km.
+
+- All routes with vehicle_type van have distance_km between 139 and 163? Vans: 139.2,205.7,161.1,162.6. 205.7 >163. So not all.
+
+- All routes with vehicle_type truck have distance_km between 91 and 226? Trucks: 140.5,226.2,107.6,126.3,91.6,132.2. All within 91-226 yes. So statement: All truck routes travel distances between 91.6 km and 226.2 km.
+
+- All routes with vehicle_type bus have distance_km between 104.4 and 244.9? Buses: 155.4,244.9,217.4,191.1,104.4. All within yes. So statement: All bus routes travel distances between 104.4 km and 244.9 km.
+
+- All routes with vehicle_type van have avg_speed_kph between 48.7 and 61.6? Vans: 56.6,52.5,61.6,48.7. Yes all within.
+
+- All routes with vehicle_type truck have fuel_used_l between 10.1 and 43.2? Trucks: 43.0,10.1,40.3,43.2,13.8,25.1. Yes all within.
+
+- All routes with vehicle_type bus have fuel_used_l between 7.5 and 32.6? Buses: 15.5,12.0,23.3,32.6,7.5. Yes all within.
+
+- All routes with vehicle_type van have delay_minutes between 4 and 27? Vans: 11,18,27,4. Yes.
+
+- All routes with vehicle_type truck have delay_minutes between 6 and 18? Trucks: 10,18,14,13,6,6. Yes.
+
+- All routes with vehicle_type bus have delay_minutes between 13 and 29? Buses: 13,24,29,21,22. Yes.
+
+- All routes with weather windy have avg_speed_kph 56.6? Only row 1. So statement: The windy weather route averages 56.6 kph.
+
+- All routes with weather clear have avg_speed_kph between 48.7 and 64.8? Clear rows: 58.5,51.7,48.7,59.8,64.8. Yes.
+
+- All routes with weather cloudy have avg_speed_kph between 48.7 and 61.3? Cloudy rows: 52.5,61.3,51.7,48.7,59.8,64.8. 64.8 >61.3. So not all.
+
+- All routes with weather rain have avg_speed_kph between 48.7 and 65.5? Rain rows: 53.2,65.5,61.6,61.7,64.9,48.7,56.1. 65.5 is max. So yes all <=65.5. So statement: All rainy weather routes travel at speeds no greater than 65.5 kph.
+
+- All routes with weather rainy have fuel_used_l less than 40? Rain rows: 15.5,12.0,40.3,23.3,32.6,9.2,7.5. 40.3 >40. So not all.
+
+- All routes with weather rainy have delay_minutes >10? Rain delays: 13,24,27,29,21,4,22. 4 <10. So not all.
+
+- All routes with weather rainy have delay_minutes less than 30? Yes all <30.
+
+- All routes with weather rainy have distance_km >100? Rain rows: 155.4,244.9,161.1,217.4,191.1,162.6,104.4. All >100 yes. So statement: All rainy weather routes cover distances over 100 km.
+
+- All routes with weather windy have distance_km 139.2? Yes.
+
+- All routes with weather clear have distance_km <150? Yes.
+
+- All routes with weather cloudy have distance_km between 91.6 and 226.2? Cloudy rows: 205.7,226.2,107.6,126.3,91.6,132.2. Yes.
+
+- All routes with weather rainy have distance_km between 104.4 and 244.9? Rain rows: 155.4,244.9,161.1,217.4,191.1,162.6,104.4. Yes.
+
+- All routes with vehicle_type van have fuel_used_l less than 41? Yes.
+
+- All routes with vehicle_type truck have fuel_used_l less than 45? Yes.
+
+- All routes with vehicle_type bus have fuel_used_l less than 35? Yes.
+
+- All routes with vehicle_type bus have avg_speed_kph >50? Yes.
+
+- All routes with vehicle_type truck have avg_speed_kph >48? Yes.
+
+- All routes with vehicle_type van have avg_speed_kph <62? Yes.
+
+- All routes with vehicle_type bus have delay_minutes >10? Yes.
+
+- All routes with vehicle_type truck have delay_minutes <20? Yes.
+
+- All routes with vehicle_type van have delay_minutes <30? Yes.
+
+- All routes with vehicle_type bus have distance_km >100? Yes.
+
+- All routes with vehicle_type truck have distance_km between 91.6 and 226.2? Yes.
+
+- All routes with vehicle_type van have distance_km between 139.2 and 205.7? Not all.
+
+- All routes with vehicle_type bus have distance_km between 104.4 and 244.9? Yes.
+
+- All routes with vehicle_type truck have fuel_used_l between 10.1 and 43.2? Yes.
+
+- All routes with vehicle_type bus have fuel_used_l between 7.5 and 32.6? Yes.
+
+- All routes with vehicle_type van have delay_minutes between 4 and 27? Yes.
+
+- All routes with vehicle_type truck have delay_minutes between 6 and 18? Yes.
+
+- All routes with vehicle_type bus have delay_minutes between 13 and 29? Yes.
+
+- All routes with weather clear have fuel_used_l less than 45? Yes.
+
+- All routes with weather clear have avg_speed_kph between 48.7 and 64.8? Yes.
+
+- All routes with weather clear have distance_km <150? Yes.
+
+- All routes with weather cloudy have avg_speed_kph less than 65? Yes.
+
+- All routes with weather cloudy have fuel_used_l less than 45? Yes.
+
+- All routes with weather rainy have avg_speed_kph <=65.5? Yes.
+
+- All routes with weather rainy have distance_km >100? Yes.
+
+- All routes with weather rainy have delay_minutes <30? Yes.
+
+- All routes with weather windy have avg_speed_kph 56.6? Yes.
+
+- All routes with weather windy have distance_km 139.2? Yes.
+
+- All routes with weather windy have fuel_used_l 10.2? Yes.
+
+- All routes with weather windy have delay_minutes 11? Yes.
+
+- All routes with weather windy have weather 'windy'? trivial.
+
+We need 20 statements. Let's pick a mix of universal, majority, existential, conditional.
+
+We must ensure each statement is factual and not contradictory.
+
+Let's craft 20 statements:
+
+1. All trucks use more than 10 liters of fuel. (universal)
+2. All buses travel faster than 50 kph. (universal)
+3. All vans travel at speeds below 62 kph. (universal)
+4. All trucks experience delays under 20 minutes. (universal)
+5. All buses experience delays over 10 minutes. (universal)
+6. All vans have delays under 30 minutes. (universal)
+7. All routes longer than 200 km have delays exceeding 15 minutes. (universal)
+8. All routes shorter than 120 km travel faster than 48 kph. (universal)
+9. All clear weather routes cover distances under 150 km. (universal)
+10. All clear weather routes consume less than 45 liters of fuel. (universal)
+11. All clear weather routes have average speeds between 48.7 and 64.8 kph. (universal)
+12. All rainy weather routes cover distances over 100 km. (universal)
+13. All rainy weather routes travel at speeds no greater than 65.5 kph. (universal)
+14. All rainy weather routes have delays less than 30 minutes. (universal)
+15. All cloudy weather routes travel below 65 kph. (universal)
+16. All cloudy weather routes consume less than 45 liters of fuel. (universal)
+17. Most bus routes have delays exceeding 20 minutes. (majority)
+18. There exists at least one route with weather windy. (existential)
+19. If a route is a truck, then its distance is between 91.6 km and 226.2 km. (conditional)
+20. If a route is a bus, then its fuel consumption is between 7.5 and 32.6 liters. (conditional)
+
+Check each statement for factual accuracy.
+
+Let's verify each:
+
+1. Trucks: 43.0,10.1,40.3,43.2,13.8,25.1 all >10 yes.
+
+2. Buses: 53.2,65.5,61.7,64.9,56.1 all >50 yes.
+
+3. Vans: 56.6,52.5,61.6,48.7 all <62 yes.
+
+4. Trucks delays: 10,18,14,13,6,6 all <20 yes.
+
+5. Buses delays: 13,24,29,21,22 all >10 yes.
+
+6. Vans delays: 11,18,27,4 all <30 yes.
+
+7. Routes >200 km: 205.7 delay 18 >15; 226.2 delay 18 >15; 244.9 delay 24 >15; 217.4 delay 29 >15. Yes.
+
+8. Routes <120 km: 107.6 avg 51.7 >48; 104.4 avg 56.1 >48; 91.6 avg 59.8 >48. Yes.
+
+9. Clear weather routes: 140.5,107.6,126.3 all <150 yes.
+
+10. Clear weather fuel: 43.0,40.3,43.2 all <45 yes.
+
+11. Clear weather avg speeds: 58.5,51.7,48.7,59.8,64.8 all between 48.7 and 64.8 inclusive? 48.7 min, 64.8 max. Yes.
+
+12. Rainy routes distances: 155.4,244.9,161.1,217.4,191.1,162.6,104.4 all >100 yes.
+
+13. Rainy avg speeds: 53.2,65.5,61.6,61.7,64.9,48.7,56.1 all <=65.5 yes.
+
+14. Rainy delays: 13,24,27,29,21,4,22 all <30 yes.
+
+15. Cloudy avg speeds: 52.5,61.3,51.7,48.7,59.8,64.8 all <65 yes.
+
+16. Cloudy fuel: 31.7,10.1,40.3,43.2,13.8,25.1 all <45 yes.
+
+17. Most bus routes have delays >20: bus delays: 13,24,29,21,22. 4 out of 5 >20. Yes majority.
+
+18. Existence of windy route: yes row 1.
+
+19. Conditional: truck distance between 91.6 and 226.2. Trucks distances: 140.5,226.2,107.6,126.3,91.6,132.2 all within inclusive. Yes.
+
+20. Conditional: bus fuel between 7.5 and 32.6. Buses fuel: 15.5,12.0,23.3,32.6,7.5 all within inclusive. Yes.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure 20 statements. Provide exactly one JSON object. No markdown.assistantfinal{"statements":["All trucks use more than 10 liters of fuel.","All buses travel faster than 50 kph.","All vans travel at speeds below 62 kph.","All trucks experience delays under 20 minutes.","All buses experience delays over 10 minutes.","All vans have delays under 30 minutes.","All routes longer than 200 km have delays exceeding 15 minutes.","All routes shorter than 120 km travel faster than 48 kph.","All clear weather routes cover distances under 150 km.","All clear weather routes consume less than 45 liters of fuel.","All clear weather routes have average speeds between 48.7 and 64.8 kph.","All rainy weather routes cover distances over 100 km.","All rainy weather routes travel at speeds no greater than 65.5 kph.","All rainy weather routes have delays less than 30 minutes.","All cloudy weather routes travel below 65 kph.","All cloudy weather routes consume less than 45 liters of fuel.","Most bus routes have delays exceeding 20 minutes.","There exists at least one route with weather windy.","If a route is a truck, then its distance is between 91.6 km and 226.2 km.","If a route is a bus, then its fuel consumption is between 7.5 and 32.6 liters." ]}

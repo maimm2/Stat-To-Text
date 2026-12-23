@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a study hours per week value between 2.8 and 11.5 hours.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table whose test score is greater than 95.
+  - Explanation: Found at least one student with test score greater than 95.
+
+Statement 3: FALSE
+  - 3. For all students with grade level 9, their attendance rate is less than 90.7.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 9, 'attendance_rate': 90.7}].
+
+Statement 4: TRUE
+  - 4. If a student is in grade level 12, then their test score is less than or equal to 96.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 5: TRUE
+  - 5. Most students in the table have an attendance rate greater than 85.
+  - Explanation: Most students have attendance rate greater than 85.
+
+Statement 6: TRUE
+  - 6. No student in the table has a study hours per week value greater than 12 and a test score less than 65.
+  - Explanation: No students have study hours per week greater than 12 and test score less than 65.
+
+Statement 7: TRUE
+  - 7. For all students who are club members, their test score is less than or equal to 98.
+  - Explanation: No violations found. Checked 11 applicable rows.
+
+Statement 8: TRUE
+  - 8. There exists at least one student in the table whose attendance rate is greater than 96.
+  - Explanation: Found at least one student with attendance rate greater than 96.
+
+Statement 9: TRUE
+  - 9. All students with test score greater than 90 have a study hours per week value greater than 5.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 10: FALSE
+  - 10. If a student has a study hours per week value greater than 9, then their test score is greater than 75.
+  - Explanation: Found 3 violating rows. Violating rows: [{'study_hours_week': 9.5, 'test_score': 65}, {'study_hours_week': 9.3, 'test_score': 65}, {'study_hours_week': 11.2, 'test_score': 65}].
+
+Statement 11: FALSE
+  - 11. For all students with grade level 11, their attendance rate is less than 96.1.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 11, 'attendance_rate': 96.1}].
+
+Statement 12: TRUE
+  - 12. Most students in the table are club members.
+  - Explanation: Most students are club members.
+
+Statement 13: TRUE
+  - 13. No student in the table has a test score greater than 98 and is not a club member.
+  - Explanation: No students have test score greater than 98 and are not club members.
+
+Statement 14: TRUE
+  - 14. There exists at least one student in the table whose study hours per week value is less than 4.
+  - Explanation: Found at least one student with study hours per week less than 4.
+
+Statement 15: FALSE
+  - 15. For all students with attendance rate greater than 90, their test score is greater than 65.
+  - Explanation: Found 2 violating rows. Violating rows: [{'attendance_rate': 97.1, 'test_score': 65}, {'attendance_rate': 95.0, 'test_score': 62}].
+
+Statement 16: TRUE
+  - 16. If a student is in grade level 9, then their test score is less than or equal to 95.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 17: FALSE
+  - 17. All students with study hours per week value less than 6 have a test score less than 80.
+  - Explanation: Found 1 violating rows. Violating rows: [{'study_hours_week': 5.4, 'test_score': 95}].
+
+Statement 18: FALSE
+  - 18. There exists at least one student in the table whose attendance rate is less than 84.2.
+  - Explanation: No students with attendance rate less than 84.2 found.
+
+Statement 19: FALSE
+  - 19. For all students who are not club members, their test score is greater than 65.
+  - Explanation: Found 1 violating rows. Violating rows: [{'club_member': 'no', 'test_score': 65}].
+
+Statement 20: TRUE
+  - 20. Most students in the table have a study hours per week value less than 10.
+  - Explanation: Most students have study hours per week less than 10.

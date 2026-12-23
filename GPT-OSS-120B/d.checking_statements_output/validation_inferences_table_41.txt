@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - All migraine patients have systolic blood pressure between 112 and 156 mmHg.
+  - Explanation: All 3 migraine patients satisfy the range.
+
+Statement 2: TRUE
+  - There exists at least one patient with a BMI less than 21.
+  - Explanation: Patients with BMI <21 (IDs: PT041011).
+
+Statement 3: TRUE
+  - Most patients are non-smokers.
+  - Explanation: 8 non-smokers vs 7 smokers.
+
+Statement 4: TRUE
+  - No asthma patient has cholesterol above 220 mg/dL.
+  - Explanation: All 2 asthma patients have cholesterol ≤220.
+
+Statement 5: TRUE
+  - If a patient is diagnosed with hypertension, then their diastolic blood pressure is at most 89 mmHg.
+  - Explanation: All 2 hypertension patients have diastolic ≤89.
+
+Statement 6: TRUE
+  - The patient with the highest BMI (34.0) is diagnosed with migraine.
+  - Explanation: Highest BMI is 34.0 and patient(s) PT041001 have migraine.
+
+Statement 7: TRUE
+  - There are two patients with a systolic blood pressure of 146 mmHg.
+  - Explanation: Found 2 patient(s) with systolic 146.
+
+Statement 8: TRUE
+  - All patients aged 70 or older have diastolic blood pressure of at least 86 mmHg.
+  - Explanation: All 4 patients ≥70 satisfy diastolic ≥86.
+
+Statement 9: TRUE
+  - No smoker has cholesterol below 170 mg/dL.
+  - Explanation: All 7 smokers have cholesterol ≥170.
+
+Statement 10: TRUE
+  - If a patient has cholesterol above 240 mg/dL, then they are diagnosed with hypertension.
+  - Explanation: All 1 high‑cholesterol patients have hypertension.
+
+Statement 11: TRUE
+  - All patients with BMI between 31 and 32 inclusive are diagnosed with hypertension, diabetes, or arthritis.
+  - Explanation: All 2 patients in BMI 31‑32 have one of the required diagnoses.
+
+Statement 12: TRUE
+  - The maximum systolic blood pressure among arthritis patients is 155 mmHg.
+  - Explanation: Maximum systolic for arthritis patients is 155.
+
+Statement 13: TRUE
+  - There are more patients with the diagnosis arthritis than any other diagnosis.
+  - Explanation: Arthritis patients: 5; highest other diagnosis count: 3.
+
+Statement 14: TRUE
+  - No diabetes patient has a systolic blood pressure below 130 mmHg.
+  - Explanation: All 3 diabetes patients have systolic ≥130.
+
+Statement 15: TRUE
+  - All patients with diastolic blood pressure of 92 mmHg have a diagnosis of either arthritis or diabetes.
+  - Explanation: All 3 patients with diastolic 92 have arthritis or diabetes.
+
+Statement 16: TRUE
+  - The youngest patient is 45 years old.
+  - Explanation: Youngest age in data: 45.
+
+Statement 17: TRUE
+  - All patients with cholesterol below 180 mg/dL are either diagnosed with migraine or asthma.
+  - Explanation: All 2 low‑cholesterol patients have migraine or asthma.
+
+Statement 18: TRUE
+  - There is exactly one patient with cholesterol 210 mg/dL.
+  - Explanation: Found 1 patient(s) with cholesterol 210.
+
+Statement 19: TRUE
+  - If a patient is a smoker, then their systolic blood pressure is at least 112 mmHg.
+  - Explanation: All 7 smokers have systolic ≥112.
+
+Statement 20: TRUE
+  - All patients with a cholesterol above 240 mg/dL are diagnosed with hypertension.
+  - Explanation: All 1 patients >240 have hypertension.

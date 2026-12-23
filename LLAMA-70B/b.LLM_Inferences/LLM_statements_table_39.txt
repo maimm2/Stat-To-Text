@@ -1,0 +1,20 @@
+1. All employees in the table have a monthly salary greater than $4,000.
+2. There exists at least one employee in the marketing department with a monthly salary greater than $10,000.
+3. For all employees with more than 10 years of experience, their monthly salary is greater than $7,000.
+4. If an employee is in the engineering department, then their monthly salary is greater than $8,000.
+5. Most employees in the table have a performance rating greater than 4.0.
+6. No employee in the table has a performance rating less than 3.5.
+7. All employees with more than 5 active projects have a monthly salary greater than $7,000.
+8. There exists at least one employee in the finance department with a monthly salary less than $6,000.
+9. For all employees with a monthly salary greater than $9,000, their years of experience are greater than 5.
+10. If an employee is in the operations department, then their monthly salary is less than $11,000.
+11. Most employees in the table have less than 15 remote days per month.
+12. All employees with a performance rating greater than 4.5 have more than 2 active projects.
+13. There exists at least one employee in the marketing department with a monthly salary greater than $9,000.
+14. For all employees with more than 10 years of experience, their performance rating is greater than 4.0.
+15. No employee in the table has more than 6 active projects and a monthly salary less than $8,000.
+16. All employees with a monthly salary greater than $10,000 have more than 4 active projects.
+17. If an employee is in the hr department, then their monthly salary is less than $10,000.
+18. Most employees in the table have a monthly salary greater than $6,000.
+19. There exists at least one employee in the engineering department with a monthly salary greater than $9,000.
+20. For all employees with a performance rating greater than 4.2, their years of experience are greater than 5.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All engineering employees have a performance rating of at least 4.0.
+  - Explanation: All 4 engineering employees have rating >= 4.0.
+
+Statement 2: TRUE
+  - 2. No finance employee earns less than 5.5k per month.
+  - Explanation: All 3 finance employees earn >= 5.5k.
+
+Statement 3: TRUE
+  - 3. Most employees (14 out of 15) have a performance rating of 4.0 or higher.
+  - Explanation: 14 out of 15 employees have rating >= 4.0.
+
+Statement 4: TRUE
+  - 4. There exists at least one operations employee with exactly 12 remote days per month.
+  - Explanation: Found such an employee.
+
+Statement 5: TRUE
+  - 5. If an employee has more than 5 projects active, then they are in either operations or engineering.
+  - Explanation: All 3 employees with >5 projects are in allowed departments.
+
+Statement 6: TRUE
+  - 6. All HR employees have a performance rating of at most 4.1.
+  - Explanation: All 0 HR employees have rating <= 4.1.
+
+Statement 7: TRUE
+  - 7. The highest monthly salary (10.7k) is earned by employees in both operations and finance.
+  - Explanation: Max salary 10.7k held by departments {'operations', 'finance'}.
+
+Statement 8: TRUE
+  - 8. No employee with less than 2 years of experience has a performance rating below 4.0.
+  - Explanation: All 1 employees with <2 years have rating >= 4.0.
+
+Statement 9: TRUE
+  - 9. If an employee's monthly salary is 5.0k, then they work in operations and have 1.5 years of experience.
+  - Explanation: All 1 employees with 5.0k salary meet both conditions.
+
+Statement 10: TRUE
+  - 10. The average years of experience for engineering employees is greater than 6 years.
+  - Explanation: Average experience = 6.22 years.
+
+Statement 11: TRUE
+  - 11. There exists at least one finance employee with exactly 5 projects active.
+  - Explanation: Found such an employee.
+
+Statement 12: TRUE
+  - 12. All employees with a performance rating of 4.7 are in operations.
+  - Explanation: All 1 employees with rating 4.7 are in operations.
+
+Statement 13: TRUE
+  - 13. No HR employee has a monthly salary above 10.2k.
+  - Explanation: All 0 HR employees earn <= 10.2k.
+
+Statement 14: TRUE
+  - 14. All engineering employees have a monthly salary of at most 10.1k.
+  - Explanation: All 4 engineering employees earn <= 10.1k.
+
+Statement 15: TRUE
+  - 15. The employee with the highest performance rating (4.7) also has the lowest monthly salary among operations employees.
+  - Explanation: Max rating = 4.7, top employee dept ok: True, salary = 5.0, min ops salary = 5.0.
+
+Statement 16: TRUE
+  - 16. There exists at least one employee with exactly 6 active projects and a performance rating of 4.4.
+  - Explanation: Found such an employee.
+
+Statement 17: TRUE
+  - 17. Employees with remote days 14 have a monthly salary of 5.5k.
+  - Explanation: All 1 employees with 14 remote days earn 5.5k.
+
+Statement 18: TRUE
+  - 18. If an employee works in finance, then their performance rating is at least 4.0.
+  - Explanation: All 3 finance employees have rating >= 4.0.
+
+Statement 19: TRUE
+  - 19. The average monthly salary for finance employees exceeds 7k.
+  - Explanation: Average finance salary = 8.77k.
+
+Statement 20: TRUE
+  - 20. All HR employees have remote days of at least 10 per month.
+  - Explanation: All 0 HR employees have remote days >= 10.

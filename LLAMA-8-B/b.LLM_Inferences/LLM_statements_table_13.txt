@@ -1,0 +1,20 @@
+1. All buses in the table have an average speed of at least 46.5 kph.
+2. There exists at least one vehicle in the table that is a truck.
+3. Most vehicles in the table have a fuel usage of less than 40 liters.
+4. No vehicles in the table have a delay of more than 27 minutes.
+5. If a vehicle is a bus, then its average speed is at least 46.5 kph.
+6. All vehicles with a delay of 8 minutes or more have a weather condition of cloudy, clear, or rain.
+7. There exists at least one vehicle in the table that has a delay of 11 minutes or more.
+8. For all vehicles with a fuel usage of less than 30 liters, their average speed is at least 52.4 kph.
+9. If a vehicle is a van, then its average speed is at least 48.7 kph.
+10. Most vehicles in the table have a distance traveled of less than 250 kilometers.
+11. No vehicles in the table have a delay of 25 minutes or more and a weather condition of cloudy.
+12. If a vehicle has a delay of 6 minutes or less, then its weather condition is cloudy or clear.
+13. All vehicles with a delay of 9 minutes or more have a weather condition of cloudy, clear, or rain.
+14. There exists at least one vehicle in the table that has a delay of 3 minutes or less.
+15. For all vehicles with a fuel usage of at least 30 liters, their average speed is at least 47.2 kph.
+16. If a vehicle is a truck, then its average speed is at least 52.4 kph.
+17. Most vehicles in the table have a delay of 8 minutes or less.
+18. No vehicles in the table have a delay of 18 minutes or more and a weather condition of clear.
+19. If a vehicle has a delay of 7 minutes or more, then its weather condition is cloudy, windy, or rain.
+20. All vehicles with a delay of 4 minutes or less have a weather condition of cloudy or clear.

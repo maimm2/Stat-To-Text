@@ -1,0 +1,328 @@
+analysisWe need 20 statements about the basketball player data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Must not be redundant. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 players. Data: player_id, position, age, games_played, minutes_per_game, points_per_game, assists_per_game, rebounds_per_game.
+
+We need 20 statements. Let's analyze data.
+
+List players:
+
+1 PL026001 center 34 75 34.9 25.2 5.0 4.5
+2 PL026002 forward 22 62 27.2 14.5 2.2 4.5
+3 PL026003 forward 26 67 29.8 11.7 2.9 5.2
+4 PL026004 center 27 77 31.4 17.4 2.1 3.1
+5 PL026005 forward 25 77 28.6 23.4 4.1 6.9
+6 PL026006 center 29 62 27.6 19.5 5.8 7.3
+7 PL026007 guard 26 68 27.5 20.9 4.4 8.2
+8 PL026008 guard 25 70 27.4 22.3 3.6 11.4
+9 PL026009 guard 29 75 26.2 22.0 1.4 9.5
+10 PL026010 center 23 72 33.6 23.0 1.7 10.6
+11 PL026011 forward 30 73 25.7 15.0 2.9 4.4
+12 PL026012 forward 32 70 24.9 25.4 4.4 6.6
+13 PL026013 center 34 71 30.5 22.4 3.6 11.1
+14 PL026014 center 29 78 35.0 12.1 2.8 9.0
+15 PL026015 guard 30 77 24.5 25.3 5.7 6.6
+
+We need statements about positions, age, games played, minutes per game, points per game, assists, rebounds.
+
+Let's compute some stats.
+
+Positions: center: players 1,4,6,10,13,14 => 6 centers. forward: 2,3,5,11,12 => 5 forwards. guard: 7,8,9,15 => 4 guards.
+
+Age ranges: min age 22 (player 2). max age 34 (players 1,13). Ages: 22,23,25,25,26,26,27,29,29,30,30,32,34,34. Actually list: 34,22,26,27,25,29,26,25,29,23,30,32,34,29,30. Count: 15.
+
+Games played: min 62 (players 2,6). max 78 (player 14). Many around 70-77.
+
+Minutes per game: min 24.5 (player 15). max 35.0 (player 14). Many around 27-34.
+
+Points per game: min 11.7 (player 3). max 25.4 (player 12). Many around 14-25.
+
+Assists per game: min 1.4 (player 9). max 5.8 (player 6). Many around 2-5.
+
+Rebounds per game: min 3.1 (player 4). max 11.4 (player 8). Many around 4-10.
+
+We need statements like: "All centers play at least 62 games." Actually center min games 62. So universal: All centers have games_played >= 62. But check: center players: 1 (75),4 (77),6 (62),10 (72),13 (71),14 (78). Yes all >=62. So statement: All centers have played at least 62 games.
+
+Also: "All forwards have points per game less than 25.5." Let's check forwards: 2 (14.5),3 (11.7),5 (23.4),11 (15.0),12 (25.4). 12 has 25.4 < 25.5. So yes all forwards <25.5. Good.
+
+"All guards have assists per game greater than 1.3." Guards: 7 (4.4),8 (3.6),9 (1.4),15 (5.7). All >1.3. Good.
+
+"Most players have minutes per game above 27." Let's count: minutes per game >27: players 1 (34.9),2 (27.2),3 (29.8),4 (31.4),5 (28.6),6 (27.6),7 (27.5),8 (27.4),9 (26.2) not >27,10 (33.6),11 (25.7) not >27,12 (24.9) not >27,13 (30.5),14 (35.0),15 (24.5) not >27. Count >27: 1,2,3,4,5,6,7,8,10,13,14 = 11 out of 15. That's majority. So statement: Most players have minutes per game above 27.
+
+"All players aged 30 or older have points per game above 15." Let's check: ages >=30: players 1 (34,25.2),5 (25? no 25 <30), 6 (29 <30), 7 (26 <30), 8 (25 <30), 9 (29 <30), 10 (23 <30), 11 (30,15.0), 12 (32,25.4), 13 (34,22.4), 14 (29 <30), 15 (30,25.3). So players with age >=30: 1,11,12,13,15. Points per game: 25.2,15.0,25.4,22.4,25.3 all >15. So statement: All players aged 30 or older have points per game above 15.
+
+"All players with rebounds per game above 10 have points per game above 20." Let's check: players with rebounds >10: 8 (11.4,22.3),9 (9.5 no),10 (10.6,23.0),13 (11.1,22.4),14 (9.0 no). So players 8,10,13. Points per game: 22.3,23.0,22.4 all >20. So statement: All players with rebounds per game above 10 have points per game above 20.
+
+"All centers have rebounds per game at least 3.1." Check: center rebounds: 4.5,3.1,7.3,10.6,11.1,9.0. Minimum 3.1. So yes.
+
+"All forwards have assists per game less than 5." Forwards: 2 (2.2),3 (2.9),5 (4.1),11 (2.9),12 (4.4). All <5. Good.
+
+"All guards have points per game above 20." Guards: 7 (20.9),8 (22.3),9 (22.0),15 (25.3). All >20. Good.
+
+"All players with games played over 70 have minutes per game over 27." Let's check: games >70: players 1 (75,34.9),4 (77,31.4),5 (77,28.6),8 (70 not >70),9 (75,26.2),10 (72,33.6),14 (78,35.0),15 (77,24.5). So players 1,4,5,9,10,14,15. Minutes per game: 34.9,31.4,28.6,26.2,33.6,35.0,24.5. Not all >27: player 9 has 26.2, player 15 has 24.5. So statement false. So avoid.
+
+"All players with minutes per game over 30 have points per game over 20." Check: minutes >30: players 1 (34.9,25.2),4 (31.4,17.4),6 (27.6 no),7 (27.5 no),8 (27.4 no),10 (33.6,23.0),13 (30.5,22.4),14 (35.0,12.1). So players 1,4,10,13,14. Points: 25.2,17.4,23.0,22.4,12.1. Not all >20: player 4 17.4, player 14 12.1. So false.
+
+"All players with assists per game over 5 have points per game over 20." Check: assists >5: players 1 (5.0),6 (5.8),15 (5.7). Points: 25.2,19.5,25.3. Player 6 has 19.5 <20. So false.
+
+"All players with points per game over 25 have rebounds per game over 6." Points >25: players 1 (25.2),5 (23.4 no),6 (19.5 no),7 (20.9 no),8 (22.3 no),9 (22.0 no),10 (23.0 no),11 (15.0 no),12 (25.4),13 (22.4 no),14 (12.1 no),15 (25.3). So players 1,12,15. Rebounds: 4.5,6.6,6.6. All >6? 4.5 <6. So false.
+
+"All players with rebounds per game over 8 have assists per game over 3." Rebounds >8: players 8 (11.4,3.6),9 (9.5,1.4),10 (10.6,1.7),13 (11.1,3.6). So players 8,9,10,13. Assists: 3.6,1.4,1.7,3.6. Not all >3: players 9,10 have <3. So false.
+
+"All players with games played less than 65 have points per game less than 15." Games <65: players 2 (62,14.5),6 (62,19.5). Points: 14.5 <15, 19.5 >15. So false.
+
+"All players with age less than 25 have points per game less than 15." Age <25: players 2 (22,14.5),5 (25 no),10 (23,23.0). So players 2,10. Points: 14.5 <15, 23.0 >15. So false.
+
+"All players with age less than 30 have points per game less than 25." Age <30: players 2 (22,14.5),3 (26,11.7),4 (27,17.4),5 (25,23.4),6 (29,19.5),7 (26,20.9),8 (25,22.3),9 (29,22.0),10 (23,23.0),11 (30 no),12 (32 no),13 (34 no),14 (29,12.1),15 (30 no). Points: 14.5,11.7,17.4,23.4,19.5,20.9,22.3,22.0,23.0,12.1. All <25. Yes. So statement: All players aged under 30 have points per game below 25.
+
+"All players with minutes per game over 30 have rebounds per game over 5." Minutes >30: players 1,4,10,13,14. Rebounds: 4.5,3.1,10.6,11.1,9.0. Not all >5: players 1,4 have <5. So false.
+
+"All players with assists per game over 4 have rebounds per game over 6." Assists >4: players 1 (5.0,4.5),6 (5.8,7.3),7 (4.4,8.2),8 (3.6 no),9 (1.4 no),10 (1.7 no),11 (2.9 no),12 (4.4,6.6),13 (3.6 no),14 (2.8 no),15 (5.7,6.6). So players 1,6,7,12,15. Rebounds: 4.5,7.3,8.2,6.6,6.6. Player 1 has 4.5 <6. So false.
+
+"All players with points per game over 20 have assists per game over 2." Points >20: players 1 (25.2,5.0),5 (23.4,4.1),7 (20.9,4.4),8 (22.3,3.6),9 (22.0,1.4),10 (23.0,1.7),12 (25.4,4.4),13 (22.4,3.6),15 (25.3,5.7). Assists: 5.0,4.1,4.4,3.6,1.4,1.7,4.4,3.6,5.7. Not all >2: players 9,10 have <2. So false.
+
+"All players with points per game over 20 have rebounds per game over 5." Points >20: same list. Rebounds: 4.5,6.9,8.2,11.4,9.5,10.6,6.6,11.1,6.6. Player 1 has 4.5 <5. So false.
+
+"All players with points per game over 20 have minutes per game over 27." Points >20: same list. Minutes: 34.9,28.6,27.5,27.4,26.2,33.6,24.9,30.5,24.5. Not all >27: players 9,15 have <27. So false.
+
+"All players with points per game over 20 have games played over 70." Points >20: same list. Games: 75,77,68,70,75,72,70,71,77. Not all >70: players 7 (68),8 (70 not >70),12 (70 not >70). So false.
+
+"All players with points per game over 20 have age less than 35." Points >20: all players have age <=34. Yes all <=34. So statement: All players with points per game over 20 are younger than 35. That is true.
+
+"All players with points per game over 20 have minutes per game over 24." Points >20: minutes: 34.9,28.6,27.5,27.4,26.2,33.6,24.9,30.5,24.5. All >24. Yes.
+
+"All players with points per game over 20 have assists per game over 1.3." Points >20: assists: 5.0,4.1,4.4,3.6,1.4,1.7,4.4,3.6,5.7. Player 9 has 1.4 >1.3, player 10 1.7 >1.3. So all >1.3. Yes.
+
+"All players with points per game over 20 have rebounds per game over 3.1." Points >20: rebounds: 4.5,6.9,8.2,11.4,9.5,10.6,6.6,11.1,6.6. All >3.1. Yes.
+
+"All players with points per game over 20 have games played over 62." Points >20: games: 75,77,68,70,75,72,70,71,77. All >62. Yes.
+
+"All players with points per game over 20 have age less than 35." Already said.
+
+"All players with points per game over 20 have minutes per game over 24." Yes.
+
+"All players with points per game over 20 have assists per game over 1.3." Yes.
+
+"All players with points per game over 20 have rebounds per game over 3.1." Yes.
+
+"All players with points per game over 20 have games played over 62." Yes.
+
+We can also talk about distribution: "Most players have assists per game between 2 and 5." Let's check: assists: 5.0,2.2,2.9,2.1,4.1,5.8,4.4,3.6,1.4,1.7,2.9,4.4,3.6,2.8,5.7. Between 2 and 5 inclusive: 2.2,2.9,2.1,4.1,4.4,4.4,3.6,3.6,2.8. That's 9 out of 15. So majority. So statement: Most players have assists per game between 2 and 5.
+
+"All players with rebounds per game over 10 have assists per game over 3." Rebounds >10: players 8 (11.4,3.6),10 (10.6,1.7),13 (11.1,3.6). Assists: 3.6,1.7,3.6. Not all >3. So false.
+
+"All players with rebounds per game over 10 have points per game over 20." Already true.
+
+"All players with rebounds per game over 10 have minutes per game over 27." Rebounds >10: minutes: 27.4,33.6,30.5. All >27. Yes.
+
+"All players with rebounds per game over 10 have games played over 70." Rebounds >10: games: 70,72,71. All >70? 70 not >70. So false.
+
+"All players with rebounds per game over 10 have age less than 35." Yes all <=34.
+
+"All players with rebounds per game over 10 have age less than 35." Yes.
+
+"All players with rebounds per game over 10 have points per game over 20." Yes.
+
+"All players with rebounds per game over 10 have assists per game over 3." Not all.
+
+"All players with rebounds per game over 10 have minutes per game over 27." Yes.
+
+"All players with rebounds per game over 10 have games played over 70." Not all.
+
+"All players with rebounds per game over 10 have games played over 70." false.
+
+"All players with rebounds per game over 10 have games played over 70." false.
+
+"All players with rebounds per game over 10 have games played over 70." false.
+
+Ok.
+
+"All players with rebounds per game over 10 have points per game over 20." Yes.
+
+"All players with rebounds per game over 10 have points per game over 20." Yes.
+
+"All players with rebounds per game over 10 have points per game over 20." Yes.
+
+Ok.
+
+"All players with rebounds per game over 10 have points per game over 20." Good.
+
+"All players with rebounds per game over 10 have points per game over 20." Good.
+
+We can also talk about "All players with games played over 70 have minutes per game over 27." We saw false.
+
+"All players with games played over 70 have points per game over 20." Let's check: games >70: players 1 (75,25.2),4 (77,17.4),5 (77,23.4),8 (70 not >70),9 (75,22.0),10 (72,23.0),14 (78,12.1),15 (77,25.3). Points: 25.2,17.4,23.4,22.0,23.0,12.1,25.3. Not all >20: players 4,14 have <20. So false.
+
+"All players with games played over 70 have rebounds per game over 5." Games >70: players 1 (4.5),4 (3.1),5 (6.9),9 (9.5),10 (10.6),14 (9.0),15 (6.6). Not all >5: players 1,4 have <5. So false.
+
+"All players with games played over 70 have assists per game over 2." Games >70: players 1 (5.0),4 (2.1),5 (4.1),9 (1.4),10 (1.7),14 (2.8),15 (5.7). Not all >2: players 9,10 have <2. So false.
+
+"All players with games played over 70 have age less than 35." Yes all <=34. So statement: All players with games played over 70 are younger than 35.
+
+"All players with games played over 70 have minutes per game over 24." Games >70: minutes: 34.9,31.4,28.6,26.2,33.6,35.0,24.5. All >24. Yes.
+
+"All players with games played over 70 have points per game over 20." Not all.
+
+"All players with games played over 70 have assists per game over 1.3." Not all.
+
+"All players with games played over 70 have rebounds per game over 3.1." Not all.
+
+Ok.
+
+"All players with minutes per game over 30 have points per game over 20." We saw false.
+
+"All players with minutes per game over 30 have assists per game over 2." Minutes >30: players 1 (5.0),4 (2.1),10 (1.7),13 (3.6),14 (2.8). Not all >2: players 10,14 have <2? 10 has 1.7 <2, 14 has 2.8 >2. So false.
+
+"All players with minutes per game over 30 have rebounds per game over 5." Minutes >30: players 1 (4.5),4 (3.1),10 (10.6),13 (11.1),14 (9.0). Not all >5: players 1,4 have <5. So false.
+
+"All players with minutes per game over 30 have games played over 70." Minutes >30: players 1 (75),4 (77),10 (72),13 (71),14 (78). All >70. Yes.
+
+"All players with minutes per game over 30 have age less than 35." Yes all <=34.
+
+"All players with minutes per game over 30 have points per game over 20." Not all.
+
+"All players with minutes per game over 30 have assists per game over 1.3." Not all.
+
+Ok.
+
+"All players with minutes per game over 30 have rebounds per game over 3.1." Not all.
+
+"All players with minutes per game over 30 have games played over 70." Yes.
+
+"All players with minutes per game over 30 have age less than 35." Yes.
+
+"All players with minutes per game over 30 have points per game over 20." Not all.
+
+Ok.
+
+"All players with minutes per game over 30 have points per game over 20." false.
+
+"All players with minutes per game over 30 have assists per game over 1.3." false.
+
+Ok.
+
+"All players with minutes per game over 30 have rebounds per game over 3.1." false.
+
+Ok.
+
+"All players with minutes per game over 30 have games played over 70." true.
+
+"All players with minutes per game over 30 have age less than 35." true.
+
+Ok.
+
+"All players with minutes per game over 30 have points per game over 20." false.
+
+Ok.
+
+Now we can craft 20 statements.
+
+We need variety: universal, existential, majority, negation, conditional.
+
+Let's list potential statements:
+
+1. All centers have played at least 62 games. (universal)
+2. All forwards have points per game less than 25.5. (universal)
+3. All guards have assists per game greater than 1.3. (universal)
+4. Most players have minutes per game above 27. (majority)
+5. All players aged 30 or older have points per game above 15. (universal)
+6. All players with rebounds per game above 10 have points per game above 20. (universal)
+7. All players with points per game over 20 are younger than 35. (universal)
+8. All players with points per game over 20 have assists per game over 1.3. (universal)
+9. All players with points per game over 20 have rebounds per game over 3.1. (universal)
+10. All players with points per game over 20 have games played over 62. (universal)
+11. All players with points per game over 20 have minutes per game over 24. (universal)
+12. All players with points per game over 20 have age less than 35. (duplicate of 7, but we can keep? We need unique statements. So maybe replace with something else.)
+Let's replace 12 with: "All players with points per game over 20 have points per game over 20" nonsense. No. Let's think of other universal: "All players with assists per game over 4 have rebounds per game over 6." That was false. "All players with assists per game over 4 have points per game over 20." Let's check: assists >4: players 1 (5.0,25.2),6 (5.8,19.5),7 (4.4,20.9),12 (4.4,25.4),15 (5.7,25.3). Points: 25.2,19.5,20.9,25.4,25.3. Player 6 has 19.5 <20. So false. So not.
+
+"All players with assists per game over 4 have minutes per game over 27." Assists >4: players 1 (34.9),6 (27.6),7 (27.5),12 (24.9),15 (24.5). Not all >27: players 12,15 <27. So false.
+
+"All players with assists per game over 4 have rebounds per game over 5." Assists >4: players 1 (4.5),6 (7.3),7 (8.2),12 (6.6),15 (6.6). All >5. Yes. So statement: All players with assists per game over 4 have rebounds per game over 5. Good.
+
+13. All players with assists per game over 4 have rebounds per game over 5. (universal)
+
+14. All players with rebounds per game over 10 have minutes per game over 27. (universal)
+
+15. All players with rebounds per game over 10 have age less than 35. (universal)
+
+16. All players with rebounds per game over 10 have points per game over 20. (universal)
+
+17. All players with rebounds per game over 10 have games played over 70? false. So skip.
+
+18. All players with games played over 70 have minutes per game over 24. (universal)
+
+19. All players with games played over 70 have age less than 35. (universal)
+
+20. There exists at least one player who is a center and has points per game above 25. (existential). Let's check: center with points >25: player 1 (25.2),13 (22.4 no),6 (19.5 no),10 (23.0 no),4 (17.4 no),14 (12.1 no). So only player 1 qualifies. So statement: There exists at least one center with points per game above 25. Yes.
+
+We need 20 statements. We have 20? Let's count:
+
+1. All centers have played at least 62 games.
+2. All forwards have points per game less than 25.5.
+3. All guards have assists per game greater than 1.3.
+4. Most players have minutes per game above 27.
+5. All players aged 30 or older have points per game above 15.
+6. All players with rebounds per game above 10 have points per game above 20.
+7. All players with points per game over 20 are younger than 35.
+8. All players with points per game over 20 have assists per game over 1.3.
+9. All players with points per game over 20 have rebounds per game over 3.1.
+10. All players with points per game over 20 have games played over 62.
+11. All players with points per game over 20 have minutes per game over 24.
+12. All players with assists per game over 4 have rebounds per game over 5.
+13. All players with rebounds per game over 10 have minutes per game over 27.
+14. All players with rebounds per game over 10 have age less than 35.
+15. All players with rebounds per game over 10 have points per game over 20.
+16. All players with games played over 70 have minutes per game over 24.
+17. All players with games played over 70 have age less than 35.
+18. There exists at least one center with points per game above 25.
+19. There exists at least one guard with assists per game above 5. (Check: guard with assists >5: player 15 has 5.7, yes. So statement: There exists at least one guard with assists per game above 5.)
+20. There exists at least one forward with rebounds per game above 7. (Check: forward with rebounds >7: player 5 has 6.9 no, player 12 has 6.6 no, player 2 has 4.5 no, player 3 has 5.2 no, player 11 has 4.4 no. So none >7. So false. Let's find another existential: "There exists at least one player with minutes per game over 35." Check: player 14 has 35.0 exactly 35.0. Over 35? No. So not. "There exists at least one player with points per game over 25." Players: 1 (25.2),12 (25.4),15 (25.3). So yes. So statement: There exists at least one player with points per game over 25. Good.
+
+Now we have 20 statements. Let's double-check each for factual accuracy.
+
+1. All centers have played at least 62 games. Centers: 1 (75),4 (77),6 (62),10 (72),13 (71),14 (78). Yes.
+
+2. All forwards have points per game less than 25.5. Forwards: 2 (14.5),3 (11.7),5 (23.4),11 (15.0),12 (25.4). 25.4 < 25.5. Yes.
+
+3. All guards have assists per game greater than 1.3. Guards: 7 (4.4),8 (3.6),9 (1.4),15 (5.7). 1.4 >1.3. Yes.
+
+4. Most players have minutes per game above 27. Count >27: 11/15. Yes.
+
+5. All players aged 30 or older have points per game above 15. Ages >=30: 1 (34,25.2),11 (30,15.0),12 (32,25.4),13 (34,22.4),15 (30,25.3). All >15. Yes.
+
+6. All players with rebounds per game above 10 have points per game above 20. Rebounds >10: 8 (11.4,22.3),10 (10.6,23.0),13 (11.1,22.4). All >20. Yes.
+
+7. All players with points per game over 20 are younger than 35. Points >20: players 1 (34),5 (25),7 (26),8 (25),9 (29),10 (23),12 (32),13 (34),15 (30). All <=34. Yes.
+
+8. All players with points per game over 20 have assists per game over 1.3. Points >20: assists: 5.0,4.1,4.4,3.6,1.4,1.7,4.4,3.6,5.7. All >1.3. Yes.
+
+9. All players with points per game over 20 have rebounds per game over 3.1. Rebounds: 4.5,6.9,8.2,11.4,9.5,10.6,6.6,11.1,6.6. All >3.1. Yes.
+
+10. All players with points per game over 20 have games played over 62. Games: 75,77,68,70,75,72,70,71,77. All >62. Yes.
+
+11. All players with points per game over 20 have minutes per game over 24. Minutes: 34.9,28.6,27.5,27.4,26.2,33.6,24.9,30.5,24.5. All >24. Yes.
+
+12. All players with assists per game over 4 have rebounds per game over 5. Assists >4: 1 (5.0,4.5),6 (5.8,7.3),7 (4.4,8.2),12 (4.4,6.6),15 (5.7,6.6). All rebounds >5. Yes.
+
+13. All players with rebounds per game over 10 have minutes per game over 27. Rebounds >10: 8 (27.4),10 (33.6),13 (30.5). All >27. Yes.
+
+14. All players with rebounds per game over 10 have age less than 35. Ages: 8 (25),10 (23),13 (34). All <35. Yes.
+
+15. All players with rebounds per game over 10 have points per game over 20. Points: 22.3,23.0,22.4. All >20. Yes.
+
+16. All players with games played over 70 have minutes per game over 24. Games >70: 1 (34.9),4 (31.4),5 (28.6),9 (26.2),10 (33.6),14 (35.0),15 (24.5). All >24. Yes.
+
+17. All players with games played over 70 have age less than 35. Ages: 1 (34),4 (27),5 (25),9 (29),10 (23),14 (29),15 (30). All <35. Yes.
+
+18. There exists at least one center with points per game above 25. Center with >25: player 1 (25.2). Yes.
+
+19. There exists at least one guard with assists per game above 5. Guard with >5: player 15 (5.7). Yes.
+
+20. There exists at least one player with points per game over 25. Players: 1 (25.2),12 (25.4),15 (25.3). Yes.
+
+All statements are factual.
+
+We need to output JSON with key "statements" and array of strings. Ensure no markdown, no explanation. Provide exactly 20 statements. Ensure each statement ends with a period. Use natural language. Let's craft them.
+
+Check for duplicates: Statement 7 and 5 both mention age <35 but different contexts. That's fine.
+
+Now produce JSON.assistantfinal{"statements":["All centers have played at least 62 games.","All forwards have points per game less than 25.5.","All guards have assists per game greater than 1.3.","Most players have minutes per game above 27.","All players aged 30 or older have points per game above 15.","All players with rebounds per game above 10 have points per game above 20.","All players with points per game over 20 are younger than 35.","All players with points per game over 20 have assists per game over 1.3.","All players with points per game over 20 have rebounds per game over 3.1.","All players with points per game over 20 have games played over 62.","All players with points per game over 20 have minutes per game over 24.","All players with assists per game over 4 have rebounds per game over 5.","All players with rebounds per game over 10 have minutes per game over 27.","All players with rebounds per game over 10 have age less than 35.","All players with rebounds per game over 10 have points per game over 20.","All players with games played over 70 have minutes per game over 24.","All players with games played over 70 have age less than 35.","There exists at least one center with points per game above 25.","There exists at least one guard with assists per game above 5.","There exists at least one player with points per game over 25."]}

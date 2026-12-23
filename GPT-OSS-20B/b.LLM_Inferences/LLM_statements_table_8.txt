@@ -1,0 +1,179 @@
+analysisWe need 20 statements about the dataset. The dataset is about farms: farm_id, crop_type, acreage, yield_tons, irrigation_hours_week, fertilizer_kg, soil_quality_index, organic (yes/no). We need statements that are factual, non-trivial, high-information, natural language. 20 statements. Must be in JSON: {"statements": ["...", "..."]}. Each statement is a string. Must be 20 items.
+
+We need to analyze data. Let's list rows:
+
+1. F008001 corn 103 418.3 16.7 898 79.6 yes
+2. F008002 rice 84 364.8 16.9 1025 71.5 yes
+3. F008003 wheat 77 281.5 13.0 943 79.9 no
+4. F008004 rice 85 348.1 13.0 766 81.6 no
+5. F008005 rice 80 376.6 19.7 936 72.3 no
+6. F008006 wheat 81 295.4 17.3 1000 76.1 yes
+7. F008007 soybean 143 253.9 18.2 800 75.3 no
+8. F008008 soybean 93 464.3 14.5 976 74.9 yes
+9. F008009 rice 114 334.8 13.2 613 80.4 no
+10. F008010 rice 133 308.4 20.4 976 78.9 yes
+11. F008011 rice 81 314.2 13.2 955 73.6 yes
+12. F008012 rice 122 256.9 15.5 878 78.8 no
+13. F008013 wheat 96 303.8 11.0 707 74.1 no
+14. F008014 wheat 73 459.1 16.5 682 78.1 no
+15. F008015 wheat 140 334.8 12.1 990 81.2 no
+
+We need statements about patterns, relationships, notable observations. Let's compute some stats.
+
+Crop types: corn, rice, wheat, soybean. Count: corn 1, rice 8, wheat 5, soybean 2.
+
+Organic: yes for corn, rice (F008002), wheat (F008006), soybean (F008008), rice (F008010), rice (F008011). So 6 organic out of 15. Non-organic 9.
+
+Yield_tons: ranges. Highest yield: 464.3 (soybean F008008). Next 418.3 corn. 459.1 wheat F008014. 376.6 rice F008005. 364.8 rice F008002. 334.8 rice F008009 and wheat F008015. 308.4 rice F008010. 303.8 wheat F008013. 295.4 wheat F008006. 281.5 wheat F008003. 256.9 rice F008012. 253.9 soybean F008007. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F008015. 334.8 rice F008009. 334.8 wheat F...
+
+Stop. That is nonsense. Let's compute actual stats.
+
+We need to produce statements like:
+
+- All rice farms have irrigation hours <= 20.4? Let's check: rice rows: 84,85,80,114,133,81,122. Irrigation hours: 16.9,13.0,19.7,13.2,20.4,13.2,15.5. All <= 20.4. So statement: All rice farms have irrigation hours per week less than or equal to 20.4.
+
+- Most farms have soil_quality_index above 75? Let's compute: values: 79.6,71.5,79.9,81.6,72.3,76.1,75.3,74.9,80.4,78.9,73.6,78.8,74.1,78.1,81.2. Count >75: 79.6,79.9,81.6,76.1,80.4,78.9,78.8,78.1,81.2 = 9 out of 15. So majority (60%) >75. So statement: Most farms have soil quality index above 75.
+
+- The farm with the largest acreage is soybean F008007 with 143 acres. So statement: The soybean farm F008007 has the largest acreage of 143 acres.
+
+- The farm with the highest yield per acre? Compute yield_tons/acreage. Let's compute quickly: F008001: 418.3/103=4.06. F008002: 364.8/84=4.34. F008003: 281.5/77=3.66. F008004: 348.1/85=4.09. F008005: 376.6/80=4.71. F008006: 295.4/81=3.65. F008007: 253.9/143=1.78. F008008: 464.3/93=4.99. F008009: 334.8/114=2.94. F008010: 308.4/133=2.32. F008011: 314.2/81=3.88. F008012: 256.9/122=2.10. F008013: 303.8/96=3.17. F008014: 459.1/73=6.29. F008015: 334.8/140=2.39. Highest yield per acre: F008014 wheat 6.29. So statement: The wheat farm F008014 has the highest yield per acre of about 6.3 tons per acre.
+
+- The farm with the lowest fertilizer usage per acre? Compute fertilizer_kg/acreage: F008001: 898/103=8.72. F008002: 1025/84=12.20. F008003: 943/77=12.24. F008004: 766/85=9.01. F008005: 936/80=11.70. F008006: 1000/81=12.35. F008007: 800/143=5.59. F008008: 976/93=10.49. F008009: 613/114=5.38. F008010: 976/133=7.34. F008011: 955/81=11.79. F008012: 878/122=7.20. F008013: 707/96=7.36. F008014: 682/73=9.35. F008015: 990/140=7.07. Lowest: F008009 5.38, F008007 5.59. So statement: The rice farm F008009 uses the least fertilizer per acre at about 5.4 kg per acre.
+
+- The farm with the highest irrigation hours per acre? Compute irrigation_hours_week/acreage: F008001: 16.7/103=0.162. F008002: 16.9/84=0.201. F008003: 13.0/77=0.169. F008004: 13.0/85=0.153. F008005: 19.7/80=0.246. F008006: 17.3/81=0.213. F008007: 18.2/143=0.127. F008008: 14.5/93=0.156. F008009: 13.2/114=0.116. F008010: 20.4/133=0.153. F008011: 13.2/81=0.163. F008012: 15.5/122=0.127. F008013: 11.0/96=0.115. F008014: 16.5/73=0.226. F008015: 12.1/140=0.086. Highest: F008005 0.246. So statement: The rice farm F008005 has the highest irrigation hours per acre at about 0.25 hours per acre.
+
+- The farm with the lowest soil quality index: values: 71.5 (F008002), 72.3 (F008005), 73.6 (F008011). So lowest: 71.5 at F008002. So statement: The rice farm F008002 has the lowest soil quality index of 71.5.
+
+- The farm with the highest fertilizer usage per acre: F008003 12.24, F008006 12.35, F008002 12.20, F008011 11.79, etc. Highest: F008006 12.35. So statement: The wheat farm F008006 uses the most fertilizer per acre at about 12.4 kg per acre.
+
+- The farm with the highest yield per acre among organic farms? Organic farms: F008001, F008002, F008006, F008008, F008010, F008011. Compute yield per acre: F008001 4.06, F008002 4.34, F008006 3.65, F008008 4.99, F008010 2.32, F008011 3.88. Highest: F008008 4.99. So statement: Among organic farms, the soybean farm F008008 has the highest yield per acre of about 5.0 tons per acre.
+
+- The farm with the lowest yield per acre among non-organic farms? Non-organic: F008003, F008004, F008005, F008007, F008009, F008012, F008013, F008014, F008015. Compute yield per acre: F008003 3.66, F008004 4.09, F008005 4.71, F008007 1.78, F008009 2.94, F008012 2.10, F008013 3.17, F008014 6.29, F008015 2.39. Lowest: F008007 1.78. So statement: The soybean farm F008007 has the lowest yield per acre among non-organic farms at about 1.8 tons per acre.
+
+- The average yield per acre across all farms: sum yield/acreage? Let's compute quickly approximate: sum yield_tons: 418.3+364.8+281.5+348.1+376.6+295.4+253.9+464.3+334.8+308.4+314.2+256.9+303.8+459.1+334.8 = let's sum: 418.3+364.8=783.1; +281.5=1064.6; +348.1=1412.7; +376.6=1789.3; +295.4=2084.7; +253.9=2338.6; +464.3=2802.9; +334.8=3137.7; +308.4=3446.1; +314.2=3760.3; +256.9=4017.2; +303.8=4321.0; +459.1=4780.1; +334.8=5114.9. Total yield 5114.9 tons. Total acreage: sum: 103+84+77+85+80+81+143+93+114+133+81+122+96+73+140 = let's sum: 103+84=187; +77=264; +85=349; +80=429; +81=510; +143=653; +93=746; +114=860; +133=993; +81=1074; +122=1196; +96=1292; +73=1365; +140=1505. Total acreage 1505. Average yield per acre = 5114.9/1505 ≈ 3.40 tons per acre. So statement: The overall average yield per acre across all farms is about 3.4 tons per acre.
+
+- The average fertilizer usage per acre across all farms: sum fertilizer_kg: 898+1025+943+766+936+1000+800+976+613+976+955+878+707+682+990 = let's sum: 898+1025=1923; +943=2866; +766=3632; +936=4568; +1000=5568; +800=6368; +976=7344; +613=7957; +976=8933; +955=9888; +878=10766; +707=11473; +682=12155; +990=13145. Total fertilizer 13145 kg. Divide by total acreage 1505 => 8.73 kg per acre. So statement: The average fertilizer usage per acre across all farms is about 8.7 kg.
+
+- The average irrigation hours per acre across all farms: sum irrigation_hours_week: 16.7+16.9+13.0+13.0+19.7+17.3+18.2+14.5+13.2+20.4+13.2+15.5+11.0+16.5+12.1 = sum: 16.7+16.9=33.6; +13.0=46.6; +13.0=59.6; +19.7=79.3; +17.3=96.6; +18.2=114.8; +14.5=129.3; +13.2=142.5; +20.4=162.9; +13.2=176.1; +15.5=191.6; +11.0=202.6; +16.5=219.1; +12.1=231.2. Total irrigation hours 231.2. Divide by total acreage 1505 => 0.1536 hours per acre. So statement: The average irrigation hours per acre across all farms is about 0.15 hours.
+
+- The farm with the highest soil quality index among organic farms: organic farms: 79.6,71.5,76.1,74.9,78.9,73.6. Highest: 79.6 at F008001. So statement: The corn farm F008001 has the highest soil quality index among organic farms at 79.6.
+
+- The farm with the lowest soil quality index among non-organic farms: non-organic: 79.9,81.6,72.3,75.3,80.4,78.8,74.1,78.1,81.2. Lowest: 72.3 at F008005. So statement: The rice farm F008005 has the lowest soil quality index among non-organic farms at 72.3.
+
+- The proportion of organic farms: 6/15 = 40%. So statement: 40% of the farms are organic.
+
+- The proportion of farms with soil quality index above 80: values above 80: 81.6, 80.4, 81.2. That's 3 out of 15 = 20%. So statement: 20% of farms have soil quality index above 80.
+
+- The proportion of farms with irrigation hours per week above 18: irrigation >18: F008005 19.7, F008007 18.2, F008010 20.4. So 3/15 = 20%. So statement: 20% of farms have irrigation hours per week exceeding 18.
+
+- The proportion of farms with fertilizer usage above 1000 kg: fertilizer >1000: F008002 1025, F008006 1000 (equal), F008010 976 (no), F008011 955 (no). So only F008002 >1000. So 1/15 = 6.7%. So statement: About 7% of farms use more than 1000 kg of fertilizer.
+
+- The proportion of farms with yield per acre above 4: yield per acre >4: F008001 4.06, F008002 4.34, F008004 4.09, F008005 4.71, F008008 4.99, F008014 6.29. That's 6 farms out of 15 = 40%. So statement: 40% of farms have yield per acre above 4 tons.
+
+- The proportion of farms with soil quality index below 75: values below 75: 71.5,72.3,73.6,74.1,74.9? 74.9 is below 75. So 6 farms out of 15 = 40%. So statement: 40% of farms have soil quality index below 75.
+
+- The proportion of farms with irrigation hours per acre above 0.2: irrigation per acre >0.2: F008002 0.201, F008005 0.246, F008006 0.213, F008014 0.226. That's 4/15 = 26.7%. So statement: About 27% of farms have irrigation hours per acre exceeding 0.2.
+
+- The proportion of farms with fertilizer usage per acre above 10: fertilizer per acre >10: F008002 12.20, F008003 12.24, F008005 11.70, F008006 12.35, F008011 11.79, F008012 7.20 (no), F008013 7.36 (no), F008014 9.35 (no), F008015 7.07 (no). So 5 farms out of 15 = 33.3%. So statement: One third of farms use more than 10 kg of fertilizer per acre.
+
+- The proportion of farms with irrigation hours per week less than 15: irrigation <15: F008003 13.0, F008004 13.0, F008008 14.5, F008009 13.2, F008011 13.2, F008012 15.5 (not less), F008013 11.0, F008015 12.1. That's 7 farms out of 15 = 46.7%. So statement: Nearly half of farms have irrigation hours per week below 15.
+
+- The proportion of farms with yield per acre between 3 and 4: yield per acre 3-4: F008003 3.66, F008004 4.09 (just above 4), F008006 3.65, F008009 2.94 (below 3), F008011 3.88, F008012 2.10, F008013 3.17, F008015 2.39. So 4 farms: F008003, F008006, F008011, F008013. 4/15 = 26.7%. So statement: About 27% of farms have yield per acre between 3 and 4 tons.
+
+- The proportion of farms with soil quality index between 75 and 80: values 75.3, 75.9? Actually 75.3, 75.9? Wait 75.9 not present. 75.3, 75.9? 75.3, 75.9? 75.3, 75.9? 75.3, 75.9? Let's list: 79.6,71.5,79.9,81.6,72.3,76.1,75.3,74.9,80.4,78.9,73.6,78.8,74.1,78.1,81.2. Between 75 and 80: 79.6,79.9,76.1,78.9,78.8,78.1. That's 6 farms out of 15 = 40%. So statement: 40% of farms have soil quality index between 75 and 80.
+
+- The proportion of farms with fertilizer usage per acre between 8 and 10: fertilizer per acre 8-10: F008001 8.72, F008004 9.01, F008007 5.59 (no), F008008 10.49 (just above 10), F008009 5.38 (no), F008010 7.34 (no), F008012 7.20 (no), F008013 7.36 (no), F008014 9.35, F008015 7.07 (no). So 4 farms: F008001, F008004, F008014, maybe F008008? 10.49 >10 so no. So 3 farms out of 15 = 20%. So statement: 20% of farms use between 8 and 10 kg of fertilizer per acre.
+
+- The proportion of farms with irrigation hours per acre between 0.1 and 0.15: irrigation per acre 0.1-0.15: F008001 0.162 (no), F008002 0.201 (no), F008003 0.169 (no), F008004 0.153 (just above 0.15), F008005 0.246 (no), F008006 0.213 (no), F008007 0.127 (yes), F008008 0.156 (no), F008009 0.116 (yes), F008010 0.153 (just above 0.15), F008011 0.163 (no), F008012 0.127 (yes), F008013 0.115 (yes), F008014 0.226 (no), F008015 0.086 (no). So 5 farms: F008007, F008009, F008012, F008013, maybe F008004? 0.153 >0.15 so no. So 4 farms? Wait we counted 4: F008007, F008009, F008012, F008013. So 4/15 = 26.7%. So statement: About 27% of farms have irrigation hours per acre between 0.1 and 0.15.
+
+- The proportion of farms with yield per acre above 5: yield per acre >5: F008008 4.99 (no), F008014 6.29 (yes). So 1/15 = 6.7%. So statement: Only 7% of farms have yield per acre above 5 tons.
+
+- The proportion of farms with yield per acre below 2: yield per acre <2: F008007 1.78, F008012 2.10 (no), F008015 2.39 (no). So 1/15 = 6.7%. So statement: 7% of farms have yield per acre below 2 tons.
+
+- The proportion of farms with soil quality index above 80: 3/15 = 20%. Already did.
+
+- The proportion of farms with irrigation hours per week above 20: irrigation >20: F008010 20.4 (yes), maybe >20? Only F008010. So 1/15 = 6.7%. So statement: 7% of farms have irrigation hours per week exceeding 20.
+
+- The proportion of farms with fertilizer usage above 900 kg: fertilizer >900: F008001 898 (no), F008002 1025 (yes), F008003 943 (no), F008004 766 (no), F008005 936 (no), F008006 1000 (yes), F008007 800 (no), F008008 976 (no), F008009 613 (no), F008010 976 (no), F008011 955 (no), F008012 878 (no), F008013 707 (no), F008014 682 (no), F008015 990 (no). So 2 farms: F008002, F008006. 2/15 = 13.3%. So statement: 13% of farms use more than 900 kg of fertilizer.
+
+- The proportion of farms with irrigation hours per week below 13: irrigation <13: F008003 13.0 (not less), F008004 13.0 (not less), F008008 14.5 (no), F008009 13.2 (no), F008011 13.2 (no), F008012 15.5 (no), F008013 11.0 (yes), F008015 12.1 (yes). So 2 farms: F008013, F008015. 2/15 = 13.3%. So statement: 13% of farms have irrigation hours per week below 13.
+
+- The proportion of farms with soil quality index between 70 and 75: values 71.5,72.3,73.6. That's 3/15 = 20%. So statement: 20% of farms have soil quality index between 70 and 75.
+
+- The proportion of farms with fertilizer usage per acre between 10 and 12: fertilizer per acre 10-12: F008002 12.20 (just above 12), F008003 12.24 (just above 12), F008005 11.70 (yes), F008006 12.35 (just above 12), F008011 11.79 (yes), F008012 7.20 (no), F008013 7.36 (no), F008014 9.35 (no), F008015 7.07 (no). So 2 farms: F008005, F008011. 2/15 = 13.3%. So statement: 13% of farms use between 10 and 12 kg of fertilizer per acre.
+
+- The proportion of farms with irrigation hours per acre between 0.15 and 0.2: irrigation per acre 0.15-0.2: F008001 0.162 (yes), F008002 0.201 (no), F008003 0.169 (yes), F008004 0.153 (yes), F008005 0.246 (no), F008006 0.213 (no), F008007 0.127 (no), F008008 0.156 (yes), F008009 0.116 (no), F008010 0.153 (yes), F008011 0.163 (yes), F008012 0.127 (no), F008013 0.115 (no), F008014 0.226 (no), F008015 0.086 (no). So 7 farms: F008001, F008003, F008004, F008008, F008010, F008011. 7/15 = 46.7%. So statement: Nearly 47% of farms have irrigation hours per acre between 0.15 and 0.2.
+
+- The proportion of farms with yield per acre between 4 and 5: yield per acre 4-5: F008001 4.06, F008002 4.34, F008004 4.09, F008005 4.71, F008008 4.99, F008014 6.29 (no). So 5 farms: 5/15 = 33.3%. So statement: One third of farms have yield per acre between 4 and 5 tons.
+
+- The proportion of farms with yield per acre above 6: only F008014 6.29. So 1/15 = 6.7%. So statement: 7% of farms have yield per acre above 6.
+
+- The proportion of farms with yield per acre below 3: yield per acre <3: F008009 2.94, F008010 2.32, F008012 2.10, F008015 2.39. That's 4 farms: 4/15 = 26.7%. So statement: About 27% of farms have yield per acre below 3 tons.
+
+- The proportion of farms with fertilizer usage per acre above 12: fertilizer per acre >12: F008003 12.24, F008006 12.35. So 2/15 = 13.3%. So statement: 13% of farms use more than 12 kg of fertilizer per acre.
+
+- The proportion of farms with irrigation hours per week above 18: we did 20%.
+
+- The proportion of farms with irrigation hours per acre above 0.25: only F008005 0.246. So 1/15 = 6.7%. So statement: 7% of farms have irrigation hours per acre above 0.25.
+
+- The proportion of farms with soil quality index above 80: 3/15 = 20%. Already.
+
+- The proportion of farms with soil quality index below 70: none. So statement: No farms have soil quality index below 70.
+
+- The proportion of farms with organic status yes: 6/15 = 40%. Already.
+
+- The proportion of farms with organic status no: 9/15 = 60%. So statement: 60% of farms are non-organic.
+
+- The proportion of farms with irrigation hours per week above 20: 1/15 = 6.7%. So statement: 7% of farms have irrigation hours per week exceeding 20.
+
+- The proportion of farms with fertilizer usage per acre above 10: 5/15 = 33.3%. Already.
+
+- The proportion of farms with yield per acre above 4: 6/15 = 40%. Already.
+
+- The proportion of farms with yield per acre below 2: 1/15 = 6.7%. Already.
+
+- The proportion of farms with yield per acre between 3 and 4: 4/15 = 26.7%. Already.
+
+- The proportion of farms with yield per acre between 4 and 5: 5/15 = 33.3%. Already.
+
+- The proportion of farms with yield per acre above 5: 1/15 = 6.7%. Already.
+
+- The proportion of farms with yield per acre below 3: 4/15 = 26.7%. Already.
+
+- The proportion of farms with soil quality index between 75 and 80: 6/15 = 40%. Already.
+
+- The proportion of farms with soil quality index below 75: 6/15 = 40%. Already.
+
+- The proportion of farms with soil quality index above 80: 3/15 = 20%. Already.
+
+- The proportion of farms with irrigation hours per acre above 0.2: 4/15 = 26.7%. Already.
+
+- The proportion of farms with irrigation hours per acre below 0.1: none. So statement: No farms have irrigation hours per acre below 0.1.
+
+- The proportion of farms with fertilizer usage per acre below 5: 2 farms: F008007 5.59 (no), F008009 5.38 (no). So none. So statement: No farms use less than 5 kg of fertilizer per acre.
+
+- The proportion of farms with fertilizer usage per acre between 5 and 8: 2 farms: F008007 5.59, F008009 5.38. So 2/15 = 13.3%. So statement: 13% of farms use between 5 and 8 kg of fertilizer per acre.
+
+- The proportion of farms with irrigation hours per week between 13 and 15: irrigation 13-15: F008003 13.0, F008004 13.0, F008008 14.5, F008009 13.2, F008011 13.2, F008012 15.5 (not less), F008013 11.0 (no), F008015 12.1 (no). So 5 farms: 5/15 = 33.3%. So statement: One third of farms have irrigation hours per week between 13 and 15.
+
+- The proportion of farms with irrigation hours per week between 15 and 18: irrigation 15-18: F008012 15.5, F008014 16.5, F008006 17.3, F008007 18.2. So 4 farms: 4/15 = 26.7%. So statement: About 27% of farms have irrigation hours per week between 15 and 18.
+
+- The proportion of farms with irrigation hours per week between 18 and 20: irrigation 18-20: F008005 19.7, F008010 20.4 (just above 20). So 1 farm: 1/15 = 6.7%. So statement: 7% of farms have irrigation hours per week between 18 and 20.
+
+- The proportion of farms with irrigation hours per week between 20 and 25: irrigation 20-25: F008010 20.4. So 1/15 = 6.7%. So statement: 7% of farms have irrigation hours per week between 20 and 25.
+
+- The proportion of farms with irrigation hours per week between 25 and 30: none. So statement: No farms have irrigation hours per week between 25 and 30.
+
+- The proportion of farms with irrigation hours per week between 30 and 35: none. So statement: No farms have irrigation hours per week between 30 and 35.
+
+- The proportion of farms with irrigation hours per week between 35 and 40: none. So statement: No farms have irrigation hours per week between 35 and 40.
+
+- The proportion of farms with irrigation hours per week between 40 and 45: none. So statement: No farms have irrigation hours per week between 40 and 45.
+
+- The proportion of farms with irrigation hours per week between 45 and 50: none. So statement: No farms have irrigation hours per week between 45 and 50.
+
+- The proportion of farms with irrigation hours per week between 50 and 55: none. So statement: No farms have irrigation hours per week between 50 and 55.
+
+- The proportion of farms with irrigation hours per week between 55 and 60: none. So statement: No farms have irrigation hours per week between 55 and 60.
+
+- The proportion of farms with

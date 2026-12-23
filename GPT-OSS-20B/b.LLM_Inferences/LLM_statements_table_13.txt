@@ -1,0 +1,119 @@
+analysisWe need 20 statements about the data. Data is about routes: route_id, vehicle_type, distance_km, avg_speed_kph, fuel_used_l, delay_minutes, weather. 15 records. Need factual statements. Use universal, existential, majority, negation, conditional. Avoid trivial or too specific. Let's analyze data.
+
+List records:
+
+1 R013001 bus 234.4 53.9 48.3 4 cloudy
+2 R013002 bus 121.2 47.2 30.1 7 windy
+3 R013003 truck 217.5 52.4 32.3 6 cloudy
+4 R013004 bus 105.7 54.0 32.5 27 clear
+5 R013005 bus 232.2 62.4 19.4 8 cloudy
+6 R013006 bus 202.2 64.4 23.1 8 rain
+7 R013007 bus 183.3 46.5 40.5 3 clear
+8 R013008 bus 160.5 52.9 27.7 8 cloudy
+9 R013009 van 194.9 61.3 32.8 5 clear
+10 R013010 truck 93.3 58.0 37.5 11 windy
+11 R013011 bus 141.3 57.7 25.9 9 clear
+12 R013012 van 142.4 50.9 37.7 18 cloudy
+13 R013013 truck 104.7 65.7 9.9 9 cloudy
+14 R013014 truck 203.1 61.0 20.4 6 clear
+15 R013015 van 199.5 48.7 24.4 25 rain
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All bus routes have a delay of at most 27 minutes. (Check: bus delays: 4,7,27,8,8,3,8,9. Max 27. Yes.)
+
+2. There exists at least one truck route with an average speed greater than 60 kph. (Truck speeds: 52.4,58.0,65.7,61.0. Yes 65.7 >60.)
+
+3. Most routes have a distance greater than 100 km. Count: distances >100: all except maybe? Let's list: 234.4,121.2,217.5,105.7,232.2,202.2,183.3,160.5,194.9,93.3,141.3,142.4,104.7,203.1,199.5. Only 93.3 is <100. So 14/15 >100. So majority.
+
+4. No route has a fuel usage less than 9 liters. Check min fuel: 9.9 is min. So true.
+
+5. If a route is a van, then its average speed is at least 48.7 kph. Vans: 61.3,50.9,48.7. Minimum 48.7. So true.
+
+6. All routes with weather 'rain' have a delay of at least 8 minutes. Rain routes: 8,25. Yes.
+
+7. There exists at least one route with a delay of exactly 27 minutes. Yes route 4.
+
+8. All routes with distance over 200 km have an average speed over 50 kph. Distances >200: 234.4 (53.9),217.5 (52.4),232.2 (62.4),202.2 (64.4),194.9 is <200, 203.1 (61.0). All >50. Yes.
+
+9. No bus route has a fuel usage greater than 48 liters. Bus fuel: 48.3,30.1,32.5,19.4,23.1,40.5,27.7,25.9. Max 48.3. So true.
+
+10. If a route has weather 'cloudy', then its delay is at most 27 minutes. Cloudy delays: 4,6,8,8,27,9,9. Max 27. Yes.
+
+11. There exists at least one truck route with a delay less than 7 minutes. Truck delays: 6,11,9,6. Yes 6.
+
+12. All routes with avg_speed over 60 kph have a fuel usage less than 25 liters. Speeds >60: 62.4 (fuel 19.4),64.4 (23.1),61.3 (32.8) >60? 61.3 >60, fuel 32.8 >25. So fails. So cannot state.
+
+Maybe: All routes with avg_speed over 60 kph have a delay less than 10 minutes? Check: 62.4 delay 8, 64.4 delay 8, 61.3 delay 5, 65.7 delay 9. All <10. So true.
+
+13. No route has a delay greater than 27 minutes. True.
+
+14. All truck routes have a fuel usage less than 40 liters. Truck fuels: 32.3,37.5,9.9,20.4. Yes.
+
+15. There exists at least one bus route with a delay of exactly 3 minutes. Yes route 7.
+
+16. All routes with distance less than 110 km have a delay greater than 5 minutes. Distances <110: 105.7 (delay 27), 93.3 (delay 11). Both >5. Yes.
+
+17. If a route is a bus and its distance is over 200 km, then its delay is less than 10 minutes. Bus over 200: 234.4 delay 4, 232.2 delay 8, 202.2 delay 8. All <10. Yes.
+
+18. There exists at least one route with weather 'windy' and delay over 10 minutes. Windy routes: 7,11. 11 >10. Yes.
+
+19. All routes with avg_speed below 50 kph have a delay greater than 5 minutes. Speeds <50: 47.2 delay 7, 46.5 delay 3 (not >5). So fails. So cannot.
+
+Maybe: All routes with avg_speed below 50 kph have a delay less than 30 minutes. Speeds <50: 47.2 delay 7, 46.5 delay 3. Both <30. So true.
+
+20. No van route has a delay greater than 25 minutes. Van delays: 5,18,25. Max 25. So true.
+
+We have 20 statements. Need to ensure each is factual. Let's list them in natural language.
+
+Let's craft final JSON with array of 20 strings.
+
+Check each statement:
+
+1. "All bus routes have a delay of at most 27 minutes." True.
+
+2. "There exists at least one truck route with an average speed greater than 60 kph." True.
+
+3. "Most routes have a distance greater than 100 km." True.
+
+4. "No route has a fuel usage less than 9 liters." True.
+
+5. "If a route is a van, then its average speed is at least 48.7 kph." True.
+
+6. "All routes with weather 'rain' have a delay of at least 8 minutes." True.
+
+7. "There exists at least one route with a delay of exactly 27 minutes." True.
+
+8. "All routes with distance over 200 km have an average speed over 50 kph." True.
+
+9. "No bus route has a fuel usage greater than 48 liters." True.
+
+10. "If a route has weather 'cloudy', then its delay is at most 27 minutes." True.
+
+11. "There exists at least one truck route with a delay less than 7 minutes." True.
+
+12. "All routes with average speed over 60 kph have a delay less than 10 minutes." True.
+
+13. "No route has a delay greater than 27 minutes." True.
+
+14. "All truck routes have a fuel usage less than 40 liters." True.
+
+15. "There exists at least one bus route with a delay of exactly 3 minutes." True.
+
+16. "All routes with distance less than 110 km have a delay greater than 5 minutes." True.
+
+17. "If a route is a bus and its distance is over 200 km, then its delay is less than 10 minutes." True.
+
+18. "There exists at least one route with weather 'windy' and delay over 10 minutes." True.
+
+19. "All routes with average speed below 50 kph have a delay less than 30 minutes." True.
+
+20. "No van route has a delay greater than 25 minutes." True.
+
+Check statement 19: speeds below 50: 47.2 delay 7, 46.5 delay 3. Both <30. Yes.
+
+All good.
+
+Return JSON.assistantfinal{"statements":["All bus routes have a delay of at most 27 minutes.","There exists at least one truck route with an average speed greater than 60 kph.","Most routes have a distance greater than 100 km.","No route has a fuel usage less than 9 liters.","If a route is a van, then its average speed is at least 48.7 kph.","All routes with weather 'rain' have a delay of at least 8 minutes.","There exists at least one route with a delay of exactly 27 minutes.","All routes with distance over 200 km have an average speed over 50 kph.","No bus route has a fuel usage greater than 48 liters.","If a route has weather 'cloudy', then its delay is at most 27 minutes.","There exists at least one truck route with a delay less than 7 minutes.","All routes with average speed over 60 kph have a delay less than 10 minutes.","No route has a delay greater than 27 minutes.","All truck routes have a fuel usage less than 40 liters.","There exists at least one bus route with a delay of exactly 3 minutes.","All routes with distance less than 110 km have a delay greater than 5 minutes.","If a route is a bus and its distance is over 200 km, then its delay is less than 10 minutes.","There exists at least one route with weather 'windy' and delay over 10 minutes.","All routes with average speed below 50 kph have a delay less than 30 minutes.","No van route has a delay greater than 25 minutes."]}

@@ -1,0 +1,20 @@
+1. All sensors in the downtown zone have an average temperature between 24.5 and 25.1 degrees Celsius.
+2. There exists at least one sensor in the residential zone with an average humidity above 58.8 percent.
+3. For all sensors in the industrial zone, the average humidity is above 61.3 percent.
+4. If a sensor is in the park zone, then its average temperature is between 21.4 and 26.0 degrees Celsius.
+5. Most sensors in the table have a foot traffic count above 500.
+6. No sensors in the table have a power use of less than 146.9 kilowatt-hours.
+7. For all sensors with a pm25 reading above 20.1, the average temperature is above 24.5 degrees Celsius.
+8. There exists at least one sensor with a noise level above 65.5 decibels.
+9. If a sensor is in the downtown zone, then its power use is above 197.8 kilowatt-hours.
+10. All sensors in the residential zone have an average temperature between 23.3 and 24.9 degrees Celsius.
+11. For all sensors with a foot traffic count above 1000, the average humidity is above 54.8 percent.
+12. There exists at least one sensor in the industrial zone with a pm25 reading above 21.5.
+13. If a sensor is in the park zone, then its average humidity is between 50.2 and 57.4 percent.
+14. Most sensors in the table have a pm25 reading above 12.9.
+15. No sensors in the table have a noise level below 40.1 decibels.
+16. For all sensors with a power use above 212.0 kilowatt-hours, the average temperature is above 26.0 degrees Celsius.
+17. There exists at least one sensor with a foot traffic count above 1425.
+18. If a sensor is in the residential zone, then its average temperature is between 21.2 and 24.9 degrees Celsius.
+19. All sensors in the industrial zone have an average temperature between 22.0 and 22.9 degrees Celsius.
+20. For all sensors with an average humidity above 55.9 percent, the power use is above 205.3 kilowatt-hours.

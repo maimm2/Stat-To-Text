@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in Denver have an average nightly rate greater than $175.
+  - Explanation: All 0 Denver hotels satisfy the condition.
+
+Statement 2: TRUE
+  - 2. All 5‑star hotels have an average nightly rate above $170.
+  - Explanation: All 3 5‑star hotels satisfy the condition.
+
+Statement 3: TRUE
+  - 3. Most hotels have a cancellation rate below 12%.
+  - Explanation: 66.7% of hotels (10/15) have cancellation <12%.
+
+Statement 4: FALSE
+  - 4. There exists at least one hotel in Phoenix with an occupancy rate above 80%.
+  - Explanation: No Phoenix hotel meets the occupancy >80% condition.
+
+Statement 5: TRUE
+  - 5. If a hotel is located in Atlanta, then its star level is at least 3.
+  - Explanation: All 0 Atlanta hotels have star level ≥3.
+
+Statement 6: TRUE
+  - 6. No hotel in Boston has a star level of 4.
+  - Explanation: No Boston hotel has star level 4 (checked 0 hotels).
+
+Statement 7: TRUE
+  - 7. All hotels with a staff count greater than 40 have an occupancy rate above 67%.
+  - Explanation: All 5 hotels with staff >40 satisfy occupancy >67%.
+
+Statement 8: TRUE
+  - 8. Most 4‑star hotels have an average nightly rate between $110 and $180.
+  - Explanation: 83.3% of 4‑star hotels (5/6) fall in $110‑$180 range.
+
+Statement 9: TRUE
+  - 9. There exists at least one hotel with an occupancy rate below 66%.
+  - Explanation: Found 1 hotel(s) with occupancy <66%.
+
+Statement 10: TRUE
+  - 10. All hotels with an average nightly rate above $200 are 5‑star properties.
+  - Explanation: All 2 hotels with rate >$200 are 5‑star.
+
+Statement 11: TRUE
+  - 11. No hotel with a cancellation rate above 15% has a 3‑star rating.
+  - Explanation: No hotel with cancellation >15% is 3‑star (checked 1 hotels).
+
+Statement 12: TRUE
+  - 12. If a hotel has more than 950 bookings in a month, then its average nightly rate exceeds $170.
+  - Explanation: All 5 hotels with >950 bookings have rate >$170.
+
+Statement 13: TRUE
+  - 13. All hotels in Chicago have a staff count less than 35.
+  - Explanation: All 0 Chicago hotels have staff <35.
+
+Statement 14: FALSE
+  - 14. All hotels with an occupancy rate above 85% are located in Atlanta.
+  - Explanation: 2 hotels violate (cities: atlanta, atlanta).
+
+Statement 15: TRUE
+  - 15. There exists at least one hotel with exactly 30 staff members.
+  - Explanation: Found 1 hotel(s) with exactly 30 staff.
+
+Statement 16: TRUE
+  - 16. No 3‑star hotel has an average nightly rate above $190.
+  - Explanation: No 3‑star hotel exceeds $190 (checked 6 hotels).
+
+Statement 17: FALSE
+  - 17. Most hotels in Phoenix have an occupancy rate greater than 75%.
+  - Explanation: nan% of Phoenix hotels (0/0) have occupancy >75%.
+
+Statement 18: TRUE
+  - 18. If a hotel is in Denver, then its cancellation rate is below 10%.
+  - Explanation: All 0 Denver hotels have cancellation <10%.
+
+Statement 19: TRUE
+  - 19. All hotels with a staff count less than 35 are either 5‑star or 3‑star properties.
+  - Explanation: All 3 hotels with staff <35 are 5‑star or 3‑star.
+
+Statement 20: FALSE
+  - 20. All hotels with a cancellation rate under 9% are located in Denver or Atlanta.
+  - Explanation: 3 hotels violate (cities: denver, denver, atlanta).

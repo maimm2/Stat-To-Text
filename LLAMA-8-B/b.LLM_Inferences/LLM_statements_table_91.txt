@@ -1,0 +1,20 @@
+1. All patients with hypertension have a systolic blood pressure greater than 130 mmHg.
+2. There exists at least one patient with asthma who is a smoker.
+3. For all patients with a BMI greater than 30, their cholesterol level is greater than 200 mg/dl.
+4. If a patient has diabetes, then their age is less than 50 years.
+5. Most patients with arthritis are not smokers.
+6. No patients with a BMI less than 20 have hypertension.
+7. If a patient is a smoker, then their age is less than 40 years.
+8. All patients with a systolic blood pressure greater than 140 mmHg have a diagnosis of hypertension.
+9. There exists at least one patient with a BMI between 20 and 25 who has a diagnosis of arthritis.
+10. For all patients with a cholesterol level greater than 220 mg/dl, their age is greater than 40 years.
+11. If a patient has a diagnosis of asthma, then their BMI is less than 25.
+12. Most patients with a systolic blood pressure greater than 140 mmHg are not smokers.
+13. No patients with a BMI greater than 30 have a diagnosis of asthma.
+14. If a patient has a diagnosis of hypertension, then their systolic blood pressure is greater than 130 mmHg.
+15. All patients with a diagnosis of diabetes have a systolic blood pressure greater than 120 mmHg.
+16. There exists at least one patient with a BMI between 25 and 30 who has a diagnosis of hypertension.
+17. For all patients with a systolic blood pressure less than 120 mmHg, their age is less than 30 years.
+18. If a patient has a diagnosis of arthritis, then their age is greater than 40 years.
+19. Most patients with a BMI greater than 30 have a systolic blood pressure greater than 140 mmHg.
+20. No patients with a diagnosis of asthma have a systolic blood pressure greater than 150 mmHg.

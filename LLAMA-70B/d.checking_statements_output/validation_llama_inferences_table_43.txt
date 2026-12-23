@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All vehicles in the data have a distance traveled of less than 250 km.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one bus that traveled more than 200 km.
+  - Explanation: Found at least one bus that traveled more than 200 km.
+
+Statement 3: TRUE
+  - 3. Most vehicles in the data have an average speed of less than 60 kph.
+  - Explanation: Most vehicles have an average speed of less than 60 kph.
+
+Statement 4: TRUE
+  - 4. If a vehicle is a van, then its fuel used is less than 50 liters.
+  - Explanation: No violations found. Checked 2 vans.
+
+Statement 5: TRUE
+  - 5. No vehicle in the data has a delay of more than 30 minutes in clear weather.
+  - Explanation: No violations found. Checked 4 rows in clear weather.
+
+Statement 6: TRUE
+  - 6. All trucks in the data have a distance traveled of more than 130 km.
+  - Explanation: All trucks have a distance traveled of more than 130 km.
+
+Statement 7: TRUE
+  - 7. There exists at least one vehicle that traveled more than 150 km in windy weather.
+  - Explanation: Found at least one vehicle that traveled more than 150 km in windy weather.
+
+Statement 8: TRUE
+  - 8. Most buses in the data have a fuel used of more than 10 liters.
+  - Explanation: Most buses have a fuel used of more than 10 liters.
+
+Statement 9: FALSE
+  - 9. If a vehicle has an average speed of more than 60 kph, then its delay is less than 20 minutes.
+  - Explanation: Found 1 violating rows. Violating rows: [{'avg_speed_kph': 60.1, 'delay_minutes': 26}].
+
+Statement 10: FALSE
+  - 10. All vehicles in the data that have a delay of more than 20 minutes have an average speed of less than 55 kph.
+  - Explanation: Found 3 violating rows. Violating rows: [{'avg_speed_kph': 58.2, 'delay_minutes': 23}, {'avg_speed_kph': 60.1, 'delay_minutes': 26}, {'avg_speed_kph': 59.2, 'delay_minutes': 28}].
+
+Statement 11: TRUE
+  - 11. There exists at least one vehicle that used more than 40 liters of fuel.
+  - Explanation: Found at least one vehicle that used more than 40 liters of fuel.
+
+Statement 12: TRUE
+  - 12. No vehicle in the data has an average speed of more than 65 kph in cloudy weather.
+  - Explanation: No violations found. Checked 5 rows in cloudy weather.
+
+Statement 13: TRUE
+  - 13. All vehicles in the data that have a distance traveled of more than 200 km have a fuel used of more than 20 liters.
+  - Explanation: No violations found. Checked 2 rows.
+
+Statement 14: TRUE
+  - 14. Most vehicles in the data have a delay of more than 10 minutes.
+  - Explanation: Most vehicles have a delay of more than 10 minutes.
+
+Statement 15: TRUE
+  - 15. If a vehicle is a bus, then its average speed is less than 65 kph.
+  - Explanation: No violations found. Checked 10 buses.
+
+Statement 16: TRUE
+  - 16. There exists at least one vehicle that traveled more than 100 km in clear weather.
+  - Explanation: Found at least one vehicle that traveled more than 100 km in clear weather.
+
+Statement 17: FALSE
+  - 17. All vehicles in the data that have a fuel used of more than 30 liters have a distance traveled of more than 150 km.
+  - Explanation: Found 5 violating rows. Violating rows: [{'distance_km': 141.4, 'fuel_used_l': 31.4}, {'distance_km': 77.7, 'fuel_used_l': 48.0}, {'distance_km': 93.1, 'fuel_used_l': 40.7}, {'distance_km': 90.9, 'fuel_used_l': 48.2}, {'distance_km': 139.3, 'fuel_used_l': 30.3}].
+
+Statement 18: TRUE
+  - 18. No vehicle in the data has a delay of less than 5 minutes in rainy weather.
+  - Explanation: No violations found. Checked 0 rows in rainy weather.
+
+Statement 19: FALSE
+  - 19. Most vehicles in the data have an average speed of less than 55 kph in windy weather.
+  - Explanation: Not most vehicles have an average speed of less than 55 kph in windy weather.
+
+Statement 20: FALSE
+  - 20. If a vehicle has a distance traveled of more than 150 km, then its fuel used is more than 10 liters.
+  - Explanation: Found 1 violating rows. Violating rows: [{'distance_km': 178.4, 'fuel_used_l': 8.3}].

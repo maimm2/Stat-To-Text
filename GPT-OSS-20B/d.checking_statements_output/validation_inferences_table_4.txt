@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households with satellite internet pay rent of at most 2.7k.
+  - Explanation: All 6 satellite households have rent <= 2.7k.
+
+Statement 2: TRUE
+  - 2. All households with monthly income less than 5k have utility cost over 100.
+  - Explanation: All 4 households with income < 5k have utility cost > 100.
+
+Statement 3: TRUE
+  - 3. All households earning more than 8k monthly pay rent of at most 2.7k.
+  - Explanation: All 7 households with income > 8k have rent <= 2.7k.
+
+Statement 4: TRUE
+  - 4. All households with fiber internet have exactly four members.
+  - Explanation: All 1 fiber households have exactly 4 members.
+
+Statement 5: TRUE
+  - 5. All households with DSL internet have at most five members.
+  - Explanation: All 0 DSL households have <= 5 members.
+
+Statement 6: TRUE
+  - 6. All households with monthly income greater than 10k have at most six members.
+  - Explanation: All 3 households with income > 10k have <= 6 members.
+
+Statement 7: TRUE
+  - 7. All households with monthly income greater than 10k have utility cost at most 213.8.
+  - Explanation: All 3 households with income > 10k have utility cost <= 213.8.
+
+Statement 8: FALSE
+  - 8. All households with monthly income greater than 10k have internet type either DSL or satellite.
+  - Explanation: 2 households with income > 10k violate the rule (internet type: dsl, dsl).
+
+Statement 9: TRUE
+  - 9. All households with monthly income greater than 10k have at most two vehicles.
+  - Explanation: All 3 households with income > 10k have <= 2 vehicles.
+
+Statement 10: TRUE
+  - 10. All households with monthly income greater than 10k have rent of at most 2.7k.
+  - Explanation: All 3 households with income > 10k have rent <= 2.7k.
+
+Statement 11: TRUE
+  - 11. All households with monthly income greater than 10k have utility cost over 95.
+  - Explanation: All 3 households with income > 10k have utility cost > 95.
+
+Statement 12: TRUE
+  - 12. All households with monthly income greater than 10k have internet type not cable.
+  - Explanation: All 3 households with income > 10k have internet type not cable.
+
+Statement 13: TRUE
+  - 13. All households with monthly income greater than 10k have internet type not fiber.
+  - Explanation: All 3 households with income > 10k have internet type not fiber.
+
+Statement 14: TRUE
+  - 14. All urban households have at most one vehicle.
+  - Explanation: All 3 urban households have <= 1 vehicle.
+
+Statement 15: TRUE
+  - 15. All households with no vehicles pay rent of at most 2.7k.
+  - Explanation: All 3 households with 0 vehicles have rent <= 2.7k.
+
+Statement 16: TRUE
+  - 16. All households with two vehicles have internet type not fiber.
+  - Explanation: All 5 households with 2 vehicles have internet type not fiber.
+
+Statement 17: TRUE
+  - 17. All households with two vehicles earn more than 3k monthly.
+  - Explanation: All 5 households with 2 vehicles have income > 3k.
+
+Statement 18: TRUE
+  - 18. There exists at least one household with internet type fiber.
+  - Explanation: At least one household has internet type fiber.
+
+Statement 19: TRUE
+  - 19. There exists at least one household with household size 6.
+  - Explanation: At least one household has size 6.
+
+Statement 20: TRUE
+  - 20. There exists at least one household with monthly income greater than 10k and internet type satellite.
+  - Explanation: At least one household has income > 10k and internet type satellite.

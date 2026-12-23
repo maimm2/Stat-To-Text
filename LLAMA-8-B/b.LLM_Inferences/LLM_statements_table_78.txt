@@ -1,0 +1,20 @@
+1. All farms with organic farming practices have a soil quality index greater than 72.7.
+2. There exists at least one farm that grows soybean with an acreage of 147.
+3. Most farms with irrigation hours per week greater than 15 have a yield tons greater than 290.6.
+4. No farms with organic farming practices have a fertilizer kg greater than 890.
+5. If a farm grows corn, then its yield tons are greater than 279.4.
+6. All farms with a soil quality index greater than 75.8 have an acreage greater than 77.
+7. There exists at least one farm that grows wheat with an organic farming practice.
+8. For all farms with a fertilizer kg greater than 799, their irrigation hours per week are greater than 15.1.
+9. If a farm grows soybean, then its yield tons are greater than 270.1.
+10. Most farms with a soil quality index greater than 72.9 have an acreage greater than 123.
+11. No farms with a soil quality index less than 72.7 have an irrigation hours per week greater than 17.4.
+12. If a farm grows rice, then its yield tons are greater than 270.7.
+13. All farms with an acreage greater than 90 have a yield tons greater than 283.4.
+14. There exists at least one farm that grows corn with an organic farming practice.
+15. For all farms with a fertilizer kg greater than 736, their irrigation hours per week are greater than 11.7.
+16. If a farm grows wheat, then its yield tons are greater than 308.4.
+17. Most farms with a soil quality index greater than 74.1 have an acreage greater than 90.
+18. No farms with a soil quality index less than 68.0 have a fertilizer kg greater than 817.
+19. If a farm grows soybean, then its acreage is greater than 74.
+20. All farms with an irrigation hours per week greater than 14.4 have a yield tons greater than 361.2.

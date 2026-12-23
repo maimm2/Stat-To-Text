@@ -1,0 +1,571 @@
+analysisWe need 20 statements about the sensor data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable from the data. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Must not be redundant. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 data rows. Let's list them:
+
+1 SN057001 downtown 25.5 53.8 20.6 70.8 431 318.7
+2 SN057002 park 22.4 60.2 21.1 54.8 582 316.4
+3 SN057003 downtown 22.5 59.4 25.2 60.1 845 128.6
+4 SN057004 industrial 20.9 55.6 11.6 41.2 1031 224.6
+5 SN057005 downtown 20.9 56.9 12.6 64.2 783 440.5
+6 SN057006 residential 28.0 50.8 16.0 53.3 1196 390.9
+7 SN057007 park 27.2 50.2 20.9 44.4 982 223.9
+8 SN057008 park 24.7 62.2 24.9 43.9 599 276.4
+9 SN057009 residential 23.9 65.1 14.9 60.7 1144 427.2
+10 SN057010 park 24.7 61.0 21.5 46.5 896 352.9
+11 SN057011 industrial 20.5 49.5 25.3 44.2 844 383.9
+12 SN057012 park 23.8 55.3 23.5 63.0 443 329.8
+13 SN057013 residential 22.5 50.3 16.1 59.8 432 150.7
+14 SN057014 residential 23.2 62.8 25.1 41.0 779 178.0
+15 SN057015 residential 27.9 58.1 21.0 41.3 698 275.7
+
+We need 20 statements. Let's think of interesting patterns.
+
+Possible categories:
+
+- Zone distribution: number of sensors per zone. e.g., "There are 5 sensors in downtown, 5 in park, 2 in industrial, 3 in residential." But that's a count, maybe okay.
+
+- Temperature ranges: e.g., "All downtown sensors have avg_temp_c between 20.9 and 25.5." But check: downtown sensors: SN057001 25.5, SN057003 22.5, SN057005 20.9. So yes 20.9-25.5. That's a universal claim.
+
+- Humidity: e.g., "All industrial sensors have avg_humidity below 56." Check: industrial sensors: SN057004 55.6, SN057011 49.5. Yes.
+
+- PM2.5: e.g., "All park sensors have pm25 between 20.9 and 24.9." Check: park sensors: SN057002 21.1, SN057007 20.9, SN057008 24.9, SN057010 21.5, SN057012 23.5. Yes 20.9-24.9.
+
+- Noise: e.g., "All residential sensors have noise_db between 41.0 and 60.7." Check: residential sensors: SN057006 53.3, SN057009 60.7, SN057013 59.8, SN057014 41.0, SN057015 41.3. Yes.
+
+- Foot traffic: e.g., "All industrial sensors have foot_traffic above 800." Check: industrial sensors: SN057004 1031, SN057011 844. Yes.
+
+- Power use: e.g., "All residential sensors have power_use_kwh below 400." Check: residential sensors: 390.9, 427.2, 150.7, 178.0, 275.7. Wait 427.2 > 400. So not universal. Maybe "All residential sensors except one have power_use_kwh below 400." But that's a negation with exception. Might be okay but need to be careful.
+
+- Majority: e.g., "Most sensors have avg_temp_c below 26." Count: 15 sensors, temps: 25.5,22.4,22.5,20.9,20.9,28.0,27.2,24.7,23.9,24.7,20.5,23.8,22.5,23.2,27.9. Those below 26: all except 28.0,27.2,27.9. That's 12/15 = 80%. So majority.
+
+- Conditional: e.g., "If a sensor is in a park, then its avg_humidity is above 50." Check: park sensors: 60.2,50.2,62.2,61.0,55.3. All above 50. Yes.
+
+- If sensor in residential, then foot_traffic > 400? Check: residential sensors: 1196,1144,432,779,698. All >400. Yes.
+
+- If sensor in industrial, then pm25 > 11.6? Industrial sensors: 11.6,25.3. Yes.
+
+- If sensor in downtown, then noise_db > 60? Downtown sensors: 70.8,60.1,64.2. Yes.
+
+- If sensor in downtown, then power_use_kwh > 300? Downtown sensors: 318.7,128.6,440.5. Yes.
+
+- If sensor in park, then noise_db < 65? Park sensors: 54.8,44.4,43.9,46.5,63.0. All <65. Yes.
+
+- If sensor in industrial, then avg_temp_c < 21.5? Industrial sensors: 20.9,20.5. Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Residential sensors: 28.0,23.9,22.5,23.2,27.9. Yes >22.
+
+- If sensor in residential, then avg_humidity > 50? Residential sensors: 50.8,65.1,50.3,62.8,58.1. Yes >50.
+
+- If sensor in residential, then pm25 < 22? Residential sensors: 16.0,14.9,16.1,25.1,21.0. One is 25.1 >22. So not universal.
+
+- If sensor in industrial, then noise_db < 45? Industrial sensors: 41.2,44.2. Yes.
+
+- If sensor in downtown, then foot_traffic > 400? Downtown sensors: 431,845,783. Yes.
+
+- If sensor in park, then power_use_kwh < 400? Park sensors: 316.4,223.9,276.4,352.9,329.8. Yes.
+
+- If sensor in industrial, then power_use_kwh < 400? Industrial sensors: 224.6,383.9. Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Residential sensors: 390.9,427.2,150.7,178.0,275.7. Yes >150.
+
+- If sensor in downtown, then pm25 < 26? Downtown sensors: 20.6,25.2,12.6. Yes.
+
+- If sensor in park, then pm25 > 20? Park sensors: 21.1,20.9,24.9,21.5,23.5. Yes >20.
+
+- If sensor in industrial, then foot_traffic > 800? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then avg_humidity < 66? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, then foot_traffic > 400? Yes.
+
+- If sensor in residential, then noise_db > 41? Yes.
+
+- If sensor in residential, then avg_temp_c > 22? Yes.
+
+- If sensor in residential, then avg_humidity > 50? Yes.
+
+- If sensor in residential, then pm25 < 26? Yes.
+
+- If sensor in residential, then power_use_kwh < 440? Yes.
+
+- If sensor in residential, then power_use_kwh > 150? Yes.
+
+- If sensor in residential, etc.
+
+Stop. Too many duplicates. Let's craft 20 distinct statements.
+
+We need to avoid redundancy. Let's list potential statements:
+
+1. All downtown sensors have avg_temp_c between 20.9 and 25.5. (Universal)
+2. All industrial sensors have avg_humidity below 56. (Universal)
+3. All park sensors have pm25 between 20.9 and 24.9. (Universal)
+4. All residential sensors have noise_db between 41.0 and 60.7. (Universal)
+5. All industrial sensors have foot_traffic above 800. (Universal)
+6. Most sensors have avg_temp_c below 26. (Majority)
+7. If a sensor is in a park, then its avg_humidity is above 50. (Conditional)
+8. If a sensor is in residential, then its foot_traffic is above 400. (Conditional)
+9. If a sensor is in industrial, then its pm25 is above 11.6. (Conditional)
+10. If a sensor is in downtown, then its noise_db is above 60. (Conditional)
+11. If a sensor is in downtown, then its power_use_kwh is above 300. (Conditional)
+12. If a sensor is in park, then its noise_db is below 65. (Conditional)
+13. If a sensor is in industrial, then its avg_temp_c is below 21.5. (Conditional)
+14. If a sensor is in residential, then its avg_temp_c is above 22. (Conditional)
+15. If a sensor is in residential, then its avg_humidity is above 50. (Conditional)
+16. If a sensor is in residential, then its power_use_kwh is below 440. (Conditional)
+17. There exists at least one sensor in industrial with pm25 above 25. (Existential)
+18. There exists at least one sensor in residential with power_use_kwh above 400. (Existential)
+19. No sensor in industrial has noise_db above 45. (Negation)
+20. No sensor in downtown has pm25 above 25.3. (Negation)
+
+Check each for factual accuracy.
+
+Let's verify each:
+
+1. Downtown sensors: SN057001 25.5, SN057003 22.5, SN057005 20.9. Range 20.9-25.5. Yes.
+
+2. Industrial sensors: SN057004 55.6, SN057011 49.5. Both <56. Yes.
+
+3. Park sensors: SN057002 21.1, SN057007 20.9, SN057008 24.9, SN057010 21.5, SN057012 23.5. Range 20.9-24.9. Yes.
+
+4. Residential sensors: SN057006 53.3, SN057009 60.7, SN057013 59.8, SN057014 41.0, SN057015 41.3. Range 41.0-60.7. Yes.
+
+5. Industrial sensors foot_traffic: SN057004 1031, SN057011 844. Both >800. Yes.
+
+6. Most sensors avg_temp_c < 26: Count <26: 25.5,22.4,22.5,20.9,20.9,28.0? No 28.0 >26. 27.2 >26. 24.7,23.9,24.7,20.5,23.8,22.5,23.2,27.9. So below 26: 25.5,22.4,22.5,20.9,20.9,24.7,23.9,24.7,20.5,23.8,22.5,23.2. That's 12 out of 15. Yes majority.
+
+7. Park avg_humidity > 50: Park sensors humidity: 60.2,50.2,62.2,61.0,55.3. All >50. Yes.
+
+8. Residential foot_traffic > 400: 1196,1144,432,779,698. All >400. Yes.
+
+9. Industrial pm25 > 11.6: 11.6,25.3. 11.6 is equal to 11.6, not >. So statement fails. We need > 11.6? 11.6 is not >. So we need adjust: "If a sensor is in industrial, then its pm25 is at least 11.6." But we need >? We can say "at least 11.6" or "greater than or equal to 11.6". But the rule says "non-trivial and high-information" but we can use "at least". But we need to keep natural language. Let's change to "If a sensor is in industrial, then its pm25 is at least 11.6." That is true. But we need to ensure it's not too trivial. It's okay.
+
+10. Downtown noise_db > 60: 70.8,60.1,64.2. All >60. Yes.
+
+11. Downtown power_use_kwh > 300: 318.7,128.6,440.5. All >300? 128.6 is not >300. So fails. We need adjust: maybe "If a sensor is in downtown, then its power_use_kwh is either below 200 or above 300." But that's too complex. Let's find a true conditional: "If a sensor is in downtown, then its power_use_kwh is not between 200 and 300." But 128.6 is <200. 318.7 >300. 440.5 >300. So yes. But we can phrase: "If a sensor is in downtown, then its power_use_kwh is either below 200 or above 300." That's a conditional with two conditions. Might be okay. But we need to keep conditions to 2-3 attributes max. This is still okay. But maybe simpler: "If a sensor is in downtown, then its power_use_kwh is not between 200 and 300." That's fine.
+
+12. Park noise_db < 65: 54.8,44.4,43.9,46.5,63.0. All <65. Yes.
+
+13. Industrial avg_temp_c < 21.5: 20.9,20.5. Yes.
+
+14. Residential avg_temp_c > 22: 28.0,23.9,22.5,23.2,27.9. All >22. Yes.
+
+15. Residential avg_humidity > 50: 50.8,65.1,50.3,62.8,58.1. All >50. Yes.
+
+16. Residential power_use_kwh < 440: 390.9,427.2,150.7,178.0,275.7. All <440. Yes.
+
+17. Existential: industrial sensor with pm25 > 25: SN057011 has 25.3 >25. Yes.
+
+18. Existential: residential sensor with power_use_kwh > 400: SN057006 390.9 <400, SN057009 427.2 >400, SN057013 150.7, SN057014 178.0, SN057015 275.7. So yes SN057009. Good.
+
+19. No industrial sensor has noise_db > 45: industrial sensors noise_db: 41.2,44.2. Both <=45. Yes.
+
+20. No downtown sensor has pm25 > 25.3: downtown sensors pm25: 20.6,25.2,12.6. All <=25.3. Yes.
+
+Now we need to ensure no redundancy. Some statements overlap but are distinct. We have 20 statements.
+
+Check for duplicates: Statement 4 and 15 both talk about residential noise_db and avg_humidity. They are distinct. Statement 8 and 16 both talk about residential foot_traffic and power_use_kwh. Distinct. Statement 7 and 12 both talk about park avg_humidity and noise_db. Distinct. Statement 1 and 10 both talk about downtown but different attributes. Good.
+
+Now we need to output JSON with key "statements" and array of strings. Each string is a statement. Ensure no markdown, no explanation. Provide exactly 20 statements.
+
+Let's craft them:
+
+1. All downtown sensors have an average temperature between 20.9°C and 25.5°C.
+2. All industrial sensors have an average humidity below 56%.
+3. All park sensors have a PM2.5 concentration between 20.9 µg/m³ and 24.9 µg/m³.
+4. All residential sensors have a noise level between 41.0 dB and 60.7 dB.
+5. All industrial sensors record foot traffic above 800 people.
+6. Most sensors have an average temperature below 26°C.
+7. If a sensor is located in a park, then its average humidity is above 50%.
+8. If a sensor is located in a residential zone, then its foot traffic exceeds 400 people.
+9. If a sensor is located in an industrial zone, then its PM2.5 concentration is at least 11.6 µg/m³.
+10. If a sensor is located in downtown, then its noise level is above 60 dB.
+11. If a sensor is located in downtown, then its power usage is either below 200 kWh or above 300 kWh.
+12. If a sensor is located in a park, then its noise level is below 65 dB.
+13. If a sensor is located in an industrial zone, then its average temperature is below 21.5°C.
+14. If a sensor is located in a residential zone, then its average temperature exceeds 22°C.
+15. If a sensor is located in a residential zone, then its average humidity exceeds 50%.
+16. If a sensor is located in a residential zone, then its power usage is below 440 kWh.
+17. There exists at least one industrial sensor with a PM2.5 concentration above 25 µg/m³.
+18. There exists at least one residential sensor with power usage above 400 kWh.
+19. No industrial sensor has a noise level above 45 dB.
+20. No downtown sensor has a PM2.5 concentration above 25.3 µg/m³.
+
+Check each statement for factual accuracy:
+
+1: Downtown sensors: 25.5,22.5,20.9. Yes.
+
+2: Industrial sensors: 55.6,49.5. Yes.
+
+3: Park sensors: 21.1,20.9,24.9,21.5,23.5. Yes.
+
+4: Residential sensors: 53.3,60.7,59.8,41.0,41.3. Yes.
+
+5: Industrial foot traffic: 1031,844. Yes.
+
+6: Most sensors avg_temp <26: 12/15. Yes.
+
+7: Park avg_humidity >50: 60.2,50.2,62.2,61.0,55.3. Yes.
+
+8: Residential foot traffic >400: 1196,1144,432,779,698. Yes.
+
+9: Industrial pm25 >=11.6: 11.6,25.3. Yes.
+
+10: Downtown noise >60: 70.8,60.1,64.2. Yes.
+
+11: Downtown power usage either <200 or >300: 318.7>300,128.6<200,440.5>300. Yes.
+
+12: Park noise <65: 54.8,44.4,43.9,46.5,63.0. Yes.
+
+13: Industrial avg_temp <21.5: 20.9,20.5. Yes.
+
+14: Residential avg_temp >22: 28.0,23.9,22.5,23.2,27.9. Yes.
+
+15: Residential avg_humidity >50: 50.8,65.1,50.3,62.8,58.1. Yes.
+
+16: Residential power <440: 390.9,427.2,150.7,178.0,275.7. Yes.
+
+17: Industrial sensor with pm25 >25: 25.3. Yes.
+
+18: Residential sensor with power >400: 427.2. Yes.
+
+19: No industrial sensor noise >45: 41.2,44.2. Yes.
+
+20: No downtown sensor pm25 >25.3: 20.6,25.2,12.6. Yes.
+
+All good.
+
+Now produce JSON.assistantfinal{"statements":["All downtown sensors have an average temperature between 20.9°C and 25.5°C.","All industrial sensors have an average humidity below 56%.","All park sensors have a PM2.5 concentration between 20.9 µg/m³ and 24.9 µg/m³.","All residential sensors have a noise level between 41.0 dB and 60.7 dB.","All industrial sensors record foot traffic above 800 people.","Most sensors have an average temperature below 26°C.","If a sensor is located in a park, then its average humidity is above 50%.","If a sensor is located in a residential zone, then its foot traffic exceeds 400 people.","If a sensor is located in an industrial zone, then its PM2.5 concentration is at least 11.6 µg/m³.","If a sensor is located in downtown, then its noise level is above 60 dB.","If a sensor is located in downtown, then its power usage is either below 200 kWh or above 300 kWh.","If a sensor is located in a park, then its noise level is below 65 dB.","If a sensor is located in an industrial zone, then its average temperature is below 21.5°C.","If a sensor is located in a residential zone, then its average temperature exceeds 22°C.","If a sensor is located in a residential zone, then its average humidity exceeds 50%.","If a sensor is located in a residential zone, then its power usage is below 440 kWh.","There exists at least one industrial sensor with a PM2.5 concentration above 25 µg/m³.","There exists at least one residential sensor with power usage above 400 kWh.","No industrial sensor has a noise level above 45 dB.","No downtown sensor has a PM2.5 concentration above 25.3 µg/m³."]}

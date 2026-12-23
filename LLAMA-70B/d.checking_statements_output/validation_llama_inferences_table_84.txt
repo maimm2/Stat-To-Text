@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households in the table have a monthly income of less than $11k.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one household in the table with a rent of less than $1k.
+  - Explanation: Found 2 matching rows. Matching rows: [{'rent_k': 0.7}, {'rent_k': 0.8}].
+
+Statement 3: TRUE
+  - 3. Most households in the table have a household size of 2 or more.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 4: TRUE
+  - 4. If a household is in a rural region, then their utility cost is greater than $140.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 5: TRUE
+  - 5. No household in the table has a vehicle count of more than 3.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: TRUE
+  - 6. All households with a household size of 5 have a monthly income of less than $11k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one household in the table with an internet type of satellite.
+  - Explanation: Found 2 matching rows. Matching rows: [{'internet_type': 'satellite'}, {'internet_type': 'satellite'}].
+
+Statement 8: TRUE
+  - 8. Most households in the table have a utility cost of less than $200.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 9: TRUE
+  - 9. If a household is in an urban region, then their rent is greater than $0.7k.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 10: TRUE
+  - 10. All households with a monthly income of more than $9k have a household size of 2 or more.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one household in the table with a rent of more than $2k.
+  - Explanation: Found 9 matching rows. Matching rows: [{'rent_k': 2.2}, {'rent_k': 2.7}, {'rent_k': 2.6}, {'rent_k': 2.8}, {'rent_k': 2.4}, {'rent_k': 2.7}, {'rent_k': 2.1}, {'rent_k': 2.1}, {'rent_k': 2.6}].
+
+Statement 12: TRUE
+  - 12. No household in the table has a utility cost of less than $90.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 13: TRUE
+  - 13. All households with a vehicle count of 2 have a household size of 4 or less.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 14: TRUE
+  - 14. Most households in the table have a monthly income of less than $10k.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 15: FALSE
+  - 15. If a household is in a suburban region, then their internet type is not always fiber.
+  - Explanation: Found 3 violating rows. Violating rows: [{'region': 'suburban', 'internet_type': 'fiber'}, {'region': 'suburban', 'internet_type': 'fiber'}, {'region': 'suburban', 'internet_type': 'fiber'}].
+
+Statement 16: TRUE
+  - 16. There exists at least one household in the table with a household size of 1.
+  - Explanation: Found 3 matching rows. Matching rows: [{'household_size': 1}, {'household_size': 1}, {'household_size': 1}].
+
+Statement 17: FALSE
+  - 17. All households with a utility cost of more than $180 have a household size of 2 or more.
+  - Explanation: Found 2 violating rows. Violating rows: [{'utility_cost': 203.5, 'household_size': 1}, {'utility_cost': 183.2, 'household_size': 1}].
+
+Statement 18: TRUE
+  - 18. No household in the table has a monthly income of more than $10.5k in a rural region.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 19: TRUE
+  - 19. Most households in the table have a rent of less than $3k.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 20: FALSE
+  - 20. If a household has a vehicle count of 0, then their internet type is fiber or dsl.
+  - Explanation: Found 2 violating rows. Violating rows: [{'vehicle_count': 0, 'internet_type': 'satellite'}, {'vehicle_count': 0, 'internet_type': 'cable'}].

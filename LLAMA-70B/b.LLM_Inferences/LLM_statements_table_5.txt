@@ -1,0 +1,20 @@
+1. All hotels in phoenix have an occupancy rate greater than 70%.
+2. There exists at least one hotel in atlanta with an occupancy rate greater than 85%.
+3. Most hotels with a star level of 5 have an occupancy rate greater than 80%.
+4. If a hotel is in phoenix, then its average nightly rate is less than $130.
+5. No hotel with a star level of 3 has an occupancy rate greater than 80%.
+6. All hotels with a staff count greater than 40 have a star level of 5.
+7. There exists at least one hotel in denver with a cancellation rate less than 10%.
+8. Most hotels with a star level of 4 have an average nightly rate greater than $150.
+9. If a hotel is in atlanta, then its cancellation rate is greater than 10%.
+10. All hotels with an occupancy rate greater than 85% have a star level of 5.
+11. There exists at least one hotel in chicago with a staff count greater than 40.
+12. No hotel with a star level of 3 has an average nightly rate greater than $150.
+13. Most hotels with a star level of 5 have a staff count greater than 35.
+14. If a hotel has a star level of 4, then its occupancy rate is greater than 75%.
+15. All hotels in phoenix have a cancellation rate less than 15%.
+16. There exists at least one hotel in austin with an occupancy rate less than 75%.
+17. Most hotels with a staff count greater than 35 have a star level of 4 or 5.
+18. If a hotel has a star level of 5, then its average nightly rate is greater than $120.
+19. No hotel with a star level of 3 has a staff count greater than 40.
+20. All hotels with an average nightly rate greater than $200 have a star level of 4 or 5.

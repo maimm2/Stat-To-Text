@@ -1,0 +1,160 @@
+analysisWe need 20 statements about the basketball player data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable from data. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Avoid redundancy. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 players. Data: player_id, position, age, games_played, minutes_per_game, points_per_game, assists_per_game, rebounds_per_game.
+
+We need 20 statements. Let's analyze data.
+
+List players:
+
+1 PL036001 forward 33 75 34.6 23.7 2.9 8.9
+2 PL036002 center 29 73 24.4 14.6 2.1 8.5
+3 PL036003 center 26 59 28.7 23.7 5.8 3.4
+4 PL036004 forward 34 66 34.8 10.8 6.6 5.7
+5 PL036005 forward 33 73 34.3 20.8 7.6 5.1
+6 PL036006 forward 31 72 33.3 15.3 6.0 8.4
+7 PL036007 guard 23 72 26.5 22.9 6.1 9.8
+8 PL036008 forward 33 59 30.2 12.9 3.3 7.6
+9 PL036009 guard 32 74 34.6 10.9 2.5 10.5
+10 PL036010 guard 23 59 29.5 24.3 5.9 5.5
+11 PL036011 forward 28 70 31.6 12.4 1.4 6.4
+12 PL036012 center 27 63 35.5 17.6 4.8 6.1
+13 PL036013 forward 31 60 27.4 16.3 2.3 8.2
+14 PL036014 guard 33 65 31.8 20.7 3.0 6.7
+15 PL036015 guard 33 58 29.7 12.5 2.3 10.2
+
+We need statements about positions, ages, games played, minutes per game, points per game, assists, rebounds.
+
+Let's compute some stats.
+
+Positions: forward (players 1,4,5,6,8,11,13) = 7 forwards. center (2,3,12) = 3 centers. guard (7,9,10,14,15) = 5 guards.
+
+Ages: range 23-34. Ages: 33,29,26,34,33,31,23,33,32,23,28,27,31,33,33. So min 23, max 34. Many 33.
+
+Games played: 75,73,59,66,73,72,72,59,74,59,70,63,60,65,58. Range 58-75. Most >60.
+
+Minutes per game: 34.6,24.4,28.7,34.8,34.3,33.3,26.5,30.2,34.6,29.5,31.6,35.5,27.4,31.8,29.7. Range 24.4-35.5. Many >30.
+
+Points per game: 23.7,14.6,23.7,10.8,20.8,15.3,22.9,12.9,10.9,24.3,12.4,17.6,16.3,20.7,12.5. Range 10.8-24.3. Many >20.
+
+Assists per game: 2.9,2.1,5.8,6.6,7.6,6.0,6.1,3.3,2.5,5.9,1.4,4.8,2.3,3.0,2.3. Range 1.4-7.6. Many >5.
+
+Rebounds per game: 8.9,8.5,3.4,5.7,5.1,8.4,9.8,7.6,10.5,5.5,6.4,6.1,8.2,6.7,10.2. Range 3.4-10.5. Many >8.
+
+Now craft statements.
+
+We need 20 statements. Let's think of categories:
+
+1. Universal: All forwards play more than 30 minutes per game. Check: forwards: 1 (34.6),4 (34.8),5 (34.3),6 (33.3),8 (30.2),11 (31.6),13 (27.4). Wait 13 has 27.4 <30. So not universal. Maybe all forwards play at least 27 minutes? 27.4 is min. So universal: All forwards play at least 27 minutes per game. True.
+
+2. Universal: All centers have points per game less than 25. Centers: 14.6,23.7,17.6. All <25. True.
+
+3. Existential: There exists at least one guard with assists per game greater than 6. Guards: 7 (6.1),9 (2.5),10 (5.9),14 (3.0),15 (2.3). Only guard 7 has >6. So statement: There exists at least one guard with assists per game greater than 6. True.
+
+4. Existential: There exists at least one player with rebounds per game greater than 9.5. Players: 7 has 9.8, 9 has 10.5, 15 has 10.2. So true.
+
+5. Majority: Most players have games played greater than 60. Count >60: 75,73,66,73,72,72,74,70,63,65. That's 10 out of 15 >60. So majority. True.
+
+6. Majority: Most players have points per game greater than 15. Count >15: 23.7,14.6? 14.6 not >15. 23.7,10.8 no,20.8 yes,15.3 yes,22.9 yes,12.9 no,10.9 no,24.3 yes,12.4 no,17.6 yes,16.3 yes,20.7 yes,12.5 no. Count: 1:23.7,3:23.7,5:20.8,6:15.3,7:22.9,10:24.3,12:17.6,13:16.3,14:20.7. That's 9 out of 15 >15. Majority. True.
+
+7. Negation: No player has assists per game less than 1.4? Minimum is 1.4 exactly. So statement: No player has assists per game less than 1.4. True.
+
+8. Conditional: If a player is a guard, then their points per game is less than 25. Guards: 22.9,10.9,24.3,20.7,12.5. All <25. True.
+
+9. Conditional: If a player is a forward, then their minutes per game is at least 27.4. True.
+
+10. Conditional: If a player is a center, then their rebounds per game is at most 8.5? Centers: 8.9,8.5,3.4. Max 8.9 >8.5. So not true. Maybe: If a player is a center, then their points per game is at most 24.6. Centers: 14.6,23.7,17.6. All <=24.6. True.
+
+11. Universal: All players aged 33 have points per game at least 12.5? Ages 33: players 1,5,8,14,15. Points: 23.7,20.8,12.9,20.7,12.5. All >=12.5. True.
+
+12. Existential: There exists at least one player aged 26 with assists per game greater than 5. Player 3 age 26, assists 5.8 >5. True.
+
+13. Majority: Most players have rebounds per game greater than 6. Count >6: 8.9,8.5,5.7? 5.7 not >6. 5.1 no,8.4 yes,9.8 yes,7.6 yes,10.5 yes,5.5 no,6.4 yes,6.1 yes,8.2 yes,6.7 yes,10.2 yes. Let's count: 1,2,6,7,8,9,11,12,13,14,15? Wait list: 1 yes,2 yes,3 no,4 no,5 no,6 yes,7 yes,8 yes,9 yes,10 no,11 yes,12 yes,13 yes,14 yes,15 yes. That's 12 out of 15 >6. Majority. True.
+
+14. Negation: No player has minutes per game less than 24.4. Minimum is 24.4 exactly. So statement: No player has minutes per game less than 24.4. True.
+
+15. Universal: All guards have assists per game at most 6.1? Guards: 6.1,2.5,5.9,3.0,2.3. Max 6.1. True.
+
+16. Existential: There exists at least one player with games played exactly 75. Player 1 has 75. True.
+
+17. Conditional: If a player has minutes per game greater than 34, then their points per game is at least 10.8. Players >34: 34.6,34.8,34.3,35.5. Points: 23.7,10.8,20.8,17.6. All >=10.8. True.
+
+18. Majority: Most players have assists per game greater than 2.5. Count >2.5: 2.9,5.8,6.6,7.6,6.0,6.1,3.3,5.9,4.8,3.0,2.3? Wait 2.3 not >2.5. So list: 1,3,4,5,6,7,8,10,12,14? 14 has 3.0 >2.5. 15 has 2.3 not. So count: 1,3,4,5,6,7,8,10,12,14 =10 out of 15 >2.5. Majority. True.
+
+19. Universal: All players with games played over 70 have points per game at least 12.4? Players >70: 75,73,73,72,72,74,70? 70 not >70. So players 1,2,5,6,7,8,9. Points: 23.7,14.6,20.8,15.3,22.9,12.9,10.9. Not all >=12.4: 10.9 <12.4. So false. Maybe: If games played >70, then minutes per game >30? Check: 75->34.6>30,73->24.4<30 fails. So not.
+
+Maybe: If games played >70, then age <=34? Ages: 33,29,33,31,23,33,32. All <=34. True.
+
+20. Conditional: If a player is a guard and has assists per game >5, then their points per game >20. Guard with >5 assists: guard 7 has 6.1 assists, points 22.9 >20. True. Only guard 7 qualifies. So statement true.
+
+We have 20 statements. Need to ensure no redundancy. Let's list them clearly.
+
+Let's craft each statement:
+
+1. All forwards play at least 27.4 minutes per game.
+2. All centers score fewer than 25 points per game.
+3. There exists at least one guard who averages more than 6 assists per game.
+4. There exists at least one player who averages more than 9.5 rebounds per game.
+5. Most players have played more than 60 games.
+6. Most players average more than 15 points per game.
+7. No player averages fewer than 1.4 assists per game.
+8. Every guard scores fewer than 25 points per game.
+9. Every forward averages at least 27.4 minutes per game.
+10. Every center scores no more than 24.6 points per game.
+11. Every player aged 33 averages at least 12.5 points per game.
+12. There exists at least one 26‑year‑old player who averages more than 5 assists per game.
+13. Most players average more than 6 rebounds per game.
+14. No player averages fewer than 24.4 minutes per game.
+15. Every guard averages no more than 6.1 assists per game.
+16. There exists at least one player who has played exactly 75 games.
+17. If a player averages more than 34 minutes per game, then they score at least 10.8 points per game.
+18. Most players average more than 2.5 assists per game.
+19. If a player has played more than 70 games, then they are 34 years old or younger.
+20. If a guard averages more than 5 assists per game, then they score more than 20 points per game.
+
+Check each for factual accuracy.
+
+Let's verify each:
+
+1. Forwards: 1 34.6,4 34.8,5 34.3,6 33.3,8 30.2,11 31.6,13 27.4. Minimum 27.4. So true.
+
+2. Centers: 2 14.6,3 23.7,12 17.6. All <25. True.
+
+3. Guard with >6 assists: guard 7 has 6.1 >6. True.
+
+4. Player with >9.5 rebounds: guard 9 10.5, guard 15 10.2, guard 7 9.8. So true.
+
+5. >60 games: players 1 75,2 73,5 73,6 72,7 72,9 74,11 70,12 63,14 65. That's 9 of 15 >60. Majority. True.
+
+6. >15 points: players 1 23.7,3 23.7,5 20.8,6 15.3,7 22.9,10 24.3,12 17.6,13 16.3,14 20.7. 9 of 15 >15. Majority. True.
+
+7. Minimum assists 1.4. So no player <1.4. True.
+
+8. Guards: 7 22.9,9 10.9,10 24.3,14 20.7,15 12.5. All <25. True.
+
+9. Same as 1. True.
+
+10. Centers points <=24.6. All <=24.6. True.
+
+11. Age 33 players: 1 23.7,5 20.8,8 12.9,14 20.7,15 12.5. All >=12.5. True.
+
+12. Age 26 player: player 3 5.8 >5. True.
+
+13. >6 rebounds: players 1 8.9,2 8.5,6 8.4,7 9.8,8 7.6,9 10.5,11 6.4,12 6.1,13 8.2,14 6.7,15 10.2. Count: 1,2,6,7,8,9,11,12,13,14,15 = 11? Wait 11? Let's recount: 1 yes,2 yes,3 no,4 no,5 no,6 yes,7 yes,8 yes,9 yes,10 no,11 yes,12 yes,13 yes,14 yes,15 yes. That's 12 of 15 >6. Majority. True.
+
+14. Minimum minutes 24.4. So no <24.4. True.
+
+15. Guards assists <=6.1. Max 6.1. True.
+
+16. Player with 75 games: player 1. True.
+
+17. >34 minutes: players 1 34.6,4 34.8,5 34.3,12 35.5. Points: 23.7,10.8,20.8,17.6. All >=10.8. True.
+
+18. >2.5 assists: players 1 2.9,3 5.8,4 6.6,5 7.6,6 6.0,7 6.1,8 3.3,10 5.9,12 4.8,14 3.0. That's 10 of 15 >2.5. Majority. True.
+
+19. >70 games: players 1 75,2 73,5 73,6 72,7 72,9 74,11 70? 70 not >70. So 6 players. Ages: 33,29,33,31,23,32. All <=34. True.
+
+20. Guard >5 assists: guard 7 6.1 >5, points 22.9 >20. True.
+
+All statements are factual.
+
+Now produce JSON with "statements": [list]. Ensure 20 statements. Provide exactly one JSON object. No markdown. No explanation. Let's craft final output.assistantfinal{"statements":["All forwards play at least 27.4 minutes per game.","All centers score fewer than 25 points per game.","There exists at least one guard who averages more than 6 assists per game.","There exists at least one player who averages more than 9.5 rebounds per game.","Most players have played more than 60 games.","Most players average more than 15 points per game.","No player averages fewer than 1.4 assists per game.","Every guard scores fewer than 25 points per game.","Every forward averages at least 27.4 minutes per game.","Every center scores no more than 24.6 points per game.","Every player aged 33 averages at least 12.5 points per game.","There exists at least one 26‑year‑old player who averages more than 5 assists per game.","Most players average more than 6 rebounds per game.","No player averages fewer than 24.4 minutes per game.","Every guard averages no more than 6.1 assists per game.","There exists at least one player who has played exactly 75 games.","If a player averages more than 34 minutes per game, then they score at least 10.8 points per game.","Most players average more than 2.5 assists per game.","If a player has played more than 70 games, then they are 34 years old or younger.","If a guard averages more than 5 assists per game, then they score more than 20 points per game."]}

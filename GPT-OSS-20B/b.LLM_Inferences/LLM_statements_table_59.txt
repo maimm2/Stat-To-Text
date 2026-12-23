@@ -1,0 +1,210 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Fields: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month.
+
+We need factual statements. Let's analyze.
+
+List rows:
+
+1 E059001 marketing 1.3 10.2 2 3.8 4
+2 E059002 engineering 5.9 5.9 6 4.8 14
+3 E059003 hr 8.1 6.7 3 4.6 14
+4 E059004 operations 1.9 10.3 5 4.4 5
+5 E059005 hr 2.1 6.7 5 4.3 7
+6 E059006 marketing 10.9 8.5 4 4.2 14
+7 E059007 finance 10.1 10.1 5 4.3 5
+8 E059008 hr 2.3 7.7 3 4.0 9
+9 E059009 operations 7.6 7.8 5 4.7 5
+10 E059010 finance 7.4 5.2 4 4.3 10
+11 E059011 operations 5.8 8.5 6 3.9 11
+12 E059012 hr 1.8 6.0 6 4.2 10
+13 E059013 operations 10.1 8.1 3 3.9 14
+14 E059014 engineering 9.5 9.1 5 3.8 13
+15 E059015 hr 4.7 5.4 5 3.9 10
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+- All employees in marketing have monthly_salary_k greater than 8.0? Let's check: marketing rows: E059001 salary 10.2 >8, E059006 salary 8.5 >8. So yes. So statement: All marketing employees earn more than 8k monthly.
+
+- There exists at least one employee with performance_rating of 4.8. Yes E059002.
+
+- Most employees have remote_days_month <= 10? Let's count remote days: values: 4,14,14,5,7,14,5,9,5,10,11,10,14,13,10. Count <=10: 4,5,7,5,9,10,10,10 => 8 employees. >10: 14,14,14,13,11 => 5 employees. So majority have <=10. So statement: Most employees work 10 or fewer remote days per month.
+
+- No employee has performance_rating below 3.9? Let's check: lowest rating 3.8 (E059001, E059006, E059014). So there are employees with 3.8. So statement false. Instead: No employee has performance_rating below 3.8? There are 3.8 exactly. So no rating below 3.8. Yes all ratings >=3.8. So statement: No employee has a performance rating lower than 3.8.
+
+- All employees with years_experience > 5 have performance_rating >= 4.0? Let's check: years >5: E059002 (5.9) rating 4.8 >=4, E059003 (8.1) rating 4.6 >=4, E059006 (10.9) rating 4.2 >=4, E059007 (10.1) rating 4.3 >=4, E059009 (7.6) rating 4.7 >=4, E059011 (5.8) rating 3.9 <4, E059013 (10.1) rating 3.9 <4, E059014 (9.5) rating 3.8 <4. So not all. So can't.
+
+- All employees in operations have remote_days_month <= 14? Yes all <=14. But that's trivial.
+
+- There exists at least one employee with projects_active equal to 6. Yes E059002, E059011, E059012.
+
+- All employees with monthly_salary_k > 10 have years_experience < 2? Let's check: salaries >10: E059001 10.2 years 1.3 <2, E059004 10.3 years 1.9 <2, E059007 10.1 years 10.1 >2. So not all.
+
+- All employees with remote_days_month >= 13 have performance_rating <= 4.3? Let's check: remote >=13: E059002 14 rating 4.8 >4.3, E059003 14 rating 4.6 >4.3, E059006 14 rating 4.2 <=4.3, E059013 14 rating 3.9 <=4.3, E059014 13 rating 3.8 <=4.3. So not all.
+
+- All employees with projects_active >=5 have monthly_salary_k >= 6.0? Let's check: projects >=5: E059004 salary 10.3 >=6, E059005 6.7 >=6, E059006 8.5 >=6, E059007 10.1 >=6, E059009 7.8 >=6, E059011 8.5 >=6, E059012 6.0 >=6, E059013 8.1 >=6, E059014 9.1 >=6, E059015 5.4 <6. So not all.
+
+- All employees with performance_rating >=4.5 have remote_days_month >= 13? Ratings >=4.5: E059002 4.8 remote 14, E059003 4.6 remote 14. So yes. So statement: All employees with a performance rating of 4.5 or higher work at least 13 remote days per month.
+
+- All employees in finance have monthly_salary_k equal to years_experience? Let's check: finance rows: E059007 salary 10.1 years 10.1 equal, E059010 salary 5.2 years 7.4 not equal. So not.
+
+- All employees with years_experience <= 2 have projects_active <=5? Let's check: years <=2: E059001 1.3 projects 2 <=5, E059004 1.9 projects 5 <=5, E059005 2.1 projects 5 <=5, E059006 10.9 not, E059008 2.3 projects 3 <=5, E059012 1.8 projects 6 >5. So not all.
+
+- All employees with monthly_salary_k <= 6.7 have performance_rating >=4.0? Let's check: salaries <=6.7: E059003 6.7 rating 4.6 >=4, E059005 6.7 rating 4.3 >=4, E059008 7.7 >6.7, E059010 5.2 rating 4.3 >=4, E059015 5.4 rating 3.9 <4. So not all.
+
+- All employees with projects_active = 3 have performance_rating >=4.0? Projects 3: E059003 rating 4.6 >=4, E059008 rating 4.0 >=4, E059013 rating 3.9 <4. So not all.
+
+- All employees with remote_days_month = 14 have performance_rating >=4.2? remote 14: E059002 rating 4.8 >=4.2, E059003 rating 4.6 >=4.2, E059006 rating 4.2 >=4.2, E059013 rating 3.9 <4.2. So not all.
+
+- All employees with performance_rating <= 4.0 have monthly_salary_k <= 8.5? Ratings <=4.0: E059001 3.8 salary 10.2 >8.5, so not.
+
+- All employees with years_experience >= 5 have remote_days_month <= 14? All remote <=14 yes. But trivial.
+
+- All employees in hr have monthly_salary_k <= 7.7? hr rows: salaries: 6.7,6.7,7.7,6.0,5.4. All <=7.7 yes. So statement: All HR employees earn at most 7.7k monthly.
+
+- All employees in engineering have performance_rating >=3.8? engineering rows: E059002 4.8, E059014 3.8. So yes. So statement: All engineering employees have a performance rating of at least 3.8.
+
+- All employees with projects_active >=6 have performance_rating <=4.0? projects >=6: E059002 rating 4.8 >4, E059011 rating 3.9 <=4, E059012 rating 4.2 >4. So not all.
+
+- All employees with remote_days_month <= 5 have years_experience <= 2? remote <=5: E059001 4 years 1.3 <=2, E059004 5 years 1.9 <=2, E059007 5 years 10.1 >2, E059009 5 years 7.6 >2, E059010 10 years 7.4 >2, E059011 11 years 5.8 >2, E059013 14 years 10.1 >2, E059014 13 years 9.5 >2. So not.
+
+- All employees with monthly_salary_k >= 10 have years_experience <= 2? salaries >=10: E059001 10.2 years 1.3 <=2, E059004 10.3 years 1.9 <=2, E059007 10.1 years 10.1 >2. So not all.
+
+- All employees with performance_rating >=4.5 have projects_active <=6? ratings >=4.5: E059002 6 <=6, E059003 3 <=6. So yes. So statement: All employees with a performance rating of 4.5 or higher are involved in at most six active projects.
+
+- All employees with remote_days_month >= 10 have performance_rating <= 4.3? remote >=10: E059002 14 rating 4.8 >4.3, E059003 14 rating 4.6 >4.3, E059006 14 rating 4.2 <=4.3, E059013 14 rating 3.9 <=4.3, E059014 13 rating 3.8 <=4.3. So not all.
+
+- All employees with years_experience >= 8 have monthly_salary_k <= 8.5? years >=8: E059003 8.1 salary 6.7 <=8.5, E059006 10.9 salary 8.5 <=8.5, E059009 7.6 <8, E059011 5.8 <8, E059013 10.1 salary 8.1 <=8.5, E059014 9.5 salary 9.1 >8.5. So not all.
+
+- All employees with projects_active = 5 have monthly_salary_k >= 6.0? projects 5: E059004 10.3 >=6, E059005 6.7 >=6, E059006 8.5 >=6, E059007 10.1 >=6, E059009 7.8 >=6, E059011 8.5 >=6, E059015 5.4 <6. So not all.
+
+- All employees with remote_days_month = 14 have performance_rating >=4.2? we saw fails.
+
+- All employees with performance_rating >=4.6 have remote_days_month >= 13? ratings >=4.6: E059002 4.8 remote 14 >=13, E059003 4.6 remote 14 >=13. So yes. So statement: All employees with a performance rating of 4.6 or higher work at least 13 remote days per month.
+
+- All employees with monthly_salary_k <= 5.4 have performance_rating <= 4.0? salaries <=5.4: E059010 5.2 rating 4.3 >4, E059015 5.4 rating 3.9 <=4. So not all.
+
+- All employees with projects_active >= 5 have remote_days_month <= 14? all remote <=14 yes.
+
+- All employees with years_experience <= 1.5 have monthly_salary_k >= 10? years <=1.5: E059001 1.3 salary 10.2 >=10, E059004 1.9 >1.5, E059012 1.8 >1.5. So only E059001 qualifies. So not universal.
+
+- All employees with performance_rating <= 4.0 have remote_days_month >= 10? ratings <=4.0: E059001 3.8 remote 4 <10, so no.
+
+- All employees with remote_days_month >= 13 have projects_active <=6? remote >=13: E059002 6 <=6, E059003 3 <=6, E059006 4 <=6, E059013 3 <=6, E059014 5 <=6. So yes. So statement: All employees who work 13 or more remote days per month are involved in at most six active projects.
+
+- All employees with performance_rating >=4.8 have remote_days_month >= 14? rating 4.8 only E059002 remote 14 >=14. So yes. So statement: The only employee with a performance rating of 4.8 works 14 remote days per month.
+
+- All employees with monthly_salary_k >= 8.5 have projects_active <=6? salaries >=8.5: E059001 10.2 projects 2 <=6, E059004 10.3 projects 5 <=6, E059006 8.5 projects 4 <=6, E059007 10.1 projects 5 <=6, E059009 7.8 <8.5, E059011 8.5 projects 6 <=6, E059013 8.1 <8.5, E059014 9.1 projects 5 <=6. So all with >=8.5 have <=6. So statement: All employees earning at least 8.5k monthly are involved in no more than six active projects.
+
+- All employees with performance_rating >=4.6 have monthly_salary_k >= 5.9? ratings >=4.6: E059002 5.9 salary 5.9 >=5.9, E059003 6.7 >=5.9. So yes. So statement: All employees with a performance rating of 4.6 or higher earn at least 5.9k monthly.
+
+- All employees with remote_days_month <= 5 have projects_active <=5? remote <=5: E059001 2 <=5, E059004 5 <=5, E059007 5 <=5, E059009 5 <=5, E059010 4 <=5, E059011 6 >5, E059013 5 <=5, E059014 5 <=5. So not all.
+
+- All employees with performance_rating >=4.4 have remote_days_month >= 13? ratings >=4.4: E059002 4.8 remote 14, E059003 4.6 remote 14, E059006 4.2 <4.4, E059009 4.7 remote 5 <13. So not.
+
+- All employees with projects_active = 6 have performance_rating <= 4.0? projects 6: E059002 4.8 >4, E059011 3.9 <=4, E059012 4.2 >4. So not.
+
+- All employees with remote_days_month >= 10 have performance_rating <= 4.3? fails.
+
+- All employees with monthly_salary_k <= 6.7 have projects_active <=5? salaries <=6.7: E059003 6.7 projects 3 <=5, E059005 6.7 projects 5 <=5, E059008 7.7 >6.7, E059010 5.2 projects 4 <=5, E059015 5.4 projects 5 <=5. So yes for those <=6.7. So statement: All employees earning 6.7k or less monthly are involved in five or fewer active projects.
+
+- All employees with performance_rating >=4.8 have projects_active <=6? rating 4.8 only E059002 projects 6 <=6. So yes.
+
+- All employees with remote_days_month >= 13 have performance_rating <= 4.8? remote >=13: E059002 4.8 <=4.8, E059003 4.6 <=4.8, E059006 4.2 <=4.8, E059013 3.9 <=4.8, E059014 3.8 <=4.8. So yes. So statement: All employees who work 13 or more remote days per month have a performance rating of 4.8 or lower.
+
+- All employees with performance_rating >=4.5 have remote_days_month >= 13? ratings >=4.5: E059002 14 >=13, E059003 14 >=13. So yes. So statement: All employees with a performance rating of 4.5 or higher work at least 13 remote days per month.
+
+- All employees with performance_rating >=4.5 have projects_active <=6? we already did.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? ratings >=4.5: E059002 5.9 <=10.3, E059003 6.7 <=10.3. So yes. So statement: All employees with a performance rating of 4.5 or higher earn no more than 10.3k monthly.
+
+- All employees with performance_rating >=4.5 have years_experience <= 6? ratings >=4.5: E059002 5.9 <=6, E059003 8.1 >6. So no.
+
+- All employees with performance_rating >=4.5 have remote_days_month >= 13? yes.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? yes.
+
+- All employees with performance_rating >=4.5 have projects_active <=6? yes.
+
+- All employees with performance_rating >=4.5 have remote_days_month >= 13? yes.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? yes.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? yes.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? yes.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? yes.
+
+- All employees with performance_rating >=4.5 have monthly_salary_k <= 10.3? yes.
+
+Ok.
+
+We need 20 statements. Let's craft them:
+
+1. All marketing employees earn more than 8k monthly.
+2. There exists at least one employee with a performance rating of 4.8.
+3. Most employees work 10 or fewer remote days per month.
+4. No employee has a performance rating lower than 3.8.
+5. All HR employees earn at most 7.7k monthly.
+6. All engineering employees have a performance rating of at least 3.8.
+7. All employees with a performance rating of 4.6 or higher work at least 13 remote days per month.
+8. All employees with a performance rating of 4.5 or higher work at least 13 remote days per month.
+9. All employees with a performance rating of 4.5 or higher are involved in at most six active projects.
+10. All employees earning at least 8.5k monthly are involved in no more than six active projects.
+11. All employees earning 6.7k or less monthly are involved in five or fewer active projects.
+12. All employees who work 13 or more remote days per month are involved in at most six active projects.
+13. All employees who work 13 or more remote days per month have a performance rating of 4.8 or lower.
+14. All employees with a performance rating of 4.6 or higher earn at least 5.9k monthly.
+15. All employees with a performance rating of 4.5 or higher earn no more than 10.3k monthly.
+16. There exists at least one employee with remote_days_month equal to 14 and performance_rating equal to 4.8.
+17. All employees with years_experience greater than 5 have performance_rating of at least 3.8. (Check: years >5: many ratings >=3.8? Let's check: E059002 4.8, E059003 4.6, E059006 4.2, E059007 4.3, E059009 4.7, E059011 3.9, E059013 3.9, E059014 3.8. All >=3.8 yes. So statement true.)
+18. All employees with projects_active equal to 6 have performance_rating of at least 3.8. Check: projects 6: E059002 4.8, E059011 3.9, E059012 4.2. All >=3.8 yes. So statement true.
+19. All employees with remote_days_month less than or equal to 5 have projects_active of at most 5. Check: remote <=5: E059001 2 <=5, E059004 5 <=5, E059007 5 <=5, E059009 5 <=5, E059010 4 <=5, E059013 5 <=5, E059014 5 <=5. All projects <=5? E059001 2, E059004 5, E059007 5, E059009 5, E059010 4, E059013 3, E059014 5. Yes all <=5. So statement true.
+20. All employees with performance_rating of 4.8 have remote_days_month of 14. Check: only E059002 rating 4.8 remote 14. So true.
+
+We have 20 statements. Ensure each is factual. Let's double-check each.
+
+1. Marketing employees: E059001 salary 10.2 >8, E059006 salary 8.5 >8. Yes.
+
+2. Existence of rating 4.8: E059002 rating 4.8. Yes.
+
+3. Most employees work <=10 remote days. Count <=10: 8 out of 15. Yes majority.
+
+4. No employee rating <3.8. Minimum rating 3.8. Yes.
+
+5. HR employees salaries: 6.7,6.7,7.7,6.0,5.4 all <=7.7. Yes.
+
+6. Engineering employees ratings: E059002 4.8, E059014 3.8. Both >=3.8. Yes.
+
+7. Rating >=4.6: E059002 4.8 remote 14 >=13, E059003 4.6 remote 14 >=13. Yes.
+
+8. Rating >=4.5: E059002 4.8 remote 14 >=13, E059003 4.6 remote 14 >=13. Yes.
+
+9. Rating >=4.5 projects <=6: E059002 projects 6 <=6, E059003 projects 3 <=6. Yes.
+
+10. Salary >=8.5 monthly projects <=6: salaries >=8.5: E059001 10.2 projects 2 <=6, E059004 10.3 projects 5 <=6, E059006 8.5 projects 4 <=6, E059007 10.1 projects 5 <=6, E059009 7.8 <8.5, E059011 8.5 projects 6 <=6, E059013 8.1 <8.5, E059014 9.1 projects 5 <=6. So all with >=8.5 have <=6. Yes.
+
+11. Salary <=6.7 projects <=5: salaries <=6.7: E059003 6.7 projects 3 <=5, E059005 6.7 projects 5 <=5, E059008 7.7 >6.7, E059010 5.2 projects 4 <=5, E059015 5.4 projects 5 <=5. So yes.
+
+12. Remote >=13 projects <=6: remote >=13: E059002 6 <=6, E059003 3 <=6, E059006 4 <=6, E059013 3 <=6, E059014 5 <=6. Yes.
+
+13. Remote >=13 rating <=4.8: remote >=13: ratings 4.8,4.6,4.2,3.9,3.8 all <=4.8. Yes.
+
+14. Rating >=4.6 salary >=5.9: rating >=4.6: E059002 5.9 >=5.9, E059003 6.7 >=5.9. Yes.
+
+15. Rating >=4.5 salary <=10.3: rating >=4.5: E059002 5.9 <=10.3, E059003 6.7 <=10.3. Yes.
+
+16. Existence of remote 14 rating 4.8: E059002. Yes.
+
+17. Years >5 rating >=3.8: years >5: list: E059002 5.9 rating 4.8, E059003 8.1 rating 4.6, E059006 10.9 rating 4.2, E059007 10.1 rating 4.3, E059009 7.6 rating 4.7, E059011 5.8 rating 3.9, E059013 10.1 rating 3.9, E059014 9.5 rating 3.8. All >=3.8. Yes.
+
+18. Projects_active =6 rating >=3.8: projects 6: E059002 4.8, E059011 3.9, E059012 4.2. All >=3.8. Yes.
+
+19. Remote <=5 projects <=5: remote <=5: E059001 2 projects 2 <=5, E059004 5 projects 5 <=5, E059007 5 projects 5 <=5, E059009 5 projects 5 <=5, E059010 4 projects 4 <=5, E059013 5 projects 3 <=5, E059014 5 projects 5 <=5. Yes.
+
+20. Rating 4.8 remote 14: only E059002. Yes.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure 20 strings. No markdown.assistantfinal{"statements":["All marketing employees earn more than 8k monthly.","There exists at least one employee with a performance rating of 4.8.","Most employees work 10 or fewer remote days per month.","No employee has a performance rating lower than 3.8.","All HR employees earn at most 7.7k monthly.","All engineering employees have a performance rating of at least 3.8.","All employees with a performance rating of 4.6 or higher work at least 13 remote days per month.","All employees with a performance rating of 4.5 or higher work at least 13 remote days per month.","All employees with a performance rating of 4.5 or higher are involved in at most six active projects.","All employees earning at least 8.5k monthly are involved in no more than six active projects.","All employees earning 6.7k or less monthly are involved in five or fewer active projects.","All employees who work 13 or more remote days per month are involved in at most six active projects.","All employees who work 13 or more remote days per month have a performance rating of 4.8 or lower.","All employees with a performance rating of 4.6 or higher earn at least 5.9k monthly.","All employees with a performance rating of 4.5 or higher earn no more than 10.3k monthly.","There exists at least one employee with remote_days_month equal to 14 and performance_rating equal to 4.8.","All employees with years_experience greater than 5 have performance_rating of at least 3.8.","All employees with projects_active equal to 6 have performance_rating of at least 3.8.","All employees with remote_days_month less than or equal to 5 have projects_active of at most 5.","All employees with performance_rating of 4.8 have remote_days_month of 14."]}

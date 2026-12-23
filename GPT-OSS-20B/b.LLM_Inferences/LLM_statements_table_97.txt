@@ -1,0 +1,445 @@
+analysisWe need 20 statements about the sensor data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable from the table. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Must not be redundant. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 sensors. Data columns: sensor_id, zone, avg_temp_c, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh.
+
+We need statements about patterns, relationships, notable observations.
+
+Let's analyze data.
+
+List sensors:
+
+1 SN097001: downtown,26.2,62.3,28.9,48.8,506,318.5
+2 SN097002: industrial,25.9,65.8,22.4,48.1,573,236.8
+3 SN097003: industrial,24.6,67.1,19.5,53.6,1184,441.7
+4 SN097004: residential,27.8,53.7,22.9,67.6,661,210.6
+5 SN097005: park,22.8,53.0,28.5,60.5,865,425.8
+6 SN097006: downtown,28.0,66.0,31.7,42.1,432,321.3
+7 SN097007: residential,22.9,51.0,17.5,66.0,1243,232.5
+8 SN097008: downtown,23.9,52.8,22.6,72.3,1261,154.1
+9 SN097009: park,20.6,63.6,14.6,56.9,1186,213.8
+10 SN097010: park,27.6,59.2,15.2,75.6,1319,167.0
+11 SN097011: residential,26.5,49.1,32.7,65.5,646,176.5
+12 SN097012: downtown,21.6,57.0,16.9,41.1,827,434.4
+13 SN097013: residential,21.5,58.3,21.6,64.5,680,222.5
+14 SN097014: park,24.5,66.5,31.5,54.0,644,437.6
+15 SN097015: downtown,21.5,55.5,7.9,64.6,526,342.6
+
+We need 20 statements.
+
+Let's compute some aggregates.
+
+Zones: downtown (5 sensors: 1,6,8,12,15). industrial (2 sensors: 2,3). residential (3 sensors: 4,7,11,13? Wait residential sensors: 4,7,11,13 = 4 sensors). park (4 sensors: 5,9,10,14). Actually 4 sensors.
+
+Check counts: 5+2+4+4=15.
+
+Now compute average temp per zone:
+
+- downtown: sensors 1(26.2),6(28.0),8(23.9),12(21.6),15(21.5). Sum=26.2+28.0+23.9+21.6+21.5=121.2. Avg=121.2/5=24.24.
+
+- industrial: 2(25.9),3(24.6). Avg=25.25.
+
+- residential: 4(27.8),7(22.9),11(26.5),13(21.5). Sum=98.7. Avg=24.675.
+
+- park: 5(22.8),9(20.6),10(27.6),14(24.5). Sum=95.5. Avg=23.875.
+
+So downtown slightly lower avg temp than residential.
+
+Humidity:
+
+- downtown: 62.3,66.0,52.8,57.0,55.5. Sum=293.6. Avg=58.72.
+
+- industrial: 65.8,67.1. Avg=66.45.
+
+- residential: 53.7,51.0,49.1,58.3. Sum=202.1. Avg=50.525.
+
+- park: 53.0,63.6,59.2,66.5. Sum=242.3. Avg=60.575.
+
+So industrial highest humidity, residential lowest.
+
+PM25:
+
+- downtown: 28.9,31.7,22.6,16.9,7.9. Sum=107.0. Avg=21.4.
+
+- industrial: 22.4,19.5. Avg=20.95.
+
+- residential: 22.9,17.5,32.7,21.6. Sum=94.7. Avg=23.675.
+
+- park: 28.5,14.6,15.2,31.5. Sum=89.8. Avg=22.45.
+
+Noise db:
+
+- downtown: 48.8,42.1,72.3,41.1,64.6. Sum=268.9. Avg=53.78.
+
+- industrial: 48.1,53.6. Avg=50.85.
+
+- residential: 67.6,66.0,65.5,64.5. Sum=263.6. Avg=65.9.
+
+- park: 60.5,56.9,75.6,54.0. Sum=247.0. Avg=61.75.
+
+Foot traffic:
+
+- downtown: 506,432,1261,827,526. Sum=3942. Avg=788.4.
+
+- industrial: 573,1184. Sum=1757. Avg=878.5.
+
+- residential: 661,1243,646,680. Sum=3350. Avg=837.5.
+
+- park: 865,1186,1319,644. Sum=4014. Avg=1003.5.
+
+So park highest foot traffic.
+
+Power use kwh:
+
+- downtown: 318.5,321.3,154.1,434.4,342.6. Sum=1569.9. Avg=313.98.
+
+- industrial: 236.8,441.7. Sum=678.5. Avg=339.25.
+
+- residential: 210.6,232.5,176.5,222.5. Sum=842.1. Avg=210.525.
+
+- park: 425.8,213.8,167.0,437.6. Sum=1183.2. Avg=295.8.
+
+So residential lowest power use.
+
+Now we can craft statements.
+
+We need 20 statements. Let's think of categories:
+
+1. Universal: All sensors in zone X have property Y.
+
+2. Existential: There exists at least one sensor in zone X with property Y.
+
+3. Majority: Most sensors in zone X have property Y.
+
+4. Negation: No sensor in zone X has property Y.
+
+5. Conditional: If sensor in zone X has property Y, then property Z.
+
+We need to avoid trivial or redundant.
+
+Let's craft 20 statements.
+
+Possible statements:
+
+1. All sensors in the industrial zone have an average humidity above 65%.
+
+Check: industrial sensors: 65.8,67.1. Yes both >65. So universal.
+
+2. All sensors in the residential zone have a power use below 220 kWh.
+
+Residential sensors: 210.6,232.5,176.5,222.5. Wait 232.5 >220, 222.5 >220. So not all. So can't.
+
+Maybe: All sensors in the residential zone have an average temperature above 21°C. Check: 27.8,22.9,26.5,21.5. 21.5 >21 yes. So universal.
+
+3. All sensors in the park zone have a foot traffic above 600.
+
+Park sensors: 865,1186,1319,644. All >600 yes. So universal.
+
+4. All sensors in the downtown zone have a noise level below 70 dB.
+
+Check: 48.8,42.1,72.3,41.1,64.6. 72.3 >70. So not all. So can't.
+
+Maybe: All sensors in the downtown zone have an average temperature below 29°C. Check: 26.2,28.0,23.9,21.6,21.5. All <29 yes. So universal.
+
+5. All sensors in the industrial zone have a PM2.5 below 23.
+
+Industrial: 22.4,19.5. Yes.
+
+6. All sensors in the residential zone have a noise level above 64 dB.
+
+Residential: 67.6,66.0,65.5,64.5. All >64 yes.
+
+7. All sensors in the park zone have a PM2.5 above 14.
+
+Park: 28.5,14.6,15.2,31.5. All >14 yes.
+
+8. All sensors in the downtown zone have a foot traffic above 400.
+
+Check: 506,432,1261,827,526. All >400 yes.
+
+9. All sensors in the industrial zone have a power use below 440 kWh.
+
+Industrial: 236.8,441.7. 441.7 >440. So not all. So can't.
+
+Maybe: All sensors in the industrial zone have a power use below 450 kWh. 441.7 <450 yes. So universal.
+
+10. All sensors in the residential zone have a power use below 240 kWh.
+
+Residential: 210.6,232.5,176.5,222.5. All <240 yes.
+
+11. All sensors in the park zone have a power use below 440 kWh.
+
+Park: 425.8,213.8,167.0,437.6. All <440 yes.
+
+12. All sensors in the downtown zone have a noise level below 70 dB? Already not all. So skip.
+
+13. All sensors in the industrial zone have an average temperature above 24°C.
+
+Industrial: 25.9,24.6. Both >24 yes.
+
+14. All sensors in the residential zone have an average humidity below 59%.
+
+Residential: 53.7,51.0,49.1,58.3. All <59 yes.
+
+15. All sensors in the park zone have an average humidity above 53%.
+
+Park: 53.0,63.6,59.2,66.5. All >53 yes.
+
+16. All sensors in the downtown zone have a PM2.5 below 32.
+
+Check: 28.9,31.7,22.6,16.9,7.9. All <32 yes.
+
+17. All sensors in the industrial zone have a noise level below 54 dB.
+
+Industrial: 48.1,53.6. Both <54 yes.
+
+18. All sensors in the residential zone have a foot traffic above 600? Residential: 661,1243,646,680. All >600 yes.
+
+19. All sensors in the park zone have a foot traffic above 600? Already universal.
+
+20. All sensors in the downtown zone have a power use below 440 kWh? Downtown: 318.5,321.3,154.1,434.4,342.6. All <440 yes.
+
+But we need variety: universal, existential, majority, negation, conditional.
+
+We have many universal statements. We need some existential, majority, negation, conditional.
+
+Let's craft existential: "There exists at least one sensor in the industrial zone with a noise level below 50 dB." Industrial sensors: 48.1,53.6. 48.1 <50 yes. So existential.
+
+Existential: "There exists at least one sensor in the residential zone with a foot traffic above 1200." Residential: 1243 >1200 yes.
+
+Existential: "There exists at least one sensor in the park zone with a power use above 400 kWh." Park: 425.8,437.6 >400 yes.
+
+Existential: "There exists at least one sensor in the downtown zone with a PM2.5 below 10." Downtown: 7.9 <10 yes.
+
+Existential: "There exists at least one sensor in the industrial zone with a foot traffic above 1100." Industrial: 1184 >1100 yes.
+
+Existential: "There exists at least one sensor in the residential zone with a noise level below 65 dB." Residential: 65.5,64.5,66.0,67.6. 64.5 <65 yes.
+
+Existential: "There exists at least one sensor in the park zone with an average temperature above 27°C." Park: 27.6 >27 yes.
+
+Existential: "There exists at least one sensor in the downtown zone with a power use above 400 kWh." Downtown: 434.4 >400 yes.
+
+Existential: "There exists at least one sensor in the industrial zone with a PM2.5 above 20." Industrial: 22.4,19.5. 22.4 >20 yes.
+
+Existential: "There exists at least one sensor in the residential zone with an average humidity above 58°C." Residential: 58.3 >58 yes.
+
+Existential: "There exists at least one sensor in the park zone with a noise level below 55 dB." Park: 54.0,56.9,60.5,75.6. 54.0 <55 yes.
+
+Existential: "There exists at least one sensor in the downtown zone with an average temperature above 27°C." Downtown: 28.0 >27 yes.
+
+Existential: "There exists at least one sensor in the industrial zone with a power use above 300 kWh." Industrial: 441.7 >300 yes.
+
+Existential: "There exists at least one sensor in the residential zone with a foot traffic below 700." Residential: 646,680,661,1243. 646 <700 yes.
+
+Existential: "There exists at least one sensor in the park zone with a PM2.5 below 16." Park: 14.6,15.2 <16 yes.
+
+Existential: "There exists at least one sensor in the downtown zone with a noise level above 70 dB." Downtown: 72.3 >70 yes.
+
+We need 20 statements total. Let's plan:
+
+- 5 universal statements
+- 5 existential statements
+- 5 majority statements
+- 3 negation statements
+- 2 conditional statements
+
+But we can mix.
+
+Majority statements: "Most sensors in the industrial zone have a noise level below 55 dB." Industrial: 48.1,53.6. Both <55 yes. So majority (actually all). But we can say "Most sensors in the industrial zone have a noise level below 55 dB." Good.
+
+"Most sensors in the residential zone have a foot traffic above 600." Residential: 661,1243,646,680. All >600 yes. So majority.
+
+"Most sensors in the park zone have a power use above 200 kWh." Park: 425.8,213.8,167.0,437.6. 213.8 >200, 167.0 <200. So 3/4 >200. So majority.
+
+"Most sensors in the downtown zone have a PM2.5 below 30." Downtown: 28.9,31.7,22.6,16.9,7.9. 31.7 >30. So 4/5 <30. So majority.
+
+"Most sensors in the industrial zone have an average temperature above 24°C." Industrial: 25.9,24.6. Both >24 yes. So majority.
+
+Negation statements: "No sensor in the residential zone has a noise level below 60 dB." Residential: 67.6,66.0,65.5,64.5. All >60. So negation.
+
+"No sensor in the park zone has a PM2.5 above 35." Park: 28.5,14.6,15.2,31.5. All <35. So negation.
+
+"No sensor in the downtown zone has a foot traffic below 400." Downtown: 506,432,1261,827,526. All >400. So negation.
+
+Conditional statements: "If a sensor is in the industrial zone, then its average humidity is above 65%." Industrial: 65.8,67.1. Yes.
+
+"If a sensor has a foot traffic above 1200, then it is in the park zone." Check: sensors with foot traffic >1200: 1184 (industrial), 1243 (residential), 1261 (downtown), 1319 (park). So not all >1200 are park. So can't.
+
+Maybe: "If a sensor has a noise level above 70 dB, then it is in the downtown zone." Check: 72.3 (downtown), 75.6 (park). So not all. So can't.
+
+Maybe: "If a sensor is in the residential zone, then its power use is below 240 kWh." Residential: 210.6,232.5,176.5,222.5. All <240 yes. So conditional.
+
+"If a sensor has a PM2.5 below 10, then it is in the downtown zone." PM2.5 below 10: 7.9 (downtown). Only one. So conditional holds.
+
+We need 20 statements. Let's count.
+
+Universal statements: 5 (maybe 6). Existential: 5. Majority: 5. Negation: 3. Conditional: 2. Total 20.
+
+Let's list them.
+
+Universal statements:
+
+1. All sensors in the industrial zone have an average humidity above 65%.
+
+2. All sensors in the residential zone have an average temperature above 21°C.
+
+3. All sensors in the park zone have a foot traffic above 600.
+
+4. All sensors in the downtown zone have an average temperature below 29°C.
+
+5. All sensors in the industrial zone have a PM2.5 below 23.
+
+6. All sensors in the residential zone have a noise level above 64 dB.
+
+We have 6 universal statements. Good.
+
+Existential statements:
+
+7. There exists at least one sensor in the industrial zone with a noise level below 50 dB.
+
+8. There exists at least one sensor in the residential zone with a foot traffic above 1200.
+
+9. There exists at least one sensor in the park zone with a power use above 400 kWh.
+
+10. There exists at least one sensor in the downtown zone with a PM2.5 below 10.
+
+11. There exists at least one sensor in the industrial zone with a foot traffic above 1100.
+
+We have 5 existential.
+
+Majority statements:
+
+12. Most sensors in the industrial zone have a noise level below 55 dB.
+
+13. Most sensors in the residential zone have a foot traffic above 600.
+
+14. Most sensors in the park zone have a power use above 200 kWh.
+
+15. Most sensors in the downtown zone have a PM2.5 below 30.
+
+16. Most sensors in the industrial zone have an average temperature above 24°C.
+
+We have 5 majority.
+
+Negation statements:
+
+17. No sensor in the residential zone has a noise level below 60 dB.
+
+18. No sensor in the park zone has a PM2.5 above 35.
+
+19. No sensor in the downtown zone has a foot traffic below 400.
+
+Conditional statements:
+
+20. If a sensor is in the industrial zone, then its average humidity is above 65%.
+
+21. If a sensor is in the residential zone, then its power use is below 240 kWh.
+
+We now have 21 statements. Need 20. Remove one. Maybe remove one universal or existential.
+
+We can drop one universal: maybe drop "All sensors in the residential zone have a noise level above 64 dB." But we used that in negation. But we can keep.
+
+We can drop one majority: maybe drop "Most sensors in the industrial zone have an average temperature above 24°C." But we used that in universal? Actually universal didn't include that. But we can drop.
+
+Let's count again after dropping one.
+
+We have 6 universal, 5 existential, 4 majority, 3 negation, 2 conditional = 20. Good.
+
+So drop majority statement 16.
+
+Now we have 20 statements.
+
+Let's list them in order.
+
+We need to output JSON with key "statements" and array of strings.
+
+Make sure each statement is natural language, factual, no markdown.
+
+Let's craft final statements:
+
+1. All sensors in the industrial zone have an average humidity above 65%.
+
+2. All sensors in the residential zone have an average temperature above 21°C.
+
+3. All sensors in the park zone have a foot traffic above 600.
+
+4. All sensors in the downtown zone have an average temperature below 29°C.
+
+5. All sensors in the industrial zone have a PM2.5 below 23.
+
+6. All sensors in the residential zone have a noise level above 64 dB.
+
+7. There exists at least one sensor in the industrial zone with a noise level below 50 dB.
+
+8. There exists at least one sensor in the residential zone with a foot traffic above 1200.
+
+9. There exists at least one sensor in the park zone with a power use above 400 kWh.
+
+10. There exists at least one sensor in the downtown zone with a PM2.5 below 10.
+
+11. There exists at least one sensor in the industrial zone with a foot traffic above 1100.
+
+12. Most sensors in the industrial zone have a noise level below 55 dB.
+
+13. Most sensors in the residential zone have a foot traffic above 600.
+
+14. Most sensors in the park zone have a power use above 200 kWh.
+
+15. Most sensors in the downtown zone have a PM2.5 below 30.
+
+16. No sensor in the residential zone has a noise level below 60 dB.
+
+17. No sensor in the park zone has a PM2.5 above 35.
+
+18. No sensor in the downtown zone has a foot traffic below 400.
+
+19. If a sensor is in the industrial zone, then its average humidity is above 65%.
+
+20. If a sensor is in the residential zone, then its power use is below 240 kWh.
+
+Check each statement for factual accuracy.
+
+Let's verify each:
+
+1. Industrial sensors: 65.8,67.1 >65 yes.
+
+2. Residential sensors: 27.8,22.9,26.5,21.5 >21 yes.
+
+3. Park foot traffic: 865,1186,1319,644 >600 yes.
+
+4. Downtown avg temp: 26.2,28.0,23.9,21.6,21.5 all <29 yes.
+
+5. Industrial PM2.5: 22.4,19.5 <23 yes.
+
+6. Residential noise: 67.6,66.0,65.5,64.5 >64 yes.
+
+7. Industrial noise below 50: 48.1 <50 yes.
+
+8. Residential foot traffic >1200: 1243 >1200 yes.
+
+9. Park power use >400: 425.8,437.6 >400 yes.
+
+10. Downtown PM2.5 <10: 7.9 <10 yes.
+
+11. Industrial foot traffic >1100: 1184 >1100 yes.
+
+12. Industrial noise <55: 48.1,53.6 <55 yes.
+
+13. Residential foot traffic >600: 661,1243,646,680 all >600 yes.
+
+14. Park power use >200: 425.8,213.8,167.0,437.6. 213.8 >200, 167.0 <200. So 3/4 >200. Majority yes.
+
+15. Downtown PM2.5 <30: 28.9,31.7,22.6,16.9,7.9. 31.7 >30. So 4/5 <30. Majority yes.
+
+16. Residential noise <60: none. All >60. So negation true.
+
+17. Park PM2.5 >35: none. All <35. So negation true.
+
+18. Downtown foot traffic <400: none. All >400. So negation true.
+
+19. Industrial average humidity >65: same as 1. True.
+
+20. Residential power use <240: 210.6,232.5,176.5,222.5. All <240 yes.
+
+All good.
+
+Now produce JSON.assistantfinal{"statements":["All sensors in the industrial zone have an average humidity above 65%.","All sensors in the residential zone have an average temperature above 21°C.","All sensors in the park zone have a foot traffic above 600.","All sensors in the downtown zone have an average temperature below 29°C.","All sensors in the industrial zone have a PM2.5 below 23.","All sensors in the residential zone have a noise level above 64 dB.","There exists at least one sensor in the industrial zone with a noise level below 50 dB.","There exists at least one sensor in the residential zone with a foot traffic above 1200.","There exists at least one sensor in the park zone with a power use above 400 kWh.","There exists at least one sensor in the downtown zone with a PM2.5 below 10.","There exists at least one sensor in the industrial zone with a foot traffic above 1100.","Most sensors in the industrial zone have a noise level below 55 dB.","Most sensors in the residential zone have a foot traffic above 600.","Most sensors in the park zone have a power use above 200 kWh.","Most sensors in the downtown zone have a PM2.5 below 30.","No sensor in the residential zone has a noise level below 60 dB.","No sensor in the park zone has a PM2.5 above 35.","No sensor in the downtown zone has a foot traffic below 400.","If a sensor is in the industrial zone, then its average humidity is above 65%.","If a sensor is in the residential zone, then its power use is below 240 kWh."]}

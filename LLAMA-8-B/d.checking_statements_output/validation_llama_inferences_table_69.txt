@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the engineering department have a performance rating of 3.7 or higher.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one employee with 7 or more years of experience who has a monthly salary of 6.9k or less.
+  - Explanation: Found 4 violating rows. Violating rows: [{'years_experience': 7.1, 'monthly_salary_k': 6.9}, {'years_experience': 9.8, 'monthly_salary_k': 6.9}, {'years_experience': 11.4, 'monthly_salary_k': 5.1}, {'years_experience': 11.6, 'monthly_salary_k': 6.0}].
+
+Statement 3: FALSE
+  - 3. For all employees with 3 or more projects active, their performance rating is 4.0 or higher.
+  - Explanation: Found 3 violating rows. Violating rows: [{'projects_active': 3, 'performance_rating': 3.7}, {'projects_active': 4, 'performance_rating': 3.7}, {'projects_active': 3, 'performance_rating': 3.9}].
+
+Statement 4: FALSE
+  - 4. If an employee is in the finance department, then their performance rating is 4.8 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'finance', 'performance_rating': 4.0}].
+
+Statement 5: FALSE
+  - 5. Most employees have a performance rating of 4.0 or higher.
+  - Explanation: Found 4 violating rows. Violating rows: [{'performance_rating': 3.7}, {'performance_rating': 3.7}, {'performance_rating': 3.8}, {'performance_rating': 3.9}].
+
+Statement 6: FALSE
+  - 6. No employees in the operations department have a performance rating of 3.7 or lower.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'operations', 'performance_rating': 3.7}].
+
+Statement 7: FALSE
+  - 7. If an employee has a monthly salary of 7.8k or higher, then they have 4 or more projects active.
+  - Explanation: Found 3 violating rows. Violating rows: [{'monthly_salary_k': 7.8, 'projects_active': 3}, {'monthly_salary_k': 9.0, 'projects_active': 3}, {'monthly_salary_k': 8.3, 'projects_active': 2}].
+
+Statement 8: FALSE
+  - 8. All employees with a performance rating of 4.8 have 4 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'performance_rating': 4.8, 'projects_active': 3}].
+
+Statement 9: FALSE
+  - 9. There exists at least one employee in the hr department with a performance rating of 4.8.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'hr', 'performance_rating': 4.8}].
+
+Statement 10: FALSE
+  - 10. For all employees with 3 or more remote days per month, their performance rating is 4.0 or higher.
+  - Explanation: Found 4 violating rows. Violating rows: [{'remote_days_month': 12, 'performance_rating': 3.7}, {'remote_days_month': 5, 'performance_rating': 3.7}, {'remote_days_month': 11, 'performance_rating': 3.8}, {'remote_days_month': 9, 'performance_rating': 3.9}].
+
+Statement 11: FALSE
+  - 11. If an employee has a performance rating of 3.7, then they have 3 projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'performance_rating': 3.7, 'projects_active': 4}].
+
+Statement 12: FALSE
+  - 12. Most employees have 3 or more projects active.
+  - Explanation: Found 2 violating rows. Violating rows: [{'projects_active': 2}, {'projects_active': 2}].
+
+Statement 13: TRUE
+  - 13. No employees with a performance rating of 3.7 have a monthly salary of 6.9k or less.
+  - Explanation: No violating rows found. Checked 2 rows.
+
+Statement 14: FALSE
+  - 14. If an employee has a monthly salary of 7.0k or higher, then they have 4 or more projects active.
+  - Explanation: Found 4 violating rows. Violating rows: [{'monthly_salary_k': 7.8, 'projects_active': 3}, {'monthly_salary_k': 9.0, 'projects_active': 3}, {'monthly_salary_k': 7.3, 'projects_active': 2}, {'monthly_salary_k': 8.3, 'projects_active': 2}].
+
+Statement 15: FALSE
+  - 15. All employees in the engineering department have 3 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'engineering', 'projects_active': 2}].
+
+Statement 16: FALSE
+  - 16. There exists at least one employee with a performance rating of 4.8 who has a monthly salary of 7.0k or higher.
+  - Explanation: Found 3 violating rows. Violating rows: [{'performance_rating': 4.8, 'monthly_salary_k': 7.7}, {'performance_rating': 4.8, 'monthly_salary_k': 7.0}, {'performance_rating': 4.8, 'monthly_salary_k': 9.9}].
+
+Statement 17: FALSE
+  - 17. For all employees with 4 or more projects active, their performance rating is 4.0 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'projects_active': 4, 'performance_rating': 3.7}].
+
+Statement 18: TRUE
+  - 18. If an employee has a performance rating of 4.7, then they have 3 projects active.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 19: FALSE
+  - 19. Most employees have a performance rating of 4.0 or higher.
+  - Explanation: Found 4 violating rows. Violating rows: [{'performance_rating': 3.7}, {'performance_rating': 3.7}, {'performance_rating': 3.8}, {'performance_rating': 3.9}].
+
+Statement 20: FALSE
+  - 20. No employees with a performance rating of 3.7 have 4 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'performance_rating': 3.7, 'projects_active': 4}].

@@ -1,0 +1,20 @@
+1. All hotels in the table have a star level of 3, 4, or 5.
+2. There exists at least one hotel in the table with a cancellation rate of 10.1 or higher.
+3. For all hotels in the table, if the city is denver, then the occupancy rate is 72.2 or higher.
+4. Most hotels in the table have an occupancy rate of 80 or higher.
+5. No hotels in the table have a cancellation rate of 15.2 or higher and a star level of 3.
+6. If a hotel has a star level of 5, then its average nightly rate is 150 or higher.
+7. All hotels in the table with a cancellation rate of 10 or higher have a staff count of 29 or higher.
+8. There exists at least one hotel in the table with a cancellation rate of 14.8 or higher and a star level of 5.
+9. For all hotels in the table, if the city is seattle, then the occupancy rate is 78.9 or higher.
+10. Most hotels in the table have a staff count of 29 or higher.
+11. No hotels in the table have a cancellation rate of 13.0 or higher and a star level of 4.
+12. If a hotel has a cancellation rate of 10 or higher, then its average nightly rate is 150 or higher.
+13. All hotels in the table with a star level of 5 have a cancellation rate of 10 or higher.
+14. There exists at least one hotel in the table with a cancellation rate of 14.6 or higher and a star level of 4.
+15. For all hotels in the table, if the city is atlanta, then the occupancy rate is 67.2 or lower.
+16. Most hotels in the table have a cancellation rate of 10 or higher.
+17. No hotels in the table have a cancellation rate of 9.4 or lower and a star level of 4.
+18. If a hotel has a cancellation rate of 14.2 or higher, then its occupancy rate is 78.9 or higher.
+19. All hotels in the table with a cancellation rate of 13 or higher have a staff count of 29 or higher.
+20. There exists at least one hotel in the table with a cancellation rate of 15.1 or higher and a star level of 4.

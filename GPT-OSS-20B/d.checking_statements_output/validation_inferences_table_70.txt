@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All club members have attendance rate above 90%.
+  - Explanation: 3 club members violate the rule (attendance: 85.7, 90.0, 87.1).
+
+Statement 2: TRUE
+  - 2. All grade 12 students have test score at least 68.
+  - Explanation: All 4 grade 12 students have test score >= 68.
+
+Statement 3: TRUE
+  - 3. All grade 9 students have attendance rate above 85%.
+  - Explanation: All 4 grade 9 students have attendance > 85%.
+
+Statement 4: TRUE
+  - 4. All students who study more than 9 hours per week have attendance rate above 90%.
+  - Explanation: All 4 students studying >9h have attendance > 90%.
+
+Statement 5: FALSE
+  - 5. All students with test score above 90 are not club members.
+  - Explanation: 3 students with score >90 are club members (IDs: nan, nan, nan).
+
+Statement 6: TRUE
+  - 6. All students with test score below 70 are club members.
+  - Explanation: All 5 students with score <70 are club members.
+
+Statement 7: TRUE
+  - 7. All students with attendance rate below 90 have test score below 80.
+  - Explanation: All 2 students with attendance <90 have score <80.
+
+Statement 8: TRUE
+  - 8. All students who study between 9 and 12 hours per week have attendance rate above 90%.
+  - Explanation: All 5 students studying 9-12h have attendance > 90%.
+
+Statement 9: TRUE
+  - 9. All club members have test score above 60.
+  - Explanation: All 15 club members have test score > 60.
+
+Statement 10: TRUE
+  - 10. All grade 10 students study between 6 and 12 hours per week.
+  - Explanation: All 2 grade 10 students study 6-12h.
+
+Statement 11: TRUE
+  - 11. All grade 11 students study less than 10 hours per week.
+  - Explanation: All 5 grade 11 students study <10h.
+
+Statement 12: TRUE
+  - 12. All grade 12 students have attendance rate above 90%.
+  - Explanation: All 4 grade 12 students have attendance > 90%.
+
+Statement 13: TRUE
+  - 13. All students with attendance rate above 90 have test score above 60.
+  - Explanation: All 12 students with attendance >90 have test score >60.
+
+Statement 14: FALSE
+  - 14. All students who study between 6 and 8 hours per week have attendance rate above 90.
+  - Explanation: 1 students studying 6-8h violate the rule (attendance: 90.0).
+
+Statement 15: TRUE
+  - 15. All students who study between 6 and 8 hours per week have test score at least 68.
+  - Explanation: All 5 students studying 6-8h have test score >= 68.
+
+Statement 16: FALSE
+  - 16. All students who study between 6 and 8 hours per week have both attendance rate above 90 and test score at least 68.
+  - Explanation: 1 students studying 6-8h violate the rule (attendance: 90.0, score: 91).
+
+Statement 17: TRUE
+  - 17. All students who study between 4 and 6 hours per week are in grade 9 or grade 12.
+  - Explanation: All 4 students studying 4-6h are in grade 9 or 12.
+
+Statement 18: TRUE
+  - 18. All students who study between 4 and 6 hours per week have attendance rate above 85.
+  - Explanation: All 4 students studying 4-6h have attendance > 85%.
+
+Statement 19: TRUE
+  - 19. All students who study between 4 and 6 hours per week have test score at least 68.
+  - Explanation: All 4 students studying 4-6h have test score >= 68.
+
+Statement 20: TRUE
+  - 20. All students who study between 4 and 6 hours per week have both attendance rate above 85 and test score at least 68.
+  - Explanation: All 4 students studying 4-6h satisfy both attendance >85 and score >=68.

@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All sensors in the downtown zone have an average temperature between 21.3 and 22.0 degrees Celsius.
+  - Explanation: Found 12 violating rows. Violating rows: [{'zone': 'park', 'avg_temp_c': 25.9}, {'zone': 'park', 'avg_temp_c': 21.1}, {'zone': 'park', 'avg_temp_c': 22.9}, {'zone': 'park', 'avg_temp_c': 21.3}, {'zone': 'park', 'avg_temp_c': 27.5}, {'zone': 'residential', 'avg_temp_c': 23.2}, {'zone': 'residential', 'avg_temp_c': 27.5}, {'zone': 'park', 'avg_temp_c': 24.2}, {'zone': 'residential', 'avg_temp_c': 26.0}, {'zone': 'industrial', 'avg_temp_c': 25.7}, {'zone': 'park', 'avg_temp_c': 21.7}, {'zone': 'park', 'avg_temp_c': 20.7}].
+
+Statement 2: TRUE
+  - 2. There exists at least one sensor in the park zone with an average humidity greater than 64.
+  - Explanation: Found at least one applicable row.
+
+Statement 3: FALSE
+  - 3. Most sensors in the residential zone have a power use of less than 200 kwh.
+  - Explanation: Found 13 violating rows. Violating rows: [{'zone': 'park', 'power_use_kwh': 210.8}, {'zone': 'park', 'power_use_kwh': 398.1}, {'zone': 'park', 'power_use_kwh': 285.6}, {'zone': 'park', 'power_use_kwh': 311.1}, {'zone': 'downtown', 'power_use_kwh': 127.4}, {'zone': 'park', 'power_use_kwh': 324.1}, {'zone': 'residential', 'power_use_kwh': 366.0}, {'zone': 'park', 'power_use_kwh': 215.0}, {'zone': 'downtown', 'power_use_kwh': 183.1}, {'zone': 'industrial', 'power_use_kwh': 141.3}, {'zone': 'park', 'power_use_kwh': 439.7}, {'zone': 'park', 'power_use_kwh': 129.3}, {'zone': 'downtown', 'power_use_kwh': 362.6}].
+
+Statement 4: TRUE
+  - 4. If a sensor is in the industrial zone, then its noise level is greater than 68 db.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 5: FALSE
+  - 5. No sensor in the downtown zone has a foot traffic of less than 474.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 6: FALSE
+  - 6. All sensors with an average temperature greater than 25 degrees Celsius are in the park or residential zone.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'industrial', 'avg_temp_c': 25.7}].
+
+Statement 7: TRUE
+  - 7. There exists at least one sensor in the park zone with a pm25 level less than 10.
+  - Explanation: Found at least one applicable row.
+
+Statement 8: FALSE
+  - 8. Most sensors in the park zone have a foot traffic of more than 1000.
+  - Explanation: Found 10 violating rows. Violating rows: [{'zone': 'park', 'foot_traffic': 591}, {'zone': 'park', 'foot_traffic': 640}, {'zone': 'park', 'foot_traffic': 941}, {'zone': 'downtown', 'foot_traffic': 1224}, {'zone': 'residential', 'foot_traffic': 580}, {'zone': 'residential', 'foot_traffic': 658}, {'zone': 'residential', 'foot_traffic': 599}, {'zone': 'downtown', 'foot_traffic': 474}, {'zone': 'industrial', 'foot_traffic': 810}, {'zone': 'downtown', 'foot_traffic': 1435}].
+
+Statement 9: FALSE
+  - 9. If a sensor is in the residential zone, then its average humidity is greater than 51.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'residential', 'avg_humidity': 51.0}].
+
+Statement 10: FALSE
+  - 10. All sensors with a power use of more than 400 kwh are in the park zone.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 11: TRUE
+  - 11. There exists at least one sensor in the downtown zone with a noise level of less than 50 db.
+  - Explanation: Found at least one applicable row.
+
+Statement 12: FALSE
+  - 12. No sensor in the industrial zone has a pm25 level of less than 20.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 13: FALSE
+  - 13. All sensors with an average humidity of less than 50 are in the park or industrial zone.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 14: FALSE
+  - 14. Most sensors in the residential zone have a noise level of less than 70 db.
+  - Explanation: Found 12 violating rows. Violating rows: [{'zone': 'park', 'noise_db': 73.5}, {'zone': 'park', 'noise_db': 75.4}, {'zone': 'park', 'noise_db': 41.6}, {'zone': 'park', 'noise_db': 49.1}, {'zone': 'downtown', 'noise_db': 46.6}, {'zone': 'park', 'noise_db': 56.4}, {'zone': 'park', 'noise_db': 66.8}, {'zone': 'downtown', 'noise_db': 46.8}, {'zone': 'industrial', 'noise_db': 68.4}, {'zone': 'park', 'noise_db': 72.5}, {'zone': 'park', 'noise_db': 50.6}, {'zone': 'downtown', 'noise_db': 55.0}].
+
+Statement 15: TRUE
+  - 15. If a sensor is in the park zone, then its foot traffic is greater than 500.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one sensor in the residential zone with a power use of less than 120 kwh.
+  - Explanation: Found at least one applicable row.
+
+Statement 17: FALSE
+  - 17. All sensors with a pm25 level of more than 25 are in the park or residential zone.
+  - Explanation: Found 2 violating rows. Violating rows: [{'zone': 'downtown', 'pm25': 27.3}, {'zone': 'industrial', 'pm25': 25.3}].
+
+Statement 18: FALSE
+  - 18. No sensor in the downtown zone has an average temperature of more than 22 degrees Celsius.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 19: FALSE
+  - 19. Most sensors in the industrial zone have a foot traffic of less than 1000.
+  - Explanation: Found 14 violating rows. Violating rows: [{'zone': 'park', 'foot_traffic': 591}, {'zone': 'park', 'foot_traffic': 1035}, {'zone': 'park', 'foot_traffic': 640}, {'zone': 'park', 'foot_traffic': 941}, {'zone': 'downtown', 'foot_traffic': 1224}, {'zone': 'park', 'foot_traffic': 1341}, {'zone': 'residential', 'foot_traffic': 580}, {'zone': 'residential', 'foot_traffic': 658}, {'zone': 'park', 'foot_traffic': 1416}, {'zone': 'residential', 'foot_traffic': 599}, {'zone': 'downtown', 'foot_traffic': 474}, {'zone': 'park', 'foot_traffic': 1331}, {'zone': 'park', 'foot_traffic': 1222}, {'zone': 'downtown', 'foot_traffic': 1435}].
+
+Statement 20: TRUE
+  - 20. If a sensor is in the downtown zone, then its power use is less than 400 kwh.
+  - Explanation: No violations found. Checked 3 applicable rows.

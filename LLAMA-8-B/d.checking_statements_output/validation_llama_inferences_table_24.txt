@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households in the table have a monthly income of at least 2.9k.
+  - Explanation: No households have a monthly income less than 2.9k.
+
+Statement 2: TRUE
+  - 2. There exists at least one household in the table with a vehicle count of 3.
+  - Explanation: At least one household has a vehicle count of 3.
+
+Statement 3: FALSE
+  - 3. For all households in the table, if the household size is 1, then the monthly income is at least 7.4k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 1, 'monthly_income_k': 6.0}].
+
+Statement 4: FALSE
+  - 4. Most households in the table have a monthly income of at least 6.1k.
+  - Explanation: Most households do not have a monthly income of at least 6.1k: [{'household_id': 'H024008', 'region': 'urban', 'household_size': 6, 'monthly_income_k': 3.2, 'rent_k': 0.7, 'utility_cost': 102.1, 'vehicle_count': 1, 'internet_type': 'fiber'}, {'household_id': 'H024009', 'region': 'rural', 'household_size': 2, 'monthly_income_k': 2.9, 'rent_k': 1.8, 'utility_cost': 136.5, 'vehicle_count': 3, 'internet_type': 'satellite'}, {'household_id': 'H024012', 'region': 'urban', 'household_size': 5, 'monthly_income_k': 4.1, 'rent_k': 1.1, 'utility_cost': 158.9, 'vehicle_count': 2, 'internet_type': 'dsl'}, {'household_id': 'H024013', 'region': 'suburban', 'household_size': 1, 'monthly_income_k': 6.0, 'rent_k': 1.6, 'utility_cost': 164.5, 'vehicle_count': 1, 'internet_type': 'dsl'}].
+
+Statement 5: FALSE
+  - 5. No households in the table have a vehicle count of 0 and a monthly income of less than 3.2k.
+  - Explanation: Found households with a vehicle count of 0 and a monthly income less than 3.2k: [].
+
+Statement 6: TRUE
+  - 6. If a household is in the suburban region, then the monthly income is at least 6.0k.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 7: TRUE
+  - 7. All households in the table with a monthly income of at least 9.8k have a vehicle count of at least 1.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 8: TRUE
+  - 8. There exists at least one household in the table with a utility cost of at least 127.0k.
+  - Explanation: At least one household has a utility cost of at least 127.0k.
+
+Statement 9: FALSE
+  - 9. For all households in the table, if the household size is 6, then the monthly income is at least 7.6k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 6, 'monthly_income_k': 3.2}].
+
+Statement 10: FALSE
+  - 10. Most households in the table have a household size of at least 2.
+  - Explanation: Most households do not have a household size of at least 2: [{'household_id': 'H024002', 'region': 'suburban', 'household_size': 1, 'monthly_income_k': 9.8, 'rent_k': 2.3, 'utility_cost': 193.2, 'vehicle_count': 2, 'internet_type': 'cable'}, {'household_id': 'H024010', 'region': 'urban', 'household_size': 1, 'monthly_income_k': 7.4, 'rent_k': 1.6, 'utility_cost': 84.4, 'vehicle_count': 2, 'internet_type': 'dsl'}, {'household_id': 'H024013', 'region': 'suburban', 'household_size': 1, 'monthly_income_k': 6.0, 'rent_k': 1.6, 'utility_cost': 164.5, 'vehicle_count': 1, 'internet_type': 'dsl'}, {'household_id': 'H024014', 'region': 'rural', 'household_size': 1, 'monthly_income_k': 8.5, 'rent_k': 2.6, 'utility_cost': 192.9, 'vehicle_count': 0, 'internet_type': 'satellite'}].
+
+Statement 11: FALSE
+  - 11. No households in the table have a monthly income of less than 2.9k and a vehicle count of at least 2.
+  - Explanation: Found households with a monthly income less than 2.9k and a vehicle count of at least 2: [].
+
+Statement 12: TRUE
+  - 12. If a household has a monthly income of at least 10.9k, then the household size is at least 5.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 13: TRUE
+  - 13. All households in the table with a monthly income of at least 6.4k have a vehicle count of at most 2.
+  - Explanation: No violations found. Checked 10 applicable rows.
+
+Statement 14: TRUE
+  - 14. There exists at least one household in the table with a rent of at least 2.3k.
+  - Explanation: At least one household has a rent of at least 2.3k.
+
+Statement 15: FALSE
+  - 15. For all households in the table, if the household size is 5, then the monthly income is at least 9.9k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 5, 'monthly_income_k': 4.1}].
+
+Statement 16: FALSE
+  - 16. Most households in the table have a monthly income of at least 6.9k.
+  - Explanation: Most households do not have a monthly income of at least 6.9k: [{'household_id': 'H024003', 'region': 'suburban', 'household_size': 3, 'monthly_income_k': 6.4, 'rent_k': 1.9, 'utility_cost': 114.3, 'vehicle_count': 1, 'internet_type': 'fiber'}, {'household_id': 'H024005', 'region': 'suburban', 'household_size': 2, 'monthly_income_k': 6.1, 'rent_k': 2.5, 'utility_cost': 154.9, 'vehicle_count': 2, 'internet_type': 'dsl'}, {'household_id': 'H024008', 'region': 'urban', 'household_size': 6, 'monthly_income_k': 3.2, 'rent_k': 0.7, 'utility_cost': 102.1, 'vehicle_count': 1, 'internet_type': 'fiber'}, {'household_id': 'H024009', 'region': 'rural', 'household_size': 2, 'monthly_income_k': 2.9, 'rent_k': 1.8, 'utility_cost': 136.5, 'vehicle_count': 3, 'internet_type': 'satellite'}, {'household_id': 'H024012', 'region': 'urban', 'household_size': 5, 'monthly_income_k': 4.1, 'rent_k': 1.1, 'utility_cost': 158.9, 'vehicle_count': 2, 'internet_type': 'dsl'}, {'household_id': 'H024013', 'region': 'suburban', 'household_size': 1, 'monthly_income_k': 6.0, 'rent_k': 1.6, 'utility_cost': 164.5, 'vehicle_count': 1, 'internet_type': 'dsl'}].
+
+Statement 17: FALSE
+  - 17. No households in the table have a monthly income of less than 2.9k and a utility cost of at least 127.0k.
+  - Explanation: Found households with a monthly income less than 2.9k and a utility cost of at least 127.0k: [].
+
+Statement 18: TRUE
+  - 18. If a household is in the urban region, then the monthly income is at least 3.2k.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 19: FALSE
+  - 19. All households in the table with a monthly income of at least 8.5k have a vehicle count of at most 1.
+  - Explanation: Found 1 violating rows. Violating rows: [{'monthly_income_k': 9.8, 'vehicle_count': 2}].
+
+Statement 20: TRUE
+  - 20. There exists at least one household in the table with an internet type of fiber.
+  - Explanation: At least one household has an internet type of fiber.

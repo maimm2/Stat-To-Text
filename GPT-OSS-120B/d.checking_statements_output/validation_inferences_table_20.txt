@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All club members have a test score of at least 69.
+  - Explanation: All 8 club members have test_score ≥ 69.
+
+Statement 2: TRUE
+  - 2. All students who study 11.6 hours per week have attendance rates below 92%.
+  - Explanation: All 2 students studying 11.6h have attendance < 92%.
+
+Statement 3: TRUE
+  - 3. There exists at least one student with a test score of 96.
+  - Explanation: Found at least one student with score 96.
+
+Statement 4: TRUE
+  - 4. There exists at least one grade‑9 student who is a club member.
+  - Explanation: At least one grade‑9 club member exists.
+
+Statement 5: TRUE
+  - 5. Most students (9 out of 15) have an attendance rate of at least 93%.
+  - Explanation: 9 out of 15 students have attendance ≥ 93%.
+
+Statement 6: TRUE
+  - 6. Most students study at least 5 hours per week.
+  - Explanation: 11 out of 15 students study ≥ 5h/week.
+
+Statement 7: TRUE
+  - 7. No grade‑12 student has a test score below 75.
+  - Explanation: All 4 grade‑12 students have test_score ≥ 75.
+
+Statement 8: TRUE
+  - 8. If a student is in grade 10, then their attendance rate is at least 88%.
+  - Explanation: All 5 grade‑10 students have attendance ≥ 88%.
+
+Statement 9: TRUE
+  - 9. If a student’s test score is 95 or higher, then they study at least 4.4 hours per week.
+  - Explanation: All 2 high‑scoring students study ≥ 4.4h/week.
+
+Statement 10: TRUE
+  - 10. All students with attendance rates above 95% have test scores of at most 95.
+  - Explanation: All 4 students with attendance >95% have test_score ≤ 95.
+
+Statement 11: TRUE
+  - 11. There exists at least one grade‑11 student with a test score below 80.
+  - Explanation: Found such a student.
+
+Statement 12: TRUE
+  - 12. Most club members have attendance rates above 90%.
+  - Explanation: 7 out of 8 club members have attendance > 90%.
+
+Statement 13: TRUE
+  - 13. No student studies exactly 5.5 hours per week and is a club member.
+  - Explanation: No such student found.
+
+Statement 14: TRUE
+  - 14. If a student’s attendance rate is at least 98%, then their test score is below 80.
+  - Explanation: All 2 high‑attendance students have score < 80.
+
+Statement 15: TRUE
+  - 15. All grade‑9 students have test scores of at least 87.
+  - Explanation: All 2 grade‑9 students have score ≥ 87.
+
+Statement 16: TRUE
+  - 16. All students with a test score of 92 are either in grade 10 or grade 12.
+  - Explanation: All 2 students with score 92 are in grade 10 or 12.
+
+Statement 17: TRUE
+  - 17. There exists at least one student who studies less than 3 hours per week.
+  - Explanation: Found at least one such student.
+
+Statement 18: TRUE
+  - 18. Most students have a test score of 80 or higher.
+  - Explanation: 9 out of 15 students have score ≥ 80.
+
+Statement 19: TRUE
+  - 19. No grade‑9 student studies more than 8 hours per week.
+  - Explanation: All 2 grade‑9 students study ≤ 8h/week.
+
+Statement 20: TRUE
+  - 20. All students with attendance rates between 94% and 95% inclusive have test scores between 70 and 95 inclusive.
+  - Explanation: All 3 students in the attendance range have scores 70‑95.

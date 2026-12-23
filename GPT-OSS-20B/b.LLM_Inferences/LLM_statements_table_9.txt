@@ -1,0 +1,102 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month.
+
+We need factual statements. Let's analyze.
+
+List rows:
+
+1 E009001 engineering 8.4 5.7 4 4.3 8
+2 E009002 hr 10.6 10.7 3 4.2 6
+3 E009003 hr 3.2 8.4 3 4.7 8
+4 E009004 hr 4.9 9.5 4 4.7 8
+5 E009005 finance 10.6 8.3 5 4.7 11
+6 E009006 operations 6.6 6.8 6 4.2 9
+7 E009007 marketing 12.3 6.2 5 4.0 10
+8 E009008 engineering 4.7 7.6 5 4.2 14
+9 E009009 marketing 6.7 5.0 6 4.9 9
+10 E009010 engineering 11.1 7.4 6 4.8 4
+11 E009011 marketing 5.7 8.7 3 3.8 8
+12 E009012 finance 8.2 7.2 2 4.7 14
+13 E009013 operations 5.4 6.7 5 4.7 4
+14 E009014 operations 1.8 8.6 4 4.9 5
+15 E009015 hr 12.3 9.4 2 4.2 8
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All employees in engineering have at least 4 projects active. Check: engineering rows: 1 (4), 8 (5), 10 (6). Yes all >=4.
+
+2. All employees in hr have performance rating of 4.2 or higher. hr rows: 2 (4.2),3 (4.7),4 (4.7),15 (4.2). Yes.
+
+3. There exists at least one employee with more than 10 years of experience. Yes: E009007 (12.3), E009010 (11.1), E009015 (12.3). So statement.
+
+4. Most employees have remote days per month of 8 or fewer. Count remote days: 8,6,8,8,11,9,10,14,9,4,8,14,4,5,8. Count <=8: 8,6,8,8,9? Wait 9 >8. So <=8: rows 1,2,3,4,6,7? row7 10 >8. row8 14 >8. row9 9 >8. row10 4 <=8. row11 8 <=8. row12 14 >8. row13 4 <=8. row14 5 <=8. row15 8 <=8. Count <=8: rows 1,2,3,4,6,10,11,13,14,15 =10 out of 15. So majority yes.
+
+5. No employee has a monthly salary of less than 5.0k. Check: lowest salary 5.0 (E009009). So statement: No employee has monthly salary below 5.0k.
+
+6. All employees with performance rating of 4.7 have at least 2 projects active. Check: performance 4.7 rows: 3 (3 projects),4 (4),5 (5),12 (2),13 (5). All >=2 yes.
+
+7. There exists at least one employee in finance with remote days greater than 10. Finance rows: 5 (11),12 (14). Yes.
+
+8. If an employee works in operations, then their years of experience is less than 7. Check: operations rows: 6 (6.6),13 (5.4),14 (1.8). All <7 yes.
+
+9. All employees with more than 5 projects active have performance rating of 4.8 or higher. Check: projects >5: rows 6 (6 projects, rating 4.2) fails. So not universal. Maybe adjust: All employees with exactly 6 projects active have performance rating of 4.8 or higher. Projects 6: rows 6 (rating 4.2),9 (4.9),10 (4.8). Not universal. So skip.
+
+Instead: All employees with remote days of 14 have performance rating of 4.7 or higher. Remote 14 rows: 8 (rating 4.2) fails. So no.
+
+Let's craft other statements.
+
+10. All employees in marketing have performance rating of 4.0 or higher. Marketing rows: 7 (4.0),9 (4.9),11 (3.8). 3.8 <4.0. So not universal.
+
+Maybe: All employees in marketing have monthly salary between 5.0k and 8.7k. Marketing salaries: 6.2,5.0,8.7. Yes between 5.0 and 8.7 inclusive. So statement.
+
+11. There exists at least one employee with remote days of 14 and salary above 7.0k. Remote 14 rows: 8 salary 7.6, 12 salary 7.2. Both >7.0. So yes.
+
+12. All employees with years of experience greater than 10 have remote days of 8 or fewer. Years >10: rows 7 (12.3, remote 10 >8), 10 (11.1, remote 4 <=8). Not universal. So no.
+
+13. All employees with salary above 10k are in hr. Salary >10k: row2 10.7 hr. Only that. So statement: All employees with monthly salary above 10k are in hr.
+
+14. All employees with performance rating of 4.2 have remote days of 6 or more. Performance 4.2 rows: 1 (8),2 (6),6 (9),15 (8). All >=6 yes.
+
+15. There exists at least one employee with performance rating of 3.8. Yes row11.
+
+16. All employees with more than 5 projects active have salary less than 8k. Projects >5: rows 6 (6 projects, salary 6.8),9 (6 projects, salary 5.0),10 (6 projects, salary 7.4). All <8 yes.
+
+17. All employees in finance have salary between 7.2k and 8.7k. Finance salaries: 8.3,7.2. Yes.
+
+18. All employees with remote days of 5 have salary of 8.6k. Remote 5 row14 salary 8.6. Only one. So statement.
+
+19. There exists at least one employee with performance rating of 4.9. Yes row9.
+
+20. All employees with years of experience less than 2 have remote days of 5 or fewer. Years <2: row14 (1.8, remote 5). Yes remote 5 <=5. So statement.
+
+Check each statement for factual accuracy.
+
+Let's list them clearly:
+
+1. All employees in engineering have at least 4 projects active.
+2. All employees in hr have performance rating of 4.2 or higher.
+3. There exists at least one employee with more than 10 years of experience.
+4. Most employees have remote days per month of 8 or fewer.
+5. No employee has a monthly salary of less than 5.0k.
+6. All employees with performance rating of 4.7 have at least 2 projects active.
+7. There exists at least one employee in finance with remote days greater than 10.
+8. If an employee works in operations, then their years of experience is less than 7.
+9. All employees in marketing have monthly salary between 5.0k and 8.7k.
+10. There exists at least one employee with remote days of 14 and salary above 7.0k.
+11. All employees with monthly salary above 10k are in hr.
+12. All employees with performance rating of 4.2 have remote days of 6 or more.
+13. There exists at least one employee with performance rating of 3.8.
+14. All employees with more than 5 projects active have salary less than 8k.
+15. All employees in finance have salary between 7.2k and 8.7k.
+16. All employees with remote days of 5 have salary of 8.6k.
+17. There exists at least one employee with performance rating of 4.9.
+18. All employees with years of experience less than 2 have remote days of 5 or fewer.
+19. All employees with performance rating of 4.8 have remote days of 4 or fewer. Check: performance 4.8 rows: 10 (remote 4), maybe others? Only row10. So yes remote 4 <=4. So statement.
+20. All employees with salary between 6.0k and 7.0k have remote days of 4 or more. Check: salaries 6.0-7.0: rows 1 (5.7, remote 8),6 (6.8, remote 9),7 (6.2, remote 10),8 (7.6 >7),9 (5.0 <6),10 (7.4 >7),11 (8.7 >7),12 (7.2 >7),13 (6.7, remote 4),14 (8.6 >7),15 (9.4 >7). So rows 1,6,7,13 have salary 5.7,6.8,6.2,6.7. All remote days >=4? 1:8,6:9,7:10,13:4. Yes. So statement.
+
+Check each for uniqueness and non-redundancy.
+
+Now produce JSON with "statements": [list]. Ensure 20 statements. Let's count: we have 20.
+
+Return JSON.assistantfinal{"statements":["All employees in engineering have at least 4 projects active.","All employees in hr have performance rating of 4.2 or higher.","There exists at least one employee with more than 10 years of experience.","Most employees have remote days per month of 8 or fewer.","No employee has a monthly salary of less than 5.0k.","All employees with performance rating of 4.7 have at least 2 projects active.","There exists at least one employee in finance with remote days greater than 10.","If an employee works in operations, then their years of experience is less than 7.","All employees in marketing have monthly salary between 5.0k and 8.7k.","There exists at least one employee with remote days of 14 and salary above 7.0k.","All employees with monthly salary above 10k are in hr.","All employees with performance rating of 4.2 have remote days of 6 or more.","There exists at least one employee with performance rating of 3.8.","All employees with more than 5 projects active have salary less than 8k.","All employees in finance have salary between 7.2k and 8.7k.","All employees with remote days of 5 have salary of 8.6k.","There exists at least one employee with performance rating of 4.9.","All employees with years of experience less than 2 have remote days of 5 or fewer.","All employees with performance rating of 4.8 have remote days of 4 or fewer.","All employees with salary between 6.0k and 7.0k have remote days of 4 or more."]}

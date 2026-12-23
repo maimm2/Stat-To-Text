@@ -1,0 +1,20 @@
+1. All sensors in the park zone have an average temperature between 21.1 and 27.5 degrees Celsius.
+2. There exists at least one sensor in the residential zone with a power usage of over 366 kilowatt-hours.
+3. Most sensors in the table have a foot traffic count of over 500 individuals.
+4. No sensors in the industrial zone have a noise level below 40 decibels.
+5. If a sensor is located in the downtown zone, then its average humidity is between 61.6 and 64.5 percent.
+6. All sensors with a PM2.5 reading of over 25 have a noise level of over 46.6 decibels.
+7. There exists at least one sensor in the park zone with a power usage of over 215 kilowatt-hours.
+8. For all sensors with a foot traffic count of over 1000 individuals, their average temperature is between 22.9 and 27.5 degrees Celsius.
+9. If a sensor is located in the residential zone, then its average humidity is between 51 and 67.3 percent.
+10. Most sensors in the table have a PM2.5 reading of over 12.6 micrograms per cubic meter.
+11. No sensors in the downtown zone have a power usage of over 398.1 kilowatt-hours.
+12. There exists at least one sensor in the park zone with a noise level of over 66.8 decibels.
+13. For all sensors with a power usage of over 366 kilowatt-hours, their average temperature is between 23.2 and 27.5 degrees Celsius.
+14. If a sensor is located in the industrial zone, then its average temperature is between 25.7 and 27.5 degrees Celsius.
+15. All sensors with a foot traffic count of over 500 individuals have a PM2.5 reading of over 9.7 micrograms per cubic meter.
+16. There exists at least one sensor in the downtown zone with a power usage of over 127.4 kilowatt-hours.
+17. For all sensors with a noise level of over 46.6 decibels, their average humidity is between 61.6 and 65.1 percent.
+18. If a sensor is located in the park zone, then its average humidity is between 49.9 and 61.6 percent.
+19. Most sensors in the table have a foot traffic count of over 500 individuals.
+20. No sensors in the residential zone have a PM2.5 reading of over 30.6 micrograms per cubic meter.

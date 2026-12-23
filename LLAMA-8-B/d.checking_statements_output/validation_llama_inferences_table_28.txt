@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with organic practices have a soil quality index greater than 68.7.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one farm that does not use irrigation.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. Most farms with a yield of over 400 tons have an acreage of over 100.
+  - Explanation: Found 3 violating rows. Violating rows: [{'yield_tons': 423.4, 'acreage': 96}, {'yield_tons': 456.8, 'acreage': 87}, {'yield_tons': 420.0, 'acreage': 78}].
+
+Statement 4: FALSE
+  - 4. No farms with a fertilizer application of over 700 kg have a soil quality index of less than 70.
+  - Explanation: Found 3 violating rows. Violating rows: [{'fertilizer_kg': 978, 'soil_quality_index': 68.8}, {'fertilizer_kg': 1030, 'soil_quality_index': 68.4}, {'fertilizer_kg': 855, 'soil_quality_index': 69.5}].
+
+Statement 5: TRUE
+  - 5. If a farm grows rice, then it has an irrigation hours per week of at least 12.1.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: TRUE
+  - 6. All farms with a soil quality index of over 78 have an organic practice.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 7: FALSE
+  - 7. There exists at least one farm that grows corn and has a yield of over 400 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'corn', 'yield_tons': 423.4}].
+
+Statement 8: FALSE
+  - 8. Most farms with a fertilizer application of over 900 kg have a soil quality index of over 70.
+  - Explanation: Found 2 violating rows. Violating rows: [{'fertilizer_kg': 978, 'soil_quality_index': 68.8}, {'fertilizer_kg': 1030, 'soil_quality_index': 68.4}].
+
+Statement 9: FALSE
+  - 9. If a farm has an irrigation hours per week of over 16, then it grows rice or soybean.
+  - Explanation: Found 4 violating rows. Violating rows: [{'irrigation_hours_week': 20.9, 'crop_type': 'wheat'}, {'irrigation_hours_week': 16.3, 'crop_type': 'corn'}, {'irrigation_hours_week': 18.5, 'crop_type': 'wheat'}, {'irrigation_hours_week': 17.7, 'crop_type': 'corn'}].
+
+Statement 10: TRUE
+  - 10. All farms with a yield of over 400 tons have a fertilizer application of over 600 kg.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: FALSE
+  - 11. There exists at least one farm that grows wheat and has an acreage of over 100.
+  - Explanation: Found 2 violating rows. Violating rows: [{'crop_type': 'wheat', 'acreage': 126}, {'crop_type': 'wheat', 'acreage': 121}].
+
+Statement 12: FALSE
+  - 12. Most farms with a soil quality index of over 70 have an irrigation hours per week of over 12.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 79.6, 'irrigation_hours_week': 11.9}].
+
+Statement 13: TRUE
+  - 13. If a farm has an organic practice, then it has a soil quality index of over 68.7.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 14: TRUE
+  - 14. All farms with a fertilizer application of over 1000 kg have a soil quality index of over 68.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 15: FALSE
+  - 15. There exists at least one farm that grows corn and has a soil quality index of over 70.
+  - Explanation: Found 3 violating rows. Violating rows: [{'crop_type': 'corn', 'soil_quality_index': 80.4}, {'crop_type': 'corn', 'soil_quality_index': 79.6}, {'crop_type': 'corn', 'soil_quality_index': 71.2}].
+
+Statement 16: FALSE
+  - 16. Most farms with a yield of over 400 tons have a fertilizer application of over 700 kg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 401.2, 'fertilizer_kg': 645}].
+
+Statement 17: FALSE
+  - 17. If a farm grows soybean, then it has a fertilizer application of over 900 kg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'crop_type': 'soybean', 'fertilizer_kg': 779}, {'crop_type': 'soybean', 'fertilizer_kg': 855}].
+
+Statement 18: FALSE
+  - 18. All farms with an acreage of over 100 have a yield of over 300 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'acreage': 107, 'yield_tons': 252.2}, {'acreage': 148, 'yield_tons': 275.6}].
+
+Statement 19: FALSE
+  - 19. There exists at least one farm that grows rice and has a soil quality index of over 70.
+  - Explanation: Found 3 violating rows. Violating rows: [{'crop_type': 'rice', 'soil_quality_index': 79.1}, {'crop_type': 'rice', 'soil_quality_index': 73.1}, {'crop_type': 'rice', 'soil_quality_index': 78.5}].
+
+Statement 20: TRUE
+  - 20. Most farms with a soil quality index of over 70 have a fertilizer application of over 600 kg.
+  - Explanation: No violations found. Checked 15 rows.

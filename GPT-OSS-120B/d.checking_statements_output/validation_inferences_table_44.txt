@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - All households have rent_k less than 3.
+  - Explanation: All 15 households have rent_k < 3.
+
+Statement 2: TRUE
+  - All rural households have utility_cost at least 83.5.
+  - Explanation: All 7 rural households have utility_cost >= 83.5.
+
+Statement 3: TRUE
+  - If vehicle_count is 0 then internet_type is fiber.
+  - Explanation: All 1 households with vehicle_count 0 use fiber.
+
+Statement 4: TRUE
+  - If household_size is 1 then internet_type is cable.
+  - Explanation: All 1 single‑person households use cable.
+
+Statement 5: TRUE
+  - If monthly_income_k > 10 then internet_type is satellite.
+  - Explanation: All 1 households with income >10k use satellite.
+
+Statement 6: TRUE
+  - There exists at least one urban household with rent_k greater than 2.5.
+  - Explanation: Found 2 urban household(s) with rent_k > 2.5.
+
+Statement 7: TRUE
+  - There exists at least one suburban household with utility_cost below 100.
+  - Explanation: Found 1 suburban household(s) with utility_cost < 100.
+
+Statement 8: TRUE
+  - There exists at least one household with vehicle_count 3 and internet_type dsl.
+  - Explanation: Found 2 household(s) with 3 vehicles and DSL.
+
+Statement 9: TRUE
+  - There exists at least one suburban household with internet_type satellite.
+  - Explanation: Found 1 suburban household(s) using satellite.
+
+Statement 10: TRUE
+  - There exists at least one rural household with vehicle_count 3.
+  - Explanation: Found 1 rural household(s) with 3 vehicles.
+
+Statement 11: TRUE
+  - More than half of households use cable or fiber internet.
+  - Explanation: 8/15 households (53.3%) use cable or fiber.
+
+Statement 12: TRUE
+  - Most households have household_size of 4 or less.
+  - Explanation: 9/15 households (60.0%) have size <= 4.
+
+Statement 13: TRUE
+  - No household with internet_type dsl has vehicle_count 0.
+  - Explanation: All 4 DSL households have vehicle_count > 0.
+
+Statement 14: TRUE
+  - No rural household has internet_type satellite and rent_k greater than 2.
+  - Explanation: No rural household violates the satellite & rent_k > 2 rule.
+
+Statement 15: TRUE
+  - No urban household has utility_cost below 130.
+  - Explanation: All urban households have utility_cost >= 130.
+
+Statement 16: TRUE
+  - If household_size is 6 then monthly_income_k is less than 8.
+  - Explanation: All 3 households with size 6 have income < 8k.
+
+Statement 17: TRUE
+  - If region is suburban then rent_k is at most 2.0.
+  - Explanation: All 5 suburban households have rent_k <= 2.0.
+
+Statement 18: TRUE
+  - If internet_type is satellite then utility_cost is at least 90.
+  - Explanation: All 3 satellite users have utility_cost >= 90.
+
+Statement 19: TRUE
+  - If internet_type is cable then utility_cost is at least 83.5.
+  - Explanation: All 4 cable users have utility_cost >= 83.5.
+
+Statement 20: TRUE
+  - If region is urban then rent_k is at least 1.2.
+  - Explanation: All 3 urban households have rent_k >= 1.2.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks have an average speed of at least 45.6 kph.
+  - Explanation: All 5 trucks meet the speed requirement.
+
+Statement 2: TRUE
+  - 2. All buses have a delay of 26 minutes or less.
+  - Explanation: All 2 buses have delay ≤26.
+
+Statement 3: TRUE
+  - 3. All routes recorded under windy weather used at least 10.3 liters of fuel.
+  - Explanation: All 3 windy routes used ≥10.3 L.
+
+Statement 4: TRUE
+  - 4. No route with clear weather experienced a delay greater than 15 minutes.
+  - Explanation: No clear-weather route exceeds 15 min delay.
+
+Statement 5: TRUE
+  - 5. Most routes (9 out of 15) have an average speed exceeding 50 kph.
+  - Explanation: 10 out of 15 routes exceed 50 kph.
+
+Statement 6: TRUE
+  - 6. Most vans (7 out of 8) have a delay greater than 10 minutes.
+  - Explanation: 7 out of 8 vans have delay >10 min.
+
+Statement 7: TRUE
+  - 7. There exists at least one van that used less than 20 liters of fuel.
+  - Explanation: Van nan used 12.9 L (<20).
+
+Statement 8: TRUE
+  - 8. There exists at least one truck with a delay of more than 15 minutes.
+  - Explanation: Truck nan has delay 16 min (>15).
+
+Statement 9: TRUE
+  - 9. If the vehicle type is truck, then the distance traveled does not exceed 121.5 km.
+  - Explanation: All 5 trucks travel ≤121.5 km.
+
+Statement 10: TRUE
+  - 10. If a route is recorded as cloudy and the vehicle is a van, then the delay is at least 16 minutes.
+  - Explanation: All 2 cloudy van routes have delay ≥16 min.
+
+Statement 11: TRUE
+  - 11. If the weather is rainy, the average speed is at most 60.5 kph.
+  - Explanation: All 6 rainy routes meet speed ≤60.5 kph.
+
+Statement 12: TRUE
+  - 12. All routes with a delay of 3 minutes are buses.
+  - Explanation: All 1 routes with 3‑min delay are buses.
+
+Statement 13: TRUE
+  - 13. All routes with fuel usage below 15 liters are either trucks or vans.
+  - Explanation: All 2 low‑fuel routes are trucks or vans.
+
+Statement 14: TRUE
+  - 14. No van recorded under windy weather has an average speed above 48 kph.
+  - Explanation: All 1 windy‑van routes have speed ≤48 kph.
+
+Statement 15: TRUE
+  - 15. The maximum distance traveled by any truck is 121.5 km.
+  - Explanation: Maximum truck distance = 121.5 km.
+
+Statement 16: TRUE
+  - 16. The shortest distance among buses is 183.3 km.
+  - Explanation: Shortest bus distance = 183.3 km.
+
+Statement 17: TRUE
+  - 17. Among routes with cloudy weather, the average fuel consumption is less than 30 liters.
+  - Explanation: Mean fuel for cloudy routes = 26.98 L.
+
+Statement 18: TRUE
+  - 18. All routes with distance over 200 km have an average speed of at most 65.2 kph.
+  - Explanation: All 4 long routes meet speed ≤65.2 kph.
+
+Statement 19: TRUE
+  - 19. There are six routes recorded under rain weather.
+  - Explanation: 6 routes recorded with rain weather.
+
+Statement 20: TRUE
+  - 20. The average delay for vans is greater than the average delay for trucks.
+  - Explanation: Avg van delay = 15.62 min; Avg truck delay = 14.80 min.

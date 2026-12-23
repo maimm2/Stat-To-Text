@@ -1,0 +1,20 @@
+1. All employees in the operations department have a performance rating of 4.1 or higher.
+2. There exists at least one employee with 6 or more projects active.
+3. Most employees have a monthly salary of $5.9k or less.
+4. No employees in the hr department have more than 3 projects active.
+5. If an employee is in the operations department, then they have a performance rating of 4.1 or higher.
+6. All employees with 11 or more years of experience have a monthly salary of $9.3k or more.
+7. There exists at least one employee in the finance department with a performance rating of 4.0 or higher.
+8. Most employees have a performance rating of 4.0 or higher.
+9. No employees with a performance rating of 4.3 have less than 3 projects active.
+10. If an employee has a monthly salary of $10.1k or more, then they have 5 or more projects active.
+11. All employees with 2 or fewer projects active have a performance rating of 3.8 or lower.
+12. There exists at least one employee with a remote workday count of 13 or more.
+13. Most employees have a remote workday count of 10 or less.
+14. If an employee is in the engineering department, then they have a performance rating of 4.0 or higher.
+15. All employees with a performance rating of 4.4 have 4 or more projects active.
+16. There exists at least one employee in the operations department with a remote workday count of 12 or more.
+17. No employees with a performance rating of 4.1 have more than 6 projects active.
+18. If an employee has 6 or more projects active, then they have a performance rating of 4.1 or higher.
+19. All employees with a monthly salary of $9.3k or more have 3 or fewer projects active.
+20. Most employees have a performance rating of 4.3 or higher.

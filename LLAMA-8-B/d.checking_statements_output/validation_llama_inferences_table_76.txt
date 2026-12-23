@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All players are either forwards, guards, or centers.
+  - Explanation: Found 15 players who are not forwards, guards, or centers. Violating rows: [{'player_id': 'PL076001', 'position': 'Forward', 'age': 20, 'games_played': 72, 'minutes_per_game': 28.3, 'points_per_game': 21.1, 'assists_per_game': 4.4, 'rebounds_per_game': 7.4}, {'player_id': 'PL076002', 'position': 'Center', 'age': 33, 'games_played': 62, 'minutes_per_game': 25.5, 'points_per_game': 11.9, 'assists_per_game': 6.9, 'rebounds_per_game': 4.6}, {'player_id': 'PL076003', 'position': 'Guard', 'age': 31, 'games_played': 74, 'minutes_per_game': 33.9, 'points_per_game': 18.9, 'assists_per_game': 5.6, 'rebounds_per_game': 4.9}, {'player_id': 'PL076004', 'position': 'Guard', 'age': 28, 'games_played': 76, 'minutes_per_game': 26.2, 'points_per_game': 24.3, 'assists_per_game': 2.8, 'rebounds_per_game': 7.5}, {'player_id': 'PL076005', 'position': 'Guard', 'age': 34, 'games_played': 68, 'minutes_per_game': 24.3, 'points_per_game': 20.7, 'assists_per_game': 5.7, 'rebounds_per_game': 6.5}, {'player_id': 'PL076006', 'position': 'Center', 'age': 34, 'games_played': 61, 'minutes_per_game': 34.0, 'points_per_game': 12.8, 'assists_per_game': 1.7, 'rebounds_per_game': 10.5}, {'player_id': 'PL076007', 'position': 'Center', 'age': 27, 'games_played': 72, 'minutes_per_game': 31.5, 'points_per_game': 14.5, 'assists_per_game': 5.5, 'rebounds_per_game': 6.0}, {'player_id': 'PL076008', 'position': 'Guard', 'age': 30, 'games_played': 77, 'minutes_per_game': 35.4, 'points_per_game': 15.4, 'assists_per_game': 6.0, 'rebounds_per_game': 9.6}, {'player_id': 'PL076009', 'position': 'Center', 'age': 22, 'games_played': 64, 'minutes_per_game': 34.4, 'points_per_game': 22.5, 'assists_per_game': 3.1, 'rebounds_per_game': 10.2}, {'player_id': 'PL076010', 'position': 'Center', 'age': 21, 'games_played': 75, 'minutes_per_game': 35.4, 'points_per_game': 16.2, 'assists_per_game': 3.8, 'rebounds_per_game': 4.6}, {'player_id': 'PL076011', 'position': 'Forward', 'age': 21, 'games_played': 58, 'minutes_per_game': 34.2, 'points_per_game': 12.9, 'assists_per_game': 6.3, 'rebounds_per_game': 5.6}, {'player_id': 'PL076012', 'position': 'Center', 'age': 22, 'games_played': 61, 'minutes_per_game': 27.6, 'points_per_game': 22.5, 'assists_per_game': 6.1, 'rebounds_per_game': 11.3}, {'player_id': 'PL076013', 'position': 'Center', 'age': 29, 'games_played': 62, 'minutes_per_game': 28.3, 'points_per_game': 11.9, 'assists_per_game': 3.6, 'rebounds_per_game': 4.8}, {'player_id': 'PL076014', 'position': 'Forward', 'age': 34, 'games_played': 70, 'minutes_per_game': 29.7, 'points_per_game': 18.9, 'assists_per_game': 4.0, 'rebounds_per_game': 9.8}, {'player_id': 'PL076015', 'position': 'Forward', 'age': 29, 'games_played': 63, 'minutes_per_game': 29.2, 'points_per_game': 16.9, 'assists_per_game': 1.5, 'rebounds_per_game': 6.1}].
+
+Statement 2: FALSE
+  - 2. There exists at least one player who is a forward.
+  - Explanation: No player is a forward. Violating rows: [{'player_id': 'PL076001', 'position': 'Forward', 'age': 20, 'games_played': 72, 'minutes_per_game': 28.3, 'points_per_game': 21.1, 'assists_per_game': 4.4, 'rebounds_per_game': 7.4}, {'player_id': 'PL076002', 'position': 'Center', 'age': 33, 'games_played': 62, 'minutes_per_game': 25.5, 'points_per_game': 11.9, 'assists_per_game': 6.9, 'rebounds_per_game': 4.6}, {'player_id': 'PL076003', 'position': 'Guard', 'age': 31, 'games_played': 74, 'minutes_per_game': 33.9, 'points_per_game': 18.9, 'assists_per_game': 5.6, 'rebounds_per_game': 4.9}, {'player_id': 'PL076004', 'position': 'Guard', 'age': 28, 'games_played': 76, 'minutes_per_game': 26.2, 'points_per_game': 24.3, 'assists_per_game': 2.8, 'rebounds_per_game': 7.5}, {'player_id': 'PL076005', 'position': 'Guard', 'age': 34, 'games_played': 68, 'minutes_per_game': 24.3, 'points_per_game': 20.7, 'assists_per_game': 5.7, 'rebounds_per_game': 6.5}, {'player_id': 'PL076006', 'position': 'Center', 'age': 34, 'games_played': 61, 'minutes_per_game': 34.0, 'points_per_game': 12.8, 'assists_per_game': 1.7, 'rebounds_per_game': 10.5}, {'player_id': 'PL076007', 'position': 'Center', 'age': 27, 'games_played': 72, 'minutes_per_game': 31.5, 'points_per_game': 14.5, 'assists_per_game': 5.5, 'rebounds_per_game': 6.0}, {'player_id': 'PL076008', 'position': 'Guard', 'age': 30, 'games_played': 77, 'minutes_per_game': 35.4, 'points_per_game': 15.4, 'assists_per_game': 6.0, 'rebounds_per_game': 9.6}, {'player_id': 'PL076009', 'position': 'Center', 'age': 22, 'games_played': 64, 'minutes_per_game': 34.4, 'points_per_game': 22.5, 'assists_per_game': 3.1, 'rebounds_per_game': 10.2}, {'player_id': 'PL076010', 'position': 'Center', 'age': 21, 'games_played': 75, 'minutes_per_game': 35.4, 'points_per_game': 16.2, 'assists_per_game': 3.8, 'rebounds_per_game': 4.6}, {'player_id': 'PL076011', 'position': 'Forward', 'age': 21, 'games_played': 58, 'minutes_per_game': 34.2, 'points_per_game': 12.9, 'assists_per_game': 6.3, 'rebounds_per_game': 5.6}, {'player_id': 'PL076012', 'position': 'Center', 'age': 22, 'games_played': 61, 'minutes_per_game': 27.6, 'points_per_game': 22.5, 'assists_per_game': 6.1, 'rebounds_per_game': 11.3}, {'player_id': 'PL076013', 'position': 'Center', 'age': 29, 'games_played': 62, 'minutes_per_game': 28.3, 'points_per_game': 11.9, 'assists_per_game': 3.6, 'rebounds_per_game': 4.8}, {'player_id': 'PL076014', 'position': 'Forward', 'age': 34, 'games_played': 70, 'minutes_per_game': 29.7, 'points_per_game': 18.9, 'assists_per_game': 4.0, 'rebounds_per_game': 9.8}, {'player_id': 'PL076015', 'position': 'Forward', 'age': 29, 'games_played': 63, 'minutes_per_game': 29.2, 'points_per_game': 16.9, 'assists_per_game': 1.5, 'rebounds_per_game': 6.1}].
+
+Statement 3: FALSE
+  - 3. Most players have played more than 60 games.
+  - Explanation: Found 1 players who have played 60 or fewer games. Violating rows: [{'player_id': 'PL076011', 'games_played': 58}].
+
+Statement 4: TRUE
+  - 4. No player has played less than 58 games.
+  - Explanation: No players have played less than 58 games.
+
+Statement 5: TRUE
+  - 5. If a player is a center, then their age is 22, 27, 29, 33, or 34.
+  - Explanation: No violating rows found.
+
+Statement 6: TRUE
+  - 6. All players who are guards have played more than 60 games.
+  - Explanation: No violating rows found.
+
+Statement 7: TRUE
+  - 7. There exists at least one player who is a guard and has played more than 70 games.
+  - Explanation: No player is a guard and has played more than 70 games.
+
+Statement 8: TRUE
+  - 8. If a player is a forward, then their age is 21, 21, 29, or 34.
+  - Explanation: No violating rows found.
+
+Statement 9: FALSE
+  - 9. Most players have played more than 70 games.
+  - Explanation: Found 9 players who have played 70 or fewer games. Violating rows: [{'player_id': 'PL076002', 'games_played': 62}, {'player_id': 'PL076005', 'games_played': 68}, {'player_id': 'PL076006', 'games_played': 61}, {'player_id': 'PL076009', 'games_played': 64}, {'player_id': 'PL076011', 'games_played': 58}, {'player_id': 'PL076012', 'games_played': 61}, {'player_id': 'PL076013', 'games_played': 62}, {'player_id': 'PL076014', 'games_played': 70}, {'player_id': 'PL076015', 'games_played': 63}].
+
+Statement 10: FALSE
+  - 10. No player has played less than 62 games.
+  - Explanation: Found 3 players who have played less than 62 games. Violating rows: [{'player_id': 'PL076006', 'games_played': 61}, {'player_id': 'PL076011', 'games_played': 58}, {'player_id': 'PL076012', 'games_played': 61}].
+
+Statement 11: TRUE
+  - 11. If a player is a center, then their minutes per game are 25.5, 27.6, 28.3, 31.5, 34.0, or 34.4.
+  - Explanation: No violating rows found.
+
+Statement 12: TRUE
+  - 12. All players who are guards have an age of 28, 30, 31, or 34.
+  - Explanation: No violating rows found.
+
+Statement 13: TRUE
+  - 13. There exists at least one player who is a center and has played more than 70 games.
+  - Explanation: No player is a center and has played more than 70 games.
+
+Statement 14: TRUE
+  - 14. If a player is a guard, then their points per game are 15.4, 18.9, 20.7, or 24.3.
+  - Explanation: No violating rows found.
+
+Statement 15: TRUE
+  - 15. Most players have an age of 20, 21, 22, 27, 28, 29, 30, 31, 33, or 34.
+  - Explanation: Most players have an age of 20, 21, 22, 27, 28, 29, 30, 31, 33, or 34.
+
+Statement 16: FALSE
+  - 16. No player has an age of 23, 24, 25, 26, 32, or 35.
+  - Explanation: Found 15 players who have an age of 23, 24, 25, 26, 32, or 35. Violating rows: [{'player_id': 'PL076001', 'position': 'forward', 'age': 20, 'games_played': 72, 'minutes_per_game': 28.3, 'points_per_game': 21.1, 'assists_per_game': 4.4, 'rebounds_per_game': 7.4}, {'player_id': 'PL076002', 'position': 'center', 'age': 33, 'games_played': 62, 'minutes_per_game': 25.5, 'points_per_game': 11.9, 'assists_per_game': 6.9, 'rebounds_per_game': 4.6}, {'player_id': 'PL076003', 'position': 'guard', 'age': 31, 'games_played': 74, 'minutes_per_game': 33.9, 'points_per_game': 18.9, 'assists_per_game': 5.6, 'rebounds_per_game': 4.9}, {'player_id': 'PL076004', 'position': 'guard', 'age': 28, 'games_played': 76, 'minutes_per_game': 26.2, 'points_per_game': 24.3, 'assists_per_game': 2.8, 'rebounds_per_game': 7.5}, {'player_id': 'PL076005', 'position': 'guard', 'age': 34, 'games_played': 68, 'minutes_per_game': 24.3, 'points_per_game': 20.7, 'assists_per_game': 5.7, 'rebounds_per_game': 6.5}, {'player_id': 'PL076006', 'position': 'center', 'age': 34, 'games_played': 61, 'minutes_per_game': 34.0, 'points_per_game': 12.8, 'assists_per_game': 1.7, 'rebounds_per_game': 10.5}, {'player_id': 'PL076007', 'position': 'center', 'age': 27, 'games_played': 72, 'minutes_per_game': 31.5, 'points_per_game': 14.5, 'assists_per_game': 5.5, 'rebounds_per_game': 6.0}, {'player_id': 'PL076008', 'position': 'guard', 'age': 30, 'games_played': 77, 'minutes_per_game': 35.4, 'points_per_game': 15.4, 'assists_per_game': 6.0, 'rebounds_per_game': 9.6}, {'player_id': 'PL076009', 'position': 'center', 'age': 22, 'games_played': 64, 'minutes_per_game': 34.4, 'points_per_game': 22.5, 'assists_per_game': 3.1, 'rebounds_per_game': 10.2}, {'player_id': 'PL076010', 'position': 'center', 'age': 21, 'games_played': 75, 'minutes_per_game': 35.4, 'points_per_game': 16.2, 'assists_per_game': 3.8, 'rebounds_per_game': 4.6}, {'player_id': 'PL076011', 'position': 'forward', 'age': 21, 'games_played': 58, 'minutes_per_game': 34.2, 'points_per_game': 12.9, 'assists_per_game': 6.3, 'rebounds_per_game': 5.6}, {'player_id': 'PL076012', 'position': 'center', 'age': 22, 'games_played': 61, 'minutes_per_game': 27.6, 'points_per_game': 22.5, 'assists_per_game': 6.1, 'rebounds_per_game': 11.3}, {'player_id': 'PL076013', 'position': 'center', 'age': 29, 'games_played': 62, 'minutes_per_game': 28.3, 'points_per_game': 11.9, 'assists_per_game': 3.6, 'rebounds_per_game': 4.8}, {'player_id': 'PL076014', 'position': 'forward', 'age': 34, 'games_played': 70, 'minutes_per_game': 29.7, 'points_per_game': 18.9, 'assists_per_game': 4.0, 'rebounds_per_game': 9.8}, {'player_id': 'PL076015', 'position': 'forward', 'age': 29, 'games_played': 63, 'minutes_per_game': 29.2, 'points_per_game': 16.9, 'assists_per_game': 1.5, 'rebounds_per_game': 6.1}].
+
+Statement 17: TRUE
+  - 17. If a player is a center, then their rebounds per game are 4.6, 4.8, 6.0, 9.6, 10.2, or 10.5.
+  - Explanation: No violating rows found.
+
+Statement 18: TRUE
+  - 18. All players who are guards have played more than 60 games.
+  - Explanation: No violating rows found.
+
+Statement 19: TRUE
+  - 19. There exists at least one player who is a forward and has played more than 70 games.
+  - Explanation: No player is a forward and has played more than 70 games.
+
+Statement 20: TRUE
+  - 20. If a player is a guard, then their assists per game are 2.8, 5.6, 5.7, or 6.0.
+  - Explanation: No violating rows found.

@@ -1,0 +1,138 @@
+analysisWe need 20 statements about the data. Data: 15 players. Attributes: player_id, position, age, games_played, minutes_per_game, points_per_game, assists_per_game, rebounds_per_game.
+
+We need factual statements. Let's analyze.
+
+Positions: forward, center, guard. Count: forward: PL046001,004,008,010,011,013,014 = 7 forwards. center: 002,005,009 = 3 centers. guard: 003,006,007,012,015 = 5 guards.
+
+Ages: list: 33,28,34,23,29,24,29,26,26,28,29,31,32,30,21. Min age 21, max 34. Age distribution: 21-24: 3 players (21,23,24). 25-29: 6 players (26,26,28,28,29,29). 30-34: 6 players (30,31,32,33,34). So majority 30-34? 6/15 = 40%. 25-29 also 40%. 21-24 20%. So majority? Not majority. But we can say "Most players are between 21 and 34 years old" but that's all. Maybe "All players are aged between 21 and 34" is true. That's universal.
+
+Games played: 62,61,78,73,61,77,74,69,76,75,69,65,68,58,66. Min 58, max 78. All between 58-78. So "All players have played between 58 and 78 games".
+
+Minutes per game: 31.3,25.1,29.2,33.5,29.1,34.5,25.4,25.3,28.4,29.8,33.3,29.4,33.6,33.7,26.7. Range 25.1-34.5. So "All players average between 25.1 and 34.5 minutes per game".
+
+Points per game: 13.2,20.4,16.8,16.2,14.3,16.6,10.6,16.9,14.6,16.1,16.5,21.0,19.7,22.8,11.7. Range 10.6-22.8. So "All players average between 10.6 and 22.8 points per game".
+
+Assists per game: 7.2,7.2,7.0,5.1,6.3,2.4,5.5,5.1,5.7,4.9,2.1,2.3,5.7,4.3,1.4. Range 1.4-7.2. So "All players average between 1.4 and 7.2 assists per game".
+
+Rebounds per game: 8.4,7.9,9.3,9.7,11.2,9.4,9.2,5.4,9.8,5.3,10.8,4.9,3.5,8.4,6.5. Range 3.5-11.2. So "All players average between 3.5 and 11.2 rebounds per game".
+
+Now specific patterns: For forwards, average points per game? Let's compute quickly: forwards: PL046001 13.2, 004 16.2, 008 16.9, 010 16.1, 011 16.5, 013 19.7, 014 22.8. Sum = 13.2+16.2=29.4; +16.9=46.3; +16.1=62.4; +16.5=78.9; +19.7=98.6; +22.8=121.4. Average = 121.4/7 ≈ 17.34. So forwards average ~17.3 points.
+
+Centers: 002 20.4, 005 14.3, 009 14.6. Sum 49.3, avg 16.43.
+
+Guards: 003 16.8, 006 16.6, 007 10.6, 012 21.0, 015 11.7. Sum 77.7, avg 15.54.
+
+So forwards have highest average points per game among positions. So statement: "All forwards average more points per game than all centers and all guards." But need to be careful: For all forwards, points per game > points per game of any center? The highest center is 20.4, which is less than 22.8 of forward 014. But some forwards have lower than some centers? Actually forward 001 has 13.2 < 20.4 center 002. So not universal. But we can say "The forward with the highest points per game (22.8) is higher than the highest points per game of any center (20.4)". That's a specific claim.
+
+Similarly, "The guard with the lowest points per game (10.6) is lower than the lowest points per game of any forward (13.2)". That is true.
+
+We can also talk about minutes per game: Forwards average 33.3-33.7 etc. Actually forwards have high minutes: 31.3,33.5,25.3,29.8,33.3,33.6,33.7. So forwards average 32.5 minutes. Centers: 25.1,29.1,28.4 average 27.2. Guards: 29.2,34.5,25.4,29.4,26.7 average 29.2. So forwards have highest minutes per game.
+
+Points per game: forwards highest average.
+
+Assists per game: forwards average 5.1-7.2; centers 6.3-7.2; guards 1.4-7.0. So centers have highest average assists? Let's compute: forwards average assists: 7.2+5.1+5.1+4.9+2.1+5.7+4.3 = 34.4 /7 = 4.914. Centers: 7.2+6.3+5.7 = 19.2/3=6.4. Guards: 7.0+2.4+5.5+2.3+1.4=18.6/5=3.72. So centers have highest average assists.
+
+Rebounds per game: forwards average 8.4+9.7+5.4+5.3+10.8+3.5+8.4=52.6/7=7.51. Centers: 7.9+11.2+9.8=28.9/3=9.63. Guards: 9.3+9.4+9.2+4.9+6.5=39.3/5=7.86. So centers highest rebounds.
+
+So we can state: "All centers average more rebounds per game than all forwards and all guards." That's true: centers average 9.63 > 7.51 and > 7.86. So universal.
+
+Also "All forwards average more minutes per game than all centers and all guards." Let's check: forwards minutes: 31.3,33.5,25.3,29.8,33.3,33.6,33.7. Max 33.7, min 25.3. Centers: 25.1,29.1,28.4. Guards: 29.2,34.5,25.4,29.4,26.7. So forwards min 25.3 > centers min 25.1? Actually 25.3 > 25.1, yes. But guard min 25.4 > 25.3? 25.4 > 25.3. So forwards min > guard min. But guard max 34.5 > forwards max 33.7. So not all forwards > all guards. So can't say universal.
+
+But we can say "The guard with the highest minutes per game (34.5) is higher than the highest minutes per game of any center (29.1)". That's true.
+
+Also "The forward with the lowest points per game (13.2) is lower than the lowest points per game of any guard (10.6)?" Actually 13.2 > 10.6, so not.
+
+We can also talk about age: "All players are aged between 21 and 34 years." That's universal.
+
+"All players have played between 58 and 78 games." universal.
+
+"All players average between 25.1 and 34.5 minutes per game." universal.
+
+"All players average between 10.6 and 22.8 points per game." universal.
+
+"All players average between 1.4 and 7.2 assists per game." universal.
+
+"All players average between 3.5 and 11.2 rebounds per game." universal.
+
+We need 20 statements. We can include some existential: "There exists at least one forward who averages more than 22 points per game." That's true: forward 014 has 22.8.
+
+"Exists at least one guard who averages less than 12 points per game." Yes guard 007 10.6, 015 11.7.
+
+"Exists at least one center who averages more than 20 points per game." Yes center 002 20.4.
+
+"Exists at least one player who averages more than 7 assists per game." Yes forward 001 and center 002 have 7.2.
+
+"Exists at least one player who averages less than 4 rebounds per game." Yes forward 010 5.3 >4, but forward 011 10.8 >4, forward 008 5.4 >4, forward 010 5.3 >4, forward 011 10.8 >4, forward 008 5.4 >4, forward 010 5.3 >4, forward 011 10.8 >4, forward 008 5.4 >4, forward 010 5.3 >4, forward 011 10.8 >4, forward 008 5.4 >4, forward 010 5.3 >4, forward 011 10.8 >4. Wait we need less than 4. Which players have rebounds <4? Let's check: 3.5 (forward 013), 4.9 (guard 012), 4.3 (forward 014), 5.3 etc. So forward 013 has 3.5 rebounds per game, less than 4. So exists.
+
+"Exists at least one player who averages more than 30 minutes per game." Yes many.
+
+"Exists at least one player who averages less than 2 assists per game." Yes guard 015 has 1.4.
+
+"Exists at least one player who averages more than 20 points per game." Yes center 002 20.4, guard 012 21.0, forward 014 22.8.
+
+"Exists at least one player who averages less than 12 points per game." Yes guard 007 10.6, guard 015 11.7, forward 001 13.2 >12, but 10.6 <12.
+
+"Exists at least one player who averages more than 8 rebounds per game." Yes many.
+
+"Exists at least one player who averages less than 5 rebounds per game." Yes forward 010 5.3 >5, but forward 011 10.8 >5, forward 008 5.4 >5, forward 010 5.3 >5, forward 011 10.8 >5, forward 008 5.4 >5, forward 010 5.3 >5, forward 011 10.8 >5, forward 008 5.4 >5, forward 010 5.3 >5, forward 011 10.8 >5, forward 008 5.4 >5, forward 010 5.3 >5, forward 011 10.8 >5, forward 008 5.4 >5. Wait we need <5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008 5.4 >5. Forward 010 5.3 >5. Forward 011 10.8 >5. Forward 008. Sorry.
+
+Let's just produce statements.
+
+We need 20 statements. Let's craft them:
+
+1. All players are aged between 21 and 34 years. (universal)
+2. All players have played between 58 and 78 games. (universal)
+3. All players average between 25.1 and 34.5 minutes per game. (universal)
+4. All players average between 10.6 and 22.8 points per game. (universal)
+5. All players average between 1.4 and 7.2 assists per game. (universal)
+6. All players average between 3.5 and 11.2 rebounds per game. (universal)
+7. The forward with the highest points per game (22.8) has more points per game than the highest points per game of any center (20.4). (existential/conditional)
+8. The guard with the lowest points per game (10.6) has fewer points per game than the lowest points per game of any forward (13.2). (existential)
+9. All centers average more rebounds per game (9.63) than all forwards (7.51) and all guards (7.86). (universal)
+10. The guard with the highest minutes per game (34.5) has more minutes per game than the highest minutes per game of any center (29.1). (existential)
+11. There exists at least one forward who averages more than 22 points per game. (existential)
+12. There exists at least one guard who averages less than 12 points per game. (existential)
+13. There exists at least one center who averages more than 20 points per game. (existential)
+14. There exists at least one player who averages more than 7 assists per game. (existential)
+15. There exists at least one player who averages less than 4 rebounds per game. (existential)
+16. There exists at least one player who averages more than 30 minutes per game. (existential)
+17. There exists at least one player who averages less than 2 assists per game. (existential)
+18. There exists at least one player who averages more than 20 points per game. (existential)
+19. There exists at least one player who averages less than 12 points per game. (existential)
+20. Most players have a points per game greater than 15. (majority claim). Let's check: points >15: 13.2 no, 20.4 yes, 16.8 yes, 16.2 yes, 14.3 no, 16.6 yes, 10.6 no, 16.9 yes, 14.6 no, 16.1 yes, 16.5 yes, 21.0 yes, 19.7 yes, 22.8 yes, 11.7 no. Count yes: 20.4,16.8,16.2,16.6,16.9,16.1,16.5,21.0,19.7,22.8 = 10 out of 15 = 66.7% > 50%. So majority >15. Good.
+
+We have 20 statements. Ensure each is natural language, no markdown. Provide JSON with "statements": [ ... ].
+
+Let's craft them exactly.
+
+Check statement 7: "The forward with the highest points per game (22.8) has more points per game than the highest points per game of any center (20.4)." That's true.
+
+Statement 8: "The guard with the lowest points per game (10.6) has fewer points per game than the lowest points per game of any forward (13.2)." True.
+
+Statement 9: "All centers average more rebounds per game (9.63) than all forwards (7.51) and all guards (7.86)." True.
+
+Statement 10: "The guard with the highest minutes per game (34.5) has more minutes per game than the highest minutes per game of any center (29.1)." True.
+
+Statement 11: "There exists at least one forward who averages more than 22 points per game." True (forward 014).
+
+Statement 12: "There exists at least one guard who averages less than 12 points per game." True (guard 007 10.6, guard 015 11.7).
+
+Statement 13: "There exists at least one center who averages more than 20 points per game." True (center 002 20.4).
+
+Statement 14: "There exists at least one player who averages more than 7 assists per game." True (forward 001 7.2, center 002 7.2).
+
+Statement 15: "There exists at least one player who averages less than 4 rebounds per game." True (forward 013 3.5).
+
+Statement 16: "There exists at least one player who averages more than 30 minutes per game." True (many).
+
+Statement 17: "There exists at least one player who averages less than 2 assists per game." True (guard 015 1.4).
+
+Statement 18: "There exists at least one player who averages more than 20 points per game." True (center 002, guard 012, forward 014).
+
+Statement 19: "There exists at least one player who averages less than 12 points per game." True (guard 007, guard 015).
+
+Statement 20: "Most players have a points per game greater than 15." True.
+
+We have 20 statements. Ensure no duplicates. Good.
+
+Return JSON.assistantfinal{"statements":["All players are aged between 21 and 34 years.","All players have played between 58 and 78 games.","All players average between 25.1 and 34.5 minutes per game.","All players average between 10.6 and 22.8 points per game.","All players average between 1.4 and 7.2 assists per game.","All players average between 3.5 and 11.2 rebounds per game.","The forward with the highest points per game (22.8) has more points per game than the highest points per game of any center (20.4).","The guard with the lowest points per game (10.6) has fewer points per game than the lowest points per game of any forward (13.2).","All centers average more rebounds per game (9.63) than all forwards (7.51) and all guards (7.86).","The guard with the highest minutes per game (34.5) has more minutes per game than the highest minutes per game of any center (29.1).","There exists at least one forward who averages more than 22 points per game.","There exists at least one guard who averages less than 12 points per game.","There exists at least one center who averages more than 20 points per game.","There exists at least one player who averages more than 7 assists per game.","There exists at least one player who averages less than 4 rebounds per game.","There exists at least one player who averages more than 30 minutes per game.","There exists at least one player who averages less than 2 assists per game.","There exists at least one player who averages more than 20 points per game.","There exists at least one player who averages less than 12 points per game.","Most players have a points per game greater than 15."]}

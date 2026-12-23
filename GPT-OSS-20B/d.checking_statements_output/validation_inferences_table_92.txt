@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the west region have monthly sales greater than 100k.
+  - Explanation: All 7 west stores have sales > 100k.
+
+Statement 2: TRUE
+  - 2. All stores in the north region have avg_basket_size above 49.0.
+  - Explanation: All 6 north stores have avg_basket_size > 49.
+
+Statement 3: TRUE
+  - 3. There exists at least one store with staff_count greater than 25.
+  - Explanation: 1 store(s) have staff_count > 25.
+
+Statement 4: TRUE
+  - 4. Most stores have customer_satisfaction above 4.0.
+  - Explanation: 60.0% of stores have customer_satisfaction > 4.
+
+Statement 5: TRUE
+  - 5. No store in the east region has monthly sales below 150k.
+  - Explanation: All 1 east stores have sales >= 150k.
+
+Statement 6: TRUE
+  - 6. If a store has transactions over 2000, then its avg_basket_size is at least 48.0.
+  - Explanation: All 7 stores with transactions > 2000 have avg_basket_size >= 48.
+
+Statement 7: TRUE
+  - 7. All stores with staff_count less than 15 have avg_basket_size above 48.0.
+  - Explanation: All 3 stores with staff_count < 15 have avg_basket_size > 48.
+
+Statement 8: TRUE
+  - 8. There exists at least one store with monthly sales exactly 170.2.
+  - Explanation: 1 store(s) have monthly_sales_k exactly 170.2.
+
+Statement 9: TRUE
+  - 9. All stores in the south region have monthly sales less than 100k.
+  - Explanation: All 1 south stores have sales < 100k.
+
+Statement 10: TRUE
+  - 10. The store with the highest avg_basket_size has a staff_count greater than 15.
+  - Explanation: Store B092007 has staff_count 17 > 15.
+
+Statement 11: FALSE
+  - 11. All stores with monthly sales above 140k have staff_count at least 15.
+  - Explanation: 1 store(s) with sales > 140k violate the rule.
+
+Statement 12: TRUE
+  - 12. No store in the west region has customer_satisfaction below 3.5.
+  - Explanation: All 7 west stores have customer_satisfaction >= 3.5.
+
+Statement 13: TRUE
+  - 13. There exists at least one store with avg_basket_size above 65.0.
+  - Explanation: 4 store(s) have avg_basket_size > 65.
+
+Statement 14: TRUE
+  - 14. All stores with transactions less than 1700 have avg_basket_size above 48.0.
+  - Explanation: All 5 stores with transactions < 1700 have avg_basket_size > 48.
+
+Statement 15: TRUE
+  - 15. The average monthly sales of stores in the north region is greater than 120k.
+  - Explanation: Average monthly sales in north: 132.85k.
+
+Statement 16: TRUE
+  - 16. The average customer_satisfaction of stores in the west region is greater than 4.0.
+  - Explanation: Average customer_satisfaction in west: 4.34.
+
+Statement 17: TRUE
+  - 17. There exists at least one store with staff_count exactly 20.
+  - Explanation: 2 store(s) have staff_count exactly 20.
+
+Statement 18: TRUE
+  - 18. All stores with avg_basket_size below 55.0 have monthly sales less than 150k.
+  - Explanation: All 6 stores with avg_basket_size < 55 have sales < 150k.
+
+Statement 19: TRUE
+  - 19. The store with the lowest customer_satisfaction has staff_count greater than 10.
+  - Explanation: Store B092009 has staff_count 14 > 10.
+
+Statement 20: TRUE
+  - 20. All stores in the east region have customer_satisfaction above 4.0.
+  - Explanation: All 1 east stores have customer_satisfaction > 4.

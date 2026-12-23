@@ -1,0 +1,12 @@
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_29.py", line 546, in <module>
+    main("./GPT-3-Tables/table_29.csv")
+  File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_29.py", line 540, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_29.py", line 28, in stmt_1
+    preview = salaries[salaries <= 8.6].to_dict(orient="records")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Series.to_dict() got an unexpected keyword argument 'orient'

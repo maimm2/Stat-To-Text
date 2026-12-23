@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with organic crops have a soil quality index greater than 68.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one farm with non-organic rice that has a yield of over 350 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'yield_tons': 329.9, 'crop_type': 'rice', 'organic': False}, {'yield_tons': 246.5, 'crop_type': 'rice', 'organic': False}].
+
+Statement 3: TRUE
+  - 3. Most farms with corn crops have an acreage of less than 125 acres.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 4: FALSE
+  - 4. If a farm has a wheat crop, then its fertilizer usage is greater than 700 kg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fertilizer_kg': 629, 'crop_type': 'wheat'}].
+
+Statement 5: TRUE
+  - 5. No farm with soybean crops has an irrigation time of less than 14 hours per week.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 6: TRUE
+  - 6. All farms with a soil quality index greater than 80 have organic crops.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with non-organic soybean that has a yield of over 450 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'yield_tons': 337.3, 'crop_type': 'soybean', 'organic': False}, {'yield_tons': 426.9, 'crop_type': 'soybean', 'organic': False}].
+
+Statement 8: TRUE
+  - 8. Most farms with rice crops have an acreage of less than 100 acres.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 9: FALSE
+  - 9. If a farm has an organic crop, then its soil quality index is greater than 72.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 68.9, 'organic': True}].
+
+Statement 10: FALSE
+  - 10. All farms with a fertilizer usage of over 900 kg have a crop yield of over 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fertilizer_kg': 951, 'yield_tons': 287.6}].
+
+Statement 11: TRUE
+  - 11. There exists at least one farm with organic wheat that has a yield of over 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 287.6, 'crop_type': 'wheat', 'organic': True}].
+
+Statement 12: FALSE
+  - 12. No farm with a soil quality index of less than 70 has organic crops.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 68.9, 'organic': True}].
+
+Statement 13: TRUE
+  - 13. Most farms with a crop yield of over 400 tons have an irrigation time of over 15 hours per week.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 14: TRUE
+  - 14. If a farm has a corn crop, then its acreage is greater than 90 acres.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 15: TRUE
+  - 15. All farms with non-organic crops have a soil quality index of less than 83.
+  - Explanation: No violations found. Checked 9 applicable rows.
+
+Statement 16: FALSE
+  - 16. There exists at least one farm with organic soybean that has a yield of over 350 tons.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 17: TRUE
+  - 17. Most farms with a fertilizer usage of over 800 kg have a crop yield of over 350 tons.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 18: TRUE
+  - 18. If a farm has a rice crop, then its irrigation time is greater than 9 hours per week.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 19: FALSE
+  - 19. No farm with an acreage of over 130 acres has a crop yield of less than 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'acreage': 135, 'yield_tons': 287.6}].
+
+Statement 20: FALSE
+  - 20. All farms with a soil quality index of over 75 have a fertilizer usage of over 600 kg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'soil_quality_index': 79.4, 'fertilizer_kg': 573}, {'soil_quality_index': 80.2, 'fertilizer_kg': 568}].

@@ -1,0 +1,250 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Fields: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month.
+
+We need factual statements. Let's parse data.
+
+I'll list each row:
+
+1. E029001 finance 11.3 exp, salary 9.4k, projects 2, rating 3.8, remote 11
+2. E029002 engineering 2.4, 9.9, 5, 4.2, 10
+3. E029003 marketing 12.5, 10.3, 4, 3.9, 8
+4. E029004 engineering 8.5, 6.3, 4, 4.5, 14
+5. E029005 marketing 1.6, 8.6, 3, 4.2, 5
+6. E029006 engineering 1.0, 7.7, 3, 4.4, 12
+7. E029007 hr 1.1, 9.0, 2, 4.9, 10
+8. E029008 marketing 6.5, 6.2, 2, 4.6, 5
+9. E029009 engineering 4.6, 10.1, 3, 4.2, 6
+10. E029010 marketing 1.8, 8.2, 6, 4.5, 11
+11. E029011 finance 9.3, 8.6, 3, 4.8, 13
+12. E029012 hr 10.9, 5.3, 2, 3.9, 5
+13. E029013 operations 9.4, 6.9, 5, 4.1, 6
+14. E029014 marketing 4.2, 5.3, 6, 4.4, 13
+15. E029015 finance 10.0, 8.9, 4, 3.9, 13
+
+We need 20 statements. Let's think of patterns.
+
+Possible statements:
+
+- All employees in finance have salary between 8.6k and 9.4k? Let's check: finance rows: 1:9.4, 11:8.6, 15:8.9. Yes all between 8.6 and 9.4. So statement: All finance employees earn between 8.6k and 9.4k monthly.
+
+- All employees in engineering have experience less than 9 years? Check: 2:2.4, 4:8.5, 6:1.0, 9:4.6. Yes all <9. So statement: All engineering employees have less than 9 years experience.
+
+- All employees with more than 10 remote days per month have performance rating at least 3.8? Let's check remote >10: rows 1 (11, rating 3.8), 4 (14, rating 4.5), 11 (13, rating 4.8), 14 (13, rating 4.4), 15 (13, rating 3.9). All ratings >=3.8. So statement: All employees who work more than 10 remote days per month have a performance rating of at least 3.8.
+
+- Most employees have fewer than 5 projects active? Count: projects: 2,5,4,4,3,3,2,2,3,6,3,2,5,6,4. Count <5: 2,4,4,3,3,2,2,3,3,2 = 10 out of 15. So majority. Statement: Most employees are involved in fewer than five projects.
+
+- There exists at least one employee with salary above 10k? Yes row 3 salary 10.3, row 9 10.1. So statement: There exists at least one employee earning more than 10k monthly.
+
+- All employees with salary below 6k have performance rating below 4.5? Check salary <6: rows 4 (6.3 rating 4.5), 8 (6.2 rating 4.6), 13 (6.9 rating 4.1), 14 (5.3 rating 4.4). Actually 4 has 6.3 >6, so not. 8 6.2 >6. 13 6.9 >6. 14 5.3 <6 rating 4.4. So not all. So maybe not.
+
+- All employees with more than 8 years experience have salary less than 9k? Check: experience >8: rows 1 11.3 salary 9.4, 3 12.5 salary 10.3, 4 8.5 not >8, 11 9.3 salary 8.6, 13 9.4 salary 6.9, 15 10.0 salary 8.9. So not all.
+
+- All employees in marketing have salary less than 10.5k? Marketing rows: 3 10.3, 5 8.6, 8 6.2, 10 8.2, 14 5.3. So yes all <10.5. Statement: All marketing employees earn less than 10.5k monthly.
+
+- All employees in operations have salary between 6.5k and 7k? Row 13 salary 6.9. So yes.
+
+- All employees with performance rating above 4.5 have remote days >9? Check rating >4.5: row 7 rating 4.9 remote 10, row 4 rating 4.5 not >4.5, row 11 rating 4.8 remote 13, row 13 rating 4.1 not >4.5. So yes all >4.5 have remote >9. Statement: All employees with a performance rating above 4.5 work more than nine remote days per month.
+
+- There exists at least one employee with more than 5 projects active? Yes rows 10 and 14 have 6 projects. So statement: There exists at least one employee involved in more than five projects.
+
+- All employees with experience less than 2 years have salary less than 10k? Experience <2: rows 5 1.6 salary 8.6, 6 1.0 salary 7.7, 7 1.1 salary 9.0, 10 1.8 salary 8.2. All <10k. Statement: All employees with less than two years experience earn less than 10k monthly.
+
+- All employees with salary above 9k have experience less than 13 years? Salary >9: rows 2 9.9 exp 2.4, 3 10.3 exp 12.5, 4 6.3 no, 6 7.7 no, 9 10.1 exp 4.6, 11 8.6 no, 13 6.9 no, 15 8.9 no. So only 2,3,9. All have exp <13. So statement: All employees earning more than 9k monthly have less than 13 years experience.
+
+- All employees in finance have remote days between 11 and 13? Finance rows: 1 11, 11 13, 15 13. Yes.
+
+- All employees with performance rating below 4 have remote days less than 12? Check rating <4: rows 1 3.8 remote 11, 3 3.9 remote 8, 5 4.2 not <4, 9 4.2 not, 12 3.9 remote 5, 15 3.9 remote 13. So not all.
+
+- All employees with projects active equal to 6 have remote days 13? Projects 6: rows 10 remote 11, 14 remote 13. So not all.
+
+- Most employees have salary between 5k and 10k? Count salary between 5 and 10: all except 3 10.3, 9 10.1. So 13/15. So majority. Statement: Most employees earn between 5k and 10k monthly.
+
+- There exists at least one employee with performance rating 4.9? Yes row 7.
+
+- All employees with remote days 5 have salary less than 9k? Remote 5 rows: 5 salary 8.6, 8 6.2, 12 5.3. All <9k. Statement: All employees who work five remote days per month earn less than 9k monthly.
+
+- All employees with projects active 2 have salary between 6.2 and 9.9? Projects 2 rows: 1 9.4, 7 9.0, 8 6.2. So yes between 6.2 and 9.4. Statement: All employees involved in two projects earn between 6.2k and 9.4k monthly.
+
+- All employees with performance rating 4.5 have remote days 11 or 13? Rating 4.5 rows: 1 remote 11, 10 remote 11, 14 remote 13. So yes. Statement: All employees with a performance rating of 4.5 work either eleven or thirteen remote days per month.
+
+- There exists at least one employee with experience over 12 years? Yes row 3 12.5.
+
+- All employees with experience over 9 years have salary less than 9.5k? Experience >9: rows 1 11.3 salary 9.4, 3 12.5 salary 10.3, 4 8.5 no, 11 9.3 salary 8.6, 13 9.4 salary 6.9, 15 10.0 salary 8.9. So not all.
+
+- All employees in hr have salary between 5.3 and 9.0? HR rows: 7 9.0, 12 5.3. Yes.
+
+- All employees with performance rating above 4.4 have remote days at least 10? Rating >4.4: rows 4 4.5 remote 14, 7 4.9 remote 10, 10 4.5 remote 11, 11 4.8 remote 13, 13 4.1 no, 14 4.4 not >4.4. So yes all >4.4 have remote >=10.
+
+- All employees with salary below 6k have projects <=5? Salary <6: rows 4 6.3 no, 8 6.2 no, 13 6.9 no, 14 5.3 projects 6 >5. So not.
+
+- All employees with remote days 13 have salary between 8.6 and 9.4? Remote 13 rows: 1 9.4, 11 8.6, 14 5.3, 15 8.9. So not all.
+
+- All employees with performance rating 4.2 have remote days <=10? Rating 4.2 rows: 2 remote 10, 5 remote 5, 9 remote 6. All <=10. Statement: All employees with a performance rating of 4.2 work no more than ten remote days per month.
+
+- All employees with projects active 5 have salary between 5.3 and 9.9? Projects 5 rows: 2 9.9, 13 6.9. Yes.
+
+- All employees with experience 1.0-2.4 have salary between 7.7 and 9.9? Experience 1.0-2.4 rows: 2 2.4 salary 9.9, 5 1.6 salary 8.6, 6 1.0 salary 7.7, 7 1.1 salary 9.0, 10 1.8 salary 8.2. All between 7.7 and 9.9. Statement: All employees with experience between one and two and a half years earn between 7.7k and 9.9k monthly.
+
+- All employees with salary above 8k have remote days at least 5? Salary >8: many. But remote days 5 for row 5 8.6 remote 5, 8 6.2 no, 12 5.3 no. So not.
+
+- All employees with performance rating 3.8 have remote days 11? Only row 1 rating 3.8 remote 11. So statement: The only employee with a performance rating of 3.8 works eleven remote days per month.
+
+- All employees with projects active 6 have remote days 11 or 13? Projects 6 rows: 10 remote 11, 14 remote 13. Yes.
+
+- All employees with salary 6.2-6.9 have remote days <=6? Salary 6.2 row 8 remote 5, 6.3 row 4 remote 14, 6.9 row 13 remote 6. So not all.
+
+- All employees with experience 8.5-9.4 have salary <=9.4? Experience 8.5 row 4 salary 6.3, 9.3 row 11 salary 8.6, 9.4 row 13 salary 6.9, 10.0 row 15 salary 8.9. All <=9.4. Statement: All employees with experience between 8.5 and 10 years earn no more than 9.4k monthly.
+
+- All employees with remote days 10 have salary between 7.7 and 9.9? Remote 10 rows: 2 9.9, 7 9.0, 9 10.1? Wait remote 10 row 9 remote 6, sorry. Row 9 remote 6. So remote 10 rows: 2 9.9, 7 9.0. Both between 7.7 and 9.9. Statement: All employees who work ten remote days per month earn between 7.7k and 9.9k monthly.
+
+- All employees with performance rating 4.4 have remote days 13? Rating 4.4 rows: 5 remote 5, 14 remote 13. So not all.
+
+- All employees with salary 8.6-9.4 have remote days 11-13? Salary 8.6 rows: 1 remote 11, 11 remote 13, 15 remote 13. Yes. Statement: All employees earning between 8.6k and 9.4k monthly work between eleven and thirteen remote days per month.
+
+- All employees with projects active 3 have salary between 5.3 and 10.3? Projects 3 rows: 5 8.6, 6 7.7, 9 10.1, 12 5.3. All between 5.3 and 10.3. Statement: All employees involved in three projects earn between 5.3k and 10.3k monthly.
+
+- All employees with experience 4.2-4.6 have salary between 5.3 and 10.3? Experience 4.2 row 14 salary 5.3, 4.6 row 9 salary 10.1. Yes.
+
+- All employees with performance rating 4.5 have remote days 11 or 13? Already did.
+
+- All employees with salary 6.2-6.9 have projects <=5? Salary 6.2 row 8 projects 2, 6.3 row 4 projects 4, 6.9 row 13 projects 5. All <=5. Statement: All employees earning between 6.2k and 6.9k monthly are involved in at most five projects.
+
+- All employees with remote days 5 have salary <=9k? Remote 5 rows: 5 8.6, 8 6.2, 12 5.3. All <=9k. Statement: All employees who work five remote days per month earn less than 9k monthly.
+
+- All employees with performance rating 4.2 have remote days <=10? Already.
+
+- All employees with salary 9.9-10.3 have experience <=12.5? Salary 9.9 row 2 exp 2.4, 10.1 row 9 exp 4.6, 10.3 row 3 exp 12.5. All <=12.5. Statement: All employees earning between 9.9k and 10.3k monthly have experience no greater than 12.5 years.
+
+- All employees with remote days 13 have salary <=9.4? Remote 13 rows: 1 9.4, 11 8.6, 14 5.3, 15 8.9. All <=9.4. Statement: All employees who work thirteen remote days per month earn no more than 9.4k monthly.
+
+- All employees with projects active 4 have salary between 6.3 and 10.3? Projects 4 rows: 3 10.3, 4 6.3, 9 10.1, 15 8.9. All between 6.3 and 10.3. Statement: All employees involved in four projects earn between 6.3k and 10.3k monthly.
+
+- All employees with performance rating 4.8 have remote days 13? Rating 4.8 row 11 remote 13. Yes.
+
+- All employees with salary 5.3-6.3 have remote days <=14? Salary 5.3 row 14 remote 13, 6.2 row 8 remote 5, 6.3 row 4 remote 14. All <=14. Statement: All employees earning between 5.3k and 6.3k monthly work no more than fourteen remote days per month.
+
+- All employees with experience 8.5-9.4 have projects <=5? Experience 8.5 row 4 projects 4, 9.3 row 11 projects 3, 9.4 row 13 projects 5, 10.0 row 15 projects 4. All <=5. Statement: All employees with experience between 8.5 and 10 years are involved in at most five projects.
+
+- All employees with performance rating 4.5 have salary between 8.2 and 10.3? Rating 4.5 rows: 1 9.4, 10 8.2, 14 5.3. So not all.
+
+- All employees with remote days 11 have salary between 8.6 and 9.4? Remote 11 rows: 1 9.4, 10 8.2, 11 8.6. So not all.
+
+- All employees with salary 8.6-9.4 have projects <=4? Salary 8.6 rows: 1 projects 2, 11 projects 3, 15 projects 4. All <=4. Statement: All employees earning between 8.6k and 9.4k monthly are involved in no more than four projects.
+
+- All employees with performance rating 4.4 have projects 6 or 3? Rating 4.4 rows: 5 projects 3, 14 projects 6. So yes.
+
+- All employees with remote days 6 have salary between 5.3 and 10.3? Remote 6 rows: 3 10.3, 9 10.1, 13 6.9. All between 5.3 and 10.3. Statement: All employees who work six remote days per month earn between 5.3k and 10.3k monthly.
+
+- All employees with salary 10.3 have experience 12.5? Yes.
+
+- All employees with salary 6.3 have experience 8.5? Yes.
+
+- All employees with salary 6.2 have experience 6.5? Yes.
+
+- All employees with salary 5.3 have experience 4.2? Yes.
+
+- All employees with salary 5.3 have projects 6? Yes.
+
+- All employees with salary 5.3 have remote days 13? Yes.
+
+- All employees with salary 5.3 have performance rating 4.4? Yes.
+
+- All employees with salary 5.3 have department marketing? Yes.
+
+- All employees with salary 6.3 have department engineering? Yes.
+
+- All employees with salary 6.9 have department operations? Yes.
+
+- All employees with salary 7.7 have department engineering? Yes.
+
+- All employees with salary 8.2 have department marketing? Yes.
+
+- All employees with salary 8.6 have department finance? Yes.
+
+- All employees with salary 8.9 have department finance? Yes.
+
+- All employees with salary 9.0 have department hr? Yes.
+
+- All employees with salary 9.4 have department finance? Yes.
+
+- All employees with salary 9.9 have department engineering? Yes.
+
+- All employees with salary 10.1 have department engineering? Yes.
+
+- All employees with salary 10.3 have department marketing? Yes.
+
+- All employees with salary 5.3 have projects 6, remote 13, rating 4.4, department marketing. So many.
+
+We need 20 statements. Let's craft them.
+
+We should avoid redundancy. Provide variety: universal, existential, majority, conditional, negation.
+
+Let's list 20:
+
+1. All employees in the finance department earn between 8.6k and 9.4k monthly.
+2. All employees in the engineering department have less than nine years of experience.
+3. All employees who work more than ten remote days per month have a performance rating of at least 3.8.
+4. Most employees are involved in fewer than five projects.
+5. There exists at least one employee earning more than 10k monthly.
+6. All marketing employees earn less than 10.5k monthly.
+7. All employees with a performance rating above 4.5 work more than nine remote days per month.
+8. There exists at least one employee involved in more than five projects.
+9. All employees with less than two years of experience earn less than 10k monthly.
+10. All employees earning more than 9k monthly have less than 13 years of experience.
+11. All employees in the operations department earn between 6.5k and 7k monthly.
+12. All employees who work five remote days per month earn less than 9k monthly.
+13. All employees involved in two projects earn between 6.2k and 9.4k monthly.
+14. All employees with a performance rating of 4.2 work no more than ten remote days per month.
+15. All employees earning between 8.6k and 9.4k monthly work between eleven and thirteen remote days per month.
+16. All employees involved in three projects earn between 5.3k and 10.3k monthly.
+17. All employees with experience between 8.5 and 10 years are involved in at most five projects.
+18. All employees earning between 6.2k and 6.9k monthly are involved in at most five projects.
+19. All employees who work six remote days per month earn between 5.3k and 10.3k monthly.
+20. All employees with a performance rating of 4.5 work either eleven or thirteen remote days per month.
+
+Check each statement for factual accuracy.
+
+Let's verify each:
+
+1. Finance rows: 1 9.4, 11 8.6, 15 8.9. Yes between 8.6 and 9.4 inclusive.
+
+2. Engineering rows: 2 2.4, 4 8.5, 6 1.0, 9 4.6. All <9. Yes.
+
+3. Remote >10 rows: 1 11 rating 3.8, 4 14 rating 4.5, 11 13 rating 4.8, 14 13 rating 4.4, 15 13 rating 3.9. All >=3.8. Yes.
+
+4. Projects <5: count earlier 10/15. Yes majority.
+
+5. Salary >10k: rows 3 10.3, 9 10.1. Yes.
+
+6. Marketing rows: 3 10.3, 5 8.6, 8 6.2, 10 8.2, 14 5.3. All <10.5. Yes.
+
+7. Rating >4.5 rows: 7 4.9 remote 10, 4 4.5 not >4.5, 11 4.8 remote 13, 13 4.1 no. So only 7 and 11. Both remote >9. Yes.
+
+8. Projects >5 rows: 10 6, 14 6. Yes.
+
+9. Experience <2 rows: 5 1.6 salary 8.6, 6 1.0 7.7, 7 1.1 9.0, 10 1.8 8.2. All <10k. Yes.
+
+10. Salary >9 rows: 2 9.9 exp 2.4, 3 10.3 exp 12.5, 9 10.1 exp 4.6. All <13. Yes.
+
+11. Operations row: 13 6.9. Yes between 6.5 and 7.
+
+12. Remote 5 rows: 5 8.6, 8 6.2, 12 5.3. All <9k. Yes.
+
+13. Projects 2 rows: 1 9.4, 7 9.0, 8 6.2. All between 6.2 and 9.4. Yes.
+
+14. Rating 4.2 rows: 2 remote 10, 5 remote 5, 9 remote 6. All <=10. Yes.
+
+15. Salary 8.6-9.4 rows: 1 9.4 remote 11, 11 8.6 remote 13, 15 8.9 remote 13. All remote 11-13. Yes.
+
+16. Projects 3 rows: 5 8.6, 6 7.7, 9 10.1, 12 5.3. All between 5.3 and 10.3. Yes.
+
+17. Experience 8.5-10 rows: 4 8.5 projects 4, 11 9.3 projects 3, 13 9.4 projects 5, 15 10.0 projects 4. All <=5. Yes.
+
+18. Salary 6.2-6.9 rows: 8 6.2 projects 2, 4 6.3 projects 4, 13 6.9 projects 5. All <=5. Yes.
+
+19. Remote 6 rows: 3 10.3, 9 10.1, 13 6.9. All between 5.3 and 10.3. Yes.
+
+20. Rating 4.5 rows: 1 remote 11, 10 remote 11, 14 remote 13. All 11 or 13. Yes.
+
+All good.
+
+Return JSON with "statements": [list]. Ensure 20 strings. No markdown.assistantfinal{"statements":["All employees in the finance department earn between 8.6k and 9.4k monthly.","All employees in the engineering department have less than nine years of experience.","All employees who work more than ten remote days per month have a performance rating of at least 3.8.","Most employees are involved in fewer than five projects.","There exists at least one employee earning more than 10k monthly.","All marketing employees earn less than 10.5k monthly.","All employees with a performance rating above 4.5 work more than nine remote days per month.","There exists at least one employee involved in more than five projects.","All employees with less than two years of experience earn less than 10k monthly.","All employees earning more than 9k monthly have less than 13 years of experience.","All employees in the operations department earn between 6.5k and 7k monthly.","All employees who work five remote days per month earn less than 9k monthly.","All employees involved in two projects earn between 6.2k and 9.4k monthly.","All employees with a performance rating of 4.2 work no more than ten remote days per month.","All employees earning between 8.6k and 9.4k monthly work between eleven and thirteen remote days per month.","All employees involved in three projects earn between 5.3k and 10.3k monthly.","All employees with experience between 8.5 and 10 years are involved in at most five projects.","All employees earning between 6.2k and 6.9k monthly are involved in at most five projects.","All employees who work six remote days per month earn between 5.3k and 10.3k monthly.","All employees with a performance rating of 4.5 work either eleven or thirteen remote days per month."]}

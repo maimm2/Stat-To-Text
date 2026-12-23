@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the west region have monthly sales greater than 80k.
+  - Explanation: All 4 west stores have sales >80k.
+
+Statement 2: TRUE
+  - 2. All stores in the north region have average basket size at least 49.0.
+  - Explanation: All 5 north stores have avg basket size ≥49.0.
+
+Statement 3: TRUE
+  - 3. There exists at least one store with customer satisfaction of 4.7.
+  - Explanation: 2 store(s) have customer satisfaction 4.7.
+
+Statement 4: TRUE
+  - 4. Most stores have staff count greater than 12.
+  - Explanation: 66.7% (10 of 15) of stores have staff count >12.
+
+Statement 5: TRUE
+  - 5. No store has monthly sales less than 70k.
+  - Explanation: All stores have monthly sales ≥70k.
+
+Statement 6: TRUE
+  - 6. If a store is in the east region, then its staff count is at least 16.
+  - Explanation: All 2 east stores have staff count ≥16.
+
+Statement 7: TRUE
+  - 7. If a store has customer satisfaction of 4.7, then its region is either north or south.
+  - Explanation: All 2 stores with CS 4.7 are in north or south.
+
+Statement 8: TRUE
+  - 8. All stores with average basket size above 60 have staff count less than 20.
+  - Explanation: All 3 stores with avg basket size >60 have staff count <20.
+
+Statement 9: TRUE
+  - 9. All stores with monthly sales above 150k have staff count at least 16.
+  - Explanation: All 4 stores with sales >150k have staff count ≥16.
+
+Statement 10: TRUE
+  - 10. There exists at least one store with average basket size below 50.
+  - Explanation: 3 store(s) have avg basket size <50.
+
+Statement 11: TRUE
+  - 11. No store has average basket size below 48.
+  - Explanation: All stores have avg basket size ≥48.
+
+Statement 12: TRUE
+  - 12. If a store has staff count above 20, then its monthly sales are above 90k.
+  - Explanation: All 5 stores with staff count >20 have sales >90k.
+
+Statement 13: TRUE
+  - 13. All stores with customer satisfaction of 3.7 have staff count less than 20.
+  - Explanation: All 4 stores with CS 3.7 have staff count <20.
+
+Statement 14: TRUE
+  - 14. There exists at least one store with transactions over 2500.
+  - Explanation: 1 store(s) have transactions >2500.
+
+Statement 15: TRUE
+  - 15. No store has transactions less than 1500.
+  - Explanation: All stores have transactions ≥1500.
+
+Statement 16: TRUE
+  - 16. Most stores have monthly sales between 90k and 170k.
+  - Explanation: 73.3% (11 of 15) of stores have sales between 90k and 170k.
+
+Statement 17: TRUE
+  - 17. All stores in the south region have staff count at least 12.
+  - Explanation: All 4 south stores have staff count ≥12.
+
+Statement 18: TRUE
+  - 18. All stores with staff count less than 15 have monthly sales less than 140k.
+  - Explanation: All 6 stores with staff count <15 have sales <140k.
+
+Statement 19: TRUE
+  - 19. No store has customer satisfaction below 3.5.
+  - Explanation: All stores have customer satisfaction ≥3.5.
+
+Statement 20: TRUE
+  - 20. All stores with staff count exactly 25 have monthly sales between 140k and 170k.
+  - Explanation: All 2 stores with staff count 25 have sales between 140k and 170k.

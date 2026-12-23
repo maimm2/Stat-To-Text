@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks have average speed less than or equal to 59.1 kph.
+  - Explanation: All 3 trucks satisfy avg_speed <= 59.1 kph.
+
+Statement 2: TRUE
+  - 2. All trucks have distance greater than 220 km.
+  - Explanation: All 3 trucks have distance > 220 km.
+
+Statement 3: TRUE
+  - 3. All vans have average speed greater than or equal to 49.1 kph.
+  - Explanation: All 6 vans satisfy avg_speed >= 49.1 kph.
+
+Statement 4: TRUE
+  - 4. All vans have fuel consumption less than or equal to 39.0 liters.
+  - Explanation: All 6 vans satisfy fuel_used <= 39.0 liters.
+
+Statement 5: TRUE
+  - 5. All buses have average speed less than or equal to 65.6 kph.
+  - Explanation: All 6 buses satisfy avg_speed <= 65.6 kph.
+
+Statement 6: TRUE
+  - 6. All buses have fuel consumption less than or equal to 50.8 liters.
+  - Explanation: All 6 buses satisfy fuel_used <= 50.8 liters.
+
+Statement 7: TRUE
+  - 7. All routes with weather rainy have delay less than or equal to 22 minutes.
+  - Explanation: All 0 rainy routes have delay <= 22 minutes.
+
+Statement 8: TRUE
+  - 8. All routes with weather windy have delay less than or equal to 25 minutes.
+  - Explanation: All 3 windy routes have delay <= 25 minutes.
+
+Statement 9: TRUE
+  - 9. All routes with weather clear have delay less than or equal to 29 minutes.
+  - Explanation: All 4 clear routes have delay <= 29 minutes.
+
+Statement 10: TRUE
+  - 10. All routes with weather cloudy have delay less than or equal to 29 minutes.
+  - Explanation: All 5 cloudy routes have delay <= 29 minutes.
+
+Statement 11: TRUE
+  - 11. All routes with distance greater than 200 km have fuel consumption less than or equal to 50.8 liters.
+  - Explanation: All 5 routes >200 km have fuel_used <= 50.8 liters.
+
+Statement 12: TRUE
+  - 12. All routes with distance greater than 200 km have average speed less than or equal to 65.6 kph.
+  - Explanation: All 5 routes >200 km have avg_speed <= 65.6 kph.
+
+Statement 13: TRUE
+  - 13. All routes with vehicle type van have distance greater than 90 km.
+  - Explanation: All 6 van routes have distance > 90 km.
+
+Statement 14: TRUE
+  - 14. All routes with vehicle type bus have distance greater than 80 km.
+  - Explanation: All 6 bus routes have distance > 80 km.
+
+Statement 15: TRUE
+  - 15. All routes with vehicle type truck have fuel consumption greater than or equal to 25.9 liters.
+  - Explanation: All 3 truck routes have fuel_used >= 25.9 liters.
+
+Statement 16: FALSE
+  - 16. There exists at least one route with weather rainy and delay greater than 20 minutes.
+  - Explanation: No rainy route has delay > 20 minutes.
+
+Statement 17: TRUE
+  - 17. No route has delay greater than 30 minutes.
+  - Explanation: Maximum delay is 29 minutes, which is <= 30.
+
+Statement 18: TRUE
+  - 18. Most routes have fuel consumption less than or equal to 50 liters.
+  - Explanation: 86.7% of routes have fuel_used <= 50 liters.
+
+Statement 19: TRUE
+  - 19. All routes with weather windy have average speed greater than or equal to 47.8 kph.
+  - Explanation: All 3 windy routes have avg_speed >= 47.8 kph.
+
+Statement 20: TRUE
+  - 20. All routes with vehicle type van have delay less than or equal to 29 minutes.
+  - Explanation: All 6 van routes have delay <= 29 minutes.

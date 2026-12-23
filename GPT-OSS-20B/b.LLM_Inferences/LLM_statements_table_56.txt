@@ -1,0 +1,164 @@
+analysisWe need 20 statements about the basketball player data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable from data. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Avoid redundancy. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 players. Data: player_id, position, age, games_played, minutes_per_game, points_per_game, assists_per_game, rebounds_per_game.
+
+We need 20 statements. Let's analyze data.
+
+List players:
+
+1 PL056001 center 23 64 24.8 24.4 7.7 10.8
+2 PL056002 forward 31 68 34.4 23.8 4.0 10.0
+3 PL056003 center 31 70 32.6 16.4 7.4 8.1
+4 PL056004 center 28 78 34.5 22.3 4.6 7.1
+5 PL056005 guard 34 65 30.2 16.4 6.1 8.0
+6 PL056006 center 32 78 35.6 13.3 4.1 11.0
+7 PL056007 forward 27 63 29.1 19.7 1.6 7.7
+8 PL056008 guard 27 78 29.4 21.3 1.9 10.0
+9 PL056009 center 28 62 28.7 15.4 1.4 7.1
+10 PL056010 center 34 64 34.6 11.9 3.3 8.8
+11 PL056011 center 32 63 32.6 12.4 2.0 7.0
+12 PL056012 forward 21 74 32.5 21.4 7.6 8.5
+13 PL056013 guard 26 75 28.6 22.0 7.2 8.1
+14 PL056014 center 33 62 25.9 12.7 6.3 3.5
+15 PL056015 forward 24 72 27.5 13.2 7.1 11.6
+
+We need statements about positions, ages, games played, minutes per game, points per game, assists, rebounds.
+
+Let's compute some aggregates.
+
+Positions: center: players 1,3,4,6,9,10,11,14 = 8 centers. forward: 2,7,12,15 = 4 forwards. guard: 5,8,13 = 3 guards.
+
+Age ranges: min age 21 (player 12). max age 34 (players 5,10). Actually 34 is max. Ages: 23,31,31,28,34,32,27,27,28,34,32,21,26,33,24. So ages 21-34.
+
+Games played: min 62 (player 9). max 78 (players 4,6,8,12). Many 70+.
+
+Minutes per game: min 24.8 (player 1). max 35.6 (player 6). Many 30-35.
+
+Points per game: min 11.9 (player 10). max 24.4 (player 1). Many 13-23.
+
+Assists per game: min 1.4 (player 9). max 7.7 (player 1). Many 1.6-7.6.
+
+Rebounds per game: min 3.5 (player 14). max 11.6 (player 15). Many 7-11.
+
+We need 20 statements. Let's craft them.
+
+Possible statements:
+
+1. All centers play at least 62 games. (Check: centers: 1 has 64, 3 70, 4 78, 6 78, 9 62, 10 64, 11 63, 14 62. Yes min 62. So true.)
+
+2. All forwards play at least 21 games. (Forwards: 2 68, 7 63, 12 74, 15 72. Yes.)
+
+3. All guards play at least 65 games. (Guards: 5 65, 8 78, 13 75. Yes min 65.)
+
+4. There exists at least one player with more than 35 minutes per game. (Player 6 has 35.6, yes.)
+
+5. There exists at least one player with fewer than 12 points per game. (Player 10 has 11.9, yes.)
+
+6. Most players have more than 7 rebounds per game. Count: rebounds >7: players 1(10.8),2(10.0),3(8.1),4(7.1),5(8.0),6(11.0),7(7.7),8(10.0),9(7.1),10(8.8),11(7.0),12(8.5),13(8.1),14(3.5),15(11.6). Actually 14 has 3.5 <7. So 14 players >7? Let's count: 1,2,3,4,5,6,7,8,9,10,11,12,13,15 = 14 out of 15. So majority >7. So statement: Most players have more than 7 rebounds per game.
+
+7. No player has more than 10 assists per game. (Check: max assists 7.7. So true.)
+
+8. If a player is a center, then they have at least 10.8 rebounds per game? Wait center 1 has 10.8, 3 has 8.1, 4 7.1, 6 11.0, 9 7.1, 10 8.8, 11 7.0, 14 3.5. Not all >=10.8. So false. Need correct.
+
+Maybe: If a player is a forward, then they have at least 13 points per game. Forwards: 2 23.8, 7 19.7, 12 21.4, 15 13.2. Yes all >=13. So statement: All forwards score at least 13 points per game.
+
+9. If a player is a guard, then they have at most 7 assists per game. Guards: 5 6.1, 8 1.9, 13 7.2. 7.2 >7. So false. Maybe: If a player is a guard, then they have at most 7.2 assists per game. But 7.2 is equal. So statement: All guards have 7.2 or fewer assists per game. True.
+
+10. If a player is a center, then they play at least 62 games. Already statement 1. But we can do conditional with minutes: If a player is a center, then they average at least 24.8 minutes per game. Centers: min minutes 24.8 (player 1). So true.
+
+11. If a player is a forward, then they play at least 63 games. Forwards: 2 68, 7 63, 12 74, 15 72. Yes.
+
+12. If a player is a guard, then they play at least 65 games. Guards: 5 65, 8 78, 13 75. Yes.
+
+13. No player has fewer than 21 games played. Minimum 62. So true.
+
+14. All players have at least 1.4 assists per game. Minimum assists 1.4 (player 9). So true.
+
+15. All players have at least 3.5 rebounds per game. Minimum rebounds 3.5 (player 14). So true.
+
+16. There exists at least one player with more than 30 points per game. Player 1 has 24.4, not >30. Actually max points 24.4. So false. Need correct: There exists at least one player with more than 20 points per game. Yes players 1 24.4, 2 23.8, 4 22.3, 8 21.3, 12 21.4, 13 22.0. So statement: There exists at least one player with more than 20 points per game.
+
+17. There exists at least one player with fewer than 4 assists per game. Many: player 7 1.6, 8 1.9, 9 1.4, 10 3.3, 11 2.0, 15 7.1? Actually 15 7.1 >4. So yes.
+
+18. Most players have fewer than 35 minutes per game. Count minutes <35: players 1 24.8, 2 34.4, 3 32.6, 4 34.5, 5 30.2, 6 35.6 (not <35), 7 29.1, 8 29.4, 9 28.7, 10 34.6, 11 32.6, 12 32.5, 13 28.6, 14 25.9, 15 27.5. So 14 out of 15 <35. So majority.
+
+19. No player has more than 35 minutes per game? Actually player 6 has 35.6 >35. So false. But we can say: No player has more than 36 minutes per game. 35.6 <36. So true.
+
+20. All players have at least 1.4 rebounds per game? Minimum rebounds 3.5. So true.
+
+But we need 20 statements. Let's list them.
+
+We must ensure no redundancy. Some statements may overlap but okay.
+
+Let's craft final 20 statements:
+
+1. All centers play at least 62 games. (true)
+2. All forwards play at least 21 games. (true)
+3. All guards play at least 65 games. (true)
+4. There exists at least one player who averages more than 35 minutes per game. (player 6)
+5. There exists at least one player who averages fewer than 12 points per game. (player 10)
+6. Most players average more than 7 rebounds per game. (14/15)
+7. No player averages more than 10 assists per game. (max 7.7)
+8. All forwards score at least 13 points per game. (true)
+9. All guards have 7.2 or fewer assists per game. (true)
+10. If a player is a center, then they average at least 24.8 minutes per game. (true)
+11. If a player is a forward, then they play at least 63 games. (true)
+12. If a player is a guard, then they play at least 65 games. (true)
+13. No player plays fewer than 62 games. (true)
+14. All players average at least 1.4 assists per game. (true)
+15. All players average at least 3.5 rebounds per game. (true)
+16. There exists at least one player who averages more than 20 points per game. (true)
+17. There exists at least one player who averages fewer than 4 assists per game. (true)
+18. Most players average fewer than 35 minutes per game. (true)
+19. No player averages more than 36 minutes per game. (true)
+20. All players average at least 3.5 rebounds per game. Wait duplicate of 15. Need different. Maybe: All players have at least 21 games played? Actually min 62. So statement: All players have at least 21 games played. But that's trivial. Maybe: All players have at least 24.8 minutes per game? No min 24.8. So statement: All players have at least 24.8 minutes per game. True. But that's same as statement 10? Actually 10 is conditional for centers. So 20 can be: All players have at least 24.8 minutes per game. That is true because min minutes 24.8. Good.
+
+But we need 20 unique statements. Let's list them clearly.
+
+Check duplicates: 15 and 20 both about rebounds? 15 about rebounds, 20 about minutes. So fine.
+
+Let's verify each statement against data.
+
+1. All centers play at least 62 games. Centers: 1 64,3 70,4 78,6 78,9 62,10 64,11 63,14 62. Yes.
+
+2. All forwards play at least 21 games. Forwards: 2 68,7 63,12 74,15 72. Yes.
+
+3. All guards play at least 65 games. Guards: 5 65,8 78,13 75. Yes.
+
+4. There exists at least one player who averages more than 35 minutes per game. Player 6 35.6. Yes.
+
+5. There exists at least one player who averages fewer than 12 points per game. Player 10 11.9. Yes.
+
+6. Most players average more than 7 rebounds per game. Count >7: 1,2,3,4,5,6,7,8,9,10,11,12,13,15 = 14. Yes majority.
+
+7. No player averages more than 10 assists per game. Max 7.7. Yes.
+
+8. All forwards score at least 13 points per game. Forwards: 2 23.8,7 19.7,12 21.4,15 13.2. Yes.
+
+9. All guards have 7.2 or fewer assists per game. Guards: 5 6.1,8 1.9,13 7.2. Yes.
+
+10. If a player is a center, then they average at least 24.8 minutes per game. Centers min 24.8. Yes.
+
+11. If a player is a forward, then they play at least 63 games. Forwards min 63. Yes.
+
+12. If a player is a guard, then they play at least 65 games. Guards min 65. Yes.
+
+13. No player plays fewer than 62 games. Min 62. Yes.
+
+14. All players average at least 1.4 assists per game. Min 1.4. Yes.
+
+15. All players average at least 3.5 rebounds per game. Min 3.5. Yes.
+
+16. There exists at least one player who averages more than 20 points per game. Yes.
+
+17. There exists at least one player who averages fewer than 4 assists per game. Yes.
+
+18. Most players average fewer than 35 minutes per game. Count <35: 14/15. Yes.
+
+19. No player averages more than 36 minutes per game. Max 35.6. Yes.
+
+20. All players average at least 24.8 minutes per game. Min 24.8. Yes.
+
+All statements are factual. Ensure no redundancy: 1 and 10 are different (one universal for centers, one conditional). 20 duplicates 10? 10 is conditional for centers, 20 is universal. So fine.
+
+Now produce JSON with "statements": [list]. Ensure 20 statements. Use natural language. No markdown. Output only JSON.assistantfinal{"statements":["All centers play at least 62 games.","All forwards play at least 21 games.","All guards play at least 65 games.","There exists at least one player who averages more than 35 minutes per game.","There exists at least one player who averages fewer than 12 points per game.","Most players average more than 7 rebounds per game.","No player averages more than 10 assists per game.","All forwards score at least 13 points per game.","All guards have 7.2 or fewer assists per game.","If a player is a center, then they average at least 24.8 minutes per game.","If a player is a forward, then they play at least 63 games.","If a player is a guard, then they play at least 65 games.","No player plays fewer than 62 games.","All players average at least 1.4 assists per game.","All players average at least 3.5 rebounds per game.","There exists at least one player who averages more than 20 points per game.","There exists at least one player who averages fewer than 4 assists per game.","Most players average fewer than 35 minutes per game.","No player averages more than 36 minutes per game.","All players average at least 24.8 minutes per game."]}

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All cable internet households have vehicle count no greater than 3.
+  - Explanation: All 5 cable households have ≤3 vehicles.
+
+Statement 2: TRUE
+  - 2. There exists at least one suburban household with utility cost below 100.
+  - Explanation: Found 1 matching household(s).
+
+Statement 3: TRUE
+  - 3. Most households have monthly income exceeding $5,000.
+  - Explanation: 13/15 households exceed $5k.
+
+Statement 4: TRUE
+  - 4. No urban household uses DSL internet.
+  - Explanation: No urban household uses DSL.
+
+Statement 5: TRUE
+  - 5. If household size is 1, then rent is at least $1.8k.
+  - Explanation: All 2 size‑1 households have rent ≥1.8k.
+
+Statement 6: FALSE
+  - 6. If rent exceeds $2.5k, the household is in a rural region.
+  - Explanation: 1 households with rent >2.5k are not rural (regions: ['suburban']).
+
+Statement 7: TRUE
+  - 7. If internet type is satellite, then utility cost does not exceed $226.6k.
+  - Explanation: All 6 satellite households have utility ≤226.6k.
+
+Statement 8: TRUE
+  - 8. All households with monthly income of $10k or more have rent of $2.8k or less.
+  - Explanation: All 2 high‑income households have rent ≤2.8k.
+
+Statement 9: TRUE
+  - 9. All suburban households have internet type fiber or satellite.
+  - Explanation: All 3 suburban households use fiber or satellite.
+
+Statement 10: TRUE
+  - 10. There exists at least one rural household with zero vehicles.
+  - Explanation: Found 3 matching household(s).
+
+Statement 11: TRUE
+  - 11. There exists at least one urban household with three vehicles.
+  - Explanation: Found 2 matching household(s).
+
+Statement 12: TRUE
+  - 12. Most households have utility cost greater than $120,000.
+  - Explanation: 11/15 households have utility >120k.
+
+Statement 13: TRUE
+  - 13. No fiber internet household has rent less than $1.3k.
+  - Explanation: All 3 fiber households have rent ≥1.3k.
+
+Statement 14: TRUE
+  - 14. If household size is 6, then monthly income does not exceed $9.3k.
+  - Explanation: All 4 size‑6 households have income ≤9.3k.
+
+Statement 15: TRUE
+  - 15. If a household has no vehicles, its rent is at least $1.7k.
+  - Explanation: All 5 zero‑vehicle households have rent ≥1.7k.
+
+Statement 16: TRUE
+  - 16. All urban households use cable, fiber, or satellite internet.
+  - Explanation: All 5 urban households use allowed internet types.
+
+Statement 17: TRUE
+  - 17. There exists a household with utility cost of $90.2k.
+  - Explanation: Found 1 matching household(s).
+
+Statement 18: TRUE
+  - 18. If monthly income exceeds $11k, the rent is $2.1k or less.
+  - Explanation: All 1 high‑income households have rent ≤2.1k.
+
+Statement 19: TRUE
+  - 19. All households paying $2.2k rent have either cable or satellite internet.
+  - Explanation: All 3 households with rent 2.2k have allowed internet types.
+
+Statement 20: TRUE
+  - 20. The household with the highest utility cost is a rural household that uses satellite internet.
+  - Explanation: Highest utility cost 226.6k belongs to 1 household(s) that are rural and satellite.

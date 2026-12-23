@@ -1,0 +1,20 @@
+1. All households in the table have a monthly income of at least 2.8k.
+2. There exists at least one household in the table with a vehicle count of 0.
+3. Most households in the table have a household size of 3 or more.
+4. No households in the table have a monthly income of less than 2.8k and a vehicle count of 0.
+5. If a household has a monthly income of at least 9.9k, then it has a vehicle count of at least 1.
+6. All households in the table with a monthly income of at least 9.9k have a vehicle count of at least 1.
+7. There exists at least one household in the table with a monthly income of at least 9.9k and a vehicle count of 0.
+8. Most households in the table have a monthly income of at least 4.0k.
+9. If a household has a monthly income of at least 4.0k, then it has a vehicle count of at least 1.
+10. All households in the table with a monthly income of at least 4.0k have a vehicle count of at least 1.
+11. There exists at least one household in the table with a monthly income of less than 4.0k and a vehicle count of 0.
+12. No households in the table have a monthly income of at least 11.2k and a vehicle count of 0.
+13. If a household has a monthly income of at least 11.2k, then it has a vehicle count of at least 1.
+14. All households in the table with a monthly income of at least 11.2k have a vehicle count of at least 1.
+15. There exists at least one household in the table with a monthly income of less than 11.2k and a vehicle count of 0.
+16. Most households in the table have a vehicle count of at least 1.
+17. If a household has a vehicle count of 0, then it has a monthly income of less than 4.0k.
+18. All households in the table with a vehicle count of 0 have a monthly income of less than 4.0k.
+19. There exists at least one household in the table with a vehicle count of at least 1 and a monthly income of at least 4.0k.
+20. No households in the table have a vehicle count of 0 and a monthly income of at least 4.0k.

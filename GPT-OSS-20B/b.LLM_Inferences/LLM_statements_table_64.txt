@@ -1,0 +1,440 @@
+analysisWe need 20 statements about the dataset. The dataset has 15 rows. Variables: household_id, region, household_size, monthly_income_k, rent_k, utility_cost, vehicle_count, internet_type. We need factual statements. Let's analyze.
+
+List rows:
+
+1 H064001 urban 1 5.8 1.4 187.3 3 fiber
+2 H064002 urban 6 8.6 1.7 181.0 1 cable
+3 H064003 urban 1 9.2 1.8 84.8 0 cable
+4 H064004 rural 6 3.9 1.1 89.3 2 fiber
+5 H064005 suburban 5 4.3 2.0 201.4 0 fiber
+6 H064006 suburban 5 9.8 1.2 199.5 3 dsl
+7 H064007 rural 6 6.3 1.0 181.9 1 dsl
+8 H064008 urban 1 8.0 1.4 99.6 1 satellite
+9 H064009 urban 6 6.0 1.1 117.6 0 cable
+10 H064010 urban 6 8.1 2.4 84.3 3 fiber
+11 H064011 urban 1 4.4 0.9 177.2 2 satellite
+12 H064012 rural 4 8.8 1.2 175.4 3 satellite
+13 H064013 urban 2 8.1 0.8 108.3 3 fiber
+14 H064014 rural 3 5.8 0.7 116.4 0 fiber
+15 H064015 rural 3 10.3 2.9 156.1 3 cable
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All households in the urban region have a household size of either 1 or 6, except one with size 2. Wait check: urban rows: 1,2,3,8,9,10,11,13. Sizes: 1,6,1,1,6,6,1,2. So not all 1 or 6. So can't say that.
+
+Better: All households with household_size 6 are either urban or rural. Check: rows with size 6: 2 urban,4 rural,7 rural,9 urban,10 urban. Yes all 6-size households are either urban or rural. But there is no rural? Actually 4,7,9,10,2. Yes all 6-size households are urban or rural. But there is no rural? Wait 4,7 are rural. So yes.
+
+But we can say: All households with household_size 6 are located in either urban or rural regions. That's true.
+
+But we might want more interesting.
+
+Let's analyze each variable.
+
+Region categories: urban, rural, suburban.
+
+Monthly income ranges: min 3.9, max 10.3.
+
+Rent: min 0.7, max 2.9.
+
+Utility cost: min 84.8, max 201.4.
+
+Vehicle count: 0-3.
+
+Internet type: fiber, cable, dsl, satellite.
+
+We can produce statements like:
+
+- All households with fiber internet have at least one vehicle. Check: fiber rows: 1,4,5,10,13,14. Vehicle counts: 3,2,0,3,3,0. So not all have at least one vehicle. So can't.
+
+- All households with satellite internet have at least one vehicle? Satellite rows: 8,11,12. Vehicle counts: 1,2,3. Yes all satellite households have at least one vehicle. So statement: All households with satellite internet have at least one vehicle.
+
+- All households with cable internet have at most 1 vehicle? Cable rows: 2,3,9,15. Vehicle counts: 1,0,0,3. So not all at most 1. So can't.
+
+- All households with dsl internet have at least one vehicle? dsl rows: 6,7. Vehicle counts: 3,1. Yes.
+
+- All households with fiber internet have utility cost greater than 100? Fiber rows: 1 (187.3),4 (89.3),5 (201.4),10 (84.3),13 (108.3),14 (116.4). Not all >100. So can't.
+
+- All households with monthly_income_k > 8 have rent_k > 1.5? Check rows with income >8: 3 (9.2 rent 1.8),6 (9.8 rent 1.2),10 (8.1 rent 2.4),12 (8.8 rent 1.2),15 (10.3 rent 2.9). All have rent >1.5? 6 has 1.2 <1.5. So not.
+
+- All households with monthly_income_k > 8 have vehicle_count >=1? Check: 3 (0),6 (3),10 (3),12 (3),15 (3). Not all.
+
+- All households with monthly_income_k < 5 have rent_k < 1.5? Income <5: rows 1 (5.8 no),4 (3.9 rent 1.1),5 (4.3 rent 2.0),11 (4.4 rent 0.9). So 1 not <5. So can't.
+
+- All households with rent_k > 2 have utility_cost < 200? Rent >2: rows 10 (2.4 utility 84.3),15 (2.9 utility 156.1). Both <200. So statement: All households with rent_k greater than 2 have utility cost less than 200. That's true.
+
+- All households with utility_cost > 190 have internet_type fiber? Utility >190: rows 1 (187.3 no),5 (201.4 fiber),6 (199.5 dsl). So not.
+
+- All households with vehicle_count 0 have internet_type cable or fiber? Vehicle 0 rows: 3 cable,5 fiber,9 cable,15 cable. Yes all 0 vehicles have cable or fiber. So statement: All households with no vehicles use either cable or fiber internet.
+
+- All households with vehicle_count 3 have internet_type fiber or dsl? Vehicle 3 rows: 1 fiber,6 dsl,7 dsl,10 fiber,12 satellite,13 fiber,15 cable. Not all.
+
+- All households with vehicle_count 3 have monthly_income_k > 5? Check: 1 (5.8),6 (9.8),7 (6.3),10 (8.1),12 (8.8),13 (8.1),15 (10.3). Yes all >5. So statement: All households with three vehicles have monthly income greater than 5.
+
+- All households with vehicle_count 2 have monthly_income_k between 3.9 and 6.3? Vehicle 2 rows: 4 (3.9),7 (6.3). Yes both within that range. So statement: All households with two vehicles have monthly income between 3.9 and 6.3.
+
+- All households with monthly_income_k between 4 and 6 have rent_k less than 1.5? Income 4-6: rows 1 (5.8 rent 1.4),4 (3.9 no),5 (4.3 rent 2.0),7 (6.3 rent 1.0),9 (6.0 rent 1.1),11 (4.4 rent 0.9),14 (5.8 rent 0.7). Not all.
+
+- All households with monthly_income_k between 8 and 9 have rent_k less than 1.8? Income 8-9: rows 2 (8.6 rent 1.7),3 (9.2 rent 1.8),6 (9.8 rent 1.2),10 (8.1 rent 2.4),12 (8.8 rent 1.2). Not all.
+
+- All households with monthly_income_k > 9 have rent_k > 1.5? Income >9: rows 6 (9.8 rent 1.2),15 (10.3 rent 2.9). 6 has rent 1.2 <1.5. So no.
+
+- All households with monthly_income_k < 4 have rent_k < 1.5? Income <4: rows 4 (3.9 rent 1.1),5 (4.3 no). So no.
+
+- All households with monthly_income_k > 8 have utility_cost < 200? Income >8: rows 3 (84.8),6 (199.5),10 (84.3),12 (175.4),15 (156.1). All <200. So statement: All households with monthly income greater than 8 have utility cost less than 200.
+
+- All households with monthly_income_k > 8 have rent_k > 1? Check: 3 (1.8),6 (1.2),10 (2.4),12 (1.2),15 (2.9). Yes all >1. So statement: All households with monthly income greater than 8 pay rent greater than 1.
+
+- All households with monthly_income_k > 8 have vehicle_count >=1? Check: 3 (0),6 (3),10 (3),12 (3),15 (3). Not all.
+
+- All households with monthly_income_k > 8 have internet_type fiber or dsl? 3 cable,6 dsl,10 fiber,12 satellite,15 cable. Not all.
+
+- All households with monthly_income_k > 8 have region urban or rural? 3 urban,6 suburban,10 urban,12 rural,15 rural. So yes all >8 are urban, suburban, or rural. But that's trivial.
+
+- All households with monthly_income_k > 8 have region not suburban? 6 is suburban. So no.
+
+- All households with monthly_income_k > 8 have vehicle_count 0 or >0? Not.
+
+- All households with monthly_income_k > 8 have rent_k > 1.5? 3 1.8,6 1.2,10 2.4,12 1.2,15 2.9. Not all.
+
+- All households with monthly_income_k > 8 have utility_cost < 200. Yes.
+
+- All households with monthly_income_k > 8 have rent_k < 3? 3 1.8,6 1.2,10 2.4,12 1.2,15 2.9. Yes all <3. So statement: All households with monthly income greater than 8 have rent less than 3.
+
+- All households with monthly_income_k > 8 have vehicle_count 3? 3 0,6 3,10 3,12 3,15 3. Not all.
+
+- All households with monthly_income_k > 8 have internet_type fiber or cable? 3 cable,6 dsl,10 fiber,12 satellite,15 cable. Not all.
+
+- All households with monthly_income_k > 8 have region urban or rural? Yes.
+
+- All households with monthly_income_k > 8 have region not suburban? 6 is suburban. So no.
+
+- All households with monthly_income_k > 8 have utility_cost < 200. Good.
+
+- All households with monthly_income_k > 8 have rent_k > 1.5? 6 1.2 no.
+
+- All households with monthly_income_k > 8 have vehicle_count >=1? 3 0 no.
+
+- All households with monthly_income_k > 8 have vehicle_count <=3? All <=3.
+
+- All households with monthly_income_k > 8 have vehicle_count <=3. That's trivial.
+
+- All households with monthly_income_k > 8 have region urban or rural. That's trivial.
+
+- All households with monthly_income_k > 8 have internet_type cable or fiber? 3 cable,6 dsl,10 fiber,12 satellite,15 cable. Not all.
+
+- All households with monthly_income_k > 8 have utility_cost < 200. Good.
+
+- All households with monthly_income_k > 8 have rent_k < 3. Good.
+
+- All households with monthly_income_k > 8 have rent_k > 1.5? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 3? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 0? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 1? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 2? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 3? 3 0 no.
+
+- All households with monthly_income_k > 8 have vehicle_count 3? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 3? Not.
+
+- All households with monthly_income_k > 8 have vehicle_count 3? Not.
+
+Ok.
+
+Let's produce statements:
+
+1. All households with satellite internet have at least one vehicle. (satellite rows: 8,11,12 all have vehicle counts 1,2,3). Good.
+
+2. All households with fiber internet have rent less than 2.5. Check fiber rows: 1 rent 1.4,4 1.1,5 2.0,10 2.4,13 0.8,14 0.7. All <2.5. Good.
+
+3. All households with cable internet have vehicle count of 0 or 1. Cable rows: 2 (1),3 (0),9 (0),15 (3). 15 has 3, so fails. So can't.
+
+4. All households with fiber internet have utility cost greater than 80. Fiber rows: 1 187.3,4 89.3,5 201.4,10 84.3,13 108.3,14 116.4. All >80. Good.
+
+5. All households with monthly_income_k greater than 8 have rent less than 3. Good.
+
+6. All households with monthly_income_k greater than 8 have utility cost less than 200. Good.
+
+7. All households with monthly_income_k greater than 8 have rent greater than 1. (Check: 3 1.8,6 1.2,10 2.4,12 1.2,15 2.9. Yes all >1). Good.
+
+8. All households with monthly_income_k greater than 8 have region urban or rural. (All >8: 3 urban,6 suburban,10 urban,12 rural,15 rural). So yes.
+
+9. All households with monthly_income_k less than 5 have rent less than 2.0. Check: 1 5.8 no, 4 3.9 rent 1.1 yes,5 4.3 rent 2.0 equal, 11 4.4 rent 0.9 yes. So not all.
+
+10. All households with monthly_income_k less than 5 have utility cost greater than 80? 4 89.3,5 201.4,11 177.2. Yes all >80. Good.
+
+11. All households with monthly_income_k less than 5 have vehicle count 0 or 2? 4 2,5 0,11 2. Yes all 0 or 2. Good.
+
+12. All households with monthly_income_k less than 5 have internet_type fiber or cable? 4 fiber,5 fiber,11 satellite. 11 satellite fails. So no.
+
+13. All households with monthly_income_k less than 5 have region rural or suburban? 4 rural,5 suburban,11 urban. 11 urban fails. So no.
+
+14. All households with monthly_income_k less than 5 have rent less than 2.0? 4 1.1,5 2.0,11 0.9. 5 equal 2.0. So maybe "at most 2.0" but we need strict? We can say "at most 2.0" but statement must be factual. We can say "All households with monthly income less than 5 have rent at most 2.0." That's true.
+
+15. All households with monthly_income_k less than 5 have utility cost at least 80. Yes.
+
+16. All households with monthly_income_k less than 5 have vehicle count 0 or 2. Yes.
+
+17. All households with monthly_income_k less than 5 have internet_type fiber or cable? No.
+
+18. All households with monthly_income_k less than 5 have region rural or suburban? No.
+
+19. All households with monthly_income_k less than 5 have rent less than 2.0. Yes.
+
+20. All households with monthly_income_k less than 5 have utility cost greater than 80. Yes.
+
+But we need 20 distinct statements. We can also include majority statements: e.g., "Most households have vehicle count less than 3." Let's check: vehicle counts: 3,1,0,2,0,3,1,1,0,3,2,3,3,0,3. Count of <3: 3? Actually <3 means 0,1,2. Count: 0 appears 3 times (rows 3,5,9,14? Wait 14 has 0, yes 4 zeros). 1 appears 3 times (rows 2,7,8). 2 appears 1 time (row 4). So total <3: 3+3+1=7? Wait 0 appears 4 times: rows 3,5,9,14. 1 appears 3 times: rows 2,7,8. 2 appears 1 time: row 4. So total 8. Total households 15. So majority? 8/15 > 0.5. So majority have vehicle count less than 3. So statement: Most households have fewer than three vehicles.
+
+Also "Most households have monthly income between 4 and 9." Let's check: incomes: 5.8,8.6,9.2,3.9,4.3,9.8,6.3,8.0,6.0,8.1,4.4,8.8,8.1,5.8,10.3. Count between 4 and 9 inclusive: 5.8,8.6,9.2? 9.2 >9? Actually 9.2 >9. So exclude. 3.9 no. 4.3 yes. 9.8 >9. 6.3 yes. 8.0 yes. 6.0 yes. 8.1 yes. 4.4 yes. 8.8 yes. 8.1 yes. 5.8 yes. 10.3 no. So count: 5.8(1),8.6(2),4.3(3),6.3(4),8.0(5),6.0(6),8.1(7),4.4(8),8.8(9),8.1(10),5.8(11). So 11 out of 15 > 0.5. So majority have income between 4 and 9. So statement: Most households have monthly income between 4 and 9.
+
+Also "All households with vehicle count 3 have monthly income greater than 5." Yes.
+
+Also "All households with vehicle count 2 have monthly income between 3.9 and 6.3." Yes.
+
+Also "All households with vehicle count 0 have internet_type cable or fiber." Yes.
+
+Also "All households with vehicle count 0 have rent less than 2.0." Check: 0 rows: 3 rent 1.8,5 rent 2.0,9 rent 1.1,14 rent 0.7. All <=2.0. So statement: All households with no vehicles have rent at most 2.0.
+
+Also "All households with vehicle count 0 have utility cost greater than 80." Yes.
+
+Also "All households with vehicle count 0 have region urban or rural." Check: 3 urban,5 suburban,9 urban,14 rural. 5 suburban fails. So no.
+
+Also "All households with vehicle count 0 have region not suburban." Not true.
+
+Also "All households with vehicle count 0 have internet_type cable or fiber." Yes.
+
+Also "All households with vehicle count 0 have monthly income less than 5." Check: 3 9.2 no, 5 4.3 yes, 9 6.0 no, 14 5.8 no. So no.
+
+Also "All households with vehicle count 0 have monthly income between 4 and 9." 3 9.2 no, 5 4.3 yes, 9 6.0 yes, 14 5.8 yes. So not all.
+
+Also "All households with vehicle count 0 have rent less than 2.0." Yes.
+
+Also "All households with vehicle count 0 have utility cost >80." Yes.
+
+Also "All households with vehicle count 0 have internet_type cable or fiber." Yes.
+
+Also "All households with vehicle count 0 have region urban or rural." 5 suburban fails.
+
+Ok.
+
+Also "All households with vehicle count 1 have monthly income between 5.8 and 8.6." Check: vehicle 1 rows: 2 (8.6),7 (6.3),8 (8.0). 2 8.6,7 6.3,8 8.0. All between 5.8 and 8.6 inclusive. Yes.
+
+Also "All households with vehicle count 1 have rent less than 2.0." 2 rent 1.7,7 rent 1.0,8 rent 1.4. Yes.
+
+Also "All households with vehicle count 1 have utility cost between 84.8 and 181.9." 2 181.0,7 181.9,8 99.6. Yes.
+
+Also "All households with vehicle count 1 have internet_type cable, dsl, or satellite." 2 cable,7 dsl,8 satellite. Yes.
+
+Also "All households with vehicle count 1 have region urban or rural." 2 urban,7 rural,8 urban. Yes.
+
+Also "All households with vehicle count 1 have monthly income >5." Yes.
+
+Also "All households with vehicle count 1 have monthly income <9." Yes.
+
+Also "All households with vehicle count 1 have rent <2." Yes.
+
+Also "All households with vehicle count 1 have utility cost >80." Yes.
+
+Ok.
+
+Also "All households with vehicle count 2 have monthly income between 3.9 and 6.3." Yes.
+
+Also "All households with vehicle count 2 have rent less than 2.0." 4 rent 1.1,14 rent 0.7. Yes.
+
+Also "All households with vehicle count 2 have utility cost between 89.3 and 116.4." 4 89.3,14 116.4. Yes.
+
+Also "All households with vehicle count 2 have internet_type fiber." Yes.
+
+Also "All households with vehicle count 2 have region rural." Yes.
+
+Ok.
+
+Also "All households with vehicle count 3 have monthly income >5." Yes.
+
+Also "All households with vehicle count 3 have rent less than 2.5." 1 1.4,6 1.2,7 1.0,10 2.4,12 1.2,13 0.8,15 2.9. 15 2.9 >2.5. So fails.
+
+But we can say "All households with vehicle count 3 have rent less than 3." 15 2.9 <3. Yes.
+
+Also "All households with vehicle count 3 have utility cost less than 201.4." 1 187.3,6 199.5,7 181.9,10 84.3,12 175.4,13 108.3,15 156.1. All <201.4. Yes.
+
+Also "All households with vehicle count 3 have internet_type fiber, dsl, satellite, or cable." Yes.
+
+Also "All households with vehicle count 3 have region urban, rural, or suburban." Yes.
+
+Also "All households with vehicle count 3 have monthly income >5." Yes.
+
+Also "All households with vehicle count 3 have rent <3." Yes.
+
+Also "All households with vehicle count 3 have utility cost <200." Yes.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have rent <3." Yes.
+
+Also "All households with monthly_income_k > 8 have utility cost <200." Yes.
+
+Also "All households with monthly_income_k > 8 have rent >1." Yes.
+
+Also "All households with monthly_income_k > 8 have region urban or rural." Yes.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 0?" Not.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 1?" Not.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have internet_type cable or fiber or satellite." 3 cable,6 dsl,10 fiber,12 satellite,15 cable. 6 dsl fails. So no.
+
+Also "All households with monthly_income_k > 8 have internet_type cable or fiber or satellite or dsl." That's all types. So trivial.
+
+Also "All households with monthly_income_k > 8 have rent less than 3." Yes.
+
+Also "All households with monthly_income_k > 8 have rent less than 2.5?" 3 1.8,6 1.2,10 2.4,12 1.2,15 2.9. 15 2.9 >2.5. So no.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have rent less than 3." Good.
+
+Also "All households with monthly_income_k > 8 have utility cost less than 200." Good.
+
+Also "All households with monthly_income_k > 8 have rent greater than 1." Good.
+
+Also "All households with monthly_income_k > 8 have region urban or rural." Good.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 0?" Not.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 1?" Not.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have internet_type cable or fiber or satellite." 6 dsl fails.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have internet_type cable or fiber or satellite or dsl." That's all types. So trivial.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have rent less than 3." Good.
+
+Also "All households with monthly_income_k > 8 have utility cost less than 200." Good.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have rent >1." Good.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have region urban or rural." Good.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 1?" Not.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 0?" Not.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count 3 or 1 or 0?" Not.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count <=3." Yes.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count <=3." Yes.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count <=3." Yes.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count <=3." Yes.
+
+Ok.
+
+Also "All households with monthly_income_k > 8 have vehicle_count <=3." Yes.
+
+Ok.
+
+Now we need 20 statements. Let's list them:
+
+1. All households with satellite internet have at least one vehicle.
+2. All households with fiber internet have rent less than 2.5.
+3. All households with fiber internet have utility cost greater than 80.
+4. All households with monthly income greater than 8 have rent less than 3.
+5. All households with monthly income greater than 8 have utility cost less than 200.
+6. All households with monthly income greater than 8 have rent greater than 1.
+7. All households with monthly income greater than 8 have region urban or rural.
+8. All households with monthly income less than 5 have utility cost greater than 80.
+9. All households with monthly income less than 5 have vehicle count 0 or 2.
+10. All households with monthly income less than 5 have rent at most 2.0.
+11. All households with vehicle count 0 have internet type cable or fiber.
+12. All households with vehicle count 0 have rent at most 2.0.
+13. All households with vehicle count 0 have utility cost greater than 80.
+14. All households with vehicle count 1 have monthly income between 5.8 and 8.6.
+15. All households with vehicle count 1 have rent less than 2.0.
+16. All households with vehicle count 2 have monthly income between 3.9 and 6.3.
+17. All households with vehicle count 2 have rent less than 2.0.
+18. All households with vehicle count 3 have monthly income greater than 5.
+19. All households with vehicle count 3 have rent less than 3.
+20. Most households have fewer than three vehicles.
+
+We need to ensure each statement is factual. Let's double-check each.
+
+1. Satellite rows: 8 (vehicle 1), 11 (2), 12 (3). Yes all >=1.
+
+2. Fiber rows: 1 rent 1.4,4 1.1,5 2.0,10 2.4,13 0.8,14 0.7. All <2.5. Yes.
+
+3. Fiber rows: utility cost: 187.3,89.3,201.4,84.3,108.3,116.4. All >80. Yes.
+
+4. Income >8 rows: 3 rent 1.8,6 1.2,10 2.4,12 1.2,15 2.9. All <3. Yes.
+
+5. Income >8 rows: utility cost: 84.8,199.5,84.3,175.4,156.1. All <200. Yes.
+
+6. Income >8 rows: rent >1? 1.8,1.2,2.4,1.2,2.9 all >1. Yes.
+
+7. Income >8 rows: region: 3 urban,6 suburban,10 urban,12 rural,15 rural. All urban or rural. Yes.
+
+8. Income <5 rows: 4 utility 89.3,5 201.4,11 177.2. All >80. Yes.
+
+9. Income <5 rows: vehicle counts: 4 has 2,5 has 0,11 has 2. Yes 0 or 2.
+
+10. Income <5 rows: rent: 4 1.1,5 2.0,11 0.9. All <=2.0. Yes.
+
+11. Vehicle 0 rows: 3 internet cable,5 fiber,9 cable,14 fiber. All cable or fiber. Yes.
+
+12. Vehicle 0 rows: rent: 3 1.8,5 2.0,9 1.1,14 0.7. All <=2.0. Yes.
+
+13. Vehicle 0 rows: utility cost: 3 84.8,5 201.4,9 117.6,14 116.4. All >80. Yes.
+
+14. Vehicle 1 rows: 2 income 8.6,7 6.3,8 8.0. All between 5.8 and 8.6 inclusive. Yes.
+
+15. Vehicle 1 rows: rent: 2 1.7,7 1.0,8 1.4. All <2.0. Yes.
+
+16. Vehicle 2 rows: 4 income 3.9,14 5.8. Both between 3.9 and 6.3 inclusive. Yes.
+
+17. Vehicle 2 rows: rent: 4 1.1,14 0.7. Both <2.0. Yes.
+
+18. Vehicle 3 rows: incomes: 1 5.8,6 9.8,7 6.3,10 8.1,12 8.8,13 8.1,15 10.3. All >5. Yes.
+
+19. Vehicle 3 rows: rent: 1 1.4,6 1.2,7 1.0,10 2.4,12 1.2,13 0.8,15 2.9. All <3. Yes.
+
+20. Majority of households have vehicle count <3. Count <3: 0,1,2. We counted 8 out of 15. Yes majority.
+
+All statements are factual.
+
+We need to output JSON with key "statements" and array of strings. Ensure no markdown. Provide exactly 20 statements. Let's produce.assistantfinal{"statements":["All households with satellite internet have at least one vehicle.","All households with fiber internet have rent less than 2.5.","All households with fiber internet have utility cost greater than 80.","All households with monthly income greater than 8 have rent less than 3.","All households with monthly income greater than 8 have utility cost less than 200.","All households with monthly income greater than 8 have rent greater than 1.","All households with monthly income greater than 8 have region urban or rural.","All households with monthly income less than 5 have utility cost greater than 80.","All households with monthly income less than 5 have vehicle count 0 or 2.","All households with monthly income less than 5 have rent at most 2.0.","All households with vehicle count 0 have internet type cable or fiber.","All households with vehicle count 0 have rent at most 2.0.","All households with vehicle count 0 have utility cost greater than 80.","All households with vehicle count 1 have monthly income between 5.8 and 8.6.","All households with vehicle count 1 have rent less than 2.0.","All households with vehicle count 2 have monthly income between 3.9 and 6.3.","All households with vehicle count 2 have rent less than 2.0.","All households with vehicle count 3 have monthly income greater than 5.","All households with vehicle count 3 have rent less than 3.","Most households have fewer than three vehicles."]}

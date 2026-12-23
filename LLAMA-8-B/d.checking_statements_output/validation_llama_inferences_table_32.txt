@@ -1,0 +1,35 @@
+
+Statement 1: TRUE
+  - 1. All stores in the table are located in one of the following regions: west, south, north, or east.
+  - Explanation: All stores are located in one of the following regions: west, south, north, or east.
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the table with monthly sales of $146.9.
+  - Explanation: There exists at least one store with monthly sales of $146.9.
+
+Statement 3: FALSE
+  - 3. For all stores in the table, if the region is west, then the average basket size is greater than 50.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'west', 'avg_basket_size': 49.8}].
+
+Statement 4: TRUE
+  - 4. Most stores in the table have a staff count of 15 or more.
+  - Explanation: Most stores have a staff count of 15 or more.
+
+Statement 5: FALSE
+  - 5. No stores in the table have a customer satisfaction rating of 5.0.
+  - Explanation: There exists a store with a customer satisfaction rating of 5.0.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_32.py", line 504, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_32.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_32.py", line 498, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_32.py", line 139, in stmt_6
+    preview = viol[["region", "monthly_sales_k"]].to_dict(orientation="records")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: DataFrame.to_dict() got an unexpected keyword argument 'orientation'

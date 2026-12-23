@@ -1,0 +1,164 @@
+analysisWe need 20 statements about the dataset. The dataset is about routes: route_id, vehicle_type, distance_km, avg_speed_kph, fuel_used_l, delay_minutes, weather. We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific conditions that apply to only 1-2 individuals. Avoid redundancy. Use meaningful relationships.
+
+Let's analyze data.
+
+List of rows:
+
+1. R003001 truck 176.5 53.8 33.5 19 cloudy
+2. R003002 van 101.8 60.0 18.1 15 rain
+3. R003003 bus 181.2 54.6 48.8 5 clear
+4. R003004 van 176.8 56.8 11.9 20 rain
+5. R003005 bus 112.7 64.6 46.7 10 cloudy
+6. R003006 van 93.4 62.5 38.8 22 clear
+7. R003007 bus 212.1 51.3 37.0 7 cloudy
+8. R003008 truck 225.1 60.6 14.4 12 rain
+9. R003009 bus 126.7 59.4 45.5 19 windy
+10. R003010 van 228.0 62.8 11.6 16 cloudy
+11. R003011 truck 65.6 61.2 35.9 11 rain
+12. R003012 bus 144.5 59.8 32.5 6 clear
+13. R003013 bus 227.7 56.5 44.6 21 rain
+14. R003014 van 87.9 51.5 47.5 28 clear
+15. R003015 van 102.8 50.2 12.1 27 windy
+
+We have 15 rows.
+
+We need 20 statements. Some may be about vehicle types, distances, speeds, fuel usage, delays, weather.
+
+Let's compute some aggregates.
+
+Vehicle types: truck, van, bus. Count: truck: rows 1,8,11 => 3. van: rows 2,4,6,10,14,15 => 6. bus: rows 3,5,7,9,12,13 => 6.
+
+Distances: we can compute min, max, average maybe.
+
+Distances: 176.5, 101.8, 181.2, 176.8, 112.7, 93.4, 212.1, 225.1, 126.7, 228.0, 65.6, 144.5, 227.7, 87.9, 102.8.
+
+Min distance: 65.6 (truck). Max: 228.0 (van). Average maybe around 150? Let's compute quickly: sum distances: 176.5+101.8=278.3; +181.2=459.5; +176.8=636.3; +112.7=749.0; +93.4=842.4; +212.1=1054.5; +225.1=1279.6; +126.7=1406.3; +228.0=1634.3; +65.6=1699.9; +144.5=1844.4; +227.7=2072.1; +87.9=2160.0; +102.8=2262.8. Sum 2262.8. Average = 2262.8 / 15 = 150.8533 km.
+
+Avg speed: values: 53.8, 60.0, 54.6, 56.8, 64.6, 62.5, 51.3, 60.6, 59.4, 62.8, 61.2, 59.8, 56.5, 51.5, 50.2. Sum: 53.8+60.0=113.8; +54.6=168.4; +56.8=225.2; +64.6=289.8; +62.5=352.3; +51.3=403.6; +60.6=464.2; +59.4=523.6; +62.8=586.4; +61.2=647.6; +59.8=707.4; +56.5=763.9; +51.5=815.4; +50.2=865.6. Average = 865.6 / 15 = 57.7067 kph.
+
+Fuel used: 33.5, 18.1, 48.8, 11.9, 46.7, 38.8, 37.0, 14.4, 45.5, 11.6, 35.9, 32.5, 44.6, 47.5, 12.1. Sum: 33.5+18.1=51.6; +48.8=100.4; +11.9=112.3; +46.7=159.0; +38.8=197.8; +37.0=234.8; +14.4=249.2; +45.5=294.7; +11.6=306.3; +35.9=342.2; +32.5=374.7; +44.6=419.3; +47.5=466.8; +12.1=478.9. Average = 478.9 / 15 = 31.9267 liters.
+
+Delay minutes: 19,15,5,20,10,22,7,12,19,16,11,6,21,28,27. Sum: 19+15=34; +5=39; +20=59; +10=69; +22=91; +7=98; +12=110; +19=129; +16=145; +11=156; +6=162; +21=183; +28=211; +27=238. Average = 238 / 15 = 15.8667 minutes.
+
+Weather categories: cloudy, rain, clear, windy. Count: cloudy: rows 1,5,7,10 => 4. rain: rows 2,4,8,11,13 => 5. clear: rows 3,6,12,14 => 4. windy: rows 9,15 => 2.
+
+Now we can craft statements.
+
+We need 20 statements. Let's think of categories:
+
+1. Universal: All trucks have distance > 150 km? Let's check: trucks: rows 1 (176.5), 8 (225.1), 11 (65.6). Row 11 has 65.6 < 150. So not universal. Maybe: All trucks have avg_speed > 50 kph? Trucks: 53.8, 60.6, 61.2 all > 50. Yes. So statement: "All trucks travel at an average speed greater than 50 kph." Good.
+
+2. Universal: All vans have fuel_used less than 50 liters? Vans: 18.1, 11.9, 38.8, 11.6, 47.5, 12.1. All < 50. Yes. So statement: "All vans consume less than 50 liters of fuel." Good.
+
+3. Universal: All buses have distance between 100 and 230 km? Let's check: buses: 181.2, 112.7, 212.1, 126.7, 144.5, 227.7. All between 100 and 230. Yes. So statement: "All buses travel distances between 100 and 230 km." Good.
+
+4. Existential: There exists at least one route with delay over 25 minutes. Check: delays: 28, 27. Yes. So statement: "There exists at least one route with a delay exceeding 25 minutes." Good.
+
+5. Existential: There exists at least one route with weather 'windy' and avg_speed below 55 kph. Windy routes: 9 (59.4), 15 (50.2). 15 has avg_speed 50.2 < 55. So statement: "There exists at least one windy route with an average speed below 55 kph." Good.
+
+6. Majority: Most routes have avg_speed above 55 kph? Let's count: avg_speed > 55: 53.8 no, 60.0 yes, 54.6 no, 56.8 yes, 64.6 yes, 62.5 yes, 51.3 no, 60.6 yes, 59.4 yes, 62.8 yes, 61.2 yes, 59.8 yes, 56.5 yes, 51.5 no, 50.2 no. Count yes: 1? Let's count: rows 2,4,5,6,8,9,10,11,12,13 = 10. Out of 15, 10 > 7.5. So majority > 55. So statement: "Most routes have an average speed greater than 55 kph." Good.
+
+7. Majority: Most routes have fuel_used less than 40 liters? Count: fuel < 40: 33.5, 18.1, 11.9, 38.8, 37.0, 14.4, 11.6, 35.9, 32.5, 12.1. That's 10. So majority. Statement: "Most routes consume less than 40 liters of fuel." Good.
+
+8. Negation: No route has delay less than 5 minutes? Actually route 3 has 5 minutes, route 12 has 6, route 7 has 7. So min delay is 5. So statement: "No route has a delay of fewer than 5 minutes." Good.
+
+9. Conditional: If a route is a bus, then its distance is at least 100 km. Yes. Statement: "If a route is a bus, then its distance is at least 100 km." Good.
+
+10. Conditional: If a route has weather 'rain', then its avg_speed is at least 56 kph? Let's check: rain routes: 2 (60.0), 4 (56.8), 8 (60.6), 11 (61.2), 13 (56.5). All >= 56. So statement: "If a route has rain, then its average speed is at least 56 kph." Good.
+
+11. Conditional: If a route is a truck, then its fuel_used is at most 35 liters? Trucks: 33.5, 14.4, 35.9. 35.9 > 35. So not universal. Maybe: If a route is a truck, then its distance is at least 65 km? All trucks: 176.5, 225.1, 65.6. Yes. So statement: "If a route is a truck, then its distance is at least 65 km." Good.
+
+12. Conditional: If a route has avg_speed above 60 kph, then its delay is less than 20 minutes? Let's check: avg_speed > 60: rows 2 (60.0 not >), 5 (64.6), 6 (62.5), 8 (60.6), 9 (59.4 no), 10 (62.8), 11 (61.2), 12 (59.8 no). So >60: 5,6,8,10,11. Delays: 10,22,12,16,11. All < 20 except 22 > 20. So not universal. Maybe: If a route has avg_speed above 60 kph, then its fuel_used is less than 40 liters? Check: 5 (46.7 > 40), 6 (38.8 < 40), 8 (14.4 < 40), 10 (11.6 < 40), 11 (35.9 < 40). So not universal. Maybe: If a route has avg_speed above 60 kph, then its weather is not 'clear'? Let's check: 5 (cloudy), 6 (clear), 8 (rain), 10 (cloudy), 11 (rain). So 6 has clear. So not universal. Maybe: If a route has delay > 20 minutes, then its weather is not 'clear'? Delays >20: 22 (row6), 28 (row14), 27 (row15). Row6 weather clear, row14 clear, row15 windy. So not universal. Maybe: If a route has distance > 200 km, then its avg_speed is less than 55 kph? Dist >200: rows 7 (212.1, 51.3), 8 (225.1, 60.6), 10 (228.0, 62.8), 13 (227.7, 56.5). So avg_speed: 51.3, 60.6, 62.8, 56.5. Not all <55. So not universal.
+
+Maybe we can craft a conditional that is true: If a route has weather 'clear', then its fuel_used is less than 50 liters? Clear routes: 3 (48.8), 6 (38.8), 12 (32.5), 14 (47.5). All < 50. So statement: "If a route has clear weather, then its fuel usage is less than 50 liters." Good.
+
+13. Conditional: If a route has distance less than 100 km, then its vehicle_type is truck? Let's check: distances <100: 65.6 (truck), 87.9 (van), 93.4 (van), 102.8 >100. So not universal. Maybe: If a route has distance less than 100 km, then its vehicle_type is truck or van? That would be true: 65.6 truck, 87.9 van, 93.4 van. So statement: "If a route has a distance less than 100 km, then its vehicle type is either a truck or a van." Good.
+
+14. Existential: There exists at least one route with avg_speed below 50 kph. Check: 51.3, 51.5, 50.2. 50.2 is not below 50. 51.3 > 50. 51.5 > 50. So none below 50. So cannot. Maybe: There exists at least one route with avg_speed below 52 kph. Yes: 51.3, 51.5. So statement: "There exists at least one route with an average speed below 52 kph." Good.
+
+15. Existential: There exists at least one route with fuel_used above 45 liters. Check: 48.8, 46.7, 45.5, 47.5, 44.6. 48.8, 46.7, 47.5 >45. So yes. Statement: "There exists at least one route that consumes more than 45 liters of fuel." Good.
+
+16. Existential: There exists at least one route with delay over 25 minutes and weather 'rain'? Delays >25: 28 (van, clear), 27 (van, windy). No rain. So not. Maybe: There exists at least one route with delay over 25 minutes and vehicle_type 'van'. Yes: 28, 27. So statement: "There exists at least one van route with a delay exceeding 25 minutes." Good.
+
+17. Existential: There exists at least one route with distance over 200 km and weather 'rain'. Dist >200: 212.1 (bus, cloudy), 225.1 (truck, rain), 228.0 (van, cloudy), 227.7 (bus, rain). So yes: 225.1 (rain). So statement: "There exists at least one route over 200 km that has rain." Good.
+
+18. Existential: There exists at least one route with avg_speed below 55 kph and weather 'cloudy'. Cloudy routes: 1 (53.8), 5 (64.6), 7 (51.3), 10 (62.8). 1 and 7 have <55. So yes. Statement: "There exists at least one cloudy route with an average speed below 55 kph." Good.
+
+19. Majority: Most routes have weather not 'windy'. Count windy: 2. So 13/15 not windy. So statement: "Most routes are not windy." Good.
+
+20. Majority: Most routes have vehicle_type not 'truck'. Trucks: 3/15. So majority not truck. Statement: "Most routes are not trucks." Good.
+
+We have 20 statements. Let's list them in natural language. Ensure each is factual.
+
+Let's craft them:
+
+1. All trucks travel at an average speed greater than 50 kph.
+2. All vans consume less than 50 liters of fuel.
+3. All buses travel distances between 100 and 230 km.
+4. There exists at least one route with a delay exceeding 25 minutes.
+5. There exists at least one windy route with an average speed below 55 kph.
+6. Most routes have an average speed greater than 55 kph.
+7. Most routes consume less than 40 liters of fuel.
+8. No route has a delay of fewer than 5 minutes.
+9. If a route is a bus, then its distance is at least 100 km.
+10. If a route has rain, then its average speed is at least 56 kph.
+11. If a route is a truck, then its distance is at least 65 km.
+12. If a route has clear weather, then its fuel usage is less than 50 liters.
+13. If a route has a distance less than 100 km, then its vehicle type is either a truck or a van.
+14. There exists at least one route with an average speed below 52 kph.
+15. There exists at least one route that consumes more than 45 liters of fuel.
+16. There exists at least one van route with a delay exceeding 25 minutes.
+17. There exists at least one route over 200 km that has rain.
+18. There exists at least one cloudy route with an average speed below 55 kph.
+19. Most routes are not windy.
+20. Most routes are not trucks.
+
+Check each for factual accuracy.
+
+Let's double-check each:
+
+1. Trucks: 53.8, 60.6, 61.2 all > 50. Yes.
+
+2. Vans: 18.1, 11.9, 38.8, 11.6, 47.5, 12.1 all < 50. Yes.
+
+3. Buses: distances: 181.2, 112.7, 212.1, 126.7, 144.5, 227.7 all between 100 and 230. Yes.
+
+4. Delay >25: 28, 27. Yes.
+
+5. Windy routes: 9 (59.4), 15 (50.2). 50.2 < 55? Actually 50.2 < 55. Yes. So exists.
+
+6. Avg speed >55: we counted 10. Yes.
+
+7. Fuel <40: 10. Yes.
+
+8. No delay <5: min delay 5. Yes.
+
+9. Bus distance >=100: yes.
+
+10. Rain avg speed >=56: 60.0, 56.8, 60.6, 61.2, 56.5 all >=56. Yes.
+
+11. Truck distance >=65: 176.5, 225.1, 65.6 all >=65. Yes.
+
+12. Clear fuel <50: 48.8, 38.8, 32.5, 47.5 all <50. Yes.
+
+13. Distance <100: 65.6 truck, 87.9 van, 93.4 van. All truck or van. Yes.
+
+14. Avg speed <52: 51.3, 51.5. Yes.
+
+15. Fuel >45: 48.8, 46.7, 47.5. Yes.
+
+16. Van delay >25: 28, 27. Yes.
+
+17. Over 200 km with rain: 225.1 truck rain. Yes.
+
+18. Cloudy route avg speed <55: 53.8, 51.3. Yes.
+
+19. Most routes not windy: 13/15. Yes.
+
+20. Most routes not trucks: 12/15. Yes.
+
+All good.
+
+Now produce JSON: {"statements": [ ... ]}. Ensure no markdown. Provide exactly 20 statements. Ensure each statement ends with a period? The examples had periods. We'll include periods. Ensure no trailing text. Provide JSON object.assistantfinal{"statements":["All trucks travel at an average speed greater than 50 kph.","All vans consume less than 50 liters of fuel.","All buses travel distances between 100 and 230 km.","There exists at least one route with a delay exceeding 25 minutes.","There exists at least one windy route with an average speed below 55 kph.","Most routes have an average speed greater than 55 kph.","Most routes consume less than 40 liters of fuel.","No route has a delay of fewer than 5 minutes.","If a route is a bus, then its distance is at least 100 km.","If a route has rain, then its average speed is at least 56 kph.","If a route is a truck, then its distance is at least 65 km.","If a route has clear weather, then its fuel usage is less than 50 liters.","If a route has a distance less than 100 km, then its vehicle type is either a truck or a van.","There exists at least one route with an average speed below 52 kph.","There exists at least one route that consumes more than 45 liters of fuel.","There exists at least one van route with a delay exceeding 25 minutes.","There exists at least one route over 200 km that has rain.","There exists at least one cloudy route with an average speed below 55 kph.","Most routes are not windy.","Most routes are not trucks."]}

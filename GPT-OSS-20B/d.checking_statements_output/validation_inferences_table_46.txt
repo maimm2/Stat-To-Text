@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players are aged between 21 and 34 years.
+  - Explanation: All 15 players are aged 21-34.
+
+Statement 2: TRUE
+  - 2. All players have played between 58 and 78 games.
+  - Explanation: All 15 players have played 58-78 games.
+
+Statement 3: TRUE
+  - 3. All players average between 25.1 and 34.5 minutes per game.
+  - Explanation: All 15 players average 25.1-34.5 minutes per game.
+
+Statement 4: TRUE
+  - 4. All players average between 10.6 and 22.8 points per game.
+  - Explanation: All 15 players average 10.6-22.8 points per game.
+
+Statement 5: TRUE
+  - 5. All players average between 1.4 and 7.2 assists per game.
+  - Explanation: All 15 players average 1.4-7.2 assists per game.
+
+Statement 6: TRUE
+  - 6. All players average between 3.5 and 11.2 rebounds per game.
+  - Explanation: All 15 players average 3.5-11.2 rebounds per game.
+
+Statement 7: TRUE
+  - 7. The forward with the highest points per game (22.8) has more points per game than the highest points per game of any center (20.4).
+  - Explanation: Forward max points 22.8 > center max points 20.4.
+
+Statement 8: TRUE
+  - 8. The guard with the lowest points per game (10.6) has fewer points per game than the lowest points per game of any forward (13.2).
+  - Explanation: Guard min points 10.6 < forward min points 13.2.
+
+Statement 9: FALSE
+  - 9. All centers average more rebounds per game (9.63) than all forwards (7.51) and all guards (7.86).
+  - Explanation: Means: center 9.63, forward 7.36, guard 7.86 (expected 9.63, 7.51, 7.86).
+
+Statement 10: TRUE
+  - 10. The guard with the highest minutes per game (34.5) has more minutes per game than the highest minutes per game of any center (29.1).
+  - Explanation: Guard max minutes 34.5 > center max minutes 29.1.
+
+Statement 11: TRUE
+  - 11. There exists at least one forward who averages more than 22 points per game.
+  - Explanation: Found 1 forward(s) with >22 points.
+
+Statement 12: TRUE
+  - 12. There exists at least one guard who averages less than 12 points per game.
+  - Explanation: Found 2 guard(s) with <12 points.
+
+Statement 13: TRUE
+  - 13. There exists at least one center who averages more than 20 points per game.
+  - Explanation: Found 1 center(s) with >20 points.
+
+Statement 14: TRUE
+  - 14. There exists at least one player who averages more than 7 assists per game.
+  - Explanation: Found 2 player(s) with >7 assists.
+
+Statement 15: TRUE
+  - 15. There exists at least one player who averages less than 4 rebounds per game.
+  - Explanation: Found 1 player(s) with <4 rebounds.
+
+Statement 16: TRUE
+  - 16. There exists at least one player who averages more than 30 minutes per game.
+  - Explanation: Found 6 player(s) with >30 minutes.
+
+Statement 17: TRUE
+  - 17. There exists at least one player who averages less than 2 assists per game.
+  - Explanation: Found 1 player(s) with <2 assists.
+
+Statement 18: TRUE
+  - 18. There exists at least one player who averages more than 20 points per game.
+  - Explanation: Found 3 player(s) with >20 points.
+
+Statement 19: TRUE
+  - 19. There exists at least one player who averages less than 12 points per game.
+  - Explanation: Found 2 player(s) with <12 points.
+
+Statement 20: TRUE
+  - 20. Most players have a points per game greater than 15.
+  - Explanation: 10/15 players have >15 points per game.

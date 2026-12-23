@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with diagnosis arthritis have age between 39 and 62.
+  - Explanation: All 4 arthritis patients are aged 39-62.
+
+Statement 2: TRUE
+  - 2. There exists at least one patient with diagnosis asthma who is a smoker.
+  - Explanation: Found 1 asthma smoker(s).
+
+Statement 3: TRUE
+  - 3. Most patients have BMI less than 30.
+  - Explanation: 73.3% of patients have BMI < 30.
+
+Statement 4: TRUE
+  - 4. No patient has cholesterol greater than 250 mg/dl.
+  - Explanation: No cholesterol > 250 mg/dl.
+
+Statement 5: TRUE
+  - 5. All patients with diagnosis hypertension have systolic blood pressure greater than 140.
+  - Explanation: All 2 hypertension patients have systolic BP > 140.
+
+Statement 6: TRUE
+  - 6. There exists at least one patient with BMI over 32.5.
+  - Explanation: 1 patient(s) have BMI > 32.5.
+
+Statement 7: TRUE
+  - 7. If a patient is a smoker, then their BMI is greater than 21.5.
+  - Explanation: All 8 smokers have BMI > 21.5.
+
+Statement 8: TRUE
+  - 8. All patients with diagnosis migraine have diastolic blood pressure less than 90.
+  - Explanation: All 5 migraine patients have diastolic BP < 90.
+
+Statement 9: TRUE
+  - 9. Most patients have diastolic blood pressure less than 90.
+  - Explanation: 73.3% of patients have diastolic BP < 90.
+
+Statement 10: TRUE
+  - 10. No patient has systolic blood pressure less than 110.
+  - Explanation: No systolic BP < 110.
+
+Statement 11: TRUE
+  - 11. All patients with diagnosis diabetes have age greater than 70.
+  - Explanation: All 2 diabetes patients are older than 70.
+
+Statement 12: TRUE
+  - 12. There exists at least one patient with cholesterol between 200 and 210 mg/dl.
+  - Explanation: 3 patient(s) have cholesterol between 200-210 mg/dl.
+
+Statement 13: TRUE
+  - 13. No patient has BMI less than 20.
+  - Explanation: No BMI < 20.
+
+Statement 14: TRUE
+  - 14. All patients with diagnosis arthritis have cholesterol less than 240 mg/dl.
+  - Explanation: All 4 arthritis patients have cholesterol < 240 mg/dl.
+
+Statement 15: TRUE
+  - 15. All patients with diagnosis hypertension have cholesterol less than 210 mg/dl.
+  - Explanation: All 2 hypertension patients have cholesterol < 210 mg/dl.
+
+Statement 16: TRUE
+  - 16. All patients with diagnosis migraine have systolic blood pressure less than 155 mg/dl.
+  - Explanation: All 5 migraine patients have systolic BP < 155.
+
+Statement 17: TRUE
+  - 17. All patients with diagnosis asthma have age greater than 39.
+  - Explanation: All 2 asthma patients are older than 39.
+
+Statement 18: TRUE
+  - 18. All patients with diagnosis diabetes have BMI less than 32 mg/dl.
+  - Explanation: All 2 diabetes patients have BMI < 32.
+
+Statement 19: TRUE
+  - 19. All patients with diagnosis hypertension have BMI less than 30.
+  - Explanation: All 2 hypertension patients have BMI < 30.
+
+Statement 20: TRUE
+  - 20. All patients with diagnosis migraine have cholesterol greater than 160 mg/dl.
+  - Explanation: All 5 migraine patients have cholesterol > 160 mg/dl.

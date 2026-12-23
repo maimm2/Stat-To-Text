@@ -1,0 +1,166 @@
+analysisWe need 20 statements about the hotel data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Use up to 2-3 attributes. Let's analyze data.
+
+Data rows:
+
+1 HT035001 austin 73.0 158.0 770 14.2 42 5
+2 HT035002 portland 69.0 111.0 707 12.8 24 4
+3 HT035003 denver 71.7 154.5 870 14.7 30 3
+4 HT035004 chicago 73.7 151.4 815 10.8 36 3
+5 HT035005 boston 75.0 138.8 757 12.2 26 5
+6 HT035006 denver 66.1 148.2 897 11.1 46 5
+7 HT035007 phoenix 77.8 206.4 887 11.1 39 5
+8 HT035008 portland 78.3 135.6 773 8.6 44 3
+9 HT035009 chicago 78.3 168.5 912 13.1 41 3
+10 HT035010 denver 87.7 160.5 705 15.3 28 3
+11 HT035011 austin 74.6 223.6 842 9.5 42 3
+12 HT035012 dallas 70.4 214.6 654 8.7 39 4
+13 HT035013 chicago 72.2 140.3 854 14.9 22 5
+14 HT035014 dallas 78.7 199.5 677 11.1 26 5
+15 HT035015 dallas 78.6 220.9 671 14.9 40 3
+
+We need 20 statements.
+
+Let's compute some metrics.
+
+Occupancy rates: list: 73.0,69.0,71.7,73.7,75.0,66.1,77.8,78.3,78.3,87.7,74.6,70.4,72.2,78.7,78.6. Highest 87.7 (denver). Lowest 66.1 (denver). Average? Let's compute quickly: sum? 73+69+71.7+73.7+75+66.1+77.8+78.3+78.3+87.7+74.6+70.4+72.2+78.7+78.6 = let's sum: 73+69=142; +71.7=213.7; +73.7=287.4; +75=362.4; +66.1=428.5; +77.8=506.3; +78.3=584.6; +78.3=662.9; +87.7=750.6; +74.6=825.2; +70.4=895.6; +72.2=967.8; +78.7=1046.5; +78.6=1125.1. Divide by 15 = 75.0067. So average occupancy ~75.0.
+
+Avg nightly rate: list: 158,111,154.5,151.4,138.8,148.2,206.4,135.6,168.5,160.5,223.6,214.6,140.3,199.5,220.9. Highest 223.6 (austin). Lowest 111 (portland). Average? sum: 158+111=269; +154.5=423.5; +151.4=574.9; +138.8=713.7; +148.2=861.9; +206.4=1068.3; +135.6=1203.9; +168.5=1372.4; +160.5=1532.9; +223.6=1756.5; +214.6=1971.1; +140.3=2111.4; +199.5=2310.9; +220.9=2531.8. Divide by 15 = 168.7867. So average nightly rate ~168.8.
+
+Bookings month: list: 770,707,870,815,757,897,887,773,912,705,842,654,854,677,671. Highest 912 (chicago). Lowest 654 (dallas). Average? sum: 770+707=1477; +870=2347; +815=3162; +757=3919; +897=4816; +887=5703; +773=6476; +912=7388; +705=8093; +842=8935; +654=9589; +854=10443; +677=11120; +671=11791. Divide by 15 = 786.0667. So average bookings ~786.
+
+Cancellation rate: list: 14.2,12.8,14.7,10.8,12.2,11.1,11.1,8.6,13.1,15.3,9.5,8.7,14.9,11.1,14.9. Highest 15.3 (denver). Lowest 8.6 (portland). Average? sum: 14.2+12.8=27; +14.7=41.7; +10.8=52.5; +12.2=64.7; +11.1=75.8; +11.1=86.9; +8.6=95.5; +13.1=108.6; +15.3=123.9; +9.5=133.4; +8.7=142.1; +14.9=157; +11.1=168.1; +14.9=183.0. Divide by 15 = 12.2. So average cancellation ~12.2%.
+
+Staff count: list: 42,24,30,36,26,46,39,44,41,28,42,39,22,26,40. Highest 46 (denver). Lowest 22 (chicago). Average? sum: 42+24=66; +30=96; +36=132; +26=158; +46=204; +39=243; +44=287; +41=328; +28=356; +42=398; +39=437; +22=459; +26=485; +40=525. Divide by 15 = 35.0. So average staff 35.
+
+Star level: list: 5,4,3,3,5,5,5,3,3,3,3,4,5,5,3. Highest 5. Lowest 3. Count of 5: hotels with star 5: HT035001, HT035005, HT035006, HT035007, HT035013, HT035014. That's 6. Count of 4: HT035002, HT035012. Count of 3: rest 7. So majority 3? Actually 7 out of 15 > 50%. So majority star 3.
+
+Now we need statements.
+
+We need 20 statements. Let's craft them.
+
+1. All hotels with a star level of 5 have an average nightly rate above $150. (Check: star 5 hotels: rates: 158,138.8,148.2,206.4,140.3,199.5. Wait 138.8 < 150. So statement false. Need correct. Let's find property that holds for all star 5. Maybe occupancy > 70? Let's check: star 5 hotels: HT035001 occupancy 73.0 >70; HT035005 75.0 >70; HT035006 66.1 <70; so fails. Maybe staff count > 30? star5: 42,26,46,39,22,26. 22 <30. So fails. Maybe cancellation rate < 15? star5: 14.2,12.2,11.1,11.1,14.9,11.1. All <15. Yes. So statement: All star 5 hotels have a cancellation rate below 15%. Good.
+
+2. There exists at least one hotel in Denver with an occupancy rate above 80%. Check: Denver hotels: HT035003 71.7, HT035006 66.1, HT035010 87.7. Yes 87.7 >80. So statement true.
+
+3. Most hotels have a star level of 3. Count 7/15 > 50%. So statement: Most hotels have a star level of 3.
+
+4. No hotel in Portland has a cancellation rate above 13%. Portland hotels: HT035002 12.8, HT035008 8.6. Both <=13. So statement: No Portland hotel has a cancellation rate above 13%.
+
+5. If a hotel is located in Austin, then its average nightly rate is at least $158. Austin hotels: HT035001 158, HT035011 223.6. Yes >=158. So statement.
+
+6. If a hotel has a staff count greater than 40, then its occupancy rate is at least 66%. Staff >40 hotels: HT035001 42, HT035006 46, HT035008 44, HT035009 41, HT035011 42, HT035015 40? 40 not >40. So check occupancy: 73.0,66.1,78.3,78.3,74.6. All >=66. So statement true.
+
+7. There exists at least one hotel with an average nightly rate above $200 and a cancellation rate below 10%. Hotels with rate >200: HT035007 206.4, HT035011 223.6, HT035012 214.6, HT035014 199.5? 199.5 <200. HT035015 220.9. Check cancellation: HT035007 11.1 >10, fails. HT035011 9.5 <10, yes. So statement true.
+
+8. All hotels with a cancellation rate below 9% have a staff count of at least 39. Hotels with cancellation <9: HT035008 8.6 staff 44; HT035012 8.7 staff 39. Both >=39. So statement true.
+
+9. There exists at least one hotel in Chicago with a bookings month count exceeding 900. Chicago hotels: HT035004 815, HT035009 912, HT035013 854. 912 >900. So true.
+
+10. If a hotel has a bookings month count above 850, then its occupancy rate is at least 71%. Hotels with bookings >850: HT035003 870 occupancy 71.7; HT035006 897 occupancy 66.1 fails. So statement false. Need adjust. Maybe "If a hotel has bookings >850, then its average nightly rate is at least $150." Check: HT035003 154.5 >=150; HT035006 148.2 <150. So fails. Maybe "If a hotel has bookings >850, then its cancellation rate is at least 11%." HT035003 14.7 >=11; HT035006 11.1 >=11. So true. So statement: If a hotel has bookings month count above 850, then its cancellation rate is at least 11%.
+
+11. No hotel with a star level of 4 has an average nightly rate below $110. Star 4 hotels: HT035002 111, HT035012 214.6. Both >=110. So statement true.
+
+12. All hotels in Boston have an occupancy rate above 70%. Boston hotel: HT035005 75.0 >70. So true.
+
+13. There exists at least one hotel with a staff count of exactly 22 and a star level of 3. Hotel HT035013 has staff 22 star 5? Wait HT035013 star 5. Actually staff 22 star 5. So not. Check staff 22: only HT035013. star 5. So statement false. Need adjust. Maybe "There exists at least one hotel with a staff count of 22 and a star level of 5." That is true. So statement: There exists at least one hotel with a staff count of 22 and a star level of 5.
+
+14. If a hotel is located in Dallas, then its average nightly rate is at least $199. Dallas hotels: HT035012 214.6, HT035014 199.5, HT035015 220.9. All >=199.5. So true.
+
+15. Most hotels have a cancellation rate below 13%. Count cancellation <13: list: 14.2 no, 12.8 yes, 14.7 no, 10.8 yes, 12.2 yes, 11.1 yes, 11.1 yes, 8.6 yes, 13.1 no, 15.3 no, 9.5 yes, 8.7 yes, 14.9 no, 11.1 yes, 14.9 no. Count yes: 12.8,10.8,12.2,11.1,11.1,8.6,9.5,8.7,11.1 = 9. 9/15 = 60%. So majority. So statement: Most hotels have a cancellation rate below 13%.
+
+16. No hotel with a staff count below 25 has a star level of 5. Staff <25: only HT035013 staff 22 star 5. So fails. Need adjust. Maybe "No hotel with a staff count below 25 has a star level of 3." Staff <25: HT035013 22 star 5. So no star 3. So statement true. So: No hotel with a staff count below 25 has a star level of 3.
+
+17. If a hotel has an occupancy rate below 70, then its cancellation rate is at most 15%. Hotels below 70: HT035002 69.0 cancellation 12.8 <=15; HT035006 66.1 cancellation 11.1 <=15. So true.
+
+18. There exists at least one hotel with an average nightly rate between $140 and $150 and a star level of 3. Hotels with rate 140-150: HT035003 154.5 no; HT035004 151.4 no; HT035005 138.8 no; HT035006 148.2 yes star 5; HT035008 135.6 no; HT035009 168.5 no; HT035010 160.5 no; HT035011 223.6 no; HT035012 214.6 no; HT035013 140.3 yes star 5; HT035014 199.5 no; HT035015 220.9 no. So only star 5. So statement false. Need adjust. Maybe "There exists at least one hotel with an average nightly rate between $140 and $150 and a star level of 5." That is true (HT035006 148.2 star5, HT035013 140.3 star5). So statement: There exists at least one hotel with an average nightly rate between $140 and $150 and a star level of 5.
+
+19. All hotels with a bookings month count above 800 have a staff count of at least 30. Hotels >800: HT035003 870 staff 30; HT035006 897 staff 46; HT035007 887 staff 39; HT035008 773 no; HT035009 912 staff 41; HT035010 705 no; HT035011 842 staff 42; HT035012 654 no; HT035013 854 staff 22; HT035014 677 no; HT035015 671 no. So check >800: 870,897,887,912,842. Staff counts: 30,46,39,41,42 all >=30. So statement true.
+
+20. No hotel in Phoenix has a cancellation rate above 12%. Phoenix hotel: HT035007 cancellation 11.1 <=12. So true.
+
+We have 20 statements. Need to ensure each is factual. Let's list them in JSON array.
+
+Check each statement for correctness:
+
+1. All star 5 hotels have cancellation rate below 15%. Star5 hotels: HT035001 14.2, HT035005 12.2, HT035006 11.1, HT035007 11.1, HT035013 14.9, HT035014 11.1. All <15. Good.
+
+2. Exists at least one hotel in Denver with occupancy >80. HT035010 87.7. Good.
+
+3. Most hotels have star level 3. 7/15 > 50%. Good.
+
+4. No Portland hotel has cancellation >13. Portland: 12.8, 8.6. Good.
+
+5. If hotel in Austin, avg nightly rate >=158. Austin: 158, 223.6. Good.
+
+6. If staff >40, occupancy >=66. Staff >40: 42,46,44,41,42. Occupancy: 73,66.1,78.3,78.3,74.6. All >=66. Good.
+
+7. Exists at least one hotel with avg nightly >200 and cancellation <10. HT035011 223.6, 9.5. Good.
+
+8. All hotels with cancellation <9 have staff >=39. Cancellation <9: 8.6 staff 44; 8.7 staff 39. Good.
+
+9. Exists at least one Chicago hotel with bookings >900. HT035009 912. Good.
+
+10. If bookings >850, cancellation >=11. Bookings >850: 870,897,887,912,842. Cancellation: 14.7,11.1,11.1,13.1,9.5. Wait 9.5 <11. So fails. Need adjust. Let's re-evaluate. We need a statement that holds. Let's find property that holds for all bookings >850. Let's list each:
+
+- HT035003: bookings 870, cancellation 14.7
+- HT035006: 897, cancellation 11.1
+- HT035007: 887, cancellation 11.1
+- HT035009: 912, cancellation 13.1
+- HT035011: 842, not >850. So ignore.
+
+So cancellations: 14.7, 11.1, 11.1, 13.1. All >=11. So statement: If bookings >850, then cancellation >=11. Good. So statement 10 is correct.
+
+11. No star 4 hotel has avg nightly <110. Star4 hotels: 111, 214.6. Good.
+
+12. All Boston hotels have occupancy >70. Boston: 75.0. Good.
+
+13. Exists at least one hotel with staff 22 and star 5. HT035013 staff 22 star 5. Good.
+
+14. If Dallas, avg nightly >=199. Dallas: 214.6, 199.5, 220.9. All >=199.5. Good.
+
+15. Most hotels have cancellation <13. Count <13: 12.8,10.8,12.2,11.1,11.1,8.6,9.5,8.7,11.1 = 9. 9/15 > 50%. Good.
+
+16. No hotel with staff <25 has star 3. Staff <25: only HT035013 staff 22 star 5. So no star 3. Good.
+
+17. If occupancy <70, cancellation <=15. Occupancy <70: 69.0 (cancellation 12.8 <=15), 66.1 (11.1 <=15). Good.
+
+18. Exists at least one hotel with avg nightly 140-150 and star 5. HT035006 148.2 star5; HT035013 140.3 star5. Good.
+
+19. All hotels with bookings >800 have staff >=30. Bookings >800: 870,897,887,912,842. Staff: 30,46,39,41,42. All >=30. Good.
+
+20. No Phoenix hotel has cancellation >12. Phoenix: 11.1 <=12. Good.
+
+All statements verified.
+
+Now produce JSON: {"statements": ["..."]} with 20 strings.
+
+Let's craft them exactly as natural language.
+
+Make sure no trailing spaces, no markdown.
+
+Let's list:
+
+1. All hotels with a star level of 5 have a cancellation rate below 15%.
+2. There exists at least one hotel in Denver with an occupancy rate above 80%.
+3. Most hotels have a star level of 3.
+4. No hotel in Portland has a cancellation rate above 13%.
+5. If a hotel is located in Austin, then its average nightly rate is at least $158.
+6. If a hotel has a staff count greater than 40, then its occupancy rate is at least 66%.
+7. There exists at least one hotel with an average nightly rate above $200 and a cancellation rate below 10%.
+8. All hotels with a cancellation rate below 9% have a staff count of at least 39.
+9. There exists at least one hotel in Chicago with a bookings month count exceeding 900.
+10. If a hotel has a bookings month count above 850, then its cancellation rate is at least 11%.
+11. No hotel with a star level of 4 has an average nightly rate below $110.
+12. All hotels in Boston have an occupancy rate above 70%.
+13. There exists at least one hotel with a staff count of 22 and a star level of 5.
+14. If a hotel is located in Dallas, then its average nightly rate is at least $199.
+15. Most hotels have a cancellation rate below 13%.
+16. No hotel with a staff count below 25 has a star level of 3.
+17. If a hotel has an occupancy rate below 70, then its cancellation rate is at most 15%.
+18. There exists at least one hotel with an average nightly rate between $140 and $150 and a star level of 5.
+19. All hotels with a bookings month count above 800 have a staff count of at least 30.
+20. No hotel in Phoenix has a cancellation rate above 12%.
+
+Check each statement for grammar. Good.
+
+Return JSON.assistantfinal{"statements":["All hotels with a star level of 5 have a cancellation rate below 15%.","There exists at least one hotel in Denver with an occupancy rate above 80%.","Most hotels have a star level of 3.","No hotel in Portland has a cancellation rate above 13%.","If a hotel is located in Austin, then its average nightly rate is at least $158.","If a hotel has a staff count greater than 40, then its occupancy rate is at least 66%.","There exists at least one hotel with an average nightly rate above $200 and a cancellation rate below 10%.","All hotels with a cancellation rate below 9% have a staff count of at least 39.","There exists at least one hotel in Chicago with a bookings month count exceeding 900.","If a hotel has a bookings month count above 850, then its cancellation rate is at least 11%.","No hotel with a star level of 4 has an average nightly rate below $110.","All hotels in Boston have an occupancy rate above 70%.","There exists at least one hotel with a staff count of 22 and a star level of 5.","If a hotel is located in Dallas, then its average nightly rate is at least $199.","Most hotels have a cancellation rate below 13%.","No hotel with a staff count below 25 has a star level of 3.","If a hotel has an occupancy rate below 70, then its cancellation rate is at most 15%.","There exists at least one hotel with an average nightly rate between $140 and $150 and a star level of 5.","All hotels with a bookings month count above 800 have a staff count of at least 30.","No hotel in Phoenix has a cancellation rate above 12%"]}

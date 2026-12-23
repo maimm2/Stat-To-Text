@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All farms with soybean crop type have soil quality index greater than 68.8.
+  - Explanation: Found 2 violating rows. Violating rows: [{'crop_type': 'soybean', 'soil_quality_index': 68.2}, {'crop_type': 'soybean', 'soil_quality_index': 68.8}].
+
+Statement 2: FALSE
+  - 2. There exists at least one farm with organic farming method that has soil quality index greater than 70.5.
+  - Explanation: Found 5 violating rows. Violating rows: [{'organic': 'yes', 'soil_quality_index': 78.4}, {'organic': 'yes', 'soil_quality_index': 78.5}, {'organic': 'yes', 'soil_quality_index': 74.6}, {'organic': 'yes', 'soil_quality_index': 72.1}, {'organic': 'yes', 'soil_quality_index': 82.0}].
+
+Statement 3: FALSE
+  - 3. Most farms with irrigation hours per week greater than 12 have yield tons greater than 400.
+  - Explanation: Found 4 violating rows. Violating rows: [{'irrigation_hours_week': 17.6, 'yield_tons': 360.5}, {'irrigation_hours_week': 16.9, 'yield_tons': 357.2}, {'irrigation_hours_week': 13.2, 'yield_tons': 390.3}, {'irrigation_hours_week': 15.1, 'yield_tons': 300.5}].
+
+Statement 4: TRUE
+  - 4. No farms with fertilizer kg less than 638 have soil quality index greater than 74.7.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: FALSE
+  - 5. If a farm has irrigation hours per week greater than 12, then its yield tons are greater than 400.
+  - Explanation: Found 4 violating rows. Violating rows: [{'irrigation_hours_week': 17.6, 'yield_tons': 360.5}, {'irrigation_hours_week': 16.9, 'yield_tons': 357.2}, {'irrigation_hours_week': 13.2, 'yield_tons': 390.3}, {'irrigation_hours_week': 15.1, 'yield_tons': 300.5}].
+
+Statement 6: FALSE
+  - 6. All farms with soil quality index greater than 70 have organic farming method.
+  - Explanation: Found 5 violating rows. Violating rows: [{'soil_quality_index': 74.7, 'organic': 'no'}, {'soil_quality_index': 71.2, 'organic': 'no'}, {'soil_quality_index': 70.8, 'organic': 'no'}, {'soil_quality_index': 78.6, 'organic': 'no'}, {'soil_quality_index': 76.8, 'organic': 'no'}].
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with corn crop type that has fertilizer kg greater than 918.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 8: TRUE
+  - 8. For all farms with yield tons greater than 450, their acreage is greater than 94.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 9: FALSE
+  - 9. If a farm has fertilizer kg greater than 918, then its crop type is corn.
+  - Explanation: Found 1 violating rows. Violating rows: [{'fertilizer_kg': 1018, 'crop_type': 'soybean'}].
+
+Statement 10: TRUE
+  - 10. Most farms with irrigation hours per week less than 18 have yield tons less than 450.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: TRUE
+  - 11. No farms with soil quality index less than 68.2 have organic farming method.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 12: FALSE
+  - 12. If a farm has soil quality index greater than 70, then its fertilizer kg are greater than 638.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 78.4, 'fertilizer_kg': 638}].
+
+Statement 13: FALSE
+  - 13. All farms with acreage greater than 105 have yield tons greater than 413.7.
+  - Explanation: Found 5 violating rows. Violating rows: [{'acreage': 130, 'yield_tons': 400.4}, {'acreage': 145, 'yield_tons': 383.4}, {'acreage': 122, 'yield_tons': 360.5}, {'acreage': 114, 'yield_tons': 401.5}, {'acreage': 150, 'yield_tons': 408.4}].
+
+Statement 14: TRUE
+  - 14. There exists at least one farm with rice crop type that has soil quality index greater than 78.4.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 15: TRUE
+  - 15. For all farms with fertilizer kg greater than 1018, their soil quality index is greater than 68.2.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 16: FALSE
+  - 16. If a farm has irrigation hours per week greater than 17, then its yield tons are greater than 400.
+  - Explanation: Found 1 violating rows. Violating rows: [{'irrigation_hours_week': 17.6, 'yield_tons': 360.5}].
+
+Statement 17: FALSE
+  - 17. Most farms with soil quality index greater than 70 have fertilizer kg greater than 638.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 78.4, 'fertilizer_kg': 638}].
+
+Statement 18: TRUE
+  - 18. No farms with yield tons less than 300 have soil quality index greater than 70.8.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 19: FALSE
+  - 19. If a farm has organic farming method, then its soil quality index is greater than 70.
+  - Explanation: Found 3 violating rows. Violating rows: [{'organic': 'yes', 'soil_quality_index': 69.5}, {'organic': 'yes', 'soil_quality_index': 68.2}, {'organic': 'yes', 'soil_quality_index': 68.8}].
+
+Statement 20: FALSE
+  - 20. All farms with acreage greater than 127 have yield tons greater than 383.4.
+  - Explanation: Found 1 violating rows. Violating rows: [{'acreage': 145, 'yield_tons': 383.4}].

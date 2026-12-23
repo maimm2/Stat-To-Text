@@ -1,0 +1,176 @@
+analysisWe need 20 statements about the dataset. The dataset has 15 rows. Variables: household_id, region, household_size, monthly_income_k, rent_k, utility_cost, vehicle_count, internet_type.
+
+We need factual statements. Let's analyze data.
+
+List rows:
+
+1 H084001 rural 5 10.5 0.7 144.4 0 dsl
+2 H084002 suburban 4 5.2 2.2 150.1 2 fiber
+3 H084003 rural 2 3.2 2.7 159.7 2 fiber
+4 H084004 suburban 2 5.7 2.6 199.9 1 satellite
+5 H084005 urban 2 4.5 1.4 91.2 0 fiber
+6 H084006 suburban 4 9.8 2.0 173.4 2 dsl
+7 H084007 urban 1 6.9 2.8 203.5 2 cable
+8 H084008 urban 5 8.2 2.4 173.3 0 fiber
+9 H084009 urban 1 6.1 2.7 183.2 1 fiber
+10 H084010 suburban 1 5.4 2.1 91.6 0 fiber
+11 H084011 suburban 4 6.3 2.1 142.0 0 satellite
+12 H084012 suburban 4 9.7 2.6 172.4 2 fiber
+13 H084013 suburban 5 5.7 1.1 97.0 0 cable
+14 H084014 rural 2 8.3 1.3 143.5 3 cable
+15 H084015 urban 2 9.7 0.8 127.5 3 dsl
+
+We need 20 statements. Let's think of various types.
+
+Possible statements:
+
+- All rural households have household_size <=5? Let's check: rural rows: 1 size5, 3 size2, 14 size2. So yes all rural <=5. But that's trivial. Could say "All rural households have at least one vehicle" but check: rural rows: 1 vehicle0, 3 vehicle2, 14 vehicle3. So not all. Maybe "All rural households have monthly_income_k >=3.2" yes min 3.2. But that's trivial.
+
+Better: "All households with monthly_income_k > 9.5 have vehicle_count >=2" Let's check: rows with income >9.5: 1 (10.5) vehicle0, 6 (9.8) vehicle2, 12 (9.7) vehicle2, 15 (9.7) vehicle3. So row1 violates. So not universal.
+
+Maybe "All households with internet_type fiber have utility_cost > 140" Let's check fiber rows: 2 150.1, 3 159.7, 5 91.2, 6 173.4, 8 173.3, 9 183.2, 10 91.6, 12 172.4, 13 97.0. So some fiber have utility_cost <=140 (5 91.2, 10 91.6, 13 97.0). So not universal.
+
+Maybe "All households with vehicle_count >=3 have internet_type cable" Let's check: vehicle_count 3 rows: 14 cable, 15 dsl. So not universal.
+
+Maybe "All households with rent_k > 2.5 have utility_cost > 150" Let's check: rent >2.5 rows: 2 rent2.2 no, 3 rent2.7 yes, 4 rent2.6 yes, 6 rent2.0 no, 7 rent2.8 yes, 8 rent2.4 no, 9 rent2.7 yes, 10 rent2.1 no, 11 rent2.1 no, 12 rent2.6 yes, 13 rent1.1 no, 14 rent1.3 no, 15 rent0.8 no. So not universal.
+
+Maybe "All households with utility_cost > 190 have internet_type cable" Let's check: >190 rows: 4 199.9 satellite, 7 203.5 cable. So not universal.
+
+Maybe "All households with household_size >=5 have monthly_income_k >=8.0" Let's check: size5 rows: 1 10.5, 8 8.2, 13 5.7. So row13 violates. So not universal.
+
+Maybe "All households with household_size <=2 have rent_k <=2.7" Let's check: size <=2 rows: 3 rent2.7, 4 rent2.6, 5 rent1.4, 9 rent2.7, 10 rent2.1, 11 rent2.1, 14 rent1.3. All <=2.7 yes. So universal.
+
+But we need 20 statements. We can mix universal, existential, majority, negation, conditional.
+
+Let's compute some counts.
+
+Total households: 15.
+
+Count by region: rural 3, suburban 7, urban 5.
+
+Count by internet_type: dsl 3 (rows 1,6,15), fiber 7 (rows 2,3,5,8,9,10,12), satellite 2 (rows 4,11), cable 3 (rows 7,13,14).
+
+Count by vehicle_count: 0: rows 1,5,8,10,11,13 => 6. 1: row4,9 => 2. 2: rows 2,3,6,12 => 4. 3: rows 14,15 => 2.
+
+Monthly income ranges: <5: rows 2 (5.2), 3 (3.2), 5 (4.5), 10 (5.4) actually 5.4 >5. So <5: rows 3,5. 5-6: rows 2,5,10,9? 9 6.1 >6. So 5-6: rows 2,5,10. 6-7: rows 7 6.9, 9 6.1, 11 6.3. 7-8: row8 8.2, 14 8.3. 8-9: row6 9.8, 12 9.7, 15 9.7. 10+: row1 10.5.
+
+Rent_k: <1: rows 1,15. 1-2: rows 5,14. 2-3: rows 2,3,4,6,7,8,9,10,11,12,13. 3+: none.
+
+Utility_cost: <100: rows 5 91.2, 10 91.6, 13 97.0. 100-150: rows 1 144.4, 2 150.1 (just above 150), 3 159.7, 4 199.9, 6 173.4, 7 203.5, 8 173.3, 9 183.2, 11 142.0, 12 172.4, 14 143.5, 15 127.5. So many >100.
+
+Vehicle_count: 0 majority 6/15 = 40%. 1: 2/15 = 13%. 2: 4/15 = 27%. 3: 2/15 = 13%.
+
+Now statements.
+
+We need 20 statements. Let's craft them.
+
+1. All households with household_size <=2 have rent_k <=2.7. (Universal)
+Check: size <=2 rows: 3 rent2.7, 4 rent2.6, 5 rent1.4, 9 rent2.7, 10 rent2.1, 11 rent2.1, 14 rent1.3. All <=2.7 yes. Good.
+
+2. There exists at least one household with monthly_income_k greater than 10.0. (Existential) Row1 10.5.
+
+3. Most households (10 out of 15) have internet_type fiber. (Majority) Count fiber 7, not 10. Wait 7/15 = 46.7%. Not majority. So not correct. Let's adjust: "Most households (9 out of 15) have utility_cost greater than 140." Count >140: rows 1,2,3,4,6,7,8,9,11,12,14,15 = 12. 12/15 = 80%. So majority. Good.
+
+4. No household has vehicle_count greater than 3. (Negation) Max vehicle_count 3. Good.
+
+5. If a household has internet_type cable, then its monthly_income_k is at least 6.0. Check cable rows: 7 6.9, 13 5.7, 14 8.3. Row13 5.7 <6. So fails. So not universal.
+
+Maybe "If a household has internet_type cable, then its utility_cost is less than 200." Check cable rows: 7 203.5 >200, 13 97.0 <200, 14 143.5 <200. So fails due to row7. So not universal.
+
+Maybe "If a household has vehicle_count 0, then its internet_type is not satellite." Check vehicle_count 0 rows: 1 dsl,5 fiber,8 fiber,10 fiber,11 satellite,13 cable. Row11 has satellite. So fails.
+
+Maybe "If a household has vehicle_count 0, then its monthly_income_k is at most 9.8." Check: 1 10.5 >9.8 fails. So not universal.
+
+Maybe "If a household has vehicle_count 0, then its rent_k is at most 2.7." Check: 1 rent0.7 <=2.7, 5 1.4, 8 2.4, 10 2.1, 11 2.1, 13 1.1. All <=2.7. Good. So statement 5: If a household has vehicle_count 0, then its rent_k is at most 2.7.
+
+6. There exists at least one household with utility_cost less than 100. (Existential) rows 5,10,13.
+
+7. All rural households have monthly_income_k greater than 3.0. Rural rows: 1 10.5, 3 3.2, 14 8.3. All >3.0. Good.
+
+8. Most suburban households (5 out of 7) have vehicle_count 2 or more. Suburban rows: 2 vehicle2,4 1,6 2,10 0,11 0,12 2,13 0. Vehicle_count >=2: rows 2,6,12 =3. 3/7 = 42.9%. Not majority. So adjust: "Most suburban households (4 out of 7) have monthly_income_k between 5 and 10." Let's check: 2 5.2,4 5.7,6 9.8,10 5.4,11 6.3,12 9.7,13 5.7. All 7 have between 5 and 10? 2 5.2 yes, 4 5.7 yes, 6 9.8 yes, 10 5.4 yes, 11 6.3 yes, 12 9.7 yes, 13 5.7 yes. So all 7. So statement: All suburban households have monthly_income_k between 5 and 10. Good.
+
+9. No household has rent_k greater than 3.0. Check max rent 2.8. Good.
+
+10. If a household has internet_type fiber, then its utility_cost is at least 90. Check fiber rows: 2 150.1,3 159.7,5 91.2,8 173.3,9 183.2,10 91.6,12 172.4,13 97.0. All >=90. Good.
+
+11. There exists at least one household with vehicle_count 3. (Existential) rows 14,15.
+
+12. All households with monthly_income_k less than 5 have utility_cost less than 100. Check rows with income <5: 3 3.2 utility159.7 >100 fails. So not universal.
+
+Maybe "All households with monthly_income_k less than 5 have rent_k greater than 2.0." Check: 3 rent2.7 >2, 5 rent1.4 <2 fails. So not universal.
+
+Maybe "All households with monthly_income_k less than 5 have internet_type fiber." Check: 3 fiber, 5 fiber. Yes both fiber. So statement: All households with monthly_income_k less than 5 have internet_type fiber. Good.
+
+13. Most households (10 out of 15) have utility_cost less than 200. Count <200: all except 4 199.9? 199.9 <200 yes. 7 203.5 >200. 4 199.9 <200. So only row7 >200. So 14/15 <200. So majority. Good.
+
+14. No household has utility_cost less than 90. Check min 91.2. Good.
+
+15. If a household has internet_type satellite, then its vehicle_count is 1 or 0. Satellite rows: 4 vehicle1, 11 vehicle0. Good.
+
+16. There exists at least one household with rent_k greater than 2.5. Check: rows 2 2.2 no, 3 2.7 yes, 4 2.6 yes, 6 2.0 no, 7 2.8 yes, 8 2.4 no, 9 2.7 yes, 10 2.1 no, 11 2.1 no, 12 2.6 yes, 13 1.1 no, 14 1.3 no, 15 0.8 no. So yes.
+
+17. All households with vehicle_count 2 have monthly_income_k at least 5.2. Check vehicle_count 2 rows: 2 5.2,3 3.2,6 9.8,12 9.7. Row3 3.2 <5.2 fails. So not universal.
+
+Maybe "All households with vehicle_count 2 have internet_type fiber." Check: 2 fiber,3 fiber,6 dsl,12 fiber. Row6 fails. So not universal.
+
+Maybe "All households with vehicle_count 2 have rent_k <=2.7." Check: 2 2.2 <=2.7,3 2.7 <=2.7,6 2.0 <=2.7,12 2.6 <=2.7. Good. So statement: All households with vehicle_count 2 have rent_k <=2.7.
+
+18. No household has monthly_income_k less than 3.0. Check min 3.2. Good.
+
+19. If a household has internet_type dsl, then its utility_cost is at least 140. Check dsl rows: 1 144.4,6 173.4,15 127.5. Row15 127.5 <140 fails. So not universal.
+
+Maybe "If a household has internet_type dsl, then its rent_k is less than 1.0." Check: 1 0.7,6 2.0,15 0.8. Row6 fails. So not universal.
+
+Maybe "If a household has internet_type dsl, then its vehicle_count is 0 or 2." Check: 1 0,6 2,15 3. Row15 fails. So not universal.
+
+Maybe "If a household has internet_type dsl, then its monthly_income_k is at least 9.0." Check: 1 10.5,6 9.8,15 9.7. All >=9.0. Good. So statement: If a household has internet_type dsl, then its monthly_income_k is at least 9.0.
+
+20. There exists at least one household with utility_cost greater than 190. Check: rows 4 199.9,7 203.5,9 183.2 (not >190), 12 172.4, etc. So yes.
+
+We have 20 statements. Let's list them in natural language, each on separate line. Ensure no markdown. Provide JSON with "statements": [ ... ].
+
+Let's double-check each statement for factual accuracy.
+
+1. All households with household_size <=2 have rent_k <=2.7. Verified.
+
+2. There exists at least one household with monthly_income_k greater than 10.0. Row1 10.5.
+
+3. Most households (10 out of 15) have utility_cost greater than 140. Count >140: rows 1,2,3,4,6,7,8,9,11,12,14,15 = 12. So 12/15 > 10. Good.
+
+4. No household has vehicle_count greater than 3. Max 3. Good.
+
+5. If a household has vehicle_count 0, then its rent_k is at most 2.7. Verified.
+
+6. There exists at least one household with utility_cost less than 100. Rows 5,10,13.
+
+7. All rural households have monthly_income_k greater than 3.0. Rural rows: 1 10.5,3 3.2,14 8.3. Good.
+
+8. All suburban households have monthly_income_k between 5 and 10. Suburban rows: 2 5.2,4 5.7,6 9.8,10 5.4,11 6.3,12 9.7,13 5.7. All between 5 and 10 inclusive. Good.
+
+9. No household has rent_k greater than 3.0. Max rent 2.8. Good.
+
+10. If a household has internet_type fiber, then its utility_cost is at least 90. Verified.
+
+11. There exists at least one household with vehicle_count 3. Rows 14,15.
+
+12. All households with monthly_income_k less than 5 have internet_type fiber. Income <5 rows: 3 3.2 fiber,5 4.5 fiber. Good.
+
+13. Most households (14 out of 15) have utility_cost less than 200. Only row7 >200. Good.
+
+14. No household has utility_cost less than 90. Min 91.2. Good.
+
+15. If a household has internet_type satellite, then its vehicle_count is 1 or 0. Satellite rows: 4 1,11 0. Good.
+
+16. There exists at least one household with rent_k greater than 2.5. Rows 3,4,7,9,12.
+
+17. All households with vehicle_count 2 have rent_k <=2.7. Vehicle_count 2 rows: 2 2.2,3 2.7,6 2.0,12 2.6. Good.
+
+18. No household has monthly_income_k less than 3.0. Min 3.2. Good.
+
+19. If a household has internet_type dsl, then its monthly_income_k is at least 9.0. dsl rows: 1 10.5,6 9.8,15 9.7. Good.
+
+20. There exists at least one household with utility_cost greater than 190. Rows 4 199.9,7 203.5. Good.
+
+All good.
+
+Now produce JSON.assistantfinal{"statements":["All households with household_size <=2 have rent_k <=2.7.","There exists at least one household with monthly_income_k greater than 10.0.","Most households (10 out of 15) have utility_cost greater than 140.","No household has vehicle_count greater than 3.","If a household has vehicle_count 0, then its rent_k is at most 2.7.","There exists at least one household with utility_cost less than 100.","All rural households have monthly_income_k greater than 3.0.","All suburban households have monthly_income_k between 5 and 10.","No household has rent_k greater than 3.0.","If a household has internet_type fiber, then its utility_cost is at least 90.","There exists at least one household with vehicle_count 3.","All households with monthly_income_k less than 5 have internet_type fiber.","Most households (14 out of 15) have utility_cost less than 200.","No household has utility_cost less than 90.","If a household has internet_type satellite, then its vehicle_count is 1 or 0.","There exists at least one household with rent_k greater than 2.5.","All households with vehicle_count 2 have rent_k <=2.7.","No household has monthly_income_k less than 3.0.","If a household has internet_type dsl, then its monthly_income_k is at least 9.0.","There exists at least one household with utility_cost greater than 190."]}

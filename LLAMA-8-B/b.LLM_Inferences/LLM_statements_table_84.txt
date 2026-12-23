@@ -1,0 +1,20 @@
+1. All households in the table have a monthly income of at least 3.2k.
+2. There exists at least one household in the table with a vehicle count of 3.
+3. For all households in the table, if the household size is 5, then the monthly income is at least 8.2k.
+4. Most households in the table have a monthly income of at least 5.2k.
+5. No households in the table have a vehicle count of 0 and a monthly income of less than 5.7k.
+6. If a household is in the suburban region, then the monthly income is at least 5.2k.
+7. All households in the table with a monthly income of at least 9.8k have a vehicle count of at least 1.
+8. There exists at least one household in the table with a utility cost of at least 144.4k.
+9. For all households in the table, if the household size is 2, then the monthly income is at least 3.2k.
+10. Most households in the table have a monthly income of at least 5.7k.
+11. If a household has a vehicle count of 2, then the monthly income is at least 5.7k.
+12. All households in the table with a monthly income of at least 9.7k have a vehicle count of at least 1.
+13. There exists at least one household in the table with a rent of at least 2.6k.
+14. For all households in the table, if the household size is 4, then the monthly income is at least 5.2k.
+15. No households in the table have a monthly income of less than 3.2k and a vehicle count of 2.
+16. If a household is in the urban region, then the monthly income is at least 4.5k.
+17. All households in the table with a monthly income of at least 8.2k have a vehicle count of at most 2.
+18. There exists at least one household in the table with a utility cost of at most 91.2k.
+19. For all households in the table, if the household size is 1, then the monthly income is at least 4.5k.
+20. Most households in the table have a monthly income of at least 5.7k.

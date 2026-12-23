@@ -1,0 +1,6 @@
+
+[ERROR] Script exited with code 1
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_55.py", line 18
+    expl = f"{len(viol)} Austin hotel(s) violate (ids: {', '.join(viol['hotel_id']))})."
+                                                                                   ^
+SyntaxError: f-string: unmatched ')'

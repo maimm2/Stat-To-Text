@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in Austin have a star level of 5.
+  - Explanation: No hotels in Austin, condition vacuously satisfied.
+
+Statement 2: TRUE
+  - 2. All hotels in Chicago have a star level of either 3, 4, or 5.
+  - Explanation: No hotels in Chicago, condition vacuously satisfied.
+
+Statement 3: TRUE
+  - 3. There exists at least one hotel with an occupancy rate above 80%.
+  - Explanation: 3 hotel(s) have occupancy rate above 80%.
+
+Statement 4: TRUE
+  - 4. Most hotels have a cancellation rate below 12%.
+  - Explanation: 8 out of 15 hotels (53.3%) have cancellation rate below 12%.
+
+Statement 5: TRUE
+  - 5. There exists at least one hotel with a staff count over 40.
+  - Explanation: 1 hotel(s) have staff count over 40.
+
+Statement 6: TRUE
+  - 6. If a hotel is in Boston, then its average nightly rate is above 150.
+  - Explanation: No Boston hotels, condition vacuously satisfied.
+
+Statement 7: TRUE
+  - 7. If a hotel has a cancellation rate below 10%, then its occupancy rate exceeds 70%.
+  - Explanation: All 5 hotels with cancellation rate below 10% have occupancy rate > 70%.
+
+Statement 8: TRUE
+  - 8. All hotels with a staff count of 30 have an average nightly rate above 150.
+  - Explanation: All 4 hotels with staff count 30 have avg nightly rate > 150.
+
+Statement 9: TRUE
+  - 9. Most hotels have more than 700 bookings in the month.
+  - Explanation: 13 out of 15 hotels (86.7%) have bookings > 700.
+
+Statement 10: TRUE
+  - 10. No hotel has an occupancy rate below 64.1.
+  - Explanation: All hotels have occupancy rate >= 64.1.
+
+Statement 11: TRUE
+  - 11. All hotels in Portland have an occupancy rate above 67.0.
+  - Explanation: No Portland hotels, condition vacuously satisfied.
+
+Statement 12: TRUE
+  - 12. All hotels in Phoenix have an average nightly rate between 155 and 165.
+  - Explanation: No Phoenix hotels, condition vacuously satisfied.
+
+Statement 13: TRUE
+  - 13. There exists at least one hotel with a cancellation rate above 15%.
+  - Explanation: 2 hotel(s) have cancellation rate above 15%.
+
+Statement 14: TRUE
+  - 14. If a hotel is in Dallas, then its staff count is 36.
+  - Explanation: No Dallas hotels, condition vacuously satisfied.
+
+Statement 15: TRUE
+  - 15. If a hotel has a star level of 3 and an occupancy rate above 75, then its average nightly rate is below 200.
+  - Explanation: All 4 hotels with star level 3 and occupancy > 75 have avg nightly rate < 200.
+
+Statement 16: TRUE
+  - 16. All hotels with a staff count of 36 have a cancellation rate below 14.
+  - Explanation: All 1 hotels with staff count 36 have cancellation rate < 14.
+
+Statement 17: TRUE
+  - 17. There exists at least one hotel with a bookings_month count less than 700.
+  - Explanation: 2 hotel(s) have bookings_month < 700.
+
+Statement 18: TRUE
+  - 18. If a hotel has more than 900 bookings in the month, then its occupancy rate exceeds 75.
+  - Explanation: All 2 hotels with bookings > 900 have occupancy rate > 75.
+
+Statement 19: TRUE
+  - 19. All hotels in Chicago have a staff count of 26 or 32.
+  - Explanation: No Chicago hotels, condition vacuously satisfied.
+
+Statement 20: TRUE
+  - 20. All hotels with a star level of 5 have a staff count of at least 28.
+  - Explanation: All 6 hotels with star level 5 have staff count >= 28.

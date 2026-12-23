@@ -1,0 +1,20 @@
+1. All vehicles in the data have a distance traveled of less than 250 km.
+2. There exists at least one bus that traveled more than 200 km.
+3. Most vehicles in the data have an average speed of less than 60 kph.
+4. If a vehicle is a van, then its fuel used is less than 50 liters.
+5. No vehicle in the data has a delay of more than 30 minutes in clear weather.
+6. All trucks in the data have a distance traveled of more than 130 km.
+7. There exists at least one vehicle that traveled more than 150 km in windy weather.
+8. Most buses in the data have a fuel used of more than 10 liters.
+9. If a vehicle has an average speed of more than 60 kph, then its delay is less than 20 minutes.
+10. All vehicles in the data that have a delay of more than 20 minutes have an average speed of less than 55 kph.
+11. There exists at least one vehicle that used more than 40 liters of fuel.
+12. No vehicle in the data has an average speed of more than 65 kph in cloudy weather.
+13. All vehicles in the data that have a distance traveled of more than 200 km have a fuel used of more than 20 liters.
+14. Most vehicles in the data have a delay of more than 10 minutes.
+15. If a vehicle is a bus, then its average speed is less than 65 kph.
+16. There exists at least one vehicle that traveled more than 100 km in clear weather.
+17. All vehicles in the data that have a fuel used of more than 30 liters have a distance traveled of more than 150 km.
+18. No vehicle in the data has a delay of less than 5 minutes in rainy weather.
+19. Most vehicles in the data have an average speed of less than 55 kph in windy weather.
+20. If a vehicle has a distance traveled of more than 150 km, then its fuel used is more than 10 liters.

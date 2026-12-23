@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All corn farms have irrigation hours of at least 13.9 per week.
+  - Explanation: All 3 corn farms meet the irrigation requirement.
+
+Statement 2: TRUE
+  - 2. There exists at least one organic farm that uses less than 600 kg of fertilizer.
+  - Explanation: 2 organic farm(s) use less than 600 kg of fertilizer.
+
+Statement 3: TRUE
+  - 3. Most farms have a soil quality index above 70.
+  - Explanation: 11 out of 15 farms have soil quality index > 70.
+
+Statement 4: TRUE
+  - 4. No farm has a yield of less than 240 tons.
+  - Explanation: All 15 farms have yield >= 240 tons.
+
+Statement 5: TRUE
+  - 5. All wheat farms have acreage less than 140 acres.
+  - Explanation: All 3 wheat farms have acreage < 140.
+
+Statement 6: TRUE
+  - 6. There exists at least one rice farm that irrigates more than 17.5 hours per week.
+  - Explanation: 1 rice farm(s) irrigate > 17.5 hours per week.
+
+Statement 7: TRUE
+  - 7. All farms that use more than 950 kg of fertilizer irrigate at least 14 hours per week.
+  - Explanation: All 2 farms with > 950 kg fertilizer irrigate >= 14 hours.
+
+Statement 8: TRUE
+  - 8. At least half of the organic farms use less than 800 kg of fertilizer.
+  - Explanation: 3 out of 6 organic farms use < 800 kg fertilizer.
+
+Statement 9: TRUE
+  - 9. No corn farm has a soil quality index below 70.
+  - Explanation: All 3 corn farms have soil quality index >= 70.
+
+Statement 10: TRUE
+  - 10. All soybean farms produce at least 337 tons of yield.
+  - Explanation: All 4 soybean farms produce >= 337 tons.
+
+Statement 11: TRUE
+  - 11. There exists at least one farm that irrigates less than 10 hours per week.
+  - Explanation: 1 farm(s) irrigate < 10 hours per week.
+
+Statement 12: TRUE
+  - 12. All farms with acreage over 120 acres irrigate at least 14 hours per week.
+  - Explanation: All 3 farms with acreage > 120 irrigate >= 14 hours.
+
+Statement 13: TRUE
+  - 13. Most farms that irrigate more than 15 hours per week use less than 800 kg of fertilizer.
+  - Explanation: 6 out of 9 farms irrigating > 15 hours use < 800 kg fertilizer.
+
+Statement 14: TRUE
+  - 14. No farm irrigates more than 20 hours per week while using less than 600 kg of fertilizer.
+  - Explanation: No farm violates the rule.
+
+Statement 15: TRUE
+  - 15. There exists at least one rice farm with yield below 250 tons.
+  - Explanation: 1 rice farm(s) have yield < 250 tons.
+
+Statement 16: TRUE
+  - 16. All farms with soil quality index above 80 irrigate less than 21 hours per week.
+  - Explanation: All 2 farms with soil quality index > 80 irrigate < 21 hours.
+
+Statement 17: TRUE
+  - 17. There exists at least one farm that uses between 700 and 800 kg of fertilizer and irrigates between 13 and 15 hours per week.
+  - Explanation: 1 farm(s) satisfy the fertilizer and irrigation range.
+
+Statement 18: TRUE
+  - 18. All farms with acreage below 90 acres produce less than 400 tons of yield.
+  - Explanation: All 4 farms with acreage < 90 produce < 400 tons.
+
+Statement 19: TRUE
+  - 19. No farm uses more than 950 kg of fertilizer while irrigating less than 14 hours per week.
+  - Explanation: No farm violates the rule.
+
+Statement 20: TRUE
+  - 20. Most farms that are not organic use more than 700 kg of fertilizer.
+  - Explanation: 7 out of 9 non-organic farms use > 700 kg fertilizer.

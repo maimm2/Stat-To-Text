@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hypertension patients have systolic blood pressure between 116 and 135 mmHg.
+  - Explanation: All 6 hypertension patients have systolic 116‑135.
+
+Statement 2: TRUE
+  - 2. No diabetic patient is a smoker.
+  - Explanation: No diabetic patients; condition vacuously true.
+
+Statement 3: TRUE
+  - 3. There exists at least one patient with cholesterol above 240 mg/dL.
+  - Explanation: Patient PT011014 has cholesterol >240.
+
+Statement 4: TRUE
+  - 4. Most patients have a BMI greater than 25.
+  - Explanation: 11/15 patients have BMI >25 (73.3%).
+
+Statement 5: TRUE
+  - 5. All patients with BMI over 33 have cholesterol of at least 180 mg/dL.
+  - Explanation: All 4 patients satisfy cholesterol ≥180.
+
+Statement 6: FALSE
+  - 6. No patient with systolic blood pressure below 120 mmHg has diastolic blood pressure above 90 mmHg.
+  - Explanation: 2 patients violate (diastolic: [95, 96]).
+
+Statement 7: TRUE
+  - 7. There exists at least one patient with both systolic blood pressure above 150 mmHg and diastolic blood pressure above 90 mmHg.
+  - Explanation: Patient PT011004 meets both criteria.
+
+Statement 8: TRUE
+  - 8. All asthma patients have cholesterol of at least 218 mg/dL.
+  - Explanation: All 3 asthma patients have cholesterol ≥218.
+
+Statement 9: TRUE
+  - 9. No migraine patient has a BMI below 24.
+  - Explanation: All 3 migraine patients have BMI ≥24.
+
+Statement 10: TRUE
+  - 10. Most patients are non-smokers.
+  - Explanation: 10/15 patients are non‑smokers (66.7%).
+
+Statement 11: TRUE
+  - 11. If a patient is a smoker, then their cholesterol is at least 215 mg/dL.
+  - Explanation: All 5 smokers have cholesterol ≥215.
+
+Statement 12: TRUE
+  - 12. If a patient is aged 60 or older, then their diastolic blood pressure is at least 76 mmHg.
+  - Explanation: All 5 older patients have diastolic ≥76.
+
+Statement 13: TRUE
+  - 13. There exists at least one patient with BMI between 20 and 21.
+  - Explanation: Patient PT011003 has BMI within 20‑21.
+
+Statement 14: TRUE
+  - 14. All hypertension patients have diastolic blood pressure between 74 and 98 mmHg.
+  - Explanation: All 6 hypertension patients have diastolic 74‑98.
+
+Statement 15: TRUE
+  - 15. Most patients have cholesterol above 200 mg/dL.
+  - Explanation: 10/15 patients have cholesterol >200 (66.7%).
+
+Statement 16: TRUE
+  - 16. No patient with BMI under 22 has cholesterol below 200 mg/dL.
+  - Explanation: All 1 low‑BMI patients have cholesterol ≥200.
+
+Statement 17: TRUE
+  - 17. If diagnosis is arthritis, then systolic blood pressure is at least 117 mmHg.
+  - Explanation: All 2 arthritis patients have systolic ≥117.
+
+Statement 18: TRUE
+  - 18. All patients with diastolic blood pressure of 95 mmHg or higher have cholesterol above 200 mg/dL.
+  - Explanation: All 5 high‑diastolic patients have cholesterol >200.
+
+Statement 19: TRUE
+  - 19. No patient with cholesterol below 180 mg/dL is a smoker.
+  - Explanation: No low‑cholesterol patient is a smoker.
+
+Statement 20: TRUE
+  - 20. All patients aged under 30 have systolic blood pressure of at most 155 mmHg.
+  - Explanation: All 3 young patients have systolic ≤155.

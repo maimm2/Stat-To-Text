@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with diagnosis hypertension have systolic blood pressure of at least 119 mmHg.
+  - Explanation: All 4 hypertension patients satisfy the condition.
+
+Statement 2: TRUE
+  - 2. No patient with diagnosis diabetes is a smoker.
+  - Explanation: No diabetes patient is a smoker.
+
+Statement 3: TRUE
+  - 3. There exists at least one patient with arthritis whose cholesterol level is below 200 mg/dL.
+  - Explanation: Found 2 arthritis patient(s) with cholesterol <200.
+
+Statement 4: TRUE
+  - 4. All smokers have cholesterol ≤ 200 mg/dL.
+  - Explanation: All 5 smokers have cholesterol ≤200.
+
+Statement 5: TRUE
+  - 5. Most patients have a BMI of 27 or higher.
+  - Explanation: 73.3% of patients have BMI ≥27.
+
+Statement 6: TRUE
+  - 6. If a patient is younger than 30 years, then their cholesterol is at most 219 mg/dL.
+  - Explanation: All 3 patients under 30 satisfy cholesterol ≤219.
+
+Statement 7: TRUE
+  - 7. No patient with diagnosis asthma has a systolic blood pressure above 121 mmHg.
+  - Explanation: All 3 asthma patients have systolic ≤121.
+
+Statement 8: TRUE
+  - 8. If a patient is a smoker, then their diagnosis is not diabetes.
+  - Explanation: All 5 smokers are not diagnosed with diabetes.
+
+Statement 9: TRUE
+  - 9. There exists at least one patient with systolic blood pressure exactly 119 mmHg.
+  - Explanation: At least one patient has systolic 119.
+
+Statement 10: TRUE
+  - 10. All patients with diagnosis migraine are aged between 43 and 44 years inclusive.
+  - Explanation: All 2 migraine patients are aged 43‑44.
+
+Statement 11: TRUE
+  - 11. No patient with diagnosis arthritis has a diastolic blood pressure below 72 mmHg.
+  - Explanation: All 5 arthritis patients have diastolic ≥72.
+
+Statement 12: TRUE
+  - 12. Most patients have cholesterol levels above 190 mg/dL.
+  - Explanation: 73.3% of patients have cholesterol >190.
+
+Statement 13: TRUE
+  - 13. All patients aged 70 or older have cholesterol at least 196 mg/dL.
+  - Explanation: All 3 patients aged ≥70 satisfy cholesterol ≥196.
+
+Statement 14: TRUE
+  - 14. There exists at least one patient with cholesterol exactly 200 mg/dL.
+  - Explanation: At least one patient has cholesterol 200.
+
+Statement 15: TRUE
+  - 15. All patients with diagnosis diabetes have a BMI greater than 30.
+  - Explanation: All 1 diabetes patients have BMI >30.
+
+Statement 16: TRUE
+  - 16. No patient with diagnosis hypertension has a cholesterol below 186 mg/dL.
+  - Explanation: All 4 hypertension patients have cholesterol ≥186.
+
+Statement 17: TRUE
+  - 17. If a patient is younger than 25 and has arthritis, then they are a smoker.
+  - Explanation: All 1 patients <25 with arthritis are smokers.
+
+Statement 18: TRUE
+  - 18. Most patients have systolic blood pressure of 120 mmHg or higher.
+  - Explanation: 80.0% of patients have systolic ≥120.
+
+Statement 19: TRUE
+  - 19. All patients with cholesterol above 240 mg/dL are non-smokers.
+  - Explanation: All 2 patients with cholesterol >240 are non-smokers.
+
+Statement 20: TRUE
+  - 20. All patients with systolic blood pressure of 150 mmHg or higher have cholesterol below 200 mg/dL.
+  - Explanation: All 1 patients with systolic ≥150 have cholesterol <200.

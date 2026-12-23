@@ -1,0 +1,20 @@
+1. All households in the table have a monthly income of less than or equal to $11.2k.
+2. There exists at least one household in the table with a household size of 1.
+3. Most households in the table have a household size of 3 or more.
+4. If a household is in an urban region, then their rent is greater than or equal to $1.0k.
+5. No household in the table has a utility cost greater than $250.
+6. All households with a vehicle count of 3 or more have a monthly income of $9.2k or more.
+7. There exists at least one household in the table with a monthly income of $10.6k or more in a rural region.
+8. If a household has a household size of 6, then their monthly income is $2.8k or more.
+9. Most households in the table have a utility cost of $200 or less.
+10. All households with a monthly income of $10.8k or more have a household size of 3 or more.
+11. There exists at least one household in the table with a rent of $2.8k or more in a rural region.
+12. If a household is in a suburban region, then their household size is 3 or more.
+13. No household in the table has a vehicle count of 4 or more.
+14. All households with a utility cost of $150 or less have a household size of 1 or 3.
+15. There exists at least one household in the table with a monthly income of $9.3k or more in an urban region.
+16. Most households in the table have a rent of $2.5k or less.
+17. If a household has a household size of 5, then their monthly income is $6.1k or more.
+18. All households with a vehicle count of 2 or less have a monthly income of $11.2k or less.
+19. There exists at least one household in the table with a utility cost of $225 or more in an urban region.
+20. No household in the table has a monthly income of $12k or more.

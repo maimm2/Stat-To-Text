@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players in the table have played at least 60 games.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one guard in the table whose points per game is greater than 20.
+  - Explanation: No guard found with points per game greater than 20.
+
+Statement 3: TRUE
+  - 3. Most players in the table have minutes per game between 25 and 35.
+  - Explanation: Most players have minutes per game between 25 and 35.
+
+Statement 4: TRUE
+  - 4. If a player is a center, then their rebounds per game is greater than 4.
+  - Explanation: No violations found. Checked 0 centers.
+
+Statement 5: TRUE
+  - 5. No player in the table has assists per game greater than 8.
+  - Explanation: No player found with assists per game greater than 8.
+
+Statement 6: FALSE
+  - 6. All players with age greater than 30 have rebounds per game greater than 6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'age': 33, 'rebounds_per_game': 4.5}].
+
+Statement 7: FALSE
+  - 7. There exists at least one forward in the table whose points per game is greater than 16.
+  - Explanation: No forward found with points per game greater than 16.
+
+Statement 8: FALSE
+  - 8. Most guards in the table have assists per game greater than 3.
+  - Explanation: Found 0 guards with assists per game not greater than 3. Violating rows: [].
+
+Statement 9: TRUE
+  - 9. If a player is a forward, then their minutes per game is greater than 25.
+  - Explanation: No violations found. Checked 0 forwards.
+
+Statement 10: TRUE
+  - 10. All players with games played greater than 70 have points per game greater than 10.
+  - Explanation: No violations found. Checked 5 players with games played greater than 70.
+
+Statement 11: TRUE
+  - 11. No player in the table has rebounds per game less than 4.
+  - Explanation: No player found with rebounds per game less than 4.
+
+Statement 12: TRUE
+  - 12. There exists at least one player in the table whose points per game is greater than 24.
+  - Explanation: Found at least one player with points per game greater than 24.
+
+Statement 13: TRUE
+  - 13. Most players in the table have age between 20 and 35.
+  - Explanation: Most players have age between 20 and 35.
+
+Statement 14: TRUE
+  - 14. If a player is a center, then their points per game is greater than 16.
+  - Explanation: No violations found. Checked 0 centers.
+
+Statement 15: TRUE
+  - 15. All players with minutes per game greater than 30 have points per game greater than 12.
+  - Explanation: No violations found. Checked 11 players with minutes per game greater than 30.
+
+Statement 16: FALSE
+  - 16. There exists at least one guard in the table whose rebounds per game is greater than 8.
+  - Explanation: No guard found with rebounds per game greater than 8.
+
+Statement 17: TRUE
+  - 17. No player in the table has assists per game less than 1.
+  - Explanation: No player found with assists per game less than 1.
+
+Statement 18: TRUE
+  - 18. All players with age less than 25 have points per game greater than 12.
+  - Explanation: No violations found. Checked 4 players with age less than 25.
+
+Statement 19: TRUE
+  - 19. Most players in the table have rebounds per game between 4 and 8.
+  - Explanation: Most players have rebounds per game between 4 and 8.
+
+Statement 20: TRUE
+  - 20. If a player is a forward, then their rebounds per game is greater than 7.
+  - Explanation: No violations found. Checked 0 forwards.

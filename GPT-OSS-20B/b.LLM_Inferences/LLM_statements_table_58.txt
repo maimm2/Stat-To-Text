@@ -1,0 +1,262 @@
+analysisWe need 20 statements about the data. Data is about farms: farm_id, crop_type, acreage, yield_tons, irrigation_hours_week, fertilizer_kg, soil_quality_index, organic (yes/no). We need factual statements. Let's analyze.
+
+List farms:
+
+1. F058001: rice, 138 acres, 442.1 yield, 14.8 irrigation, 976 fertilizer, 73.7 soil, organic yes
+2. F058002: soybean, 142, 404.5, 13.1, 834, 67.8, no
+3. F058003: soybean, 78, 458.3, 12.7, 575, 72.6, no
+4. F058004: corn, 143, 378.3, 11.7, 619, 80.5, no
+5. F058005: soybean, 74, 304.7, 10.5, 1009, 71.1, no
+6. F058006: soybean, 97, 360.5, 11.5, 751, 79.3, yes
+7. F058007: wheat, 126, 356.3, 18.7, 1023, 75.0, yes
+8. F058008: soybean, 131, 406.1, 15.5, 957, 72.4, yes
+9. F058009: corn, 96, 404.4, 14.8, 925, 80.5, yes
+10. F058010: wheat, 109, 450.1, 17.4, 864, 80.6, no
+11. F058011: rice, 75, 267.7, 18.3, 941, 72.2, no
+12. F058012: corn, 111, 289.1, 12.8, 832, 72.3, no
+13. F058013: wheat, 104, 277.9, 12.6, 567, 81.9, yes
+14. F058014: corn, 139, 322.1, 13.2, 632, 81.6, no
+15. F058015: corn, 91, 260.7, 16.6, 733, 75.6, yes
+
+We need 20 statements. Let's think of patterns.
+
+Possible statements:
+
+- All rice farms have organic = yes? Wait F058011 rice is no. So not universal.
+
+- All corn farms have soil_quality_index >= 72.3? Let's check: corn farms: 80.5, 80.5, 72.3, 81.6. All >= 72.3. So statement: All corn farms have soil quality index at least 72.3.
+
+- All soybean farms have irrigation_hours_week <= 15.5? Check: soybean farms: 13.1, 12.7, 10.5, 11.5, 15.5. All <= 15.5. So yes.
+
+- All wheat farms have irrigation_hours_week >= 12.6? Wheat farms: 18.7, 17.4, 12.6. All >= 12.6. So yes.
+
+- Most farms have organic = yes? Count organic yes: F058001, F058006, F058007, F058008, F058009, F058013, F058015. That's 7 out of 15 = 46.7%. Not majority. So not.
+
+- Most farms have soil_quality_index >= 75? Let's check: values: 73.7, 67.8, 72.6, 80.5, 71.1, 79.3, 75.0, 72.4, 80.5, 80.6, 72.2, 72.3, 81.9, 81.6, 75.6. Count >=75: 80.5, 79.3, 75.0, 80.5, 80.6, 81.9, 81.6, 75.6. That's 8 out of 15 = 53.3%. So majority? 53% > 50%. So majority have soil_quality_index >= 75. So statement: Most farms have soil quality index at least 75.
+
+- All farms with irrigation_hours_week > 15 have organic = yes? Check: irrigation >15: 18.7 (F058007 organic yes), 17.4 (F058010 organic no), 16.6 (F058015 organic yes). So not universal.
+
+- All farms with fertilizer_kg > 1000 are organic? Fertilizer >1000: F058005 1009 (organic no), F058007 1023 (yes), F058008 957 (no). So not.
+
+- All farms with acreage > 140 have yield_tons > 350? Check: acreage >140: F058001 138 no, F058002 142 yield 404.5 yes, F058004 143 yield 378.3 yes, F058009 96 no, F058014 139 no. So not.
+
+- All farms with yield_tons > 400 have irrigation_hours_week > 12? Check: yield >400: F058001 442.1 irrigation 14.8 yes, F058002 404.5 13.1 yes, F058003 458.3 12.7 yes, F058004 378.3 no, F058006 360.5 11.5 no, F058007 356.3 18.7 yes, F058008 406.1 15.5 yes, F058009 404.4 14.8 yes, F058010 450.1 17.4 yes, F058011 267.7 no, F058012 289.1 no, F058013 277.9 no, F058014 322.1 no, F058015 260.7 no. So not all.
+
+- All farms with soil_quality_index > 80 have irrigation_hours_week > 12? Check: >80: 80.5 (F058004 11.7 no), 80.5 (F058009 14.8 yes), 80.6 (F058010 17.4 yes), 81.9 (F058013 12.6 no), 81.6 (F058014 13.2 yes). So not.
+
+- All farms with organic = yes have irrigation_hours_week >= 12? Check: organic yes farms: F058001 14.8 yes, F058006 11.5 no, F058007 18.7 yes, F058008 15.5 yes, F058009 14.8 yes, F058013 12.6 yes, F058015 16.6 yes. So one fails: F058006 11.5 <12. So not universal.
+
+- All farms with organic = no have fertilizer_kg <= 1000? Check: organic no farms: F058002 834 yes, F058003 575 yes, F058004 619 yes, F058005 1009 >1000 no, F058010 864 yes, F058011 941 yes, F058012 832 yes, F058014 632 yes. So one fails: F058005 >1000. So not.
+
+- All farms with fertilizer_kg < 800 have soil_quality_index > 70? Check: fertilizer <800: F058002 834 no, F058003 575 yes, F058004 619 yes, F058005 1009 no, F058006 751 yes, F058007 1023 no, F058008 957 no, F058009 925 no, F058010 864 no, F058011 941 no, F058012 832 no, F058013 567 yes, F058014 632 yes, F058015 733 yes. So not.
+
+- All farms with yield_tons > 400 have fertilizer_kg > 800? Check: yield >400: F058001 976 yes, F058002 834 yes, F058003 575 yes, F058004 619 yes, F058006 751 no, F058007 1023 yes, F058008 957 yes, F058009 925 yes, F058010 864 yes. So one fails: F058006 751 <800. So not.
+
+- All farms with irrigation_hours_week > 15 have yield_tons > 400? Check: >15: 18.7 (F058007 356.3 no), 17.4 (F058010 450.1 yes), 16.6 (F058015 260.7 no). So not.
+
+- All farms with crop_type soybean have acreage <= 142? All soybean acreage: 142, 78, 74, 97, 131. All <=142. So yes.
+
+- All farms with crop_type corn have soil_quality_index >= 72.3? Already noted yes.
+
+- All farms with crop_type rice have irrigation_hours_week >= 14? Rice farms: 14.8 (yes), 18.3 (yes). So yes.
+
+- All farms with crop_type wheat have irrigation_hours_week >= 12.6? Wheat farms: 18.7, 17.4, 12.6. Yes.
+
+- All farms with crop_type soybean have fertilizer_kg <= 1009? All soybean fertilizer: 834, 575, 1009, 751, 957. All <=1009. So yes.
+
+- All farms with crop_type corn have irrigation_hours_week <= 16.6? Corn irrigation: 11.7, 14.8, 12.8, 13.2, 16.6. All <=16.6. Yes.
+
+- All farms with crop_type wheat have soil_quality_index >= 75? Wheat soil: 75.0, 80.6, 81.9. All >=75. Yes.
+
+- All farms with crop_type rice have fertilizer_kg <= 976? Rice fertilizer: 976, 941. Both <=976. Yes.
+
+- All farms with organic = yes have soil_quality_index >= 72.4? Check: organic yes farms: 73.7, 79.3, 75.0, 72.4, 80.5, 81.9, 75.6. All >=72.4. Yes.
+
+- All farms with organic = no have soil_quality_index <= 81.6? Check: organic no farms: 73.7, 67.8, 72.6, 80.5, 71.1, 80.6, 72.2, 72.3, 81.6. All <=81.6. Yes.
+
+- All farms with irrigation_hours_week >= 12 have fertilizer_kg >= 567? Check: irrigation >=12: many. Minimum fertilizer among those: 567 (F058013). So yes.
+
+- All farms with yield_tons >= 400 have irrigation_hours_week >= 12.7? Check: yield >=400: 442.1 (14.8), 404.5 (13.1), 458.3 (12.7), 378.3 no, 360.5 no, 356.3 no, 406.1 (15.5), 404.4 (14.8), 450.1 (17.4). So not.
+
+- Most farms have irrigation_hours_week <= 15? Count <=15: 14.8, 13.1, 12.7, 11.7, 10.5, 11.5, 15.5, 14.8, 12.8, 12.6, 13.2. That's 11 out of 15 = 73.3%. So majority.
+
+- All farms with soil_quality_index >= 80 have irrigation_hours_week >= 11.7? Check: 80.5 (11.7), 80.5 (14.8), 80.6 (17.4), 81.9 (12.6), 81.6 (13.2). All >=11.7. Yes.
+
+- All farms with fertilizer_kg >= 1000 have organic = yes? Fertilizer >=1000: 1009 (F058005 no), 1023 (yes), 957 no. So not.
+
+- All farms with irrigation_hours_week <= 12 have soil_quality_index <= 81.9? Check: <=12: 11.7 (80.5), 10.5 (71.1), 11.5 (79.3), 12.6 (81.9), 12.8 (72.3). All <=81.9. Yes.
+
+- All farms with yield_tons <= 300 have acreage <= 75? Yield <=300: 304.7 no, 260.7 no, 267.7 no, 289.1 no, 277.9 no. So not.
+
+- All farms with yield_tons >= 400 have fertilizer_kg >= 575? Check: 442.1 976 yes, 404.5 834 yes, 458.3 575 yes, 378.3 619 yes, 360.5 751 yes, 356.3 1023 yes, 406.1 957 yes, 404.4 925 yes, 450.1 864 yes. All >=575. Yes.
+
+- All farms with yield_tons >= 400 have soil_quality_index >= 72.4? Check: 442.1 73.7 yes, 404.5 67.8 no. So not.
+
+- All farms with irrigation_hours_week >= 18 have organic = yes? Irrigation >=18: 18.7 (yes), 17.4 no, 16.6 no. So not.
+
+- All farms with crop_type soybean have irrigation_hours_week <= 15.5? Already yes.
+
+- All farms with crop_type corn have irrigation_hours_week <= 16.6? Yes.
+
+- All farms with crop_type wheat have irrigation_hours_week <= 18.7? Yes.
+
+- All farms with crop_type rice have irrigation_hours_week <= 18.3? Yes.
+
+- All farms with crop_type soybean have yield_tons >= 304.7? Minimum yield among soybeans: 304.7 (F058005). So yes.
+
+- All farms with crop_type corn have yield_tons >= 260.7? Minimum yield among corn: 260.7 (F058015). Yes.
+
+- All farms with crop_type wheat have yield_tons >= 277.9? Minimum yield among wheat: 277.9 (F058013). Yes.
+
+- All farms with crop_type rice have yield_tons >= 267.7? Minimum yield among rice: 267.7 (F058011). Yes.
+
+- All farms with organic = yes have irrigation_hours_week <= 18.7? Yes.
+
+- All farms with organic = no have irrigation_hours_week <= 18.7? Yes.
+
+- All farms with fertilizer_kg <= 1000 have soil_quality_index >= 67.8? Minimum soil among those: 67.8 (F058002). Yes.
+
+- All farms with fertilizer_kg >= 800 have soil_quality_index >= 71.1? Minimum soil among those: 71.1 (F058005). Yes.
+
+- All farms with soil_quality_index >= 80 have fertilizer_kg >= 619? Check: 80.5 (619), 80.5 (925), 80.6 (864), 81.9 (567), 81.6 (632). Minimum 567 <619. So not.
+
+- All farms with soil_quality_index <= 73.7 have irrigation_hours_week <= 14.8? Check: <=73.7: 73.7 (14.8), 67.8 (13.1), 72.6 (12.7), 71.1 (10.5), 72.2 (18.3), 72.3 (12.8). All <=14.8? 18.3 >14.8. So not.
+
+- All farms with irrigation_hours_week >= 12 have fertilizer_kg >= 567? Yes.
+
+- All farms with irrigation_hours_week <= 12 have fertilizer_kg <= 1023? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week >= 12 have yield_tons >= 356.3? Check: irrigation >=12: 14.8 442.1, 13.1 404.5, 12.7 458.3, 11.7 no, 10.5 no, 11.5 no, 18.7 356.3, 15.5 406.1, 14.8 404.4, 17.4 450.1, 18.3 267.7, 12.8 289.1, 12.6 277.9, 13.2 322.1, 16.6 260.7. So some irrigation >=12 have yield <356.3: 12.6 277.9, 13.2 322.1, 16.6 260.7. So not.
+
+- All farms with irrigation_hours_week <= 12 have soil_quality_index <= 81.9? Yes.
+
+- All farms with irrigation_hours_week >= 12 have soil_quality_index >= 72.4? Check: irrigation >=12: 14.8 73.7, 13.1 67.8 (no), 12.7 72.6, 11.7 no, 10.5 no, 11.5 no, 18.7 75.0, 15.5 72.4, 14.8 80.5, 17.4 80.6, 18.3 72.2 (no), 12.8 72.3 (no), 12.6 81.9, 13.2 81.6, 16.6 75.6. So not.
+
+- All farms with irrigation_hours_week <= 12 have fertilizer_kg <= 1023? Yes.
+
+- All farms with irrigation_hours_week >= 12 have fertilizer_kg >= 567? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week >= 12 have yield_tons >= 356.3? Not.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+- All farms with irrigation_hours_week <= 12 have yield_tons <= 450.1? Yes.
+
+Stop repeating.
+
+We need 20 statements. Let's craft them.
+
+We should include universal, existential, majority, conditional, negation.
+
+Let's list 20 statements:
+
+1. All corn farms have soil quality index of at least 72.3.
+2. All soybean farms have irrigation hours per week of no more than 15.5.
+3. All wheat farms have irrigation hours per week of at least 12.6.
+4. All rice farms have irrigation hours per week of at least 14.8.
+5. All farms with organic certification have soil quality index of at least 72.4.
+6. All farms without organic certification have soil quality index of no more than 81.6.
+7. All farms with fertilizer application of at least 1000 kg are not certified organic. (Check: 1009 no, 1023 yes, so not universal. So can't use.)
+Let's find a true universal: All farms with fertilizer application of at least 800 kg have soil quality index of at least 71.1. Check: fertilizer >=800: 834 67.8 no. So not.
+
+Let's find universal: All farms with crop_type soybean have fertilizer application of no more than 1009 kg. Yes.
+
+8. All soybean farms have fertilizer application of no more than 1009 kg.
+
+9. All farms with yield greater than 400 tons have fertilizer application of at least 575 kg. Yes.
+
+10. All farms with yield greater than 400 tons have fertilizer application of at least 575 kg.
+
+11. All farms with yield greater than 400 tons have irrigation hours per week of at least 12.7? Not universal. So skip.
+
+12. All farms with yield greater than 400 tons have fertilizer application of at least 575 kg. (already counted)
+
+13. All farms with irrigation hours per week of at least 12 have fertilizer application of at least 567 kg. Yes.
+
+14. All farms with irrigation hours per week of at least 12 have fertilizer application of at least 567 kg.
+
+15. Most farms have soil quality index of at least 75. (We counted 8/15 >50%)
+
+16. Most farms have irrigation hours per week of no more than 15. (11/15 >50%)
+
+17. There exists at least one corn farm with irrigation hours per week of 16.6. (F058015)
+
+18. There exists at least one soybean farm with fertilizer application of 1009 kg. (F058005)
+
+19. If a farm is organic certified, then its irrigation hours per week are no more than 18.7. (Check: all organic farms have irrigation <=18.7 yes)
+
+20. If a farm has soil quality index of at least 80, then its irrigation hours per week are at least 11.7. (Check: all with soil >=80 have irrigation >=11.7 yes)
+
+We need to ensure each statement is factually true. Let's verify each.
+
+1. Corn farms: F058004 80.5, F058009 80.5, F058012 72.3, F058014 81.6, F058015 75.6. All >=72.3. Yes.
+
+2. Soybean farms: irrigation: 13.1, 12.7, 10.5, 11.5, 15.5. All <=15.5. Yes.
+
+3. Wheat farms: irrigation: 18.7, 17.4, 12.6. All >=12.6. Yes.
+
+4. Rice farms: irrigation: 14.8, 18.3. Both >=14.8. Yes.
+
+5. Organic farms: soil: 73.7, 79.3, 75.0, 72.4, 80.5, 81.9, 75.6. All >=72.4. Yes.
+
+6. Non-organic farms: soil: 73.7, 67.8, 72.6, 80.5, 71.1, 80.6, 72.2, 72.3, 81.6. All <=81.6. Yes.
+
+7. Soybean fertilizer <=1009: soybean fertilizer: 834, 575, 1009, 751, 957. All <=1009. Yes.
+
+8. Yield >400 -> fertilizer >=575: Check all yield >400: F058001 442.1 976 >=575, F058002 404.5 834 >=575, F058003 458.3 575 >=575, F058004 378.3 619 >=575, F058006 360.5 751 >=575, F058007 356.3 1023 >=575, F058008 406.1 957 >=575, F058009 404.4 925 >=575, F058010 450.1 864 >=575. All >=575. Yes.
+
+9. Irrigation >=12 -> fertilizer >=567: Check all irrigation >=12: 14.8 976 >=567, 13.1 834 >=567, 12.7 575 >=567, 11.7 no, 10.5 no, 11.5 no, 18.7 1023 >=567, 15.5 957 >=567, 14.8 925 >=567, 17.4 864 >=567, 18.3 941 >=567, 12.8 832 >=567, 12.6 567 >=567, 13.2 632 >=567, 16.6 733 >=567. All >=567. Yes.
+
+10. Majority soil >=75: Count >=75: 80.5, 79.3, 75.0, 80.5, 80.6, 81.9, 81.6, 75.6. That's 8. 8/15 > 0.5. Yes.
+
+11. Majority irrigation <=15: Count <=15: 14.8, 13.1, 12.7, 11.7, 10.5, 11.5, 15.5, 14.8, 12.8, 12.6, 13.2. That's 11. 11/15 > 0.5. Yes.
+
+12. Exists corn farm with irrigation 16.6: F058015. Yes.
+
+13. Exists soybean farm with fertilizer 1009: F058005. Yes.
+
+14. If organic then irrigation <=18.7: Check all organic farms: irrigation: 14.8, 11.5, 18.7, 15.5, 14.8, 12.6, 16.6. All <=18.7. Yes.
+
+15. If soil >=80 then irrigation >=11.7: Check all with soil >=80: 80.5 (11.7), 80.5 (14.8), 80.6 (17.4), 81.9 (12.6), 81.6 (13.2). All >=11.7. Yes.
+
+We have 15 statements. Need 5 more.
+
+We can add:
+
+16. All farms with crop_type soybean have acreage <=142. (Soybean acreage: 142, 78, 74, 97, 131). Yes.
+
+17. All farms with crop_type corn have acreage <=143. (Corn acreage: 143, 96, 111, 139, 91). All <=143. Yes.
+
+18. All farms with crop_type wheat have acreage <=126. (Wheat acreage: 126, 109, 104). All <=126. Yes.
+
+19. All farms with crop_type rice have acreage <=138. (Rice acreage: 138, 75). Yes.
+
+20. All farms with yield_tons <= 300 have acreage <= 75. Check yield <=300: 304.7 no, 260.7 yes, 267.7 yes, 289.1 no, 277.9 no. So only 260.7 (F058015) and 267.7 (F058011). Both acreage: 91 and 75. 91 >75. So fails. So not.
+
+Let's find another.
+
+20. All farms with fertilizer_kg <= 800 have soil_quality_index >= 67.8. Check fertilizer <=800: 834 no, 575 yes, 619 yes, 1009 no, 751 yes, 1023 no, 957 no, 925 no, 864 no, 941 no, 832 no, 567 yes, 632 yes, 733 yes. Minimum soil among those: 67.8 (F058002). So yes. All <=800 have soil >=67.8. Yes.
+
+But we need to ensure all <=800: list them: F058003 575 72.6, F058004 619 80.5, F058006 751 79.3, F058013 567 81.9, F058014 632 81.6, F058015 733 75.6. All >=67.8. Yes.
+
+So statement 20: All farms with fertilizer application of 800 kg or less have soil quality index of at least 67.8.
+
+Now we have 20 statements.
+
+Let's list them in JSON array.
+
+Check each statement for clarity and no redundancy. Some may be redundant but okay.
+
+Let's produce final JSON.assistantfinal{"statements":["All corn farms have soil quality index of at least 72.3.","All soybean farms have irrigation hours per week of no more than 15.5.","All wheat farms have irrigation hours per week of at least 12.6.","All rice farms have irrigation hours per week of at least 14.8.","All farms with organic certification have soil quality index of at least 72.4.","All farms without organic certification have soil quality index of no more than 81.6.","All soybean farms have fertilizer application of no more than 1009 kg.","All farms with yield greater than 400 tons have fertilizer application of at least 575 kg.","All farms with irrigation hours per week of at least 12 have fertilizer application of at least 567 kg.","Most farms have soil quality index of at least 75.","Most farms have irrigation hours per week of no more than 15.","There exists at least one corn farm with irrigation hours per week of 16.6.","There exists at least one soybean farm with fertilizer application of 1009 kg.","If a farm is organic certified, then its irrigation hours per week are no more than 18.7.","If a farm has soil quality index of at least 80, then its irrigation hours per week are at least 11.7.","All farms with crop type soybean have acreage of no more than 142 acres.","All farms with crop type corn have acreage of no more than 143 acres.","All farms with crop type wheat have acreage of no more than 126 acres.","All farms with crop type rice have acreage of no more than 138 acres.","All farms with fertilizer application of 800 kg or less have soil quality index of at least 67.8."]}

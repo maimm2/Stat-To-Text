@@ -1,0 +1,20 @@
+1. All vehicles in the table have a distance traveled of over 90 km.
+2. There exists at least one van in the table that traveled over 200 km.
+3. Most vehicles in the table have an average speed of over 50 kph.
+4. If a vehicle is a truck, then its fuel used is over 10 liters.
+5. No vehicle in the table has a delay of over 30 minutes and clear weather.
+6. All buses in the table have a fuel used of over 7 liters.
+7. There exists at least one vehicle in the table that traveled over 240 km and had a delay of over 20 minutes.
+8. Most vehicles in the table have a delay of over 10 minutes.
+9. If a vehicle is a van, then its average speed is less than 65 kph.
+10. All vehicles in the table with a distance traveled of over 200 km have a delay of over 15 minutes.
+11. There exists at least one truck in the table that traveled over 220 km and had a delay of over 15 minutes.
+12. No vehicle in the table has a fuel used of over 40 liters and an average speed of over 60 kph.
+13. Most vehicles in the table have a fuel used of over 5 liters.
+14. If a vehicle is a bus, then its distance traveled is over 100 km.
+15. All vehicles in the table with a delay of over 25 minutes have a fuel used of over 10 liters.
+16. There exists at least one vehicle in the table that traveled over 160 km and had a delay of over 20 minutes.
+17. Most vehicles in the table have an average speed of over 55 kph.
+18. If a vehicle is a truck, then its distance traveled is over 90 km.
+19. No vehicle in the table has a fuel used of over 30 liters and an average speed of over 65 kph.
+20. All vehicles in the table with a distance traveled of over 140 km have a delay of over 5 minutes.

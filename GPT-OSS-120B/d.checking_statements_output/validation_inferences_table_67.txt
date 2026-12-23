@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All industrial zone sensors have an average temperature of at least 20.5 °C.
+  - Explanation: All 4 industrial sensors meet the temperature threshold.
+
+Statement 2: TRUE
+  - 2. There exists at least one downtown sensor with foot traffic exceeding 1,300 persons.
+  - Explanation: Sensor(s) SN067009 exceed 1300 foot traffic.
+
+Statement 3: TRUE
+  - 3. Most sensors (11 out of 15) record noise levels above 50 dB.
+  - Explanation: 11 of 15 sensors have noise > 50 dB.
+
+Statement 4: TRUE
+  - 4. No park zone sensor has average humidity below 55 %.
+  - Explanation: All park sensors have humidity >= 55 %.
+
+Statement 5: TRUE
+  - 5. If a sensor is located in the downtown zone, then its PM2.5 concentration is less than 35 µg/m³.
+  - Explanation: All downtown sensors have PM2.5 < 35 µg/m³.
+
+Statement 6: TRUE
+  - 6. The residential sensor with the highest power usage is SN067014, consuming 443.8 kWh.
+  - Explanation: SN067014 is the residential sensor with the highest power usage (443.8 kWh).
+
+Statement 7: TRUE
+  - 7. The industrial sensor with the lowest noise level is SN067004, measuring 48.2 dB.
+  - Explanation: SN067004 is the industrial sensor with the lowest noise (48.2 dB).
+
+Statement 8: TRUE
+  - 8. The average foot traffic across all sensors is approximately 968 persons.
+  - Explanation: Mean foot traffic = 967.87 (target ≈968).
+
+Statement 9: TRUE
+  - 9. Downtown zone sensors have the lowest average noise level (about 54.6 dB) among all zones.
+  - Explanation: Zone averages: downtown:54.56, industrial:59.53, park:58.15, residential:63.17. Lowest = downtown (54.56 dB).
+
+Statement 10: TRUE
+  - 10. The downtown sensor with the highest average temperature is SN067009 at 27.9 °C.
+  - Explanation: SN067009 has the highest downtown temperature (27.9 °C).
+
+Statement 11: TRUE
+  - 11. All residential sensors have an average temperature of at least 22 °C.
+  - Explanation: All 4 residential sensors meet the temperature threshold.
+
+Statement 12: TRUE
+  - 12. The sensor with the highest foot traffic overall is SN067009 with 1,358 counts.
+  - Explanation: SN067009 indeed has the highest foot traffic (1,358).
+
+Statement 13: TRUE
+  - 13. No industrial sensor has average humidity above 65 %.
+  - Explanation: All industrial sensors have humidity ≤ 65 %.
+
+Statement 14: TRUE
+  - 14. Most sensors (13 out of 15) record foot traffic exceeding 700 persons.
+  - Explanation: 13 of 15 sensors have foot traffic > 700.
+
+Statement 15: TRUE
+  - 15. The industrial sensor with the highest PM2.5 reading is SN067010, measuring 35.3 µg/m³.
+  - Explanation: SN067010 has the highest industrial PM2.5 (35.3 µg/m³).
+
+Statement 16: TRUE
+  - 16. Park sensors have the highest average foot traffic among zones (≈1,027 persons).
+  - Explanation: Zone foot traffic averages: downtown:941.20, industrial:942.50, park:1027.00, residential:997.00. Highest = park (1027.00).
+
+Statement 17: TRUE
+  - 17. All sensors with average humidity above 66 % are located in the downtown zone.
+  - Explanation: All 2 sensors with humidity > 66 % are downtown.
+
+Statement 18: TRUE
+  - 18. The sensor with the lowest power consumption is SN067012, using 120.4 kWh.
+  - Explanation: SN067012 indeed has the lowest power consumption (120.4 kWh).
+
+Statement 19: TRUE
+  - 19. The residential sensor with the lowest foot traffic is SN067014 with 598 persons.
+  - Explanation: SN067014 is the residential sensor with the lowest foot traffic (598).
+
+Statement 20: TRUE
+  - 20. All downtown sensors have power usage below 450 kWh.
+  - Explanation: All 5 downtown sensors have power usage < 450 kWh.

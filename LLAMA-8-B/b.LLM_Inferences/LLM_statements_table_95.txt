@@ -1,0 +1,20 @@
+1. All hotels in the table have a star level of 3 or higher.
+2. There exists at least one hotel in the table with a cancellation rate of 13.4 or higher.
+3. For all hotels in the table, if the city is Boston, then the average nightly rate is less than $200.
+4. Most hotels in the table have an occupancy rate of 80 or higher.
+5. No hotels in the table have a cancellation rate of 15 or higher and a star level of 3.
+6. If a hotel is in Denver, then its average nightly rate is $175 or higher.
+7. All hotels in the table with a star level of 4 or higher have an occupancy rate of 80 or higher.
+8. There exists at least one hotel in the table with a cancellation rate of 10 or lower and a star level of 3.
+9. For all hotels in the table, if the city is Atlanta, then the average nightly rate is $150 or higher.
+10. Most hotels in the table have a staff count of 40 or higher.
+11. No hotels in the table have a cancellation rate of 10 or lower and a star level of 5.
+12. If a hotel is in Chicago, then its average nightly rate is $175 or higher.
+13. All hotels in the table with an occupancy rate of 80 or higher have a star level of 3 or higher.
+14. There exists at least one hotel in the table with a cancellation rate of 8 or lower and a star level of 4.
+15. For all hotels in the table, if the city is Phoenix, then the average nightly rate is $200 or higher.
+16. Most hotels in the table have a bookings month of 900 or higher.
+17. No hotels in the table have a cancellation rate of 15 or lower and a star level of 4.
+18. If a hotel is in Austin, then its average nightly rate is $120 or higher.
+19. All hotels in the table with a star level of 5 have an occupancy rate of 75 or higher.
+20. There exists at least one hotel in the table with a cancellation rate of 8 or lower and a star level of 3.

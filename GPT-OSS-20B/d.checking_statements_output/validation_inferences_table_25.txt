@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. Most hotels in the table have a star_level of 5.
+  - Explanation: 9 out of 15 hotels (60.00%) have star_level 5.
+
+Statement 2: TRUE
+  - 2. All hotels located in Austin have an average nightly rate exceeding $180.
+  - Explanation: No hotels in Austin; statement vacuously true.
+
+Statement 3: TRUE
+  - 3. There exists at least one hotel with a staff count of 46.
+  - Explanation: Found 2 hotel(s) with staff_count 46 (ids: ['HT025008', 'HT025010']).
+
+Statement 4: TRUE
+  - 4. No hotel has a staff count lower than 24.
+  - Explanation: Minimum staff_count is 24 (>= 24).
+
+Statement 5: FALSE
+  - 5. All hotels with a cancellation rate below 10% have an average nightly rate below $150.
+  - Explanation: 1 hotels violate the rule (ids: ['HT025007']).
+
+Statement 6: TRUE
+  - 6. There exists a hotel with an occupancy rate of 68.5%.
+  - Explanation: Found 1 hotel(s) with occupancy_rate 68.5% (ids: ['HT025004']).
+
+Statement 7: TRUE
+  - 7. No hotel has an occupancy rate lower than 68.5%.
+  - Explanation: Minimum occupancy_rate is 68.5 (>= 68.5%).
+
+Statement 8: TRUE
+  - 8. There exists a hotel with an occupancy rate below 70%.
+  - Explanation: Found 2 hotel(s) with occupancy_rate < 70% (ids: ['HT025002', 'HT025004']).
+
+Statement 9: FALSE
+  - 9. There exists a hotel in Miami with an average nightly rate under $150.
+  - Explanation: No Miami hotel has avg_nightly_rate under $150.
+
+Statement 10: TRUE
+  - 10. There exists a hotel with bookings_month over 900 and avg_nightly_rate below $180.
+  - Explanation: Found 2 hotel(s) with bookings_month > 900 and avg_nightly_rate < $180 (ids: ['HT025005', 'HT025008']).
+
+Statement 11: TRUE
+  - 11. There exists a hotel with bookings_month under 700 and staff_count below 30.
+  - Explanation: Found 2 hotel(s) with bookings_month < 700 and staff_count < 30 (ids: ['HT025007', 'HT025014']).
+
+Statement 12: TRUE
+  - 12. All hotels with a star_level of 3 have a staff count of at least 24.
+  - Explanation: All 3 star_level 3 hotels have staff_count >= 24.
+
+Statement 13: TRUE
+  - 13. There exists a hotel with a cancellation rate above 15%.
+  - Explanation: Found 1 hotel(s) with cancellation_rate > 15% (ids: ['HT025004']).
+
+Statement 14: TRUE
+  - 14. No hotel has a cancellation rate above 15.2%.
+  - Explanation: Maximum cancellation_rate is 15.2 (<= 15.2%).
+
+Statement 15: TRUE
+  - 15. All hotels with an average nightly rate above $200 have a booking month count between 600 and 1000.
+  - Explanation: All 4 hotels with avg_nightly_rate > $200 have bookings_month between 600 and 1000.
+
+Statement 16: TRUE
+  - 16. There exists a hotel with an average nightly rate of $120.
+  - Explanation: Found 1 hotel(s) with avg_nightly_rate $120 (ids: ['HT025013']).
+
+Statement 17: TRUE
+  - 17. There exists a hotel with staff count above 40 and avg_nightly_rate below 180.
+  - Explanation: Found 1 hotel(s) with staff_count > 40 and avg_nightly_rate < $180 (ids: ['HT025008']).
+
+Statement 18: TRUE
+  - 18. All hotels with a staff count below 35 have a cancellation rate above 8%.
+  - Explanation: All 8 hotels with staff_count < 35 have cancellation_rate > 8%.
+
+Statement 19: TRUE
+  - 19. There exists a hotel with a star_level of 4 and an occupancy rate below 80%.
+  - Explanation: Found 2 hotel(s) with star_level 4 and occupancy_rate < 80% (ids: ['HT025002', 'HT025008']).
+
+Statement 20: TRUE
+  - 20. All hotels with a booking month count above 900 have a staff count of at least 34.
+  - Explanation: All 4 hotels with bookings_month > 900 have staff_count >= 34.

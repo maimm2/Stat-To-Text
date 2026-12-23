@@ -1,0 +1,109 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: student_id, grade_level, study_hours_week, attendance_rate, test_score, club_member (yes/no). We need factual statements. Let's analyze.
+
+List rows:
+
+1 S060001: grade 9, study 8.0, attendance 94.6, score 86, club no
+2 S060002: grade 12, study 8.4, attendance 85.0, score 75, club yes
+3 S060003: grade 9, study 9.6, attendance 94.2, score 90, club no
+4 S060004: grade 12, study 8.2, attendance 90.9, score 75, club no
+5 S060005: grade 11, study 7.7, attendance 98.2, score 81, club no
+6 S060006: grade 11, study 11.9, attendance 93.0, score 94, club no
+7 S060007: grade 10, study 10.5, attendance 85.0, score 97, club yes
+8 S060008: grade 9, study 9.0, attendance 96.7, score 84, club yes
+9 S060009: grade 11, study 10.7, attendance 87.6, score 87, club no
+10 S060010: grade 12, study 6.1, attendance 90.7, score 75, club yes
+11 S060011: grade 12, study 3.4, attendance 92.6, score 85, club no
+12 S060012: grade 10, study 4.9, attendance 97.5, score 70, club yes
+13 S060013: grade 9, study 2.7, attendance 84.2, score 93, club no
+14 S060014: grade 10, study 2.8, attendance 94.0, score 88, club no
+15 S060015: grade 12, study 8.2, attendance 91.0, score 89, club no
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All students with club membership 'yes' have a study_hours_week greater than 2.7. Check: club yes rows: 2 (8.4), 7 (10.5), 8 (9.0), 10 (6.1), 12 (4.9). All >2.7 yes. So statement: "All club members study more than 2.7 hours per week." Good.
+
+2. There exists at least one student with a test_score of 97. That's S060007. So statement: "There exists at least one student who scored 97 on the test."
+
+3. Most students have an attendance_rate above 85. Let's count: attendance >85: rows 1 (94.6),3 (94.2),5 (98.2),6 (93.0),8 (96.7),10 (90.7),11 (92.6),12 (97.5),14 (94.0),15 (91.0). That's 10 out of 15 >85. So majority. Statement: "Most students have an attendance rate higher than 85%."
+
+4. No student has a study_hours_week less than 2.5. Check min: 2.7. So statement: "No student studies less than 2.5 hours per week."
+
+5. If a student is in grade 12, then their test_score is at most 94. Check grade 12 rows: 2 score 75, 4 75, 5 81, 6 94, 10 75, 11 85, 15 89. Max 94. So statement: "All grade 12 students scored 94 or less on the test."
+
+6. All students with a study_hours_week greater than 10 have a test_score of at least 90. Check: study >10: only S060006 (11.9) score 94. So true. Statement: "All students who study more than 10 hours per week scored at least 90."
+
+7. There exists at least one student with attendance_rate exactly 85.0. Yes rows 2 and 7. Statement: "There exists at least one student whose attendance rate is exactly 85%."
+
+8. Most students in grade 9 have a test_score above 80. Grade 9 rows: 1 86,3 90,8 84,13 93. All 4 >80. So statement: "All grade 9 students scored above 80." That's universal, but okay.
+
+9. No student in grade 10 has a study_hours_week less than 4.0. Grade 10 rows: 7 10.5, 12 4.9, 14 2.8. Wait 14 has 2.8 <4.0. So statement false. Need correct. Maybe "There exists a grade 10 student with study_hours_week less than 3." Yes 14 2.8. So statement: "There exists a grade 10 student who studies less than 3 hours per week."
+
+10. If a student has a club membership 'yes', then their attendance_rate is at least 85. Check club yes rows: 2 85.0,7 85.0,8 96.7,10 90.7,12 97.5. All >=85. So statement: "All club members have an attendance rate of at least 85%."
+
+11. The student with the highest study_hours_week is S060006 with 11.9 hours. Statement: "The student who studies the most hours per week is S060006, with 11.9 hours."
+
+12. The student with the lowest attendance_rate is S060013 with 84.2%. Statement: "The student with the lowest attendance rate is S060013, at 84.2%."
+
+13. There are more students in grade 12 than in grade 9. Count: grade 12 rows: 2,4,5,6,10,11,15 = 7. Grade 9 rows: 1,3,8,13 = 4. So statement: "There are more grade 12 students than grade 9 students."
+
+14. The average test_score of club members is higher than that of non-club members. Compute: club yes scores: 75,97,84,75,70 = sum 401, avg 80.2. Non-club scores: 86,90,75,81,94,87,85,93,88,89 = sum 878, avg 87.8. Actually non-club higher. So statement false. Need correct: "The average test_score of non-club members is higher than that of club members." Yes.
+
+15. The student with the highest attendance_rate is S060005 with 98.2%. Statement: "The student with the highest attendance rate is S060005, at 98.2%."
+
+16. The student with the lowest study_hours_week is S060013 with 2.7 hours. Statement: "The student who studies the least hours per week is S060013, with 2.7 hours."
+
+17. All students with a study_hours_week less than 5 have a test_score below 90. Check study <5: rows 1 8.0? no 8.0 >5. 2 8.4 >5. 3 9.6 >5. 4 8.2 >5. 5 7.7 >5. 6 11.9 >5. 7 10.5 >5. 8 9.0 >5. 9 10.7 >5. 10 6.1 >5. 11 3.4 <5 score 85. 12 4.9 <5 score 70. 13 2.7 <5 score 93. 14 2.8 <5 score 88. 15 8.2 >5. So those with <5: 11 score 85 (<90), 12 score 70 (<90), 13 score 93 (>90), 14 score 88 (<90). So not all <90. So statement false. Maybe "There exists a student with study_hours_week less than 5 who scored above 90." That's S060013. So statement: "There exists a student who studies less than 5 hours per week and scored above 90."
+
+18. If a student is in grade 11, then their attendance_rate is at least 87. Check grade 11 rows: 5 98.2,6 93.0,9 87.6. All >=87.6. So statement: "All grade 11 students have an attendance rate of at least 87%."
+
+19. The student with the lowest test_score is S060010 with 75. But there are multiple 75. Actually 2,4,10 all 75. So statement: "The lowest test score in the dataset is 75, achieved by students S060002, S060004, and S060010." Good.
+
+20. The student with the highest test_score is S060007 with 97. Statement: "The highest test score is 97, earned by student S060007."
+
+We have 20 statements. Need to ensure each is factual. Let's double-check each.
+
+1. All club members study >2.7. Club yes rows: 2 8.4,7 10.5,8 9.0,10 6.1,12 4.9. All >2.7. Good.
+
+2. Exists at least one student scored 97. Yes S060007.
+
+3. Most students have attendance >85. Count >85: 1,3,5,6,8,10,11,12,14,15 =10. 10/15 >0.5. Good.
+
+4. No student studies <2.5. Minimum 2.7. Good.
+
+5. All grade 12 students scored <=94. Check: 2 75,4 75,5 81,6 94,10 75,11 85,15 89. Yes.
+
+6. All students who study >10 scored >=90. Only S060006 >10 score 94. Good.
+
+7. Exists student with attendance exactly 85.0. Yes 2 and 7.
+
+8. All grade 9 students scored >80. Grade 9 rows: 1 86,3 90,8 84,13 93. All >80. Good.
+
+9. Exists grade 10 student with study <3. Yes S060014 2.8. Good.
+
+10. All club members have attendance >=85. Club yes rows: 2 85.0,7 85.0,8 96.7,10 90.7,12 97.5. All >=85. Good.
+
+11. Student who studies most hours per week is S060006 with 11.9. Yes.
+
+12. Student with lowest attendance is S060013 84.2. Yes.
+
+13. More grade 12 than grade 9. 7 vs 4. Good.
+
+14. Average test_score of non-club > club. Compute: club yes avg 80.2, non-club avg 87.8. Good.
+
+15. Highest attendance S060005 98.2. Yes.
+
+16. Lowest study S060013 2.7. Yes.
+
+17. Exists student with study <5 and score >90. S060013 2.7 score 93. Good.
+
+18. All grade 11 students have attendance >=87. Grade 11 rows: 5 98.2,6 93.0,9 87.6. All >=87.6. Good.
+
+19. Lowest test score 75 by S060002, S060004, S060010. Yes.
+
+20. Highest test score 97 by S060007. Yes.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure 20 strings. No markdown.assistantfinal{"statements":["All club members study more than 2.7 hours per week.","There exists at least one student who scored 97 on the test.","Most students have an attendance rate higher than 85%.","No student studies less than 2.5 hours per week.","All grade 12 students scored 94 or less on the test.","All students who study more than 10 hours per week scored at least 90.","There exists at least one student whose attendance rate is exactly 85%.","All grade 9 students scored above 80.","There exists a grade 10 student who studies less than 3 hours per week.","All club members have an attendance rate of at least 85%.","The student who studies the most hours per week is S060006, with 11.9 hours.","The student with the lowest attendance rate is S060013, at 84.2%.","There are more grade 12 students than grade 9 students.","The average test score of non‑club members is higher than that of club members.","The student with the highest attendance rate is S060005, at 98.2%.","The student who studies the least hours per week is S060013, with 2.7 hours.","There exists a student who studies less than 5 hours per week and scored above 90.","All grade 11 students have an attendance rate of at least 87%.","The lowest test score in the dataset is 75, achieved by students S060002, S060004, and S060010.","The highest test score is 97, earned by student S060007."]}

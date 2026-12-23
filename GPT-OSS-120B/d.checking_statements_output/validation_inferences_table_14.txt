@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households with rent of 1.2 have utility cost of at least 145.9.
+  - Explanation: All 2 households with rent 1.2 satisfy utility_cost >= 145.9.
+
+Statement 2: TRUE
+  - 2. All households with monthly_income_k greater than 10 have internet type satellite or dsl.
+  - Explanation: All 6 high‑income households have internet satellite or dsl.
+
+Statement 3: TRUE
+  - 3. There exists at least one suburban household with utility cost below 100.
+  - Explanation: Found at least one matching household.
+
+Statement 4: TRUE
+  - 4. There exists at least one urban household with vehicle_count 3 and rent_k 2.6.
+  - Explanation: Found at least one matching household.
+
+Statement 5: TRUE
+  - 5. Most households have utility cost above 120.
+  - Explanation: 10/15 households (66.7%) have utility_cost > 120.
+
+Statement 6: TRUE
+  - 6. If a household has vehicle_count 3, then its monthly_income_k is at least 4.3.
+  - Explanation: All 4 households with 3 vehicles meet the income threshold.
+
+Statement 7: TRUE
+  - 7. If a household's internet type is fiber, then its utility cost is at least 126.2.
+  - Explanation: All 3 fiber households satisfy utility_cost >= 126.2.
+
+Statement 8: TRUE
+  - 8. No suburban household has rent_k greater than 2.8.
+  - Explanation: No violations found.
+
+Statement 9: TRUE
+  - 9. No household with vehicle_count 0 has monthly_income_k below 4.5.
+  - Explanation: No violations found.
+
+Statement 10: TRUE
+  - 10. All households with household_size 6 have monthly_income_k of at most 11.1.
+  - Explanation: All 3 size‑6 households meet the income ceiling.
+
+Statement 11: TRUE
+  - 11. There exists at least one household with utility cost exactly 88.0.
+  - Explanation: Found at least one matching household.
+
+Statement 12: TRUE
+  - 12. There exists at least one household with internet type cable and vehicle_count 0.
+  - Explanation: Found at least one matching household.
+
+Statement 13: FALSE
+  - 13. If a household's monthly_income_k is less than 5, then its internet type is cable or fiber.
+  - Explanation: 1 violations (internet types: ['dsl']).
+
+Statement 14: TRUE
+  - 14. Most households have internet type either dsl or satellite.
+  - Explanation: 9/15 households (60.0%) use dsl or satellite.
+
+Statement 15: TRUE
+  - 15. All households with rent_k of 2.6 have internet type satellite.
+  - Explanation: All 2 households with rent 2.6 use satellite.
+
+Statement 16: TRUE
+  - 16. There exists at least one suburban household with vehicle_count 0 and internet type dsl.
+  - Explanation: Found at least one matching household.
+
+Statement 17: TRUE
+  - 17. If a household has internet type dsl, then its rent_k is at most 2.8.
+  - Explanation: All 5 dsl households have rent_k <= 2.8.
+
+Statement 18: TRUE
+  - 18. No household has both vehicle_count 0 and internet type fiber.
+  - Explanation: No violations found.
+
+Statement 19: TRUE
+  - 19. If a household is rural and has internet type fiber, then its utility cost is at least 145.9.
+  - Explanation: All 1 rural fiber households meet the utility cost threshold.
+
+Statement 20: TRUE
+  - 20. All rural households have rent_k of at least 1.2.
+  - Explanation: All 5 rural households have rent_k >= 1.2.

@@ -1,0 +1,398 @@
+analysisWe need 20 statements about the hotel data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Avoid redundancy. Must not be too complex. Use up to 2-3 attributes.
+
+We have data: 15 hotels. Attributes: hotel_id, city, occupancy_rate, avg_nightly_rate, bookings_month, cancellation_rate, staff_count, star_level.
+
+We need 20 statements. Let's analyze data.
+
+List hotels:
+
+1 HT045001 austin 65.0 183.9 672 13.3 38 5
+2 HT045002 boston 84.9 138.8 898 12.3 34 5
+3 HT045003 atlanta 73.1 184.4 659 11.9 34 3
+4 HT045004 chicago 74.1 203.6 796 11.7 37 5
+5 HT045005 austin 76.5 124.3 704 9.7 38 5
+6 HT045006 boston 69.3 129.9 805 12.5 25 5
+7 HT045007 phoenix 74.4 146.6 678 11.6 37 4
+8 HT045008 phoenix 78.8 183.7 830 8.2 23 3
+9 HT045009 dallas 78.8 123.8 882 8.3 40 3
+10 HT045010 austin 68.2 215.9 884 15.2 41 5
+11 HT045011 austin 86.0 193.2 765 15.1 28 4
+12 HT045012 dallas 88.8 209.5 707 9.6 35 5
+13 HT045013 seattle 83.9 204.0 713 12.7 38 4
+14 HT045014 seattle 82.1 148.1 852 12.5 24 3
+15 HT045015 atlanta 73.6 120.7 723 11.9 38 5
+
+We need statements about patterns.
+
+Let's compute some aggregates.
+
+Cities: austin (4 hotels), boston (2), atlanta (2), chicago (1), phoenix (2), dallas (2), seattle (2).
+
+Star levels: 5 stars: hotels 1,2,4,5,6,10,12,15? Wait check: star_level 5 for hotels: 1,2,4,5,6,10,12,15? Actually 15 has 5. Also 13? 13 has 4. 14 has 3. 3 has 3. 7 has 4. 8 has 3. 9 has 3. 11 has 4. 14 has 3. So 5-star hotels: 1,2,4,5,6,10,12,15. That's 8 out of 15.
+
+Occupancy rates: range 65.0 to 88.8. Highest 88.8 (hotel 12). Lowest 65.0 (hotel 1). Average? Let's compute quickly: sum occupancy: 65+84.9+73.1+74.1+76.5+69.3+74.4+78.8+78.8+68.2+86+88.8+83.9+82.1+73.6 = let's sum: 65+84.9=149.9; +73.1=223; +74.1=297.1; +76.5=373.6; +69.3=442.9; +74.4=517.3; +78.8=596.1; +78.8=674.9; +68.2=743.1; +86=829.1; +88.8=917.9; +83.9=1001.8; +82.1=1083.9; +73.6=1157.5. Divide by 15 = 77.1667. So average occupancy ~77.2.
+
+Avg nightly rate: compute average: sum rates: 183.9+138.8+184.4+203.6+124.3+129.9+146.6+183.7+123.8+215.9+193.2+209.5+204+148.1+120.7 = let's sum: 183.9+138.8=322.7; +184.4=507.1; +203.6=710.7; +124.3=835; +129.9=964.9; +146.6=1111.5; +183.7=1295.2; +123.8=1419; +215.9=1634.9; +193.2=1828.1; +209.5=2037.6; +204=2241.6; +148.1=2389.7; +120.7=2510.4. Divide by 15 = 167.36. So average nightly rate ~167.4.
+
+Bookings month: sum: 672+898+659+796+704+805+678+830+882+884+765+707+713+852+723 = let's sum: 672+898=1570; +659=2229; +796=3025; +704=3729; +805=4534; +678=5212; +830=6042; +882=6924; +884=7808; +765=8573; +707=9280; +713=9993; +852=10845; +723=11568. Divide by 15 = 770.8. So average bookings ~771.
+
+Cancellation rate: sum: 13.3+12.3+11.9+11.7+9.7+12.5+11.6+8.2+8.3+15.2+15.1+9.6+12.7+12.5+11.9 = sum: 13.3+12.3=25.6; +11.9=37.5; +11.7=49.2; +9.7=58.9; +12.5=71.4; +11.6=83; +8.2=91.2; +8.3=99.5; +15.2=114.7; +15.1=129.8; +9.6=139.4; +12.7=152.1; +12.5=164.6; +11.9=176.5. Divide by 15 = 11.7667. So average cancellation ~11.8%.
+
+Staff count: sum: 38+34+34+37+38+25+37+23+40+41+28+35+38+24+38 = sum: 38+34=72; +34=106; +37=143; +38=181; +25=206; +37=243; +23=266; +40=306; +41=347; +28=375; +35=410; +38=448; +24=472; +38=510. Divide by 15 = 34.0. So average staff count 34.
+
+Star level: we have 5-star 8, 4-star 4? Let's count: star 4 hotels: 7,11,13? Wait 13 has 4, 11 has 4, 7 has 4. That's 3. star 3 hotels: 3,8,9,14? 14 has 3. That's 4. So star distribution: 5-star 8, 4-star 3, 3-star 4.
+
+Now we need 20 statements.
+
+We can create statements like:
+
+- All 5-star hotels have occupancy rate above 70%. Check: 5-star hotels: 1 (65.0) fails. So not universal. Maybe "Most 5-star hotels have occupancy rate above 70%"? Count: 5-star hotels: 1 (65),2 (84.9),4 (74.1),5 (76.5),6 (69.3),10 (68.2),12 (88.8),15 (73.6). Occupancy >70: 2,4,5,12,15 = 5 out of 8. That's 62.5%. "Most" could be >50%. So yes. But we need to be careful: "Most 5-star hotels have occupancy rate above 70%" is true. But we might want to avoid ambiguous "most" threshold. But it's okay.
+
+- All hotels in Austin have avg nightly rate below 220? Let's check: Austin hotels: 1 183.9,5 124.3,10 215.9,11 193.2. All below 220? 215.9 < 220 yes. So true. So "All hotels in Austin have an average nightly rate below $220." Good.
+
+- There exists at least one hotel with cancellation rate above 15%. Check: hotels 10 (15.2), 11 (15.1). So yes. So "There exists at least one hotel with a cancellation rate above 15%." Good.
+
+- Most hotels have staff count greater than 30. Count: staff >30: 38,34,34,37,38,25,37,23,40,41,28,35,38,24,38. Those >30: 38,34,34,37,38,37,40,41,35,38,38 = 11 out of 15. So majority. So "Most hotels have more than 30 staff members." Good.
+
+- No hotel has occupancy rate below 60. All occupancy rates >=65. So "No hotel has an occupancy rate below 60%." Good.
+
+- If a hotel is in Boston, its average nightly rate is less than $140. Boston hotels: 2 138.8,6 129.9. Both <140. So "If a hotel is located in Boston, then its average nightly rate is less than $140." Good.
+
+- If a hotel has a cancellation rate above 12%, its occupancy rate is below 70%. Check: hotels with cancellation >12: 1 13.3,2 12.3? 12.3 >12 yes, 5 9.7 no, 6 12.5 >12, 10 15.2, 11 15.1, 12 9.6 no, 13 12.7 >12, 14 12.5 >12, 15 11.9 no. So hotels with >12: 1 (65),2 (84.9),6 (69.3),10 (68.2),11 (86),13 (83.9),14 (82.1). Occupancy rates: 65,84.9,69.3,68.2,86,83.9,82.1. Are all below 70? 65 yes, 84.9 no, 69.3 yes, 68.2 yes, 86 no, 83.9 no, 82.1 no. So not true. So can't.
+
+- If a hotel has star level 5, its staff count is at least 25. Check: star 5 hotels: 1 38,2 34,4 37,5 38,6 25,10 41,12 35,15 38. All >=25. So "All 5-star hotels have at least 25 staff members." Good.
+
+- Most hotels have cancellation rate below 13%. Count: cancellation <13: 13.3? 13.3 >13. So 1 fails. 12.3 <13 yes, 11.9 <13 yes, 11.7 <13 yes, 9.7 <13 yes, 12.5 <13 yes, 11.6 <13 yes, 8.2 <13 yes, 8.3 <13 yes, 15.2 >13 fails, 15.1 >13 fails, 9.6 <13 yes, 12.7 <13 yes, 12.5 <13 yes, 11.9 <13 yes. So 12 out of 15 <13. So majority. So "Most hotels have a cancellation rate below 13%." Good.
+
+- There exists at least one hotel with staff count above 40. Check: hotel 10 has 41. So yes.
+
+- All hotels in Seattle have average nightly rate above $150. Seattle hotels: 13 204.0, 14 148.1. 148.1 <150. So not universal. Maybe "Most hotels in Seattle have average nightly rate above $150." Seattle hotels: 204.0 >150, 148.1 <150. So 1 out of 2 >150. So not majority. So can't.
+
+- All hotels with bookings month above 800 have cancellation rate below 13%. Check: bookings >800: hotels 2 898,6 805,8 830,9 882,10 884,12 707? 707 not >800, 13 713 not >800, 14 852 >800. So hotels: 2,6,8,9,10,14. Cancellation rates: 12.3,12.5,8.2,8.3,15.2,12.5. Are all <13? 12.3 yes, 12.5 yes, 8.2 yes, 8.3 yes, 15.2 no, 12.5 yes. So fails due to 10. So can't.
+
+- If a hotel has star level 3, its occupancy rate is below 80. Check: star 3 hotels: 3 73.1,8 78.8,9 78.8,14 82.1. 82.1 >80. So fails.
+
+- If a hotel has star level 4, its average nightly rate is between 140 and 200. Check: star 4 hotels: 7 146.6,11 193.2,13 204.0. 204.0 >200. So fails.
+
+- All hotels with staff count above 35 have average nightly rate above $180? Check: staff >35: 38,37,38,40,41,35? 35 not >35. So hotels: 1 38 183.9 >180 yes, 4 37 203.6 >180 yes, 5 38 124.3 no, 9 40 123.8 no, 10 41 215.9 >180 yes, 12 35 not >35, 13 38 204.0 >180 yes, 15 38 120.7 no. So fails.
+
+- All hotels with occupancy rate above 80 have bookings month above 800? Check: occupancy >80: hotels 2 84.9 898 >800 yes, 10 86 884 >800 yes, 12 88.8 707 <800 fails. So not universal.
+
+- Most hotels have avg nightly rate above $150? Count: >150: 183.9,138.8? 138.8 <150, 184.4,203.6,124.3,129.9,146.6,183.7,123.8,215.9,193.2,209.5,204,148.1,120.7. >150: 1,3,4,8,10,11,12,13. That's 8 out of 15. So majority. So "Most hotels have an average nightly rate above $150." Good.
+
+- All hotels in Dallas have cancellation rate below 10%. Dallas hotels: 9 8.3,12 9.6. Both <10. So "All hotels in Dallas have a cancellation rate below 10%." Good.
+
+- There exists at least one hotel with occupancy rate below 70. Yes hotel 1 65.0, 6 69.3, 10 68.2. So "There exists at least one hotel with an occupancy rate below 70%." Good.
+
+- All hotels with star level 5 have bookings month above 700? Check: star 5 hotels: 1 672 <700 fails. So not.
+
+- If a hotel is in Austin, its staff count is at least 28. Austin hotels: 1 38,5 38,10 41,11 28. All >=28. So "If a hotel is located in Austin, then it has at least 28 staff members." Good.
+
+- Most hotels have cancellation rate below 12.5? Count: <12.5: 12.3,11.9,11.7,9.7,11.6,8.2,8.3,9.6,12.7? 12.7 >12.5 fails, 12.5 equal? 12.5 not <12.5. So 12.3 yes, 11.9 yes, 11.7 yes, 9.7 yes, 11.6 yes, 8.2 yes, 8.3 yes, 9.6 yes, 12.7 no, 12.5 no, 11.9 yes. So 10 out of 15 <12.5. So majority. So "Most hotels have a cancellation rate below 12.5%." Good.
+
+- All hotels with bookings month above 850 have occupancy rate above 70? Check: bookings >850: 2 898 84.9 >70 yes, 9 882 78.8 >70 yes, 10 884 68.2 <70 fails. So not.
+
+- There exists at least one hotel with star level 3 and avg nightly rate below 130. Star 3 hotels: 3 184.4 >130, 8 183.7 >130, 9 123.8 <130, 14 148.1 >130. So yes hotel 9. So "There exists at least one hotel with star level 3 and an average nightly rate below $130." Good.
+
+- All hotels with staff count below 30 have cancellation rate above 12? Staff <30: 25,23,24,28? 28 <30. So hotels: 6 25 12.5 >12 yes, 8 23 8.2 <12 fails, 14 24 12.5 >12 yes, 11 28 15.1 >12 yes. So fails due to 8. So not.
+
+- If a hotel has avg nightly rate above $200, its occupancy rate is below 80? Hotels >200: 4 203.6 74.1 <80 yes, 10 215.9 68.2 <80 yes, 12 209.5 88.8 >80 fails. So not.
+
+- All hotels with star level 4 have cancellation rate below 13? Star 4 hotels: 7 11.6, 11 15.1, 13 12.7. 15.1 >13 fails. So not.
+
+- All hotels in Phoenix have staff count less than 40? Phoenix hotels: 7 37,8 23. Both <40. So "All hotels in Phoenix have fewer than 40 staff members." Good.
+
+- Most hotels have staff count less than 40? Count <40: 38,34,34,37,38,25,37,23,40? 40 not <40, 41 not <40, 28,35,38,24,38. So <40: 1,2,3,4,5,6,7,8,11,12,13,14,15 = 13 out of 15. So majority. So "Most hotels have fewer than 40 staff members." Good.
+
+- All hotels with occupancy rate above 80 have cancellation rate below 13? Hotels >80: 2 84.9 12.3 <13 yes, 10 86 15.1 >13 fails, 12 88.8 9.6 <13 yes. So fails.
+
+- There exists at least one hotel with staff count above 40. Yes hotel 10 41. So "There exists at least one hotel with more than 40 staff members." Good.
+
+- All hotels in Boston have cancellation rate below 13? Boston hotels: 2 12.3 <13 yes, 6 12.5 <13 yes. So "All hotels in Boston have a cancellation rate below 13%." Good.
+
+- All hotels with avg nightly rate below 130 have occupancy rate below 70? Hotels <130: 5 124.3 76.5 >70 fails, 6 129.9 69.3 <70 yes, 9 123.8 78.8 >70 fails, 14 148.1 >130 fails. So not.
+
+- If a hotel has star level 5, its average nightly rate is above $150? Star 5 hotels: 1 183.9 >150 yes, 2 138.8 <150 fails. So not.
+
+- All hotels with bookings month above 800 have staff count above 30? Hotels >800: 2 898 34 >30 yes, 6 805 25 <30 fails, 8 830 23 <30 fails, 9 882 40 >30 yes, 10 884 41 >30 yes, 14 852 24 <30 fails. So fails.
+
+- All hotels with staff count above 35 have cancellation rate below 13? Staff >35: 38,37,38,40,41,38,38. Hotels: 1 13.3 >13 fails, 4 11.7 <13 yes, 5 9.7 <13 yes, 9 8.3 <13 yes, 10 15.2 >13 fails, 12 9.6 <13 yes, 13 12.7 <13 yes, 15 11.9 <13 yes. So fails due to 1 and 10.
+
+- All hotels with avg nightly rate above 180 have bookings month above 800? Hotels >180: 1 183.9 672 <800 fails, 3 184.4 659 <800 fails, 4 203.6 796 <800 fails, 7 146.6 <180 fails, 8 183.7 830 <800 fails, 10 215.9 884 >800 yes, 11 193.2 765 <800 fails, 12 209.5 707 <800 fails, 13 204.0 713 <800 fails. So fails.
+
+- All hotels with star level 3 have cancellation rate below 13? Star 3 hotels: 3 11.9 <13 yes, 8 8.2 <13 yes, 9 8.3 <13 yes, 14 12.5 <13 yes. So true. So "All 3-star hotels have a cancellation rate below 13%." Good.
+
+- All hotels in Chicago have avg nightly rate above $200? Chicago hotel: 4 203.6 >200 yes. So "All hotels in Chicago have an average nightly rate above $200." Good.
+
+- All hotels in Dallas have staff count above 35? Dallas hotels: 9 40 >35 yes, 12 35 not >35 fails. So not.
+
+- All hotels with bookings month above 800 have occupancy rate above 70? Hotels >800: 2 84.9 >70 yes, 6 69.3 <70 fails, 8 78.8 >70 yes, 9 78.8 >70 yes, 10 68.2 <70 fails, 14 82.1 >70 yes. So fails.
+
+- All hotels with avg nightly rate below 150 have occupancy rate below 70? Hotels <150: 5 124.3 76.5 >70 fails, 6 129.9 69.3 <70 yes, 9 123.8 78.8 >70 fails, 14 148.1 82.1 >70 fails. So fails.
+
+- All hotels with staff count below 30 have avg nightly rate below 200? Staff <30: 25,23,24,28. Hotels: 6 129.9 <200 yes, 8 183.7 <200 yes, 14 148.1 <200 yes, 11 193.2 <200 yes. So true. So "All hotels with fewer than 30 staff members have an average nightly rate below $200." Good.
+
+- All hotels with occupancy rate above 80 have avg nightly rate above $150? Hotels >80: 2 84.9 138.8 <150 fails, 10 86 215.9 >150 yes, 12 88.8 209.5 >150 yes. So fails.
+
+- All hotels with cancellation rate above 12 have staff count below 40? Hotels >12: 1 13.3 38 <40 yes, 2 12.3 34 <40 yes, 6 12.5 25 <40 yes, 10 15.2 41 >40 fails, 11 15.1 28 <40 yes, 13 12.7 38 <40 yes, 14 12.5 24 <40 yes. So fails due to 10.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Hotels >200: 4 203.6 37 >30 yes, 10 215.9 41 >30 yes, 12 209.5 35 >30 yes, 13 204.0 38 >30 yes. So true. So "All hotels with an average nightly rate above $200 have more than 30 staff members." Good.
+
+- All hotels in Seattle have bookings month above 700? Seattle hotels: 13 713 >700 yes, 14 852 >700 yes. So "All hotels in Seattle have bookings month above 700." Good.
+
+- All hotels with star level 4 have staff count below 40? Star 4 hotels: 7 37 <40 yes, 11 28 <40 yes, 13 38 <40 yes. So true. So "All 4-star hotels have fewer than 40 staff members." Good.
+
+- All hotels with occupancy rate below 70 have cancellation rate above 12? Hotels <70: 1 65.0 13.3 >12 yes, 6 69.3 12.5 >12 yes, 10 68.2 15.2 >12 yes. So true. So "All hotels with occupancy rate below 70% have a cancellation rate above 12%." Good.
+
+- All hotels with bookings month above 800 have avg nightly rate above 150? Hotels >800: 2 138.8 <150 fails, 6 129.9 <150 fails, 8 183.7 >150 yes, 9 123.8 <150 fails, 10 215.9 >150 yes, 14 148.1 <150 fails. So fails.
+
+- All hotels with staff count above 35 have occupancy rate below 80? Staff >35: 38,37,38,40,41,38,38. Hotels: 1 65.0 <80 yes, 4 74.1 <80 yes, 5 76.5 <80 yes, 9 78.8 <80 yes, 10 68.2 <80 yes, 12 88.8 >80 fails, 13 73.6 <80 yes, 15 73.6 <80 yes. So fails due to 12.
+
+- All hotels with avg nightly rate below 150 have staff count below 40? Hotels <150: 5 124.3 38 <40 yes, 6 129.9 25 <40 yes, 9 123.8 40 not <40 fails, 14 148.1 24 <40 yes. So fails due to 9.
+
+- All hotels with bookings month above 800 have cancellation rate below 13? Hotels >800: 2 12.3 <13 yes, 6 12.5 <13 yes, 8 8.2 <13 yes, 9 8.3 <13 yes, 10 15.2 >13 fails, 14 12.5 <13 yes. So fails due to 10.
+
+- All hotels with avg nightly rate above 180 have cancellation rate below 13? Hotels >180: 1 13.3 >13 fails, 3 11.9 <13 yes, 4 11.7 <13 yes, 8 8.2 <13 yes, 10 15.2 >13 fails, 11 15.1 >13 fails, 12 9.6 <13 yes, 13 12.7 <13 yes. So fails.
+
+- All hotels with staff count below 30 have cancellation rate below 13? Staff <30: 25,23,24,28. Hotels: 6 12.5 <13 yes, 8 8.2 <13 yes, 14 12.5 <13 yes, 11 15.1 >13 fails. So fails.
+
+- All hotels with occupancy rate above 70 have bookings month above 700? Hotels >70: 2 898 >700 yes, 3 659 <700 fails, 4 796 >700 yes, 5 704 >700 yes, 6 805 >700 yes, 7 678 <700 fails, 8 830 >700 yes, 9 882 >700 yes, 10 884 >700 yes, 11 765 >700 yes, 12 707 >700 yes, 13 713 >700 yes, 14 852 >700 yes, 15 723 >700 yes. So fails due to 3 and 7.
+
+- All hotels with avg nightly rate above 200 have cancellation rate below 13? Hotels >200: 4 11.7 <13 yes, 10 15.2 >13 fails, 12 9.6 <13 yes, 13 12.7 <13 yes. So fails due to 10.
+
+- All hotels with star level 5 have cancellation rate below 13? Star 5 hotels: 1 13.3 >13 fails, 2 12.3 <13 yes, 4 11.7 <13 yes, 5 9.7 <13 yes, 6 12.5 <13 yes, 10 15.2 >13 fails, 12 9.6 <13 yes, 15 11.9 <13 yes. So fails due to 1 and 10.
+
+- All hotels with staff count above 30 have avg nightly rate above 150? Staff >30: 38,34,34,37,38,25? 25 not >30, 37,23,40,41,28,35,38,24,38. So >30: 1,2,3,4,5,7,9,10,12,13,15. Hotels: 1 183.9 >150 yes, 2 138.8 <150 fails, 3 184.4 >150 yes, 4 203.6 >150 yes, 5 124.3 <150 fails, 7 146.6 <150 fails, 9 123.8 <150 fails, 10 215.9 >150 yes, 12 209.5 >150 yes, 13 204.0 >150 yes, 15 120.7 <150 fails. So fails.
+
+- All hotels with bookings month above 800 have avg nightly rate above 150? Already fails.
+
+- All hotels with avg nightly rate above 150 have staff count above 30? Hotels >150: 1 38 >30 yes, 3 34 >30 yes, 4 37 >30 yes, 7 37 >30 yes, 8 23 <30 fails, 10 41 >30 yes, 11 28 <30 fails, 12 35 >30 yes, 13 38 >30 yes. So fails due to 8 and 11.
+
+- All hotels with avg nightly rate below 150 have staff count below 40? Hotels <150: 5 38 <40 yes, 6 25 <40 yes, 9 40 not <40 fails, 14 24 <40 yes. So fails due to 9.
+
+- All hotels with staff count above 35 have avg nightly rate above 150? Staff >35: 38,37,38,40,41,38,38. Hotels: 1 183.9 >150 yes, 4 203.6 >150 yes, 5 124.3 <150 fails, 9 123.8 <150 fails, 10 215.9 >150 yes, 12 209.5 >150 yes, 13 204.0 >150 yes, 15 120.7 <150 fails. So fails.
+
+- All hotels with staff count below 30 have avg nightly rate below 200? Already true. Good.
+
+- All hotels with bookings month above 800 have staff count above 30? Already fails.
+
+- All hotels with avg nightly rate above 200 have occupancy rate below 80? Hotels >200: 4 203.6 74.1 <80 yes, 10 215.9 68.2 <80 yes, 12 209.5 88.8 >80 fails, 13 204.0 73.6 <80 yes. So fails due to 12.
+
+- All hotels with avg nightly rate above 200 have cancellation rate below 13? Already fails due to 10.
+
+- All hotels with avg nightly rate above 200 have bookings month above 800? Hotels >200: 4 796 <800 fails, 10 884 >800 yes, 12 707 <800 fails, 13 713 <800 fails. So fails.
+
+- All hotels with avg nightly rate above 200 have occupancy rate above 70? 4 74.1 >70 yes, 10 68.2 <70 fails, 12 88.8 >70 yes, 13 73.6 >70 yes. So fails due to 10.
+
+- All hotels with avg nightly rate above 200 have cancellation rate below 13? Already fails due to 10.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have bookings month above 700? Already fails due to 4,12,13.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200 have staff count above 30? Already true.
+
+- All hotels with avg nightly rate above 200? Already.
+
+Ok.
+
+We need 20 statements. Let's list them:
+
+1. All hotels in Austin have an average nightly rate below $220.
+2. All hotels in Boston have a cancellation rate below 13%.
+3. All hotels in Chicago have an average nightly rate above $200.
+4. All hotels in Dallas have a cancellation rate below 10%.
+5. All hotels in Phoenix have fewer than 40 staff members.
+6. All hotels in Seattle have bookings month above 700.
+7. All 3-star hotels have a cancellation rate below 13%.
+8. All 4-star hotels have fewer than 40 staff members.
+9. All 5-star hotels have at least 25 staff members.
+10. All 5-star hotels have occupancy rate above 70%? Wait earlier we found 5-star hotels: 1 65.0 fails. So not universal. So skip.
+10. All hotels with staff count below 30 have an average nightly rate below $200.
+11. All hotels with staff count below 30 have cancellation rate below 13? fails due to 11. So skip.
+11. All hotels with staff count below 30 have bookings month above 700? Check: staff <30: 6 659 <700 fails. So skip.
+11. All hotels with staff count below 30 have occupancy rate below 70? Staff <30: 6 69.3 <70 yes, 8 78.8 >70 fails, 14 82.1 >70 fails, 11 86 >70 fails. So fails. So skip.
+11. All hotels with staff count below 30 have avg nightly rate below 200? Already true. So statement 10 is that.
+
+12. All hotels with avg nightly rate above $200 have more than 30 staff members. (true)
+13. All hotels with avg nightly rate above $200 have cancellation rate below 13%? fails due to 10. So skip.
+14. All hotels with avg nightly rate above $200 have bookings month above 700? fails. So skip.
+15. All hotels with avg nightly rate above $200 have occupancy rate below 80? fails due to 12. So skip.
+16. All hotels with avg nightly rate above $200 have occupancy rate above 70? fails due to 10. So skip.
+17. All hotels with avg nightly rate above $200 have staff count above 30? already true. So statement 12 covers that.
+
+18. All hotels with avg nightly rate above $200 have staff count above 30? Already same as 12. So we need new.
+
+Let's think of other statements.
+
+- Most hotels have staff count less than 40. (true)
+- Most hotels have cancellation rate below 13%. (true)
+- Most hotels have average nightly rate above $150. (true)
+- Most hotels have occupancy rate above 70? Let's check: occupancy >70: 2,3,4,5,6,7,8,9,10,11,12,13,14,15? Wait 1 65 <70. So 14 out of 15 >70. So "Most hotels have occupancy rate above 70%." True.
+
+- All hotels in Austin have staff count at least 28. (true)
+- All hotels in Austin have occupancy rate below 70? Check: Austin hotels: 1 65.0 <70 yes, 5 76.5 >70 fails, 

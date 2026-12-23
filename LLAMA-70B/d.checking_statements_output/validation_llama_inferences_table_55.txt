@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in Austin have an occupancy rate greater than 70%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one hotel in Seattle with a cancellation rate less than 10%.
+  - Explanation: No hotels found.
+
+Statement 3: FALSE
+  - 3. Most hotels in Dallas have an average nightly rate greater than $180.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 4: FALSE
+  - 4. If a hotel has a star level of 5, then its staff count is less than 45.
+  - Explanation: Found 1 violating rows. Violating rows: [{'star_level': 5, 'staff_count': 46}].
+
+Statement 5: TRUE
+  - 5. No hotel in Boston has a cancellation rate greater than 10%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 6: FALSE
+  - 6. All hotels with an occupancy rate greater than 80% have a staff count less than 40.
+  - Explanation: Found 1 violating rows. Violating rows: [{'occupancy_rate': 86.7, 'staff_count': 42}].
+
+Statement 7: FALSE
+  - 7. There exists at least one hotel in Miami with an occupancy rate less than 70%.
+  - Explanation: No hotels found.
+
+Statement 8: FALSE
+  - 8. Most hotels in Austin have a staff count greater than 30.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 9: FALSE
+  - 9. If a hotel has a star level of 3, then its average nightly rate is less than $200.
+  - Explanation: Found 2 violating rows. Violating rows: [{'star_level': 3, 'avg_nightly_rate': 210.8}, {'star_level': 3, 'avg_nightly_rate': 214.4}].
+
+Statement 10: FALSE
+  - 10. All hotels with a cancellation rate less than 10% have an occupancy rate greater than 70%.
+  - Explanation: Found 3 violating rows. Violating rows: [{'cancellation_rate': 9.4, 'occupancy_rate': 65.7}, {'cancellation_rate': 9.4, 'occupancy_rate': 67.8}, {'cancellation_rate': 9.0, 'occupancy_rate': 68.6}].
+
+Statement 11: FALSE
+  - 11. There exists at least one hotel in Dallas with a staff count greater than 40.
+  - Explanation: No hotels found.
+
+Statement 12: TRUE
+  - 12. No hotel in Seattle has an occupancy rate greater than 80%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 13: FALSE
+  - 13. All hotels with an average nightly rate greater than $200 have a star level of 4 or 5.
+  - Explanation: Found 2 violating rows. Violating rows: [{'avg_nightly_rate': 210.8, 'star_level': 3}, {'avg_nightly_rate': 214.4, 'star_level': 3}].
+
+Statement 14: FALSE
+  - 14. Most hotels in Boston have a staff count greater than 40.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 15: TRUE
+  - 15. If a hotel has a star level of 4, then its occupancy rate is greater than 70%.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 16: FALSE
+  - 16. There exists at least one hotel in Austin with a cancellation rate greater than 15%.
+  - Explanation: No hotels found.
+
+Statement 17: FALSE
+  - 17. All hotels with a staff count less than 30 have a star level of 4 or 5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 28, 'star_level': 3}].
+
+Statement 18: TRUE
+  - 18. No hotel in Miami has an average nightly rate greater than $200.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 19: FALSE
+  - 19. Most hotels in Dallas have a cancellation rate less than 12%.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 20: FALSE
+  - 20. If a hotel has an occupancy rate greater than 85%, then its average nightly rate is greater than $150.
+  - Explanation: Found 1 violating rows. Violating rows: [{'occupancy_rate': 86.7, 'avg_nightly_rate': 146.5}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All centers average more than 18 points per game.
+  - Explanation: All 0 centers average > 18 points per game.
+
+Statement 2: TRUE
+  - 2. All guards average more than 6 assists per game.
+  - Explanation: All 0 guards average > 6 assists per game.
+
+Statement 3: TRUE
+  - 3. All forwards average more than 7 rebounds per game.
+  - Explanation: All 0 forwards average > 7 rebounds per game.
+
+Statement 4: TRUE
+  - 4. Most players in the table average more than 15 points per game.
+  - Explanation: 73.3% of players average > 15 points per game.
+
+Statement 5: TRUE
+  - 5. Most players in the table average more than 5 assists per game.
+  - Explanation: 53.3% of players average > 5 assists per game.
+
+Statement 6: TRUE
+  - 6. Most players in the table average more than 6 rebounds per game.
+  - Explanation: 73.3% of players average > 6 rebounds per game.
+
+Statement 7: TRUE
+  - 7. No player has fewer than 24 minutes per game.
+  - Explanation: All players have at least 24 minutes per game.
+
+Statement 8: TRUE
+  - 8. All players are at least 20 years old.
+  - Explanation: All players are at least 20 years old.
+
+Statement 9: TRUE
+  - 9. All players have played at least 59 games.
+  - Explanation: All players have played at least 59 games.
+
+Statement 10: TRUE
+  - 10. All players have points per game between 14.1 and 24.0.
+  - Explanation: All players have points per game between 14.1 and 24.0.
+
+Statement 11: TRUE
+  - 11. All players have assists per game between 1.8 and 7.4.
+  - Explanation: All players have assists per game between 1.8 and 7.4.
+
+Statement 12: TRUE
+  - 12. All players have rebounds per game between 3.1 and 9.2.
+  - Explanation: All players have rebounds per game between 3.1 and 9.2.
+
+Statement 13: TRUE
+  - 13. All forwards average more than 14 points per game.
+  - Explanation: All 0 forwards average > 14 points per game.
+
+Statement 14: TRUE
+  - 14. All centers average at least 14.5 points per game.
+  - Explanation: All 0 centers average >= 14.5 points per game.
+
+Statement 15: TRUE
+  - 15. All guards average more than 4.5 assists per game.
+  - Explanation: All 0 guards average > 4.5 assists per game.
+
+Statement 16: FALSE
+  - 16. All players who average more than 34 minutes per game are centers.
+  - Explanation: 2 players with >34 minutes per game are not centers (positions: FORWARD, CENTER).
+
+Statement 17: FALSE
+  - 17. All players who average more than 23 points per game are centers.
+  - Explanation: 2 players with >23 points per game are not centers (positions: CENTER, CENTER).
+
+Statement 18: FALSE
+  - 18. All players who average more than 7 assists per game are forwards or guards.
+  - Explanation: 3 players with >7 assists per game are not forwards or guards (positions: CENTER, GUARD, FORWARD).
+
+Statement 19: FALSE
+  - 19. All players who average more than 9 rebounds per game are forwards.
+  - Explanation: 2 players with >9 rebounds per game are not forwards (positions: FORWARD, CENTER).
+
+Statement 20: TRUE
+  - 20. All players who are 32 years old average more than 14 points per game.
+  - Explanation: All 3 32-year-old players average > 14 points per game.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hypertension patients have systolic blood pressure below 143.
+  - Explanation: All 6 hypertension patients have systolic BP < 143.
+
+Statement 2: TRUE
+  - 2. All asthma patients have diastolic blood pressure above 80.
+  - Explanation: All 3 asthma patients have diastolic BP > 80.
+
+Statement 3: TRUE
+  - 3. All arthritis patients have cholesterol above 200.
+  - Explanation: All 2 arthritis patients have cholesterol > 200.
+
+Statement 4: TRUE
+  - 4. All migraine patients are younger than 65.
+  - Explanation: All 3 migraine patients are younger than 65.
+
+Statement 5: TRUE
+  - 5. The sole diabetes patient is under 40 years old.
+  - Explanation: Diabetes patient is 37 years old, which is under 40.
+
+Statement 6: FALSE
+  - 6. All patients with BMI over 33 have either hypertension or asthma.
+  - Explanation: 1 patients with BMI > 33 violate the rule (diagnoses: arthritis).
+
+Statement 7: TRUE
+  - 7. All patients older than 60 have BMI between 22 and 35.
+  - Explanation: All 5 patients older than 60 have BMI between 22 and 35.
+
+Statement 8: TRUE
+  - 8. All hypertension patients have diastolic blood pressure below 100.
+  - Explanation: All 6 hypertension patients have diastolic BP < 100.
+
+Statement 9: TRUE
+  - 9. All hypertension patients are aged between 27 and 65.
+  - Explanation: All 6 hypertension patients are aged 27-65.
+
+Statement 10: TRUE
+  - 10. All asthma patients are aged between 27 and 63.
+  - Explanation: All 3 asthma patients are aged 27-63.
+
+Statement 11: TRUE
+  - 11. All asthma patients have cholesterol between 218 and 237.
+  - Explanation: All 3 asthma patients have cholesterol 218-237.
+
+Statement 12: TRUE
+  - 12. All asthma patients have BMI between 23.4 and 33.1.
+  - Explanation: All 3 asthma patients have BMI 23.4-33.1.
+
+Statement 13: TRUE
+  - 13. All arthritis patients are aged between 35 and 44.
+  - Explanation: All 2 arthritis patients are aged 35-44.
+
+Statement 14: TRUE
+  - 14. All arthritis patients have cholesterol between 215 and 224.
+  - Explanation: All 2 arthritis patients have cholesterol 215-224.
+
+Statement 15: TRUE
+  - 15. All migraine patients are non-smokers.
+  - Explanation: All 3 migraine patients are non-smokers.
+
+Statement 16: TRUE
+  - 16. There exists at least one patient with diagnosis hypertension who is a smoker.
+  - Explanation: Found 2 hypertension smoker(s).
+
+Statement 17: TRUE
+  - 17. No patient with diagnosis arthritis has a systolic blood pressure above 155.
+  - Explanation: All 2 arthritis patients have systolic BP <= 155.
+
+Statement 18: TRUE
+  - 18. If a patient has a BMI greater than 30, then their cholesterol is at least 180.
+  - Explanation: All 6 patients with BMI > 30 have cholesterol >= 180.
+
+Statement 19: TRUE
+  - 19. Most patients with diagnosis hypertension have a BMI above 26.
+  - Explanation: 5/6 hypertension patients have BMI > 26 (majority).
+
+Statement 20: TRUE
+  - 20. If a patient is a smoker, then their BMI is at least 20.7.
+  - Explanation: All 5 smokers have BMI >= 20.7.

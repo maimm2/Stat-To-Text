@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks have an average speed of at least 46.4 kph.
+  - Explanation: All 6 trucks have avg_speed >= 46.4 kph.
+
+Statement 2: TRUE
+  - 2. All trucks have a delay of no more than 26 minutes.
+  - Explanation: All 6 trucks have delay <= 26 minutes.
+
+Statement 3: TRUE
+  - 3. There exists at least one van that traveled over 200 km.
+  - Explanation: Found 1 van(s) with distance > 200 km.
+
+Statement 4: TRUE
+  - 4. Most buses have an average speed above 53 kph.
+  - Explanation: 5 out of 6 buses (83.3%) have avg_speed > 53 kph.
+
+Statement 5: TRUE
+  - 5. No clear-weather route has a delay exceeding 20 minutes.
+  - Explanation: All 3 clear-weather routes have delay <= 20 minutes.
+
+Statement 6: TRUE
+  - 6. If the weather is rainy, the average speed does not exceed 62.8 kph.
+  - Explanation: All 0 rainy routes have avg_speed <= 62.8 kph.
+
+Statement 7: TRUE
+  - 7. If the vehicle is a van, the fuel used is at least 21 liters.
+  - Explanation: All 3 vans use >= 21 liters of fuel.
+
+Statement 8: TRUE
+  - 8. All buses travel a distance of at least 122.4 km.
+  - Explanation: All 6 buses have distance >= 122.4 km.
+
+Statement 9: TRUE
+  - 9. There exists at least one truck with fuel usage below 10 liters.
+  - Explanation: Found 1 truck(s) with fuel_used < 10 liters.
+
+Statement 10: FALSE
+  - 10. The majority of routes experienced rain.
+  - Explanation: 0 out of 15 routes (0.0%) are rainy.
+
+Statement 11: TRUE
+  - 11. No van route has a delay of more than 20 minutes.
+  - Explanation: All 3 vans have delay <= 20 minutes.
+
+Statement 12: TRUE
+  - 12. If the average speed exceeds 63 kph, the vehicle is a van.
+  - Explanation: All 1 fast routes (>63 kph) are vans.
+
+Statement 13: TRUE
+  - 13. All routes with clear weather have a distance less than 200 km.
+  - Explanation: All 3 clear-weather routes have distance < 200 km.
+
+Statement 14: TRUE
+  - 14. There exists at least one bus with fuel usage below 10 liters.
+  - Explanation: Found 1 bus(es) with fuel_used < 10 liters.
+
+Statement 15: TRUE
+  - 15. More than half of the trucks have a delay of 15 minutes or more.
+  - Explanation: 5 out of 6 trucks (83.3%) have delay >= 15 minutes.
+
+Statement 16: TRUE
+  - 16. If the weather is cloudy, the delay is at most 26 minutes.
+  - Explanation: All 3 cloudy routes have delay <= 26 minutes.
+
+Statement 17: TRUE
+  - 17. All vans traveled a distance greater than 100 km.
+  - Explanation: All 3 vans have distance > 100 km.
+
+Statement 18: TRUE
+  - 18. There exists at least one bus with a delay of exactly 25 minutes.
+  - Explanation: Found 1 bus(es) with delay exactly 25 minutes.
+
+Statement 19: TRUE
+  - 19. No truck has a fuel consumption above 60 liters.
+  - Explanation: All 6 trucks have fuel_used <= 60 liters.
+
+Statement 20: TRUE
+  - 20. If the vehicle type is bus, the average speed is at least 49.3 kph.
+  - Explanation: All 6 buses have avg_speed >= 49.3 kph.

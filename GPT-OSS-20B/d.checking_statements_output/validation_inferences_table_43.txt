@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All bus routes have a distance greater than 60 km.
+  - Explanation: All 15 routes have distance > 60 km.
+
+Statement 2: TRUE
+  - 2. All bus routes have an average speed of at least 46.5 kph.
+  - Explanation: All 15 routes have avg speed >= 46.5 kph.
+
+Statement 3: TRUE
+  - 3. All bus routes have a delay of no more than 28 minutes.
+  - Explanation: All 15 routes have delay <= 28 minutes.
+
+Statement 4: TRUE
+  - 4. All bus routes have fuel consumption no more than 48.2 liters.
+  - Explanation: All 15 routes have fuel <= 48.2 liters.
+
+Statement 5: TRUE
+  - 5. All bus routes have a distance no greater than 217.7 km.
+  - Explanation: All 15 routes have distance <= 217.7 km.
+
+Statement 6: TRUE
+  - 6. All routes with an average speed above 55 kph have a delay of less than 30 minutes.
+  - Explanation: All 7 routes with avg speed > 55 kph have delay < 30 minutes.
+
+Statement 7: TRUE
+  - 7. All routes with a distance greater than 200 km have an average speed below 55 kph.
+  - Explanation: All 2 routes with distance > 200 km have avg speed < 55 kph.
+
+Statement 8: TRUE
+  - 8. All routes with weather 'cloudy' have a delay of at least 12 minutes.
+  - Explanation: All 5 cloudy routes have delay >= 12 minutes.
+
+Statement 9: TRUE
+  - 9. All routes with weather 'cloudy' have a delay of no more than 28 minutes.
+  - Explanation: All 5 cloudy routes have delay <= 28 minutes.
+
+Statement 10: TRUE
+  - 10. All routes with weather 'cloudy' have fuel consumption no more than 48.2 liters.
+  - Explanation: All 5 cloudy routes have fuel <= 48.2 liters.
+
+Statement 11: TRUE
+  - 11. All routes with weather 'cloudy' have a distance no greater than 217.7 km.
+  - Explanation: All 5 cloudy routes have distance <= 217.7 km.
+
+Statement 12: TRUE
+  - 12. Most bus routes have a delay of at least 20 minutes.
+  - Explanation: 60.0% (9/15) of routes have delay >= 20 minutes.
+
+Statement 13: TRUE
+  - 13. Most bus routes have a fuel consumption less than 30 liters.
+  - Explanation: 60.0% (9/15) of routes have fuel < 30 liters.
+
+Statement 14: TRUE
+  - 14. Most bus routes have an average speed above 50 kph.
+  - Explanation: 66.7% (10/15) of routes have avg speed > 50 kph.
+
+Statement 15: TRUE
+  - 15. Most bus routes have a distance less than 150 km.
+  - Explanation: 53.3% (8/15) of routes have distance < 150 km.
+
+Statement 16: TRUE
+  - 16. Most routes with weather 'cloudy' have a delay of at least 20 minutes.
+  - Explanation: 80.0% (4/5) of cloudy routes have delay >= 20 minutes.
+
+Statement 17: TRUE
+  - 17. Most routes with weather 'cloudy' have a fuel consumption less than 30 liters.
+  - Explanation: 60.0% (3/5) of cloudy routes have fuel < 30 liters.
+
+Statement 18: TRUE
+  - 18. Most routes with weather 'cloudy' have a delay of less than 30 minutes.
+  - Explanation: 100.0% (5/5) of cloudy routes have delay < 30 minutes.
+
+Statement 19: TRUE
+  - 19. There exists at least one bus route with a delay of exactly 3 minutes.
+  - Explanation: Found 2 route(s) with delay exactly 3 minutes.
+
+Statement 20: TRUE
+  - 20. There exists at least one bus route with a delay of exactly 12 minutes.
+  - Explanation: Found 1 route(s) with delay exactly 12 minutes.

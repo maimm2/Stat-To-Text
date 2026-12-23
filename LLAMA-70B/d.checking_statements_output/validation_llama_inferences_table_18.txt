@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All farms with organic crops have a soil quality index greater than 70.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 69.6, 'organic': True}].
+
+Statement 2: TRUE
+  - 2. There exists at least one farm with non-organic soybean crops that has an irrigation hours per week greater than 15.
+  - Explanation: Found 2 matching rows. Matching rows: [{'crop_type': 'soybean', 'irrigation_hours_week': 17.8, 'organic': False}, {'crop_type': 'soybean', 'irrigation_hours_week': 19.2, 'organic': False}].
+
+Statement 3: TRUE
+  - 3. Most farms with wheat crops have an acreage less than 140.
+  - Explanation: Most farms with wheat crops have an acreage less than 140. Checked 3 rows.
+
+Statement 4: TRUE
+  - 4. If a farm has a crop type of corn, then its yield tons are less than 450.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 5: TRUE
+  - 5. No farm with a fertilizer kg greater than 900 has organic crops.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: FALSE
+  - 6. All farms with a soil quality index greater than 80 have organic crops.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 81.0, 'organic': False}].
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with non-organic rice crops that has a yield tons greater than 380.
+  - Explanation: Found 1 matching rows. Matching rows: [{'crop_type': 'rice', 'yield_tons': 385.6, 'organic': False}].
+
+Statement 8: TRUE
+  - 8. Most farms with soybean crops have an irrigation hours per week greater than 12.
+  - Explanation: Most farms with soybean crops have an irrigation hours per week greater than 12. Checked 6 rows.
+
+Statement 9: TRUE
+  - 9. If a farm has a crop type of wheat, then its fertilizer kg is greater than 700.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 10: TRUE
+  - 10. All farms with an acreage greater than 140 have a yield tons greater than 300.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one farm with organic corn crops that has a soil quality index greater than 75.
+  - Explanation: Found 2 matching rows. Matching rows: [{'crop_type': 'corn', 'soil_quality_index': 77.1, 'organic': True}, {'crop_type': 'corn', 'soil_quality_index': 80.1, 'organic': True}].
+
+Statement 12: FALSE
+  - 12. No farm with a yield tons less than 300 has organic crops.
+  - Explanation: Found 2 violating rows. Violating rows: [{'yield_tons': 278.7, 'organic': True}, {'yield_tons': 255.0, 'organic': True}].
+
+Statement 13: TRUE
+  - 13. Most farms with non-organic crops have a fertilizer kg greater than 700.
+  - Explanation: Most farms with non-organic crops have a fertilizer kg greater than 700. Checked 6 rows.
+
+Statement 14: TRUE
+  - 14. If a farm has a crop type of rice, then its irrigation hours per week is less than 18.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 15: FALSE
+  - 15. All farms with a soil quality index less than 70 have non-organic crops.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 69.6, 'organic': True}].
+
+Statement 16: TRUE
+  - 16. There exists at least one farm with organic soybean crops that has a yield tons greater than 420.
+  - Explanation: Found 2 matching rows. Matching rows: [{'crop_type': 'soybean', 'yield_tons': 421.8, 'organic': True}, {'crop_type': 'soybean', 'yield_tons': 459.6, 'organic': True}].
+
+Statement 17: FALSE
+  - 17. Most farms with an acreage less than 100 have a yield tons less than 400.
+  - Explanation: Found 14 violating rows. Violating rows: [{'acreage': 129, 'yield_tons': 421.8}, {'acreage': 120, 'yield_tons': 464.9}, {'acreage': 86, 'yield_tons': 458.9}, {'acreage': 140, 'yield_tons': 385.8}, {'acreage': 136, 'yield_tons': 278.7}, {'acreage': 136, 'yield_tons': 441.9}, {'acreage': 150, 'yield_tons': 311.6}, {'acreage': 154, 'yield_tons': 382.4}, {'acreage': 149, 'yield_tons': 385.6}, {'acreage': 101, 'yield_tons': 422.0}, {'acreage': 126, 'yield_tons': 336.4}, {'acreage': 114, 'yield_tons': 459.6}, {'acreage': 100, 'yield_tons': 347.6}, {'acreage': 119, 'yield_tons': 435.1}].
+
+Statement 18: TRUE
+  - 18. If a farm has a fertilizer kg less than 700, then its crop type is not wheat.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 19: FALSE
+  - 19. All farms with a yield tons greater than 450 have an irrigation hours per week greater than 15.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 459.6, 'irrigation_hours_week': 11.0}].
+
+Statement 20: TRUE
+  - 20. There exists at least one farm with non-organic corn crops that has a soil quality index greater than 75.
+  - Explanation: Found 1 matching rows. Matching rows: [{'crop_type': 'corn', 'soil_quality_index': 76.6, 'organic': False}].

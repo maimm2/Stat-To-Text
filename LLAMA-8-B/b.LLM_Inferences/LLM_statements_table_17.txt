@@ -1,0 +1,20 @@
+1. All sensors in the table are located in either industrial, residential, park, or downtown zones.
+2. There exists at least one sensor in the table that measures an average temperature of 28.5 degrees Celsius.
+3. For all sensors in the table, if the zone is residential, then the average humidity is less than 65%.
+4. Most sensors in the table are located in residential zones.
+5. No sensors in the table are located in both industrial and downtown zones.
+6. If a sensor is located in a park zone, then its average temperature is greater than 24 degrees Celsius.
+7. All sensors in the table have an average humidity of at least 50%.
+8. There exists at least one sensor in the table that measures an average noise level of 70 decibels or more.
+9. For all sensors in the table, if the average temperature is greater than 25 degrees Celsius, then the average humidity is less than 60%.
+10. Most sensors in the table have a foot traffic of at least 500 individuals.
+11. If a sensor is located in a downtown zone, then its average temperature is less than 26 degrees Celsius.
+12. Every sensor in the table has a power usage of at least 100 kilowatt-hours.
+13. For all sensors in the table, if the average temperature is less than 22 degrees Celsius, then the average humidity is greater than 55%.
+14. There exists at least one sensor in the table that measures an average PM2.5 level of 20 or more.
+15. If a sensor is located in a residential zone, then its average temperature is less than 25 degrees Celsius.
+16. All sensors in the table have a foot traffic of at least 500 individuals.
+17. There exists at least one sensor in the table that measures an average noise level of 50 decibels or less.
+18. For all sensors in the table, if the average temperature is greater than 27 degrees Celsius, then the average humidity is greater than 60%.
+19. Most sensors in the table have a power usage of at least 300 kilowatt-hours.
+20. If a sensor is located in a park zone, then its average temperature is greater than 24 degrees Celsius.

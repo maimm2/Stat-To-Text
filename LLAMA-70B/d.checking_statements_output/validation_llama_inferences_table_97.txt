@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All sensors in the downtown zone have an average temperature above 21°C.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one sensor in the industrial zone with an average humidity above 65%.
+  - Explanation: Found at least one applicable row.
+
+Statement 3: TRUE
+  - 3. Most sensors in the park zone have a noise level above 55 dB.
+  - Explanation: Most applicable rows have a noise level above 55 dB. Checked 4 applicable rows.
+
+Statement 4: TRUE
+  - 4. If a sensor is in the residential zone, then its foot traffic is less than 1300.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 5: FALSE
+  - 5. No sensor in the downtown zone has a power use above 350 kWh.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'downtown', 'power_use_kwh': 434.4}].
+
+Statement 6: FALSE
+  - 6. All sensors with an average temperature above 27°C are in the downtown or residential zones.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'park', 'avg_temp_c': 27.6}].
+
+Statement 7: TRUE
+  - 7. There exists at least one sensor in the industrial zone with a PM2.5 level below 20.
+  - Explanation: Found at least one applicable row.
+
+Statement 8: TRUE
+  - 8. Most sensors in the downtown zone have a foot traffic below 600.
+  - Explanation: Most applicable rows have a foot traffic below 600. Checked 5 applicable rows.
+
+Statement 9: FALSE
+  - 9. If a sensor is in the park zone, then its average humidity is above 53%.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'park', 'avg_humidity': 53.0}].
+
+Statement 10: FALSE
+  - 10. All sensors with a noise level above 70 dB are in the residential or park zones.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'downtown', 'noise_db': 72.3}].
+
+Statement 11: TRUE
+  - 11. There exists at least one sensor in the downtown zone with a power use below 200 kWh.
+  - Explanation: Found at least one applicable row.
+
+Statement 12: TRUE
+  - 12. No sensor in the industrial zone has an average temperature above 26°C.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 13: FALSE
+  - 13. All sensors with a PM2.5 level above 30 are in the downtown or park zones.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'residential', 'pm25': 32.7}].
+
+Statement 14: TRUE
+  - 14. Most sensors in the residential zone have an average humidity below 60%.
+  - Explanation: Most applicable rows have an average humidity below 60%. Checked 4 applicable rows.
+
+Statement 15: TRUE
+  - 15. If a sensor is in the industrial zone, then its foot traffic is above 500.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one sensor in the park zone with a noise level below 55 dB.
+  - Explanation: Found at least one applicable row.
+
+Statement 17: FALSE
+  - 17. All sensors with an average temperature below 23°C are in the park or industrial zones.
+  - Explanation: Found 4 violating rows. Violating rows: [{'zone': 'residential', 'avg_temp_c': 22.9}, {'zone': 'downtown', 'avg_temp_c': 21.6}, {'zone': 'residential', 'avg_temp_c': 21.5}, {'zone': 'downtown', 'avg_temp_c': 21.5}].
+
+Statement 18: TRUE
+  - 18. No sensor in the downtown zone has a foot traffic above 1300.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 19: TRUE
+  - 19. Most sensors in the park zone have a power use above 200 kWh.
+  - Explanation: Most applicable rows have a power use above 200 kWh. Checked 4 applicable rows.
+
+Statement 20: FALSE
+  - 20. If a sensor is in the residential zone, then its average temperature is above 22°C.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'residential', 'avg_temp_c': 21.5}].

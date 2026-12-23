@@ -1,0 +1,11 @@
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_50.py", line 260, in <module>
+    main()
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_50.py", line 223, in main
+    df[col] = pd.to_numeric(df[col], errors='ignore')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/.venv/lib/python3.12/site-packages/pandas/core/tools/numeric.py", line 183, in to_numeric
+    raise ValueError("invalid error value specified")
+ValueError: invalid error value specified

@@ -1,0 +1,26 @@
+
+Statement 1: TRUE
+  - 1. All vehicles in the table are either trucks, buses, or vans.
+  - Explanation: All vehicles are either trucks, buses, or vans.
+
+Statement 2: FALSE
+  - 2. There exists at least one vehicle in the table that is a truck.
+  - Explanation: No trucks found in the table.
+
+Statement 3: FALSE
+  - 3. For all vehicles with a distance traveled greater than 150 km, their average speed is greater than 50 kph.
+  - Explanation: Found 2 violating rows. Violating rows: [{'distance_km': 238.2, 'avg_speed_kph': 47.5}, {'distance_km': 173.8, 'avg_speed_kph': 49.3}].
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 557, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_23.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 551, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_23.py", line 92, in stmt_4
+    truth = bool(local["delay_minutes"] < 20).all()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 1577, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().

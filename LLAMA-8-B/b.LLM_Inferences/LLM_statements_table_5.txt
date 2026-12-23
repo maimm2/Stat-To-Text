@@ -1,0 +1,20 @@
+1. All hotels in the table have a star level of 3 or higher.
+2. There exists at least one hotel in the table with a cancellation rate of 9.8 or higher.
+3. For all hotels in the table, if the city is Phoenix, then the occupancy rate is 84.2 or higher.
+4. Most hotels in the table have an average nightly rate of $125 or higher.
+5. If a hotel has a star level of 5, then its staff count is 37 or higher.
+6. All hotels in the table with a cancellation rate of 13.7 or higher have a star level of 4 or higher.
+7. There exists at least one hotel in the table with a booking month of 643 or higher.
+8. For all hotels in the table, if the city is Atlanta, then the average nightly rate is $202 or higher.
+9. No hotels in the table have a cancellation rate of 8.0 or lower and a star level of 5.
+10. If a hotel has a staff count of 46 or higher, then its star level is 5.
+11. All hotels in the table with a star level of 4 have a staff count of 35 or higher.
+12. There exists at least one hotel in the table with an occupancy rate of 75.4 or lower.
+13. For all hotels in the table, if the city is Denver, then the average nightly rate is $146.7 or higher.
+14. Most hotels in the table have a cancellation rate of 9.5 or lower.
+15. If a hotel has a cancellation rate of 14.0 or higher, then its star level is 5.
+16. All hotels in the table with a star level of 3 have a staff count of 32 or lower.
+17. There exists at least one hotel in the table with a booking month of 976 or higher.
+18. For all hotels in the table, if the city is Chicago, then the occupancy rate is 78.9 or higher.
+19. No hotels in the table have a cancellation rate of 13.6 or higher and a star level of 4.
+20. If a hotel has a staff count of 38 or higher, then its star level is 4.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players are either a center, forward, or guard.
+  - Explanation: All players are either a center, forward, or guard.
+
+Statement 2: TRUE
+  - 2. There exists at least one player who is a center.
+  - Explanation: There exists at least one player who is a center.
+
+Statement 3: FALSE
+  - 3. Most players have played more than 58 games.
+  - Explanation: Found 2 players who have played 58 or fewer games. Violating rows: [{'player_id': 'PL006001', 'games_played': 58}, {'player_id': 'PL006005', 'games_played': 58}].
+
+Statement 4: TRUE
+  - 4. No player has played less than 58 games.
+  - Explanation: All players have played 58 or more games.
+
+Statement 5: FALSE
+  - 5. If a player is a forward, then their age is either 20, 21, 22, 27, 31, or 33.
+  - Explanation: Found 1 violating rows. Violating rows: [{'player_id': 'PL006003', 'position': 'forward', 'age': 32}].
+
+Statement 6: FALSE
+  - 6. All players who are guards have played more than 61 games.
+  - Explanation: Found 1 violating rows. Violating rows: [{'player_id': 'PL006006', 'position': 'guard', 'games_played': 61}].
+
+Statement 7: FALSE
+  - 7. There exists at least one player who is a guard and has played more than 61 games.
+  - Explanation: Found 1 players who are a guard and have played 61 or fewer games. Violating rows: [{'player_id': 'PL006006', 'position': 'guard', 'games_played': 61}].
+
+Statement 8: TRUE
+  - 8. If a player is a center, then their age is either 20, 26, or 28.
+  - Explanation: No violating rows found.
+
+Statement 9: FALSE
+  - 9. Most players have played more than 70 games.
+  - Explanation: Found 6 players who have played 70 or fewer games. Violating rows: [{'player_id': 'PL006001', 'games_played': 58}, {'player_id': 'PL006003', 'games_played': 70}, {'player_id': 'PL006005', 'games_played': 58}, {'player_id': 'PL006006', 'games_played': 61}, {'player_id': 'PL006009', 'games_played': 64}, {'player_id': 'PL006011', 'games_played': 69}].
+
+Statement 10: TRUE
+  - 10. No player has played less than 58 games and is a guard.
+  - Explanation: No players have played less than 58 games and are a guard.
+
+Statement 11: FALSE
+  - 11. If a player is a forward and has played more than 70 games, then their age is either 21, 22, 27, or 31.
+  - Explanation: Found 2 violating rows. Violating rows: [{'player_id': 'PL006004', 'position': 'forward', 'games_played': 75, 'age': 20}, {'player_id': 'PL006010', 'position': 'forward', 'games_played': 77, 'age': 33}].
+
+Statement 12: FALSE
+  - 12. All players who are centers have played more than 58 games.
+  - Explanation: Found 2 violating rows. Violating rows: [{'player_id': 'PL006001', 'position': 'center', 'games_played': 58}, {'player_id': 'PL006005', 'position': 'center', 'games_played': 58}].
+
+Statement 13: FALSE
+  - 13. There exists at least one player who is a forward and has played more than 70 games.
+  - Explanation: Found 7 players who are a forward and have played 70 or fewer games. Violating rows: [{'player_id': 'PL006002', 'position': 'forward', 'games_played': 72}, {'player_id': 'PL006004', 'position': 'forward', 'games_played': 75}, {'player_id': 'PL006008', 'position': 'forward', 'games_played': 76}, {'player_id': 'PL006010', 'position': 'forward', 'games_played': 77}, {'player_id': 'PL006012', 'position': 'forward', 'games_played': 71}, {'player_id': 'PL006013', 'position': 'forward', 'games_played': 74}, {'player_id': 'PL006014', 'position': 'forward', 'games_played': 71}].
+
+Statement 14: TRUE
+  - 14. If a player is a guard, then their minutes per game is greater than 26.2.
+  - Explanation: No violating rows found.
+
+Statement 15: FALSE
+  - 15. Most players have a points per game of more than 14.4.
+  - Explanation: Found 3 players who have a points per game of 14.4 or fewer. Violating rows: [{'player_id': 'PL006002', 'points_per_game': 14.4}, {'player_id': 'PL006005', 'points_per_game': 13.5}, {'player_id': 'PL006006', 'points_per_game': 13.8}].
+
+Statement 16: TRUE
+  - 16. No player has a points per game of less than 13.5.
+  - Explanation: All players have a points per game of 13.5 or more.
+
+Statement 17: FALSE
+  - 17. If a player is a forward and has played more than 70 games, then their rebounds per game is greater than 3.6.
+  - Explanation: Found 2 violating rows. Violating rows: [{'player_id': 'PL006004', 'position': 'forward', 'games_played': 75, 'rebounds_per_game': 3.6}, {'player_id': 'PL006010', 'position': 'forward', 'games_played': 77, 'rebounds_per_game': 3.4}].
+
+Statement 18: FALSE
+  - 18. All players who are guards have a points per game of more than 13.8.
+  - Explanation: Found 1 violating rows. Violating rows: [{'player_id': 'PL006006', 'position': 'guard', 'points_per_game': 13.8}].
+
+Statement 19: FALSE
+  - 19. There exists at least one player who is a forward and has a rebounds per game of more than 10.5.
+  - Explanation: Found 8 players who are a forward and have a rebounds per game of 10.5 or fewer. Violating rows: [{'player_id': 'PL006002', 'position': 'forward', 'rebounds_per_game': 7.1}, {'player_id': 'PL006003', 'position': 'forward', 'rebounds_per_game': 10.5}, {'player_id': 'PL006004', 'position': 'forward', 'rebounds_per_game': 3.6}, {'player_id': 'PL006009', 'position': 'forward', 'rebounds_per_game': 3.9}, {'player_id': 'PL006010', 'position': 'forward', 'rebounds_per_game': 3.4}, {'player_id': 'PL006012', 'position': 'forward', 'rebounds_per_game': 9.4}, {'player_id': 'PL006013', 'position': 'forward', 'rebounds_per_game': 7.8}, {'player_id': 'PL006014', 'position': 'forward', 'rebounds_per_game': 5.2}].
+
+Statement 20: FALSE
+  - 20. If a player is a center, then their minutes per game is greater than 24.8.
+  - Explanation: Found 1 violating rows. Violating rows: [{'player_id': 'PL006011', 'position': 'center', 'minutes_per_game': 24.8}].

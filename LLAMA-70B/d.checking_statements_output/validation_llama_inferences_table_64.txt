@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households in the table have a monthly income of less than $10,000.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one household in the urban region with a household size of 1.
+  - Explanation: Found at least one household in the urban region with a household size of 1.
+
+Statement 3: TRUE
+  - 3. Most households in the table have a vehicle count of 3 or less.
+  - Explanation: Most households have a vehicle count of 3 or less.
+
+Statement 4: TRUE
+  - 4. If a household is in the rural region, then their rent is less than $2,000.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 5: FALSE
+  - 5. All households with a household size of 6 have a monthly income of more than $3,000.
+  - Explanation: Found 5 violating rows. Violating rows: [{'household_size': 6, 'monthly_income_k': 8.6}, {'household_size': 6, 'monthly_income_k': 3.9}, {'household_size': 6, 'monthly_income_k': 6.3}, {'household_size': 6, 'monthly_income_k': 6.0}, {'household_size': 6, 'monthly_income_k': 8.1}].
+
+Statement 6: TRUE
+  - 6. There exists at least one household in the suburban region with a fiber internet connection.
+  - Explanation: Found at least one household in the suburban region with a fiber internet connection.
+
+Statement 7: TRUE
+  - 7. No household in the table has a utility cost of more than $250.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 8: TRUE
+  - 8. Most households in the table have a utility cost of more than $80.
+  - Explanation: Most households have a utility cost of more than $80.
+
+Statement 9: TRUE
+  - 9. If a household has a monthly income of more than $8,000, then they have a household size of 1 or 6.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 10: FALSE
+  - 10. All households with a vehicle count of 3 have a monthly income of more than $6,000.
+  - Explanation: Found 6 violating rows. Violating rows: [{'vehicle_count': 3, 'monthly_income_k': 5.8}, {'vehicle_count': 3, 'monthly_income_k': 9.8}, {'vehicle_count': 3, 'monthly_income_k': 8.1}, {'vehicle_count': 3, 'monthly_income_k': 8.8}, {'vehicle_count': 3, 'monthly_income_k': 8.1}, {'vehicle_count': 3, 'monthly_income_k': 10.3}].
+
+Statement 11: TRUE
+  - 11. There exists at least one household in the urban region with a satellite internet connection.
+  - Explanation: Found at least one household in the urban region with a satellite internet connection.
+
+Statement 12: TRUE
+  - 12. Most households in the table have a rent of less than $2,500.
+  - Explanation: Most households have a rent of less than $2,500.
+
+Statement 13: TRUE
+  - 13. If a household is in the rural region, then their monthly income is less than $9,000.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 14: FALSE
+  - 14. All households with a household size of 1 have a monthly income of more than $4,000.
+  - Explanation: Found 4 violating rows. Violating rows: [{'household_size': 1, 'monthly_income_k': 5.8}, {'household_size': 1, 'monthly_income_k': 9.2}, {'household_size': 1, 'monthly_income_k': 8.0}, {'household_size': 1, 'monthly_income_k': 4.4}].
+
+Statement 15: TRUE
+  - 15. There exists at least one household in the suburban region with a dsl internet connection.
+  - Explanation: Found at least one household in the suburban region with a dsl internet connection.
+
+Statement 16: TRUE
+  - 16. No household in the table has a vehicle count of more than 3.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 17: TRUE
+  - 17. Most households in the table have a household size of 1, 3, 4, 5, or 6.
+  - Explanation: Most households have a household size of 1, 3, 4, 5, or 6.
+
+Statement 18: FALSE
+  - 18. If a household has a utility cost of more than $150, then they have a household size of 5 or 6.
+  - Explanation: Found 4 violating rows. Violating rows: [{'utility_cost': 187.3, 'household_size': 1}, {'utility_cost': 177.2, 'household_size': 1}, {'utility_cost': 175.4, 'household_size': 4}, {'utility_cost': 156.1, 'household_size': 3}].
+
+Statement 19: TRUE
+  - 19. All households with a monthly income of more than $9,000 have a household size of 1 or 6.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one household in the urban region with a cable internet connection.
+  - Explanation: Found at least one household in the urban region with a cable internet connection.

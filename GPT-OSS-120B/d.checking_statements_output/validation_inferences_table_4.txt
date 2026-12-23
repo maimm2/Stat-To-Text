@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. Exactly one suburban household uses fiber internet.
+  - Explanation: Found 1 suburban household(s) with fiber internet.
+
+Statement 2: TRUE
+  - 2. The household with the highest monthly income (11.1k) is a suburban household of size 1.
+  - Explanation: Highest income is 11.1k, belongs to suburban household(s) of size 1.
+
+Statement 3: TRUE
+  - 3. All households with zero vehicles are located in either suburban or rural regions.
+  - Explanation: All 3 zero‑vehicle households are in suburban or rural.
+
+Statement 4: TRUE
+  - 4. More than half of the households use either satellite or cable internet.
+  - Explanation: 10 out of 15 households use satellite or cable.
+
+Statement 5: TRUE
+  - 5. No urban household has a vehicle count of 2.
+  - Explanation: No urban household has 2 vehicles.
+
+Statement 6: FALSE
+  - 6. Households with satellite internet have a higher average utility cost than those with DSL.
+  - Explanation: Satellite avg utility = 175.98, DSL avg utility = nan.
+
+Statement 7: FALSE
+  - 7. The household with the lowest utility cost (95.6) is a suburban household with DSL internet and monthly income 8.6k.
+  - Explanation: Lowest cost is 95.6; does not meet all described attributes.
+
+Statement 8: TRUE
+  - 8. All households with monthly income above 10k are located in urban or suburban regions.
+  - Explanation: All 3 high‑income households are urban/suburban.
+
+Statement 9: TRUE
+  - 9. The majority of households have a size of three or more members.
+  - Explanation: 12 out of 15 households have size >=3.
+
+Statement 10: TRUE
+  - 10. There exists at least one household with both a vehicle count of 2 and cable internet.
+  - Explanation: At least one such household exists.
+
+Statement 11: TRUE
+  - 11. No household with fiber internet has more than one vehicle.
+  - Explanation: All fiber households have ≤1 vehicle.
+
+Statement 12: TRUE
+  - 12. All households with monthly income exceeding 11k have rent of at least 1.8k.
+  - Explanation: All 1 households meet the rent threshold.
+
+Statement 13: TRUE
+  - 13. Across all households, there are 17 vehicles in total.
+  - Explanation: Total vehicles = 17.
+
+Statement 14: TRUE
+  - 14. The average monthly income across the 15 households is about 7.0k.
+  - Explanation: Average income = 6.97k (target ~7.0k).
+
+Statement 15: FALSE
+  - 15. The household with the highest utility cost (217.9) is an urban household with DSL internet and monthly income 9.2k.
+  - Explanation: Highest cost is 217.9; does not satisfy all described attributes.
+
+Statement 16: TRUE
+  - 16. All suburban households have rent between 0.8k and 2.7k.
+  - Explanation: All 6 suburban households have rent within [0.8, 2.7]k.
+
+Statement 17: TRUE
+  - 17. No household with zero vehicles has utility cost above 200.
+  - Explanation: All 3 zero‑vehicle households have utility ≤200.
+
+Statement 18: TRUE
+  - 18. The only household with internet type fiber is a suburban household with size 4 and vehicle count 1.
+  - Explanation: Exactly one fiber household matches the described attributes.
+
+Statement 19: TRUE
+  - 19. Rural households have an average vehicle count of about 1.3 per household.
+  - Explanation: Rural average vehicle count = 1.33 (target ~1.3).
+
+Statement 20: TRUE
+  - 20. Most households (12 out of 15) have rent of at least 1.4k.
+  - Explanation: 12 households have rent ≥1.4k.

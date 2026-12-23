@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All arthritis patients are older than 30.
+  - Explanation: All 3 arthritis patients are older than 30.
+
+Statement 2: TRUE
+  - 2. All asthma patients are aged 45 to 53.
+  - Explanation: All 2 asthma patients are aged 45-53.
+
+Statement 3: FALSE
+  - 3. All hypertension patients have systolic blood pressure above 140.
+  - Explanation: 1 hypertension patients violate the rule.
+
+Statement 4: TRUE
+  - 4. All diabetes patients have cholesterol above 200 mg/dL.
+  - Explanation: All 2 diabetes patients have cholesterol > 200 mg/dL.
+
+Statement 5: TRUE
+  - 5. All migraine patients have cholesterol between 188 and 240 mg/dL.
+  - Explanation: All 4 migraine patients have cholesterol 188-240 mg/dL.
+
+Statement 6: TRUE
+  - 6. All arthritis patients have BMI between 24 and 34.
+  - Explanation: All 3 arthritis patients have BMI 24-34.
+
+Statement 7: TRUE
+  - 7. All asthma patients have BMI between 21 and 31.
+  - Explanation: All 2 asthma patients have BMI 21-31.
+
+Statement 8: TRUE
+  - 8. All hypertension patients have BMI between 24 and 32.
+  - Explanation: All 4 hypertension patients have BMI 24-32.
+
+Statement 9: TRUE
+  - 9. All diabetes patients have BMI between 20 and 34.
+  - Explanation: All 2 diabetes patients have BMI 20-34.
+
+Statement 10: TRUE
+  - 10. All migraine patients have BMI between 20 and 31.
+  - Explanation: All 4 migraine patients have BMI 20-31.
+
+Statement 11: FALSE
+  - 11. All patients with BMI over 30 are older than 30.
+  - Explanation: 1 patients with BMI > 30 violate the rule.
+
+Statement 12: TRUE
+  - 12. All patients with BMI over 30 have cholesterol above 180 mg/dL.
+  - Explanation: All 6 patients with BMI > 30 have cholesterol > 180 mg/dL.
+
+Statement 13: TRUE
+  - 13. All patients with BMI between 25 and 30 are younger than 60.
+  - Explanation: All 4 patients with BMI 25-30 are younger than 60.
+
+Statement 14: TRUE
+  - 14. All patients younger than 30 have diagnosis either migraine or hypertension.
+  - Explanation: All 3 patients younger than 30 have diagnosis migraine or hypertension.
+
+Statement 15: TRUE
+  - 15. All hypertension patients have diastolic blood pressure between 75 and 90.
+  - Explanation: All 4 hypertension patients have diastolic BP 75-90.
+
+Statement 16: TRUE
+  - 16. All asthma patients have diastolic blood pressure between 79 and 90.
+  - Explanation: All 2 asthma patients have diastolic BP 79-90.
+
+Statement 17: TRUE
+  - 17. All arthritis patients have diastolic blood pressure between 75 and 98.
+  - Explanation: All 3 arthritis patients have diastolic BP 75-98.
+
+Statement 18: TRUE
+  - 18. All diabetes patients have diastolic blood pressure between 89 and 92.
+  - Explanation: All 2 diabetes patients have diastolic BP 89-92.
+
+Statement 19: TRUE
+  - 19. All migraine patients have diastolic blood pressure between 72 and 81.
+  - Explanation: All 4 migraine patients have diastolic BP 72-81.
+
+Statement 20: TRUE
+  - 20. All patients with cholesterol greater than 240 mg/dL are smokers.
+  - Explanation: No patients with cholesterol > 240 mg/dL.

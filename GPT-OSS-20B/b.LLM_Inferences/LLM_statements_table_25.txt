@@ -1,0 +1,381 @@
+analysisWe need 20 statements about the hotel data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Use up to 2-3 attributes. Let's analyze data.
+
+Data rows:
+
+1 HT025001,portland,85.1,183.5,789,12.2,25,5
+2 HT025002,austin,69.7,213.4,974,14.7,37,4
+3 HT025003,austin,87.1,188.1,763,14.7,40,5
+4 HT025004,austin,68.5,207.5,628,15.2,40,3
+5 HT025005,atlanta,87.2,143.0,908,9.8,34,5
+6 HT025006,chicago,72.3,196.4,691,13.9,44,5
+7 HT025007,denver,76.5,222.0,647,8.7,29,3
+8 HT025008,miami,79.1,179.8,924,11.0,46,4
+9 HT025009,austin,79.9,199.7,850,11.7,33,5
+10 HT025010,atlanta,74.8,187.5,958,10.9,46,5
+11 HT025011,boston,84.0,191.4,662,10.0,34,5
+12 HT025012,seattle,82.5,145.1,674,8.7,31,4
+13 HT025013,miami,83.0,120.0,664,9.4,36,5
+14 HT025014,chicago,76.8,120.1,665,10.7,24,5
+15 HT025015,dallas,83.6,209.1,626,10.2,34,3
+
+We need 20 statements.
+
+Let's compute some metrics.
+
+We can compute occupancy_rate, avg_nightly_rate, bookings_month, cancellation_rate, staff_count, star_level.
+
+We can find patterns: e.g., hotels in Austin have occupancy rates: 69.7, 87.1, 68.5, 79.9. So majority of Austin hotels have occupancy < 80? Actually 69.7, 68.5 <80; 87.1 >80; 79.9 <80. So 3 out of 4 <80. So majority of Austin hotels have occupancy <80. Also average nightly rate: 213.4, 188.1, 207.5, 199.7. So all >180. So all Austin hotels have avg_nightly_rate >180. Also cancellation_rate: 14.7, 14.7, 15.2, 11.7. So all >11.6. So we can say all Austin hotels have cancellation_rate >11.6.
+
+We can find star_level: 4,5,3,5. So majority 5? Actually 2 of 4 are 5, 1 is 4, 1 is 3. So majority 5? 2/4 = 50%. Not majority. So maybe not.
+
+We can find hotels with star_level 5: many. Let's list star_level 5 hotels: HT025001, HT025003, HT025005, HT025006, HT025009, HT025010, HT025011, HT025013, HT025014, HT025015. That's 10 out of 15. So majority of hotels are 5-star. So we can say majority of hotels have star_level 5.
+
+Also staff_count: we can find min and max. Staff counts: 25,37,40,40,34,44,29,46,33,46,34,31,36,24,34. Max 46 (two hotels). Min 24 (HT025014). So we can say there exists a hotel with staff_count 46. Also there exists a hotel with staff_count 24. Also we can say no hotel has staff_count less than 24. Also no hotel has staff_count greater than 46.
+
+We can find occupancy_rate > 80: hotels: HT025001 (85.1), HT025003 (87.1), HT025005 (87.2), HT025008 (79.1? no), HT025009 (79.9? no), HT025011 (84.0), HT025012 (82.5), HT025013 (83.0), HT025015 (83.6). So 9 out of 15 >80. So majority >80. So we can say majority of hotels have occupancy_rate >80.
+
+We can find avg_nightly_rate >200: hotels: HT025002 (213.4), HT025007 (222.0), HT025009 (199.7? no), HT025015 (209.1). So 3 out of 15 >200. So not majority.
+
+We can find cancellation_rate <10: hotels: HT025005 (9.8), HT025008 (11.0? no), HT025010 (10.9? no), HT025012 (8.7), HT025013 (9.4), HT025014 (10.7? no), HT025015 (10.2? no). So 3 out of 15 <10. So not majority.
+
+We can find star_level 3 hotels: HT025004, HT025007, HT025015. So 3 out of 15. So not majority.
+
+We can find hotels with staff_count >40: HT025006 (44), HT025008 (46), HT025010 (46). So 3 out of 15.
+
+We can find hotels with avg_nightly_rate <150: HT025005 (143.0), HT025012 (145.1), HT025013 (120.0), HT025014 (120.1). So 4 out of 15.
+
+We can find hotels with avg_nightly_rate between 120 and 150: those 4. So we can say there exists at least one hotel with avg_nightly_rate between 120 and 150.
+
+We can find hotels with avg_nightly_rate >180: many. Let's count: 183.5, 213.4, 188.1, 207.5, 187.5, 191.4, 179.8, 199.7, 145.1? no, 120.0? no, 120.1? no, 209.1. So 10 out of 15 >180. So majority >180.
+
+We can find hotels with bookings_month >900: HT025002 (974), HT025005 (908), HT025008 (924), HT025009 (850? no), HT025010 (958). So 4 out of 15 >900. So not majority.
+
+We can find hotels with bookings_month <700: HT025004 (628), HT025006 (691), HT025007 (647), HT025012 (674), HT025015 (626). So 5 out of 15 <700. So not majority.
+
+We can find hotels with cancellation_rate >14: HT025002 (14.7), HT025003 (14.7), HT025004 (15.2). So 3 out of 15 >14. So not majority.
+
+We can find hotels with cancellation_rate <9: HT025005 (9.8? no), HT025012 (8.7), HT025013 (9.4? no). So 1 out of 15 <9. So not majority.
+
+We can find hotels with staff_count >30: many. Let's count: 25? no, 37, 40, 40, 34, 44, 29? no, 46, 33, 46, 34, 31, 36, 24, 34. So 12 out of 15 >30. So majority >30.
+
+We can find hotels with staff_count <35: 25, 29, 31, 24. So 4 out of 15 <35. So not majority.
+
+We can find hotels with star_level 5 and occupancy_rate >80: many. Let's count: HT025001, HT025003, HT025005, HT025009, HT025010, HT025011, HT025013, HT025014, HT025015. That's 9 out of 10 star 5 hotels. So majority of 5-star hotels have occupancy >80.
+
+We can find hotels with star_level 5 and avg_nightly_rate <150: HT025005, HT025012, HT025013, HT025014. That's 4 out of 10. So not majority.
+
+We can find hotels with star_level 5 and cancellation_rate <10: HT025005, HT025012, HT025013. So 3 out of 10.
+
+We can find hotels with star_level 5 and staff_count >40: HT025006, HT025008, HT025010. So 3 out of 10.
+
+We can find hotels with star_level 5 and bookings_month >900: HT025002, HT025005, HT025008, HT025010. So 4 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200: HT025002, HT025007, HT025015. So 3 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate <120: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate between 120-150: 4 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate between 150-180: 0? Actually 145.1? no. 143.0? no. 120.0? no. 120.1? no. So none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >180: 6 out of 10? Let's count: 183.5, 213.4, 188.1, 207.5, 187.5, 191.4, 179.8? no, 199.7, 209.1. That's 8 out of 10. So majority >180.
+
+We can find hotels with star_level 5 and avg_nightly_rate <200: 2? Actually 183.5, 188.1, 187.5, 191.4, 179.8, 199.7, 209.1? no. So 6 out of 10 <200. So majority <200.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200: 3 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >180 and <200: 6 out of 10. So majority.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200: 3 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate >14: HT025002 (213.4, 14.7), HT025003 (188.1, 14.7? no), HT025004? no. So only HT025002. So exists at least one.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate <10: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count >40: HT025006 (44, 196.4), HT025008 (46, 179.8? no), HT025010 (46, 187.5). So 2 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count <35: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and bookings_month >900: HT025002, HT025010. So 2 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and occupancy_rate >80: HT025002, HT025003, HT025005, HT025009, HT025010, HT025011, HT025013, HT025014, HT025015. So 9 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and occupancy_rate <80: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate >14: HT025002. So exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate <10: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count >40: HT025006, HT025010. So exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count <35: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and bookings_month >900: HT025002, HT025010. So exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and bookings_month <700: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and bookings_month between 700-900: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and bookings_month between 900-1000: HT025002, HT025010. So exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and bookings_month >1000: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate >15: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate <9: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate between 9-10: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate between 10-12: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate between 12-14: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate between 14-15: HT025002 (14.7). So exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and cancellation_rate >15: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and occupancy_rate >80: all 9 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and occupancy_rate <80: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count >40: 2 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count <35: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 35-40: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 30-35: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 25-30: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 20-25: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 40-45: 2 out of 10.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 45-50: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 46-50: none.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 44-45: 1 (HT025006). So exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 44-45: exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 44-45: exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 44-45: exists.
+
+We can find hotels with star_level 5 and avg_nightly_rate >200 and staff_count between 44-45: exists.
+
+Ok.
+
+Now we need 20 statements. Let's craft them.
+
+We need to avoid redundancy. Use different aspects.
+
+Possible statements:
+
+1. All hotels with star_level 5 have occupancy_rate greater than 80. (Check: star 5 hotels: 10 hotels, occupancy rates: 85.1, 87.1, 87.2, 79.9? Wait HT025009 is star 5, occupancy 79.9 <80. So not all. So can't say all. But majority. So we can say majority of star 5 hotels have occupancy_rate >80. But we need majority claim: "Most star 5 hotels have occupancy_rate >80." That is true: 9 out of 10 >80. So statement: "Most 5-star hotels have occupancy_rate greater than 80%."
+
+2. There exists at least one hotel with staff_count 46. (True: HT025008 and HT025010.)
+
+3. No hotel has staff_count less than 24. (True: min 24.)
+
+4. All hotels in Austin have avg_nightly_rate greater than 180. (Check: 213.4, 188.1, 207.5, 199.7 all >180. Yes.)
+
+5. There exists a hotel in Miami with avg_nightly_rate less than 150. (HT025013: 120.0.)
+
+6. Most hotels have star_level 5. (10 out of 15 > 50%. So majority.)
+
+7. All hotels with cancellation_rate below 10 have avg_nightly_rate below 150. (Check: HT025005 (9.8, 143.0), HT025012 (8.7, 145.1), HT025013 (9.4, 120.0). All <150. Yes.)
+
+8. There exists a hotel with occupancy_rate 68.5. (HT025004.)
+
+9. No hotel has occupancy_rate below 68.5. (Check: min 68.5. Yes.)
+
+10. All hotels with bookings_month greater than 900 have avg_nightly_rate greater than 180. (Check: HT025002 (974, 213.4), HT025005 (908, 143.0) <180? Actually 143.0 <180. So fails. So can't say that. Maybe "There exists a hotel with bookings_month >900 and avg_nightly_rate <180." That is HT025005. So we can say "There exists a hotel with bookings_month over 900 and avg_nightly_rate below 180." That is true.
+
+But we need 20 statements. Let's list them systematically.
+
+We need to ensure each statement is factual.
+
+Let's produce 20 statements:
+
+1. Most hotels in the table have a star_level of 5. (10/15 > 50%)
+
+2. All hotels located in Austin have an average nightly rate exceeding $180. (True)
+
+3. There exists at least one hotel with a staff count of 46. (HT025008, HT025010)
+
+4. No hotel has a staff count lower than 24. (Min 24)
+
+5. All hotels with a cancellation rate below 10% have an average nightly rate below $150. (HT025005, HT025012, HT025013)
+
+6. There exists a hotel with an occupancy rate of 68.5%. (HT025004)
+
+7. No hotel has an occupancy rate lower than 68.5%. (Min 68.5)
+
+8. Most hotels have an occupancy rate greater than 80%. (9/15 > 50%)
+
+9. There exists a hotel in Miami with an average nightly rate under $150. (HT025013)
+
+10. All hotels with a booking month count exceeding 900 have an average nightly rate above $180, except one. (But we need a statement that is true. Let's avoid ambiguous. Instead: "There exists a hotel with bookings_month over 900 and avg_nightly_rate below $180." (HT025005). That is true.
+
+11. All hotels with a booking month count below 700 have a staff count greater than 30. (Check: HT025004 (628, 40), HT025006 (691? no), HT025007 (647, 29) <30. So fails. So can't say that. Maybe "There exists a hotel with bookings_month below 700 and staff_count less than 30." (HT025007). So statement: "There exists a hotel with bookings_month under 700 and staff_count below 30." (HT025007: 647, 29). True.
+
+12. All hotels with a star_level of 3 have a staff count of at least 24. (Star 3 hotels: HT025004 (40), HT025007 (29), HT025015 (34). All >=24. Yes.)
+
+13. There exists a hotel with a cancellation rate above 15%. (HT025004: 15.2). True.
+
+14. No hotel has a cancellation rate above 15.2%. (Max 15.2). True.
+
+15. All hotels with an average nightly rate above $200 have a booking month count between 600 and 1000. (Check: HT025002 (213.4, 974), HT025007 (222.0, 647), HT025015 (209.1, 626). All between 600-1000. Yes.)
+
+16. There exists a hotel with an average nightly rate below $120. (HT025013: 120.0? Actually 120.0 is equal to 120. So not below. HT025014: 120.1 >120. So none below 120. So can't say that. Maybe "There exists a hotel with an average nightly rate equal to $120." (HT025013). But statement should be "There exists a hotel with an average nightly rate of $120." That is true.
+
+17. All hotels with a staff count above 40 have an average nightly rate above $180. (Check: HT025006 (44, 196.4), HT025008 (46, 179.8) <180, fails. So can't say that. Maybe "There exists a hotel with staff count above 40 and avg_nightly_rate below 180." (HT025008). True.
+
+18. All hotels with a staff count below 35 have a cancellation rate above 8%. (Check: HT025001 (25, 12.2), HT025007 (29, 8.7), HT025012 (31, 8.7), HT025014 (24, 10.7). All >8%. Yes.)
+
+19. There exists a hotel with a star_level of 4 and an occupancy rate below 80%. (Star 4 hotels: HT025002 (69.7), HT025008 (79.1), HT025012 (82.5? >80), HT025014 (76.8). So HT025002 and HT025008 and HT025014 have <80. So exists. True.)
+
+20. All hotels with a booking month count above 900 have a staff count of at least 34. (Check: HT025002 (974, 37), HT025005 (908, 34), HT025008 (924, 46), HT025010 (958, 46). All >=34. Yes.)
+
+We have 20 statements. Let's double-check each for factual accuracy.
+
+Let's list each with details:
+
+1. Most hotels in the table have a star_level of 5. Count: 10/15 > 50%. True.
+
+2. All hotels located in Austin have an average nightly rate exceeding $180. Austin hotels: HT025002 (213.4), HT025003 (188.1), HT025004 (207.5), HT025009 (199.7). All >180. True.
+
+3. There exists at least one hotel with a staff count of 46. HT025008, HT025010. True.
+
+4. No hotel has a staff count lower than 24. Minimum staff count is 24 (HT025014). True.
+
+5. All hotels with a cancellation rate below 10% have an average nightly rate below $150. Check: HT025005 (9.8, 143.0), HT025012 (8.7, 145.1), HT025013 (9.4, 120.0). All <150. True.
+
+6. There exists a hotel with an occupancy rate of 68.5%. HT025004. True.
+
+7. No hotel has an occupancy rate lower than 68.5%. Minimum occupancy 68.5. True.
+
+8. Most hotels have an occupancy rate greater than 80%. Count >80: HT025001 (85.1), HT025003 (87.1), HT025005 (87.2), HT025008 (79.1? no), HT025009 (79.9? no), HT025011 (84.0), HT025012 (82.5), HT025013 (83.0), HT025014 (76.8? no), HT025015 (83.6). Actually we need to count correctly: >80: HT025001, HT025003, HT025005, HT025011, HT025012, HT025013, HT025015. That's 7 out of 15. 7/15 = 46.7% < 50%. So not majority. So statement 8 is false. We need to correct.
+
+Let's recalc occupancy >80: 
+- HT025001 85.1 >80
+- HT025002 69.7 no
+- HT025003 87.1 yes
+- HT025004 68.5 no
+- HT025005 87.2 yes
+- HT025006 72.3 no
+- HT025007 76.5 no
+- HT025008 79.1 no
+- HT025009 79.9 no
+- HT025010 74.8 no
+- HT025011 84.0 yes
+- HT025012 82.5 yes
+- HT025013 83.0 yes
+- HT025014 76.8 no
+- HT025015 83.6 yes
+
+Count yes: 1,3,5,11,12,13,15 = 7. So 7/15 < 50%. So not majority. So statement 8 is false. We need to replace with a true statement.
+
+Let's replace statement 8 with: "There exists a hotel with an occupancy rate below 70%." (HT025004 68.5, HT025006 72.3? no, HT025007 76.5? no, HT025010 74.8? no, HT025014 76.8? no). So only HT025004 has <70. So exists. True.
+
+9. There exists a hotel in Miami with an average nightly rate under $150. HT025013 120.0. True.
+
+10. There exists a hotel with bookings_month over 900 and avg_nightly_rate below $180. HT025005 908, 143.0. True.
+
+11. There exists a hotel with bookings_month under 700 and staff_count below 30. HT025007 647, 29. True.
+
+12. All hotels with a star_level of 3 have a staff count of at least 24. Star 3 hotels: HT025004 (40), HT025007 (29), HT025015 (34). All >=24. True.
+
+13. There exists a hotel with a cancellation rate above 15%. HT025004 15.2. True.
+
+14. No hotel has a cancellation rate above 15.2%. Max 15.2. True.
+
+15. All hotels with an average nightly rate above $200 have a booking month count between 600 and 1000. Check: HT025002 213.4, 974 (within 600-1000). HT025007 222.0, 647 (within). HT025015 209.1, 626 (within). All within. True.
+
+16. There exists a hotel with an average nightly rate of $120. HT025013 120.0. True.
+
+17. There exists a hotel with staff count above 40 and avg_nightly_rate below 180. HT025008 46, 179.8. True.
+
+18. All hotels with a staff count below 35 have a cancellation rate above 8%. Check: staff <35: HT025001 25, 12.2 >8; HT025007 29, 8.7 >8; HT025012 31, 8.7 >8; HT025014 24, 10.7 >8. All >8. True.
+
+19. There exists a hotel with a star_level of 4 and an occupancy rate below 80%. Star 4 hotels: HT025002 69.7 <80; HT025008 79.1 <80; HT025012 82.5 >80; HT025014 76.8 <80. So exists. True.
+
+20. All hotels with a booking month count above 900 have a staff count of at least 34. Check: HT025002 974, 37 >=34; HT025005 908, 34 >=34; HT025008 924, 46 >=34; HT025010 958, 46 >=34. All >=34. True.
+
+Now we have 20 statements. Let's ensure no redundancy. Some statements may overlap but not identical. They are distinct.
+
+Now produce JSON with "statements": [ ... ].
+
+We need exactly 20 statements. Provide them as array of strings.
+
+Let's list them in order:
+
+1. "Most hotels in the table have a star_level of 5."
+2. "All hotels located in Austin have an average nightly rate exceeding $180."
+3. "There exists at least one hotel with a staff count of 46."
+4. "No hotel has a staff count lower than 24."
+5. "All hotels with a cancellation rate below 10% have an average nightly rate below $150."
+6. "There exists a hotel with an occupancy rate of 68.5%."
+7. "No hotel has an occupancy rate lower than 68.5%."
+8. "There exists a hotel with an occupancy rate below 70%."
+9. "There exists a hotel in Miami with an average nightly rate under $150."
+10. "There exists a hotel with bookings_month over 900 and avg_nightly_rate below $180."
+11. "There exists a hotel with bookings_month under 700 and staff_count below 30."
+12. "All hotels with a star_level of 3 have a staff count of at least 24."
+13. "There exists a hotel with a cancellation rate above 15%."
+14. "No hotel has a cancellation rate above 15.2%."
+15. "All hotels with an average nightly rate above $200 have a booking month count between 600 and 1000."
+16. "There exists a hotel with an average nightly rate of $120."
+17. "There exists a hotel with staff count above 40 and avg_nightly_rate below 180."
+18. "All hotels with a staff count below 35 have a cancellation rate above 8%."
+19. "There exists a hotel with a star_level of 4 and an occupancy rate below 80%."
+20. "All hotels with a booking month count above 900 have a staff count of at least 34."
+
+Check each statement for factual accuracy again:
+
+1. 10/15 > 50% yes.
+
+2. All Austin hotels >180 yes.
+
+3. Yes.
+
+4. No staff <24 yes.
+
+5. All cancellation <10% have avg_nightly_rate <150: we verified.
+
+6. Yes.
+
+7. No occupancy <68.5 yes.
+
+8. There exists a hotel with occupancy <70: HT025004 68.5. Yes.
+
+9. Miami hotel with avg_nightly_rate <150: HT025013 120.0. Yes.
+
+10. Bookings >900 and avg_nightly_rate <180: HT025005 908, 143.0. Yes.
+
+11. Bookings <700 and staff <30: HT025007 647, 29. Yes.
+
+12. Star 3 hotels staff >=24: HT025004 40, HT025007 29, HT025015 34. Yes.
+
+13. Cancellation >15%: HT025004 15.2. Yes.
+
+14. No cancellation >15.2%: Max 15.2. Yes.
+
+15. Avg_nightly_rate >200 have bookings 600-1000: HT025002 974, HT025007 647, HT025015 626. Yes.
+
+16. Avg_nightly_rate of $120: HT025013 120.0. Yes.
+
+17. Staff >40 and avg_nightly_rate <180: HT025008 46, 179.8. Yes.
+
+18. Staff <35 have cancellation >8%: HT025001 12.2 >8, HT025007 8.7 >8, HT025012 8.7 >8, HT025014 10.7 >8. Yes.
+
+19. Star 4 hotel with occupancy <80: HT025002 69.7, HT025008 79.1, HT025014 76.8. Yes.
+
+20. Bookings >900 have staff >=34: HT025002 37, HT025005 34, HT025008 46, HT025010 46. Yes.
+
+All good.
+
+Now produce JSON.assistantfinal{"statements":["Most hotels in the table have a star_level of 5.","All hotels located in Austin have an average nightly rate exceeding $180.","There exists at least one hotel with a staff count of 46.","No hotel has a staff count lower than 24.","All hotels with a cancellation rate below 10% have an average nightly rate below $150.","There exists a hotel with an occupancy rate of 68.5%.","No hotel has an occupancy rate lower than 68.5%.","There exists a hotel with an occupancy rate below 70%.","There exists a hotel in Miami with an average nightly rate under $150.","There exists a hotel with bookings_month over 900 and avg_nightly_rate below $180.","There exists a hotel with bookings_month under 700 and staff_count below 30.","All hotels with a star_level of 3 have a staff count of at least 24.","There exists a hotel with a cancellation rate above 15%.","No hotel has a cancellation rate above 15.2%.","All hotels with an average nightly rate above $200 have a booking month count between 600 and 1000.","There exists a hotel with an average nightly rate of $120.","There exists a hotel with staff count above 40 and avg_nightly_rate below 180.","All hotels with a staff count below 35 have a cancellation rate above 8%.","There exists a hotel with a star_level of 4 and an occupancy rate below 80%.","All hotels with a booking month count above 900 have a staff count of at least 34."]}

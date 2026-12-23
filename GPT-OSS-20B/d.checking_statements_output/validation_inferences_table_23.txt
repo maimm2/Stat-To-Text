@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks travel at speeds greater than 46 kph.
+  - Explanation: All 6 trucks have avg_speed > 46 kph.
+
+Statement 2: TRUE
+  - 2. All buses travel at speeds greater than 49 kph.
+  - Explanation: All 6 buses have avg_speed > 49 kph.
+
+Statement 3: TRUE
+  - 3. All vans travel at speeds greater than 49 kph.
+  - Explanation: All 3 vans have avg_speed > 49 kph.
+
+Statement 4: TRUE
+  - 4. All clear weather routes have delay at most 17 minutes.
+  - Explanation: All 3 clear weather routes have delay <= 17 minutes.
+
+Statement 5: TRUE
+  - 5. All clear weather routes have fuel usage less than 35 liters.
+  - Explanation: All 3 clear weather routes have fuel_used_l < 35 liters.
+
+Statement 6: TRUE
+  - 6. All clear weather routes have distance less than 200 km.
+  - Explanation: All 3 clear weather routes have distance_km < 200 km.
+
+Statement 7: TRUE
+  - 7. All rainy weather routes use more than 10 liters of fuel.
+  - Explanation: All 0 rainy weather routes use > 10 liters of fuel.
+
+Statement 8: TRUE
+  - 8. All rainy weather routes have avg_speed greater than 45 kph.
+  - Explanation: All 0 rainy weather routes have avg_speed > 45 kph.
+
+Statement 9: TRUE
+  - 9. All rainy weather routes have delay at most 25 minutes.
+  - Explanation: All 0 rainy weather routes have delay <= 25 minutes.
+
+Statement 10: TRUE
+  - 10. All rainy weather routes use at most 55 liters of fuel.
+  - Explanation: All 0 rainy weather routes use <= 55 liters of fuel.
+
+Statement 11: TRUE
+  - 11. All rainy weather routes have avg_speed at most 64 kph.
+  - Explanation: All 0 rainy weather routes have avg_speed <= 64 kph.
+
+Statement 12: TRUE
+  - 12. All routes with avg_speed greater than 60 kph have delay at most 25 minutes.
+  - Explanation: All 4 routes with avg_speed > 60 kph have delay <= 25 minutes.
+
+Statement 13: TRUE
+  - 13. All routes with distance less than 110 km have delay at most 20 minutes.
+  - Explanation: All 4 routes with distance < 110 km have delay <= 20 minutes.
+
+Statement 14: TRUE
+  - 14. All routes with delay greater than 20 minutes have distance greater than 150 km.
+  - Explanation: All 2 routes with delay > 20 minutes have distance > 150 km.
+
+Statement 15: TRUE
+  - 15. All routes with delay greater than 20 minutes have avg_speed greater than 50 kph.
+  - Explanation: All 2 routes with delay > 20 minutes have avg_speed > 50 kph.
+
+Statement 16: TRUE
+  - 16. All routes with distance greater than 200 km use more than 40 liters of fuel.
+  - Explanation: All 2 routes with distance > 200 km use > 40 liters of fuel.
+
+Statement 17: TRUE
+  - 17. There exists at least one truck route that uses more than 50 liters of fuel.
+  - Explanation: Found 1 truck(s) using > 50 liters of fuel.
+
+Statement 18: TRUE
+  - 18. There exists at least one bus route that has a delay of 12 minutes.
+  - Explanation: Found 1 bus route(s) with delay 12 minutes.
+
+Statement 19: TRUE
+  - 19. There exists at least one van route that has a distance less than 110 km.
+  - Explanation: Found 2 van route(s) with distance < 110 km.
+
+Statement 20: TRUE
+  - 20. No route with weather clear has a delay greater than 17 minutes.
+  - Explanation: All 3 clear weather routes have delay <= 17 minutes.

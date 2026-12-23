@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the marketing department have a performance rating of 4.0 or higher.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one employee with 10 or more years of experience who earns a monthly salary of $10k or more.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 3: FALSE
+  - 3. For all employees with a performance rating of 4.5 or higher, there are 5 or more projects active.
+  - Explanation: Found 3 violating rows. Violating rows: [{'performance_rating': 4.6, 'projects_active': 2}, {'performance_rating': 4.9, 'projects_active': 2}, {'performance_rating': 4.7, 'projects_active': 2}].
+
+Statement 4: FALSE
+  - 4. If an employee is in the finance department, then they have 4 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'finance', 'projects_active': 2}].
+
+Statement 5: TRUE
+  - 5. Most employees have a performance rating of 4.0 or higher.
+  - Explanation: Most employees have a performance rating of 4.0 or higher.
+
+Statement 6: TRUE
+  - 6. No employees in the engineering department have a performance rating of 3.7 or lower.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 7: FALSE
+  - 7. If an employee has 5 or more projects active, then they earn a monthly salary of $8k or more.
+  - Explanation: Found 3 violating rows. Violating rows: [{'projects_active': 5, 'monthly_salary_k': 5.9}, {'projects_active': 5, 'monthly_salary_k': 5.5}, {'projects_active': 6, 'monthly_salary_k': 4.9}].
+
+Statement 8: TRUE
+  - 8. All employees with a performance rating of 4.6 or higher have 5 or more remote days per month.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 9: FALSE
+  - 9. There exists at least one employee in the operations department who earns a monthly salary of $7k or less.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'operations', 'monthly_salary_k': 10.5}].
+
+Statement 10: TRUE
+  - 10. For all employees with a monthly salary of $10k or more, there are 4 or more projects active.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 11: TRUE
+  - 11. If an employee is in the hr department, then they have 5 or more remote days per month.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 12: FALSE
+  - 12. Most employees have a monthly salary of $8k or less.
+  - Explanation: Most employees do not have a monthly salary of $8k or less.
+
+Statement 13: FALSE
+  - 13. No employees with a performance rating of 4.0 or lower have 6 or more remote days per month.
+  - Explanation: Found 1 violating rows. Violating rows: [{'performance_rating': 3.8, 'remote_days_month': 14}].
+
+Statement 14: FALSE
+  - 14. If an employee has 2 or fewer projects active, then they earn a monthly salary of $9k or less.
+  - Explanation: Found 1 violating rows. Violating rows: [{'projects_active': 2, 'monthly_salary_k': 9.5}].
+
+Statement 15: TRUE
+  - 15. All employees with 10 or more years of experience have a performance rating of 4.0 or higher.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 16: FALSE
+  - 16. There exists at least one employee in the finance department who earns a monthly salary of $5k or less.
+  - Explanation: Found 4 violating rows. Violating rows: [{'department': 'finance', 'monthly_salary_k': 7.5}, {'department': 'finance', 'monthly_salary_k': 5.5}, {'department': 'finance', 'monthly_salary_k': 5.9}, {'department': 'finance', 'monthly_salary_k': 8.9}].
+
+Statement 17: FALSE
+  - 17. For all employees with a performance rating of 4.1 or higher, there are 4 or 5 projects active.
+  - Explanation: Found 5 violating rows. Violating rows: [{'performance_rating': 4.6, 'projects_active': 2}, {'performance_rating': 4.9, 'projects_active': 2}, {'performance_rating': 4.5, 'projects_active': 6}, {'performance_rating': 4.7, 'projects_active': 2}, {'performance_rating': 4.6, 'projects_active': 6}].
+
+Statement 18: FALSE
+  - 18. If an employee is in the marketing department, then they have 2 or 4 projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'marketing', 'projects_active': 6}].
+
+Statement 19: TRUE
+  - 19. Most employees have a performance rating of 4.1 or higher.
+  - Explanation: Most employees have a performance rating of 4.1 or higher.
+
+Statement 20: TRUE
+  - 20. No employees with a monthly salary of $10k or more have 14 or more remote days per month.
+  - Explanation: No violations found. Checked 3 applicable rows.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks have delay_minutes less than 20.
+  - Explanation: All 3 trucks have delay < 20 minutes.
+
+Statement 2: TRUE
+  - 2. All clear-weather routes have average speed at least 51.5 kph.
+  - Explanation: All 4 clear-weather routes have avg speed >= 51.5 kph.
+
+Statement 3: TRUE
+  - 3. All vans used less than 48 liters of fuel.
+  - Explanation: All 6 vans used < 48 L fuel.
+
+Statement 4: TRUE
+  - 4. All buses traveled more than 100 km.
+  - Explanation: All 6 buses traveled > 100 km.
+
+Statement 5: TRUE
+  - 5. All routes have average speed between 50 and 65 kph.
+  - Explanation: All 15 routes have avg speed in [50,65] kph.
+
+Statement 6: TRUE
+  - 6. No van has average speed below 50 kph.
+  - Explanation: No van has avg speed < 50 kph.
+
+Statement 7: TRUE
+  - 7. There exists at least one truck with average speed over 60 kph.
+  - Explanation: Found 2 truck(s) with avg speed > 60 kph.
+
+Statement 8: TRUE
+  - 8. There exists at least one van with distance less than 90 km.
+  - Explanation: Found 1 van(s) with distance < 90 km.
+
+Statement 9: TRUE
+  - 9. There exists at least one bus with delay less than 6 minutes.
+  - Explanation: Found 1 bus(es) with delay < 6 min.
+
+Statement 10: TRUE
+  - 10. There exists at least one route with fuel used greater than 45 liters.
+  - Explanation: Found 4 route(s) with fuel > 45 L.
+
+Statement 11: TRUE
+  - 11. There exists at least one bus that experienced windy weather.
+  - Explanation: Found 1 bus(es) with windy weather.
+
+Statement 12: TRUE
+  - 12. If a vehicle is a bus, then its distance is greater than 110 km.
+  - Explanation: All 6 buses have distance > 110 km.
+
+Statement 13: FALSE
+  - 13. If delay_minutes exceeds 20, then the weather is either clear or windy.
+  - Explanation: 1 rows violate (weather: rain).
+
+Statement 14: TRUE
+  - 14. If the vehicle is a truck, then fuel used is less than 36 liters.
+  - Explanation: All 3 trucks use < 36 L fuel.
+
+Statement 15: TRUE
+  - 15. If the weather is cloudy, then delay_minutes is less than 20.
+  - Explanation: All 4 cloudy rows have delay < 20.
+
+Statement 16: TRUE
+  - 16. If a van travels in rain, then its distance is greater than 100 km.
+  - Explanation: All 2 vans in rain have distance > 100 km.
+
+Statement 17: TRUE
+  - 17. Most vans used less than 20 liters of fuel.
+  - Explanation: 4/6 vans (66.7%) used < 20 L.
+
+Statement 18: TRUE
+  - 18. The longest distance recorded is 228.0 km, achieved by a van.
+  - Explanation: Longest distance is 228.0 km and all such rows are vans (1 record(s)).
+
+Statement 19: TRUE
+  - 19. The shortest distance recorded is 65.6 km, achieved by a truck.
+  - Explanation: Shortest distance is 65.6 km and all such rows are trucks (1 record(s)).
+
+Statement 20: TRUE
+  - 20. The truck route R003011 has the highest fuel consumption per kilometer of any route.
+  - Explanation: Route R003011 fuel per km = 0.5473, which is the maximum.

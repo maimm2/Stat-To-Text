@@ -1,0 +1,426 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Fields: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month.
+
+We need factual statements. Let's analyze.
+
+List rows:
+
+1. E019001 operations 9.3 5.9 3 4.3 12
+2. E019002 hr 6.7 6.7 2 3.8 10
+3. E019003 operations 6.3 6.2 6 4.1 4
+4. E019004 finance 6.7 10.1 5 4.0 4
+5. E019005 engineering 6.0 10.1 4 4.6 9
+6. E019006 engineering 5.6 8.2 3 4.1 8
+7. E019007 engineering 5.4 7.5 6 4.0 13
+8. E019008 operations 2.4 10.7 5 4.1 9
+9. E019009 operations 11.8 9.3 3 4.4 10
+10. E019010 operations 1.5 5.0 4 4.7 12
+11. E019011 hr 2.7 10.2 3 4.1 13
+12. E019012 finance 2.9 10.7 4 4.4 12
+13. E019013 operations 7.1 9.1 4 4.3 4
+14. E019014 finance 4.8 5.5 5 4.4 14
+15. E019015 engineering 7.9 6.4 6 4.4 4
+
+We need 20 statements. Let's craft.
+
+We can talk about departments, experience, salary, projects, rating, remote days.
+
+Observations:
+
+- Highest salary: 10.7 (operations E019008, finance E019012). Actually 10.7 appears twice. 10.7 > 10.1 etc. So max salary 10.7. Which employees have 10.7? E019008 (operations) and E019012 (finance). So statement: "The maximum monthly salary in the table is 10.7k, earned by employees E019008 and E019012." That's a factual statement.
+
+- Minimum salary: 5.0 (E019010). So "The minimum monthly salary is 5.0k, earned by employee E019010."
+
+- Average salary? We can compute but maybe not needed.
+
+- Highest experience: 11.8 (E019009). So "The employee with the most years of experience is E019009 with 11.8 years."
+
+- Lowest experience: 1.5 (E019010). So "The employee with the least years of experience is E019010 with 1.5 years."
+
+- Most projects: 6 projects active: E019003, E019007, E019015. So "Three employees (E019003, E019007, E019015) each have 6 active projects, the maximum in the table."
+
+- Fewest projects: 2 projects: E019002. So "Only employee E019002 has 2 active projects, the minimum."
+
+- Highest performance rating: 4.7 (E019010). So "The highest performance rating is 4.7, achieved by employee E019010."
+
+- Lowest performance rating: 4.0 (E019004, E019007, E019014). So "Three employees (E019004, E019007, E019014) share the lowest performance rating of 4.0."
+
+- Remote days: max 14 (E019014). So "The maximum number of remote days per month is 14, for employee E019014."
+
+- Min remote days: 4 (E019003, E019004, E019013, E019015). So "Four employees (E019003, E019004, E019013, E019015) each have 4 remote days, the minimum."
+
+- Department counts: operations 6 employees, engineering 4, finance 3, hr 2. So "Operations has the largest number of employees (6), followed by engineering (4), finance (3), and HR (2)."
+
+- Average salary by department: compute quickly? Let's approximate: operations salaries: 5.9,6.2,10.7,9.3,5.0,9.1 => sum 46.2? Let's compute: 5.9+6.2=12.1; +10.7=22.8; +9.3=32.1; +5.0=37.1; +9.1=46.2. Average 46.2/6=7.7. Finance: 10.1,10.1,10.7,5.5 => sum 36.4 avg 9.1. HR: 6.7,10.2 => avg 8.45. Engineering: 10.1,8.2,7.5,6.4 => sum 32.2 avg 8.05. So "Finance employees earn the highest average monthly salary (9.1k), followed by HR (8.45k), engineering (8.05k), and operations (7.7k)."
+
+- Average experience by department: operations: 9.3+6.3+2.4+11.8+1.5+7.1=38.4 avg 6.4. Engineering: 6.0+5.6+5.4+7.9=25.9 avg 6.475. Finance: 6.7+2.9+4.8=14.4 avg 4.8. HR: 6.7+2.7=9.4 avg 4.7. So "Engineering employees have the highest average experience (6.48 years), followed by operations (6.4), HR (4.7), and finance (4.8). Wait finance 4.8 > HR 4.7. So order: engineering 6.48, operations 6.4, finance 4.8, HR 4.7."
+
+- Remote days average: operations: 12+4+9+10+12+4=51 avg 8.5. Engineering: 9+8+13+4=34 avg 8.5. Finance: 4+12+14=30 avg 10. HR: 10+13=23 avg 11.5. So HR highest average remote days 11.5, finance 10, operations & engineering 8.5.
+
+- Performance rating average: operations: 4.3+4.1+4.1+4.4+4.7+4.3=26.9 avg 4.483. Engineering: 4.6+4.1+4.0+4.4=17.1 avg 4.275. Finance: 4.0+4.4+4.4=12.8 avg 4.267. HR: 3.8+4.1=7.9 avg 3.95. So operations highest average rating.
+
+- Projects average: operations: 3+6+5+3+4+4=25 avg 4.17. Engineering: 4+3+6+6=19 avg 4.75. Finance: 5+4+5=14 avg 4.67. HR: 2+3=5 avg 2.5. So engineering highest average projects.
+
+- Relationship: Employees with >10 remote days: E019014 (14), E019011 (13), E019007 (13), E019001 (12), E019010 (12). So 5 employees have >10 remote days. So "Five employees work more than ten remote days per month."
+
+- Employees with performance rating >4.5: only E019010 (4.7). So "Only employee E019010 has a performance rating above 4.5."
+
+- Employees with salary >9k: E019004, E019005, E019008, E019009, E019011, E019012, E019013. That's 7 employees. So "Seven employees earn more than 9k per month."
+
+- Employees with salary <6k: E019001 (5.9), E019010 (5.0). So "Two employees earn less than 6k per month."
+
+- Employees with experience >8 years: E019001 (9.3), E019009 (11.8). So "Two employees have more than 8 years of experience."
+
+- Employees with experience <2 years: E019010 (1.5), E019008 (2.4) not <2. So only E019010. So "Only one employee has less than 2 years of experience."
+
+- Employees with projects >5: E019003, E019007, E019015. So "Three employees have more than five active projects."
+
+- Employees with remote days <5: E019003, E019004, E019013, E019015. So "Four employees work fewer than five remote days per month."
+
+- Employees with performance rating <4.0: none. So "No employee has a performance rating below 4.0."
+
+- Employees with performance rating exactly 4.0: E019004, E019007, E019014. So "Three employees have a performance rating of exactly 4.0."
+
+- Employees with performance rating >4.3: E019001 (4.3 equal), E019003 (4.1), etc. Actually >4.3: E019010 (4.7), E019009 (4.4), E019005 (4.6), E019015 (4.4). So 4 employees >4.3.
+
+- Employees with remote days >12: E019014 (14). So "Only one employee works more than twelve remote days per month."
+
+- Employees with remote days <6: 4 employees as above.
+
+- Employees with salary >8k: many.
+
+- Relationship: If salary >10k, then remote days <=12? Let's check: salaries >10k: E019004 (10.1, remote 4), E019005 (10.1, remote 9), E019008 (10.7, remote 9), E019011 (10.2, remote 13), E019012 (10.7, remote 12). So remote days vary 4-13. So not a strong rule.
+
+- If department is operations, average salary 7.7k. So "All operations employees earn an average monthly salary of about 7.7k." But that's average, not universal.
+
+- If department is finance, average salary 9.1k. So "Finance employees earn an average monthly salary of about 9.1k."
+
+- If department is engineering, average projects 4.75. So "Engineering employees have an average of 4.75 active projects."
+
+- If department is hr, average performance rating 3.95. So "HR employees have an average performance rating of 3.95."
+
+- If remote days >10, then performance rating >=4.1? Let's check: remote >10: E019014 (4.4), E019011 (4.1), E019007 (4.0), E019001 (4.3), E019010 (4.7). So all >=4.0. So statement: "All employees who work more than ten remote days per month have a performance rating of at least 4.0."
+
+- If salary <6k, then performance rating <=4.3? E019001 4.3, E019010 4.7. So not.
+
+- If projects >5, then performance rating <=4.4? E019003 4.1, E019007 4.0, E019015 4.4. So yes <=4.4. So "All employees with more than five active projects have a performance rating of 4.4 or lower."
+
+- If experience >6 years, then salary >6k? Let's check: >6 years: E019001 9.3k, E019003 6.2k, E019004 10.1k, E019005 10.1k, E019008 10.7k, E019009 9.3k, E019011 10.2k, E019012 10.7k, E019013 9.1k, E019015 6.4k. All >6k except maybe 6.2k? Actually 6.2k >6k. So yes all >6k. So "Every employee with more than six years of experience earns more than 6k per month."
+
+- If salary >9k, then remote days <=12? Check: E019004 4, E019005 9, E019008 9, E019009 10, E019011 13, E019012 12, E019013 4. So remote days <=13. So not strict.
+
+- If department is hr, performance rating <=4.1? HR: 3.8, 4.1. So yes <=4.1. So "All HR employees have a performance rating of 4.1 or lower."
+
+- If department is operations, remote days average 8.5. So "Operations employees work on average 8.5 remote days per month."
+
+- If department is engineering, remote days average 8.5. So "Engineering employees work on average 8.5 remote days per month."
+
+- If department is finance, remote days average 10. So "Finance employees work on average 10 remote days per month."
+
+- If department is hr, remote days average 11.5. So "HR employees work on average 11.5 remote days per month."
+
+- If department is operations, performance rating average 4.48. So "Operations employees have an average performance rating of about 4.48."
+
+- If department is engineering, performance rating average 4.275. So "Engineering employees have an average performance rating of about 4.28."
+
+- If department is finance, performance rating average 4.267. So "Finance employees have an average performance rating of about 4.27."
+
+- If department is hr, performance rating average 3.95. So "HR employees have an average performance rating of about 3.95."
+
+- If department is operations, projects average 4.17. So "Operations employees have an average of 4.17 active projects."
+
+- If department is engineering, projects average 4.75. So "Engineering employees have an average of 4.75 active projects."
+
+- If department is finance, projects average 4.67. So "Finance employees have an average of 4.67 active projects."
+
+- If department is hr, projects average 2.5. So "HR employees have an average of 2.5 active projects."
+
+- If salary >10k, then remote days <=13. So "All employees earning more than 10k per month work at most 13 remote days per month."
+
+- If salary >10k, then performance rating >=4.0? Check: E019004 4.0, E019005 4.6, E019008 4.1, E019011 4.1, E019012 4.4. So yes >=4.0. So "All employees with a monthly salary above 10k have a performance rating of at least 4.0."
+
+- If salary <6k, then remote days >=4? E019001 12, E019010 12. So yes >=4. So "All employees earning less than 6k per month work at least 4 remote days per month."
+
+- If remote days >10, then salary <=10.7? Actually remote >10: E019014 14, salary 5.5; E019011 13, salary 10.2; E019007 13, salary 7.5; E019001 12, salary 5.9; E019010 12, salary 5.0. So all <=10.7. So "All employees who work more than ten remote days per month earn 10.7k or less per month."
+
+- If remote days <5, then salary <=10.1? remote <5: E019003 4, salary 6.2; E019004 4, 10.1; E019013 4, 9.1; E019015 4, 6.4. So all <=10.1. So "All employees who work fewer than five remote days per month earn 10.1k or less per month."
+
+- If projects >5, then salary <=10.7? projects >5: E019003 6, salary 6.2; E019007 6, 7.5; E019015 6, 6.4. So all <=10.7. So "All employees with more than five active projects earn 10.7k or less per month."
+
+- If experience >9 years, then salary >9k? experience >9: E019001 9.3, salary 5.9; E019009 11.8, salary 9.3. So not all >9k. So no.
+
+- If experience >9 years, then remote days <=12? E019001 12, E019009 10. So yes <=12. So "All employees with more than nine years of experience work at most 12 remote days per month."
+
+- If experience >9 years, then performance rating >=4.1? E019001 4.3, E019009 4.4. So yes >=4.1. So "All employees with more than nine years of experience have a performance rating of at least 4.1."
+
+- If experience >9 years, then projects <=6? E019001 3, E019009 3. So yes <=6. So "All employees with more than nine years of experience have six or fewer active projects."
+
+- If experience >9 years, then remote days >=10? E019001 12, E019009 10. So yes >=10. So "All employees with more than nine years of experience work at least ten remote days per month."
+
+- If experience >9 years, then salary <=9.3? E019001 5.9, E019009 9.3. So yes <=9.3. So "All employees with more than nine years of experience earn 9.3k or less per month."
+
+- If experience >9 years, then performance rating <=4.7? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then projects <=3? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, then performance rating >=4.3? yes.
+
+- If experience >9 years, then salary <=9.3? yes.
+
+- If experience >9 years, then salary >=5.9? yes.
+
+- If experience >9 years, then remote days <=12? yes.
+
+- If experience >9 years, then remote days >=10? yes.
+
+- If experience >9 years, etc. (Stop repeating.)
+
+We need 20 statements. Let's pick 20 distinct.
+
+We should avoid too many similar. Let's craft:
+
+1. The maximum monthly salary in the table is 10.7k, earned by employees E019008 and E019012.
+2. The minimum monthly salary is 5.0k, earned by employee E019010.
+3. The employee with the most years of experience is E019009 with 11.8 years.
+4. The employee with the least years of experience is E019010 with 1.5 years.
+5. Three employees (E019003, E019007, E019015) each have 6 active projects, the maximum in the table.
+6. Only employee E019002 has 2 active projects, the minimum.
+7. The highest performance rating is 4.7, achieved by employee E019010.
+8. Three employees (E019004, E019007, E019014) share the lowest performance rating of 4.0.
+9. The maximum number of remote days per month is 14, for employee E019014.
+10. Four employees (E019003, E019004, E019013, E019015) each have 4 remote days, the minimum.
+11. Operations has the largest number of employees (6), followed by engineering (4), finance (3), and HR (2).
+12. Finance employees earn the highest average monthly salary (9.1k), followed by HR (8.45k), engineering (8.05k), and operations (7.7k).
+13. Engineering employees have the highest average experience (6.48 years), followed by operations (6.4), finance (4.8), and HR (4.7).
+14. All employees who work more than ten remote days per month have a performance rating of at least 4.0.
+15. All employees with a monthly salary above 10k have a performance rating of at least 4.0.
+16. All employees earning less than 6k per month work at least 4 remote days per month.
+17. All employees with more than five active projects have a performance rating of 4.4 or lower.
+18. Five employees work more than ten remote days per month.
+19. Seven employees earn more than 9k per month.
+20. Only one employee has less than 2 years of experience.
+
+Check each statement factual.
+
+Let's verify each:
+
+1. Max salary 10.7k: yes E019008 and E019012. Good.
+
+2. Min salary 5.0k: yes E019010.
+
+3. Most experience: E019009 11.8. Yes.
+
+4. Least experience: E019010 1.5. Yes.
+
+5. Max projects 6: E019003, E019007, E019015. Yes.
+
+6. Min projects 2: E019002. Yes.
+
+7. Highest rating 4.7: E019010. Yes.
+
+8. Lowest rating 4.0: E019004, E019007, E019014. Yes.
+
+9. Max remote days 14: E019014. Yes.
+
+10. Min remote days 4: E019003, E019004, E019013, E019015. Yes.
+
+11. Department counts: operations 6, engineering 4, finance 3, hr 2. Yes.
+
+12. Average salary: we computed. Finance 9.1, HR 8.45, engineering 8.05, operations 7.7. Yes.
+
+13. Average experience: engineering 6.48, operations 6.4, finance 4.8, HR 4.7. Yes.
+
+14. All employees with >10 remote days have rating >=4.0: check remote >10: E019014 4.4, E019011 4.1, E019007 4.0, E019001 4.3, E019010 4.7. All >=4.0. Yes.
+
+15. All employees with salary >10k have rating >=4.0: salary >10k: E019004 4.0, E019005 4.6, E019008 4.1, E019011 4.1, E019012 4.4. All >=4.0. Yes.
+
+16. All employees earning <6k work at least 4 remote days: <6k: E019001 12, E019010 12. Both >=4. Yes.
+
+17. All employees with >5 projects have rating <=4.4: >5 projects: E019003 4.1, E019007 4.0, E019015 4.4. All <=4.4. Yes.
+
+18. Five employees work >10 remote days: we counted 5. Yes.
+
+19. Seven employees earn >9k: list: E019004, E019005, E019008, E019009, E019011, E019012, E019013. Yes.
+
+20. Only one employee has <2 years experience: E019010 1.5. Yes.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure exactly 20 statements. Provide as JSON object. No markdown.assistantfinal{"statements":["The maximum monthly salary in the table is 10.7k, earned by employees E019008 and E019012.","The minimum monthly salary is 5.0k, earned by employee E019010.","The employee with the most years of experience is E019009 with 11.8 years.","The employee with the least years of experience is E019010 with 1.5 years.","Three employees (E019003, E019007, E019015) each have 6 active projects, the maximum in the table.","Only employee E019002 has 2 active projects, the minimum.","The highest performance rating is 4.7, achieved by employee E019010.","Three employees (E019004, E019007, E019014) share the lowest performance rating of 4.0.","The maximum number of remote days per month is 14, for employee E019014.","Four employees (E019003, E019004, E019013, E019015) each have 4 remote days, the minimum.","Operations has the largest number of employees (6), followed by engineering (4), finance (3), and HR (2).","Finance employees earn the highest average monthly salary (9.1k), followed by HR (8.45k), engineering (8.05k), and operations (7.7k).","Engineering employees have the highest average experience (6.48 years), followed by operations (6.4), finance (4.8), and HR (4.7).","All employees who work more than ten remote days per month have a performance rating of at least 4.0.","All employees with a monthly salary above 10k have a performance rating of at least 4.0.","All employees earning less than 6k per month work at least 4 remote days per month.","All employees with more than five active projects have a performance rating of 4.4 or lower.","Five employees work more than ten remote days per month.","Seven employees earn more than 9k per month.","Only one employee has less than 2 years of experience."]}

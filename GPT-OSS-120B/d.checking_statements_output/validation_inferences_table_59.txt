@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All marketing employees have a performance rating of at least 3.8.
+  - Explanation: All 2 marketing employees meet the rating threshold.
+
+Statement 2: TRUE
+  - 2. All HR employees have a performance rating of at least 3.9.
+  - Explanation: All 5 HR employees meet the rating threshold.
+
+Statement 3: TRUE
+  - 3. All engineering employees have a performance rating of at least 3.8.
+  - Explanation: All 2 engineering employees meet the rating threshold.
+
+Statement 4: TRUE
+  - 4. No finance employee works fewer than 5 remote days per month.
+  - Explanation: All 2 finance employees have >=5 remote days.
+
+Statement 5: TRUE
+  - 5. No marketing employee has a performance rating below 3.8.
+  - Explanation: All 2 marketing employees have rating >=3.8.
+
+Statement 6: TRUE
+  - 6. Most employees have a performance rating above 4.0.
+  - Explanation: 9 out of 15 employees (60.00%) have rating >4.0.
+
+Statement 7: TRUE
+  - 7. Most employees have remote work days of at least 5 per month.
+  - Explanation: 14 out of 15 employees (93.33%) have >=5 remote days.
+
+Statement 8: TRUE
+  - 8. Most employees have more than 2 years of experience.
+  - Explanation: 12 out of 15 employees (80.00%) have >2 years experience.
+
+Statement 9: TRUE
+  - 9. There exists at least one employee with more than 10 years of experience and a monthly salary above 8.0 k.
+  - Explanation: Employee ID E059006 satisfies (>10 yrs, salary 8.5k).
+
+Statement 10: TRUE
+  - 10. There exists at least one employee with 14 remote days and a performance rating above 4.0.
+  - Explanation: Employee ID E059002 has 14 remote days and rating 4.8.
+
+Statement 11: TRUE
+  - 11. There exists at least one operations employee with exactly three active projects.
+  - Explanation: Employee ID E059013 is operations with 3 active projects.
+
+Statement 12: TRUE
+  - 12. There exists at least one employee with a monthly salary below 6 k and a performance rating of at least 4.0.
+  - Explanation: Employee ID E059002 salary 5.9k, rating 4.8.
+
+Statement 13: TRUE
+  - 13. If an employee has 14 remote days, then their performance rating is at least 3.9.
+  - Explanation: All 4 employees with 14 remote days meet rating >=3.9.
+
+Statement 14: TRUE
+  - 14. If an employee works in HR, then their performance rating is at least 3.9.
+  - Explanation: All 5 HR employees meet rating >=3.9.
+
+Statement 15: TRUE
+  - 15. If an employee’s performance rating is 4.8, then they belong to the engineering department.
+  - Explanation: All 1 employees with rating 4.8 are in engineering.
+
+Statement 16: TRUE
+  - 16. Employees with more than 10 years of experience all earn a monthly salary of at least 8.1 k.
+  - Explanation: All 3 experienced employees earn >=8.1k.
+
+Statement 17: TRUE
+  - 17. All operations employees have remote days no greater than 14.
+  - Explanation: All 4 operations employees have <=14 remote days.
+
+Statement 18: TRUE
+  - 18. No employee in the table has a performance rating below 3.8.
+  - Explanation: All employees have rating >=3.8.
+
+Statement 19: TRUE
+  - 19. The average monthly salary of finance employees is 7.65 k.
+  - Explanation: Finance average salary = 7.65k.
+
+Statement 20: TRUE
+  - 20. The average years of experience in the marketing department is 6.1 years.
+  - Explanation: Marketing average experience = 6.10 years.

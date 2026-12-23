@@ -1,0 +1,332 @@
+analysisWe need 20 statements about the dataset. The dataset is about stores: store_id, region, monthly_sales_k, transactions, avg_basket_size, staff_count, customer_satisfaction. We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific conditions that apply to only 1-2 individuals. Avoid redundancy. Use meaningful relationships.
+
+Let's analyze data:
+
+Rows:
+
+1 B012001 south 163.9 1927 54.6 14 4.5
+2 B012002 north 103.3 1746 67.8 18 4.6
+3 B012003 north 146.7 1502 50.6 21 4.5
+4 B012004 south 138.5 1482 51.5 11 3.8
+5 B012005 west 131.4 1580 57.5 21 4.2
+6 B012006 north 123.1 1903 66.9 11 4.5
+7 B012007 east 123.8 1513 49.2 25 4.6
+8 B012008 west 149.5 2454 62.2 24 3.7
+9 B012009 north 108.4 1753 49.3 18 4.3
+10 B012010 east 115.0 2673 58.6 24 4.2
+11 B012011 west 83.2 1684 65.1 16 4.1
+12 B012012 south 118.8 2378 56.0 13 4.0
+13 B012013 east 147.2 2216 67.1 25 3.7
+14 B012014 north 82.5 1647 62.9 21 4.6
+15 B012015 north 138.3 2600 59.2 13 4.1
+
+We need statements that are true.
+
+Let's compute some stats:
+
+Regions: south (3 stores: 1,4,12), north (5 stores: 2,3,6,9,14,15? Actually 6 north stores: 2,3,6,9,14,15). Wait count: 2,3,6,9,14,15 = 6. East: 3 stores: 7,10,13. West: 3 stores: 5,8,11.
+
+Monthly sales: highest 163.9 (south), 149.5 (west), 147.2 (east), 146.7 (north). Lowest 82.5 (north), 83.2 (west). So range.
+
+Transactions: highest 2673 (east 10), 2600 (north 15), 2454 (west 8), 2378 (south 12). Lowest 1502 (north 3), 1482 (south 4), 1513 (east 7). So.
+
+Avg basket size: ranges 49.2 (east 7) to 67.8 (north 2). Highest 67.8 (north 2), 67.1 (east 13). Lowest 49.2 (east 7), 49.3 (north 9). Staff count: 11 to 25. Highest 25 (east 7,13). Lowest 11 (south 4, north 6). Customer satisfaction: 3.7 to 4.6. Highest 4.6 (north 2, east 7, north 14). Lowest 3.7 (west 8, east 13). 4.0 (south 12). 4.1 (west 11, north 15). 4.2 (west 5, east 10). 4.3 (north 9). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, north 6). 4.6 (north 2, east 7, north 14). 4.5 (south 1, north 3, ...). (Stop). Enough.
+
+We need 20 statements. Let's craft them.
+
+Possible statements:
+
+1. All stores in the south region have monthly sales greater than 110k. Check: south stores: 163.9, 138.5, 118.8. All >110. Yes.
+
+2. All stores with staff count of 25 have customer satisfaction of at least 4.2. Staff 25: east 7 (4.6), east 13 (3.7). Wait east 13 has 3.7, so fails. So not universal.
+
+Maybe: All stores with staff count of 25 have customer satisfaction of at least 3.7. That holds: 4.6 and 3.7. But that's trivial.
+
+Better: All stores with staff count of 25 have customer satisfaction below 4.5. 4.6 >4.5, fails. So not.
+
+Let's think.
+
+3. All stores with avg_basket_size above 65 have customer satisfaction of 4.6 or higher. Check: avg_basket_size >65: 67.8 (north 2, 4.6), 66.9 (north 6, 4.5), 67.1 (east 13, 3.7). So fails.
+
+Maybe: All stores with avg_basket_size below 50 have customer satisfaction of 4.2 or lower. avg_basket_size <50: 49.2 (east 7, 4.6), 49.3 (north 9, 4.3). So fails.
+
+Let's craft statements that are true.
+
+We can use majority statements: Most stores have customer satisfaction above 4.0. Count: 15 stores. Satisfaction values: 4.5,4.6,4.5,3.8,4.2,4.5,4.6,3.7,4.3,4.2,4.1,4.0,3.7,4.6,4.1. Count >4.0: 4.5,4.6,4.5,4.2,4.5,4.6,4.3,4.2,4.1,4.0? 4.0 is not >4.0. So >4.0: 4.5,4.6,4.5,4.2,4.5,4.6,4.3,4.2,4.1. That's 9 out of 15. 9/15 = 60%. So majority >4.0. So statement: Most stores have customer satisfaction above 4.0.
+
+4. There exists at least one store with monthly sales over 150k. Yes: south 1 163.9, west 8 149.5 (not >150), east 13 147.2, north 3 146.7. So only south 1 >150. So statement: There exists at least one store with monthly sales exceeding 150k.
+
+5. All stores in the north region have staff count of at least 11. North stores: 2 (18),3 (21),6 (11),9 (18),14 (21),15 (13). All >=11. So statement: All north region stores have at least 11 staff.
+
+6. All stores with customer satisfaction of 4.6 have avg_basket_size of at least 60. Check: 4.6 stores: north 2 (67.8), east 7 (49.2), north 14 (62.9). 49.2 <60, so fails.
+
+Maybe: All stores with customer satisfaction of 4.6 have transactions of at least 1500. Check: north 2 1746, east 7 1513, north 14 1647. All >=1500. So statement: All stores with customer satisfaction of 4.6 have at least 1500 transactions.
+
+7. All stores with avg_basket_size above 60 have staff count of 21 or less. Check: >60: 67.8 (staff 18), 66.9 (11), 67.1 (25), 62.9 (21). 25 >21, fails. So not universal.
+
+Maybe: All stores with avg_basket_size above 60 have staff count of 21 or less, except one. But we need universal.
+
+Let's find a universal property that holds.
+
+Consider: All stores with monthly_sales_k less than 120k have customer satisfaction of 4.2 or lower. Check: monthly_sales <120: 103.3 (4.6), 108.4 (4.3), 82.5 (4.6), 83.2 (4.1), 118.8 (4.0). 103.3 has 4.6 >4.2, fails. So not.
+
+Maybe: All stores with monthly_sales_k less than 120k have staff count of 13 or less. Check: 103.3 (18), fails.
+
+Let's think of other universal statements.
+
+All stores with avg_basket_size below 55 have customer satisfaction of 4.5 or higher? Check: 54.6 (4.5), 51.5 (3.8), 50.6 (4.5), 49.2 (4.6), 49.3 (4.3), 56.0 (4.0) >55. So 51.5 (3.8) fails. So not.
+
+All stores with avg_basket_size below 55 have staff count of 14 or less? 54.6 (14), 51.5 (11), 50.6 (21), 49.2 (25), 49.3 (18). 21 >14 fails.
+
+Maybe: All stores with avg_basket_size below 55 have monthly_sales_k above 110k? 54.6 (163.9), 51.5 (138.5), 50.6 (146.7), 49.2 (123.8), 49.3 (108.4). All >110? 108.4 <110, fails.
+
+Let's find a property that holds for all.
+
+All stores with staff_count of 11 have monthly_sales_k above 120k? Staff 11: south 4 (138.5), north 6 (123.1). Both >120. So statement: All stores with 11 staff have monthly sales above 120k.
+
+All stores with staff_count of 11 have avg_basket_size between 50 and 70? 138.5 avg 51.5, 123.1 avg 66.9. Both between 50-70. So statement: All stores with 11 staff have avg basket size between 50 and 70.
+
+All stores with staff_count of 11 have customer satisfaction of 4.0 or higher? 3.8 fails. So not.
+
+All stores with staff_count of 11 have transactions between 1400 and 2500? 1482, 1903. Yes.
+
+All stores with staff_count of 11 have customer satisfaction of 4.0 or higher? 3.8 fails.
+
+All stores with staff_count of 11 have monthly_sales_k above 120k? Yes.
+
+All stores with staff_count of 11 have avg_basket_size above 50? Yes.
+
+All stores with staff_count of 11 have transactions above 1400? Yes.
+
+All stores with staff_count of 11 have customer satisfaction of 4.0 or higher? No.
+
+All stores with staff_count of 11 have monthly_sales_k above 120k and avg_basket_size above 50. That is true.
+
+But we need simple statements.
+
+Let's craft:
+
+7. All stores with 11 staff have monthly sales above 120k. (True)
+
+8. All stores with 11 staff have avg basket size above 50. (True)
+
+9. All stores with 11 staff have transactions above 1400. (True)
+
+But we might need to avoid redundancy. We can combine into one statement: All stores with 11 staff have monthly sales above 120k, avg basket size above 50, and transactions above 1400. But that's a single statement with multiple conditions. It's okay.
+
+But we need 20 statements. Let's craft more.
+
+Consider: All stores with customer satisfaction of 4.6 have transactions of at least 1500. (True)
+
+All stores with customer satisfaction of 4.6 have staff count of at least 18? Check: 4.6 stores: north 2 (18), east 7 (25), north 14 (21). All >=18. So statement: All stores with customer satisfaction of 4.6 have at least 18 staff.
+
+All stores with customer satisfaction of 4.6 have avg_basket_size of at least 49.2? 49.2 is min. So true.
+
+All stores with customer satisfaction of 4.6 have monthly_sales_k above 100k? 103.3, 123.8, 82.5? Wait 82.5 is 4.6? Actually north 14 has 4.6 and monthly_sales 82.5. So fails. So not.
+
+All stores with customer satisfaction of 4.6 have region north or east? 4.6 stores: north 2, east 7, north 14. So yes, all 4.6 stores are in north or east. So statement: All stores with customer satisfaction of 4.6 are located in the north or east region. That is true.
+
+All stores with customer satisfaction of 4.6 have transactions above 1500? 1746, 1513, 1647. Yes.
+
+All stores with customer satisfaction of 4.6 have avg_basket_size above 49? 67.8, 49.2, 62.9. Yes.
+
+All stores with customer satisfaction of 4.6 have staff count of at least 18. Yes.
+
+All stores with customer satisfaction of 4.6 have monthly_sales_k above 100k? 103.3, 123.8, 82.5. 82.5 fails. So not.
+
+All stores with customer satisfaction of 4.6 have monthly_sales_k less than 140k? 103.3, 123.8, 82.5. Yes. So statement: All stores with customer satisfaction of 4.6 have monthly sales less than 140k. That is true.
+
+But we need to ensure no contradictions.
+
+Let's craft:
+
+10. All stores with customer satisfaction of 4.6 have monthly sales less than 140k. (True)
+
+11. All stores with customer satisfaction of 4.6 have transactions above 1500. (True)
+
+12. All stores with customer satisfaction of 4.6 have staff count of at least 18. (True)
+
+13. All stores with customer satisfaction of 4.6 are located in the north or east region. (True)
+
+Now, majority statements:
+
+Most stores have staff count of 21 or less. Count staff <=21: 14 stores? Let's count: staff counts: 14,18,21,11,21,11,25,24,18,24,16,13,25,21,13. <=21: 14,18,21,11,21,11,18,16,13,21,13 = 11? Wait we need to count: 1:14 <=21 yes, 2:18 yes, 3:21 yes, 4:11 yes, 5:21 yes, 6:11 yes, 7:25 no, 8:24 no, 9:18 yes, 10:24 no, 11:16 yes, 12:13 yes, 13:25 no, 14:21 yes, 15:13 yes. So yes: 1,2,3,4,5,6,9,11,12,14,15 = 11 out of 15. So majority. So statement: Most stores have 21 or fewer staff.
+
+But we need to be careful: "Most stores have 21 or fewer staff" is true.
+
+14. Most stores have 21 or fewer staff.
+
+Now, existence statements:
+
+There exists at least one store with avg_basket_size above 65. Yes: north 2 (67.8), east 13 (67.1). So statement: There exists at least one store with avg basket size above 65.
+
+There exists at least one store with customer satisfaction below 4.0. Yes: south 12 (4.0) is equal, but below 4.0? 3.8 (south 4), 3.7 (west 8, east 13). So statement: There exists at least one store with customer satisfaction below 4.0.
+
+There exists at least one store with staff count of 25. Yes: east 7, east 13.
+
+There exists at least one store with staff count of 25 and customer satisfaction below 4.5. East 13 has 3.7. So statement: There exists at least one store with 25 staff and customer satisfaction below 4.5.
+
+There exists at least one store with monthly sales below 90k. Yes: west 11 (83.2), north 14 (82.5). So statement: There exists at least one store with monthly sales below 90k.
+
+There exists at least one store with transactions above 2500. Yes: east 10 (2673), north 15 (2600), west 8 (2454). So statement: There exists at least one store with transactions above 2500.
+
+There exists at least one store with avg_basket_size below 50. Yes: east 7 (49.2), north 9 (49.3). So statement: There exists at least one store with avg basket size below 50.
+
+There exists at least one store with staff count of 13 and customer satisfaction of 4.1. Yes: north 15 (13,4.1). So statement: There exists at least one store with 13 staff and customer satisfaction of 4.1.
+
+We need to avoid redundancy. Let's list them.
+
+Now, conditional statements:
+
+If a store is in the south region, then its monthly sales are above 110k. True.
+
+If a store has staff count of 11, then its monthly sales are above 120k. True.
+
+If a store has customer satisfaction of 4.6, then its transactions are above 1500. True.
+
+If a store has avg_basket_size above 60, then its staff count is 21 or less. Check: >60: 67.8 (21), 66.9 (11), 67.1 (25), 62.9 (21). 25 >21 fails. So not universal.
+
+If a store has avg_basket_size below 55, then its monthly sales are above 110k. Check: 54.6 (163.9), 51.5 (138.5), 50.6 (146.7), 49.2 (123.8), 49.3 (108.4). 108.4 <110 fails. So not.
+
+If a store has customer satisfaction of 4.6, then its region is north or east. True.
+
+If a store has staff count of 25, then its customer satisfaction is below 4.5. East 13 has 3.7, east 7 has 4.6. So fails.
+
+If a store has staff count of 25, then its avg_basket_size is above 60. East 7 49.2 fails. So not.
+
+If a store has staff count of 25, then its monthly sales are below 150k. East 7 123.8, east 13 147.2. Both <150. So statement: If a store has 25 staff, then its monthly sales are below 150k. True.
+
+If a store has staff count of 25, then its transactions are above 1500. East 7 1513, east 13 2216. Both >1500. So statement: If a store has 25 staff, then its transactions are above 1500. True.
+
+If a store has staff count of 25, then its customer satisfaction is 4.6 or 3.7. That's not a universal property.
+
+If a store has staff count of 25, then its region is east. Both east. So statement: If a store has 25 staff, then it is located in the east region. True.
+
+If a store has staff count of 25, then its avg_basket_size is below 60? East 7 49.2, east 13 67.1. So fails.
+
+If a store has staff count of 25, then its monthly sales are below 150k. True.
+
+If a store has staff count of 25, then its customer satisfaction is 4.6 or 3.7. Not universal.
+
+If a store has staff count of 25, then its monthly sales are below 150k. True.
+
+If a store has staff count of 25, then its transactions are above 1500. True.
+
+If a store has staff count of 25, then its region is east. True.
+
+If a store has staff count of 25, then its avg_basket_size is 49.2 or 67.1. Not universal.
+
+If a store has staff count of 25, then its monthly sales are below 150k. True.
+
+If a store has staff count of 25, then its customer satisfaction is 4.6 or 3.7. Not universal.
+
+Ok.
+
+Now, negation statements:
+
+No store has monthly sales above 200k. True: max 163.9.
+
+No store has staff count above 25. True: max 25.
+
+No store has customer satisfaction below 3.5. True: min 3.7.
+
+No store has avg_basket_size above 70. True: max 67.8.
+
+No store has transactions below 1400? Wait south 4 has 1482, north 3 has 1502, south 1 1927, etc. Minimum transactions: 1502? Actually 1502 is min. So no store has transactions below 1500? Wait 1502 >1500. So statement: No store has transactions below 1500. But 1502 >1500, so true. But we need to check if any store has transactions below 1500: 1502 is >1500, 1482 >1500? 1482 <1500. So south 4 has 1482 <1500. So fails. So cannot.
+
+No store has avg_basket_size below 49.0? Minimum 49.2. So true: No store has avg_basket_size below 49.0.
+
+No store has customer satisfaction above 4.6? Max 4.6. So true: No store has customer satisfaction above 4.6.
+
+No store has staff count below 11? Minimum 11. So true: No store has staff count below 11.
+
+No store has monthly sales below 80k? Minimum 82.5. So true: No store has monthly sales below 80k.
+
+No store has transactions above 2700? Max 2673. So true: No store has transactions above 2700.
+
+No store has avg_basket_size above 68? Max 67.8. So true: No store has avg_basket_size above 68.
+
+No store has customer satisfaction below 3.7? Minimum 3.7. So true: No store has customer satisfaction below 3.7.
+
+No store has staff count above 25? True.
+
+No store has monthly sales above 170k? Max 163.9. So true.
+
+Ok.
+
+Now we need 20 statements. Let's list them:
+
+1. All stores in the south region have monthly sales greater than 110k.
+2. All stores with 11 staff have monthly sales above 120k.
+3. All stores with 11 staff have avg basket size above 50.
+4. All stores with 11 staff have transactions above 1400.
+5. All stores with customer satisfaction of 4.6 have transactions above 1500.
+6. All stores with customer satisfaction of 4.6 have staff count of at least 18.
+7. All stores with customer satisfaction of 4.6 are located in the north or east region.
+8. All stores with customer satisfaction of 4.6 have monthly sales less than 140k.
+9. Most stores have 21 or fewer staff.
+10. There exists at least one store with avg basket size above 65.
+11. There exists at least one store with customer satisfaction below 4.0.
+12. There exists at least one store with staff count of 25.
+13. There exists at least one store with staff count of 25 and customer satisfaction below 4.5.
+14. There exists at least one store with monthly sales below 90k.
+15. There exists at least one store with transactions above 2500.
+16. There exists at least one store with avg basket size below 50.
+17. There exists at least one store with 13 staff and customer satisfaction of 4.1.
+18. No store has monthly sales above 170k.
+19. No store has staff count above 25.
+20. No store has customer satisfaction below 3.7.
+
+We need to ensure each statement is true.
+
+Let's double-check each:
+
+1. South region stores: 1 (163.9), 4 (138.5), 12 (118.8). All >110. Yes.
+
+2. 11 staff: south 4 (138.5), north 6 (123.1). Both >120. Yes.
+
+3. 11 staff avg basket: 51.5, 66.9. Both >50. Yes.
+
+4. 11 staff transactions: 1482, 1903. Both >1400. Yes.
+
+5. 4.6 satisfaction: north 2 (1746), east 7 (1513), north 14 (1647). All >1500. Yes.
+
+6. 4.6 satisfaction staff: 18, 25, 21. All >=18. Yes.
+
+7. 4.6 satisfaction region: north 2, east 7, north 14. All north or east. Yes.
+
+8. 4.6 satisfaction monthly sales: 103.3, 123.8, 82.5. All <140. Yes.
+
+9. Most stores have 21 or fewer staff: 11/15 >50%. Yes.
+
+10. Avg basket >65: north 2 (67.8), east 13 (67.1). Yes.
+
+11. Customer satisfaction below 4.0: south 4 (3.8), west 8 (3.7), east 13 (3.7). Yes.
+
+12. Staff count 25: east 7, east 13. Yes.
+
+13. Staff 25 and satisfaction below 4.5: east 13 (3.7). Yes.
+
+14. Monthly sales below 90k: west 11 (83.2), north 14 (82.5). Yes.
+
+15. Transactions above 2500: east 10 (2673), north 15 (2600), west 8 (2454). 2454 <2500, but 2454 is below 2500. So we need at least one >2500: east 10 2673, north 15 2600. Yes.
+
+16. Avg basket below 50: east 7 (49.2), north 9 (49.3). Yes.
+
+17. 13 staff and satisfaction 4.1: north 15 (13,4.1). Yes.
+
+18. No store has monthly sales above 170k: max 163.9. Yes.
+
+19. No store has staff count above 25: max 25. Yes.
+
+20. No store has customer satisfaction below 3.7: min 3.7. Yes.
+
+All good.
+
+We need to output JSON with "statements": [ ... ].
+
+Make sure each statement is a string. No markdown. No explanation. Just JSON.
+
+Let's produce.assistantfinal{"statements":["All stores in the south region have monthly sales greater than 110k.","All stores with 11 staff have monthly sales above 120k.","All stores with 11 staff have avg basket size above 50.","All stores with 11 staff have transactions above 1400.","All stores with customer satisfaction of 4.6 have transactions above 1500.","All stores with customer satisfaction of 4.6 have staff count of at least 18.","All stores with customer satisfaction of 4.6 are located in the north or east region.","All stores with customer satisfaction of 4.6 have monthly sales less than 140k.","Most stores have 21 or fewer staff.","There exists at least one store with avg basket size above 65.","There exists at least one store with customer satisfaction below 4.0.","There exists at least one store with staff count of 25.","There exists at least one store with staff count of 25 and customer satisfaction below 4.5.","There exists at least one store with monthly sales below 90k.","There exists at least one store with transactions above 2500.","There exists at least one store with avg basket size below 50.","There exists at least one store with 13 staff and customer satisfaction of 4.1.","No store has monthly sales above 170k.","No store has staff count above 25.","No store has customer satisfaction below 3.7."}

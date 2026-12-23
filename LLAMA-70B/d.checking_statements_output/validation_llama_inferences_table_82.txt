@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the north region have monthly sales less than 150k.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the west region with customer satisfaction greater than 4.5.
+  - Explanation: Found at least one store in the west region with customer satisfaction greater than 4.5.
+
+Statement 3: TRUE
+  - 3. Most stores with staff count greater than 20 have customer satisfaction greater than 4.3.
+  - Explanation: No more than half of the stores with staff count greater than 20 have customer satisfaction less than or equal to 4.3.
+
+Statement 4: TRUE
+  - 4. If a store is in the south region, then its average basket size is greater than 50.
+  - Explanation: No violations found. All stores in the south region have average basket size greater than 50.
+
+Statement 5: FALSE
+  - 5. No store in the east region has monthly sales greater than 150k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'east', 'monthly_sales_k': 171.2}].
+
+Statement 6: TRUE
+  - 6. All stores with transactions greater than 2500 have average basket size greater than 50.
+  - Explanation: No violations found. All stores with transactions greater than 2500 have average basket size greater than 50.
+
+Statement 7: TRUE
+  - 7. There exists at least one store in the west region with monthly sales greater than 170k.
+  - Explanation: Found at least one store in the west region with monthly sales greater than 170k.
+
+Statement 8: TRUE
+  - 8. Most stores with customer satisfaction greater than 4.5 have staff count greater than 15.
+  - Explanation: No more than half of the stores with customer satisfaction greater than 4.5 have staff count less than or equal to 15.
+
+Statement 9: FALSE
+  - 9. If a store has monthly sales greater than 150k, then it is in the west region.
+  - Explanation: Found 3 violating rows. Violating rows: [{'region': 'south', 'monthly_sales_k': 157.0}, {'region': 'south', 'monthly_sales_k': 160.4}, {'region': 'east', 'monthly_sales_k': 171.2}].
+
+Statement 10: FALSE
+  - 10. All stores with staff count less than 15 have customer satisfaction less than 4.5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 14, 'customer_satisfaction': 4.5}].
+
+Statement 11: TRUE
+  - 11. There exists at least one store in the north region with transactions greater than 2000.
+  - Explanation: Found at least one store in the north region with transactions greater than 2000.
+
+Statement 12: TRUE
+  - 12. Most stores with average basket size greater than 60 have monthly sales greater than 100k.
+  - Explanation: No more than half of the stores with average basket size greater than 60 have monthly sales less than or equal to 100k.
+
+Statement 13: FALSE
+  - 13. If a store is in the east region, then its customer satisfaction is less than 4.5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'east', 'customer_satisfaction': 4.7}].
+
+Statement 14: TRUE
+  - 14. No store in the south region has customer satisfaction less than 3.7.
+  - Explanation: No stores in the south region have customer satisfaction less than 3.7.
+
+Statement 15: FALSE
+  - 15. All stores with monthly sales greater than 150k have transactions greater than 2000.
+  - Explanation: Found 2 violating rows. Violating rows: [{'monthly_sales_k': 172.9, 'transactions': 1978}, {'monthly_sales_k': 171.2, 'transactions': 1881}].
+
+Statement 16: TRUE
+  - 16. There exists at least one store in the west region with staff count greater than 20.
+  - Explanation: Found at least one store in the west region with staff count greater than 20.
+
+Statement 17: TRUE
+  - 17. Most stores with customer satisfaction greater than 4.0 have monthly sales greater than 100k.
+  - Explanation: No more than half of the stores with customer satisfaction greater than 4.0 have monthly sales less than or equal to 100k.
+
+Statement 18: TRUE
+  - 18. If a store has transactions greater than 2500, then its average basket size is greater than 50.
+  - Explanation: No violations found. All stores with transactions greater than 2500 have average basket size greater than 50.
+
+Statement 19: TRUE
+  - 19. All stores with staff count greater than 15 have monthly sales greater than 100k.
+  - Explanation: No violations found. All stores with staff count greater than 15 have monthly sales greater than 100k.
+
+Statement 20: FALSE
+  - 20. There exists at least one store in the north region with customer satisfaction greater than 4.5.
+  - Explanation: No stores in the north region have customer satisfaction greater than 4.5.

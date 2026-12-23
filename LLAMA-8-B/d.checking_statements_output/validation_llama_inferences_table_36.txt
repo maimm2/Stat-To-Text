@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players are either forwards, centers, or guards.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one forward in the table.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. Most players have played more than 59 games.
+  - Explanation: Found 4 violating rows. Violating rows: [{'games_played': 59}, {'games_played': 59}, {'games_played': 59}, {'games_played': 58}].
+
+Statement 4: TRUE
+  - 4. No player has played less than 59 games and has an age greater than 33.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: TRUE
+  - 5. If a player is a center, then their age is less than 33.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: FALSE
+  - 6. All players with an age greater than 33 have played more than 66 games.
+  - Explanation: Found 1 violating rows. Violating rows: [{'games_played': 66, 'age': 34}].
+
+Statement 7: FALSE
+  - 7. There exists at least one player who is a forward and has played more than 66 games.
+  - Explanation: Found 8 violating rows. Violating rows: [{'position': 'center', 'games_played': 59}, {'position': 'forward', 'games_played': 66}, {'position': 'forward', 'games_played': 59}, {'position': 'guard', 'games_played': 59}, {'position': 'center', 'games_played': 63}, {'position': 'forward', 'games_played': 60}, {'position': 'guard', 'games_played': 65}, {'position': 'guard', 'games_played': 58}].
+
+Statement 8: FALSE
+  - 8. Most players have a points per game average greater than 14.6.
+  - Explanation: Found 6 violating rows. Violating rows: [{'points_per_game': 14.6}, {'points_per_game': 10.8}, {'points_per_game': 12.9}, {'points_per_game': 10.9}, {'points_per_game': 12.4}, {'points_per_game': 12.5}].
+
+Statement 9: FALSE
+  - 9. If a player is a guard, then their minutes per game average is less than 34.6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'position': 'guard', 'minutes_per_game': 34.6}].
+
+Statement 10: FALSE
+  - 10. All players with a points per game average greater than 20.8 have an age greater than 31.
+  - Explanation: Found 3 violating rows. Violating rows: [{'points_per_game': 23.7, 'age': 26}, {'points_per_game': 22.9, 'age': 23}, {'points_per_game': 24.3, 'age': 23}].
+
+Statement 11: FALSE
+  - 11. There exists at least one player who is a forward and has an assists per game average greater than 6.0.
+  - Explanation: Found 12 violating rows. Violating rows: [{'position': 'forward', 'assists_per_game': 2.9}, {'position': 'center', 'assists_per_game': 2.1}, {'position': 'center', 'assists_per_game': 5.8}, {'position': 'forward', 'assists_per_game': 6.0}, {'position': 'forward', 'assists_per_game': 3.3}, {'position': 'guard', 'assists_per_game': 2.5}, {'position': 'guard', 'assists_per_game': 5.9}, {'position': 'forward', 'assists_per_game': 1.4}, {'position': 'center', 'assists_per_game': 4.8}, {'position': 'forward', 'assists_per_game': 2.3}, {'position': 'guard', 'assists_per_game': 3.0}, {'position': 'guard', 'assists_per_game': 2.3}].
+
+Statement 12: FALSE
+  - 12. Most players have a rebounds per game average greater than 5.1.
+  - Explanation: Found 2 violating rows. Violating rows: [{'rebounds_per_game': 3.4}, {'rebounds_per_game': 5.1}].
+
+Statement 13: FALSE
+  - 13. If a player is a center, then their rebounds per game average is greater than 3.4.
+  - Explanation: Found 1 violating rows. Violating rows: [{'position': 'center', 'rebounds_per_game': 3.4}].
+
+Statement 14: FALSE
+  - 14. All players with a rebounds per game average greater than 8.5 have played more than 73 games.
+  - Explanation: Found 2 violating rows. Violating rows: [{'games_played': 72, 'rebounds_per_game': 9.8}, {'games_played': 58, 'rebounds_per_game': 10.2}].
+
+Statement 15: FALSE
+  - 15. There exists at least one player who is a guard and has a points per game average greater than 24.3.
+  - Explanation: Found 15 violating rows. Violating rows: [{'position': 'forward', 'points_per_game': 23.7}, {'position': 'center', 'points_per_game': 14.6}, {'position': 'center', 'points_per_game': 23.7}, {'position': 'forward', 'points_per_game': 10.8}, {'position': 'forward', 'points_per_game': 20.8}, {'position': 'forward', 'points_per_game': 15.3}, {'position': 'guard', 'points_per_game': 22.9}, {'position': 'forward', 'points_per_game': 12.9}, {'position': 'guard', 'points_per_game': 10.9}, {'position': 'guard', 'points_per_game': 24.3}, {'position': 'forward', 'points_per_game': 12.4}, {'position': 'center', 'points_per_game': 17.6}, {'position': 'forward', 'points_per_game': 16.3}, {'position': 'guard', 'points_per_game': 20.7}, {'position': 'guard', 'points_per_game': 12.5}].
+
+Statement 16: FALSE
+  - 16. Most players have an age greater than 23.
+  - Explanation: Found 2 violating rows. Violating rows: [{'age': 23}, {'age': 23}].
+
+Statement 17: TRUE
+  - 17. If a player is a forward, then their minutes per game average is greater than 26.5.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 18: TRUE
+  - 18. All players with a minutes per game average greater than 30.2 have played more than 59 games.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 19: FALSE
+  - 19. There exists at least one player who is a center and has a points per game average greater than 17.6.
+  - Explanation: Found 9 violating rows. Violating rows: [{'position': 'center', 'points_per_game': 14.6}, {'position': 'forward', 'points_per_game': 10.8}, {'position': 'forward', 'points_per_game': 15.3}, {'position': 'forward', 'points_per_game': 12.9}, {'position': 'guard', 'points_per_game': 10.9}, {'position': 'forward', 'points_per_game': 12.4}, {'position': 'center', 'points_per_game': 17.6}, {'position': 'forward', 'points_per_game': 16.3}, {'position': 'guard', 'points_per_game': 12.5}].
+
+Statement 20: FALSE
+  - 20. Most players have played more than 60 games.
+  - Explanation: Found 5 violating rows. Violating rows: [{'games_played': 59}, {'games_played': 59}, {'games_played': 59}, {'games_played': 60}, {'games_played': 58}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All rural households have household size at most 6.
+  - Explanation: All 7 rural households have size <= 6.
+
+Statement 2: TRUE
+  - 2. All urban households have household size at most 6.
+  - Explanation: All 5 urban households have size <= 6.
+
+Statement 3: TRUE
+  - 3. All suburban households have household size at most 6.
+  - Explanation: All 3 suburban households have size <= 6.
+
+Statement 4: TRUE
+  - 4. All households with no vehicles have monthly income at least 4.5k.
+  - Explanation: All 5 households with no vehicles have income >= 4.5k.
+
+Statement 5: TRUE
+  - 5. All households with rent greater than 2.5k have at most one vehicle.
+  - Explanation: All 2 households with rent > 2.5k have <= 1 vehicle.
+
+Statement 6: TRUE
+  - 6. Satellite internet is the most common type among households.
+  - Explanation: Satellite is the most common with 6 households.
+
+Statement 7: TRUE
+  - 7. All households with utility cost over 200k have at least three vehicles.
+  - Explanation: All 2 households with utility cost > 200k have >= 3 vehicles.
+
+Statement 8: TRUE
+  - 8. All households with monthly income below 5k have rent at most 2.2k.
+  - Explanation: All 2 households with income < 5k have rent <= 2.2k.
+
+Statement 9: TRUE
+  - 9. All households with monthly income above 9k have rent at most 2.8k.
+  - Explanation: All 5 households with income > 9k have rent <= 2.8k.
+
+Statement 10: TRUE
+  - 10. All households with monthly income above 10k have vehicle count zero.
+  - Explanation: All 2 households with income > 10k have 0 vehicles.
+
+Statement 11: FALSE
+  - 11. All households with monthly income above 10k have internet type satellite.
+  - Explanation: 1 households with income > 10k do not use satellite internet.
+
+Statement 12: TRUE
+  - 12. All households with monthly income above 10k have region rural.
+  - Explanation: All 2 households with income > 10k are in rural region.
+
+Statement 13: TRUE
+  - 13. All households with monthly income above 10k have utility cost at most 136.8k.
+  - Explanation: All 2 households with income > 10k have utility cost <= 136.8k.
+
+Statement 14: FALSE
+  - 14. All households with monthly income above 10k have rent at most 2.1k.
+  - Explanation: 1 households with income > 10k have rent > 2.1k.
+
+Statement 15: FALSE
+  - 15. All households with monthly income above 10k have household size 5.
+  - Explanation: 1 households with income > 10k have household size != 5.
+
+Statement 16: TRUE
+  - 16. All suburban households have monthly income between 6.2k and 9.3k.
+  - Explanation: All 3 suburban households have income between 6.2k and 9.3k.
+
+Statement 17: TRUE
+  - 17. All households with internet type fiber have vehicle count at most 3.
+  - Explanation: All 3 fiber households have <= 3 vehicles.
+
+Statement 18: TRUE
+  - 18. All households with internet type satellite have vehicle count at most 3.
+  - Explanation: All 6 satellite households have <= 3 vehicles.
+
+Statement 19: TRUE
+  - 19. All households with internet type cable have vehicle count at most 3.
+  - Explanation: All 5 cable households have <= 3 vehicles.
+
+Statement 20: TRUE
+  - 20. All households with utility cost over 150k have internet type other than DSL.
+  - Explanation: All 6 households with utility cost > 150k use non-DSL internet.

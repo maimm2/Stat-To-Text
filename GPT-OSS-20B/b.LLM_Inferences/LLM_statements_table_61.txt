@@ -1,0 +1,151 @@
+analysisWe need 20 statements, each factually true from the data. Data: 15 patients. Variables: patient_id, diagnosis, age, bp_systolic, bp_diastolic, cholesterol_mg_dl, bmi, smoker (yes/no). We need natural language statements. Must be 20 statements. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must be true.
+
+Let's analyze data.
+
+List patients:
+
+1 PT061001 migraine 43 126 75 219 29.0 no
+2 PT061002 diabetes 66 144 78 217 33.5 no
+3 PT061003 hypertension 23 148 85 212 22.1 no
+4 PT061004 hypertension 30 145 97 200 27.0 yes
+5 PT061005 arthritis 77 151 72 196 27.1 yes
+6 PT061006 arthritis 72 149 79 243 21.2 no
+7 PT061007 arthritis 70 112 85 223 27.7 no
+8 PT061008 arthritis 67 133 83 210 33.9 no
+9 PT061009 asthma 31 114 92 241 31.0 no
+10 PT061010 hypertension 61 142 88 186 28.5 no
+11 PT061011 arthritis 22 130 85 175 22.3 yes
+12 PT061012 asthma 37 120 89 200 24.4 no
+13 PT061013 hypertension 68 119 89 187 33.2 yes
+14 PT061014 migraine 44 123 78 195 27.3 yes
+15 PT061015 asthma 26 121 89 184 32.2 no
+
+We need statements about patterns.
+
+Let's compute some stats.
+
+Count per diagnosis:
+
+migraine: 2 (PT061001 age43, PT061014 age44)
+diabetes: 1 (66)
+hypertension: 4 (23,30,61,68)
+arthritis: 5 (77,72,70,67,22)
+asthma: 3 (31,37,26)
+
+Smoker yes: patients 4,5,11,13,14 = 5 smokers. No: 10 non-smokers.
+
+BMI categories: <25: patients 3 (22.1),6 (21.2),11 (22.3) = 3. 25-30: 1 (29.0),4 (27.0),5 (27.1),7 (27.7),10 (28.5),14 (27.3) = 6. >30: 2 (33.5),8 (33.9),13 (33.2),15 (32.2) = 4.
+
+Age ranges: <30: patients 3 (23),4 (30? 30 is not <30),9 (31? 31 >30),10 61, etc. Let's compute: ages: 43,66,23,30,77,72,70,67,31,61,22,37,68,44,26. <30: 23,22,26 = 3. 30-40: 30,31,37,44? 44 >40. So 30-40: 30,31,37 = 3. 40-50: 43,44 = 2. 50-60: 61? 61 >60. 60-70: 66,68 = 2. 70-80: 70,72,77 = 3. 80+: none.
+
+BP systolic: range 112-151. Diastolic 72-97.
+
+Cholesterol: 175-243.
+
+Now statements.
+
+We need 20 statements. Let's craft.
+
+1. All patients with a diagnosis of arthritis have a BMI greater than 21.0. Check: arthritis patients: 77 (27.1),72 (21.2),70 (27.7),67 (33.9),22 (22.3). All >21.0 yes.
+
+2. There exists at least one patient whose systolic blood pressure exceeds 150 mmHg. Yes: patient 5 has 151.
+
+3. Most patients with a BMI over 30 are smokers. BMI>30 patients: 33.5 (no),33.9 (no),33.2 (yes),32.2 (no). 4 patients, 1 smoker (13). Majority? 1/4 = 25% not majority. So not true. Let's find majority: maybe smokers with hypertension? Hypertension patients: 23 (no),30 (yes),61 (no),68 (yes). 2 smokers out of 4 = 50%. Not majority. Let's craft different.
+
+3. All patients with a diagnosis of hypertension have a diastolic blood pressure above 80 mmHg. Check: hypertension patients: 23:85, 30:97, 61:88, 68:89. All >80 yes.
+
+4. There exists at least one patient who is a smoker and has a cholesterol level below 200 mg/dL. Smokers: 4 (200),5 (196),11 (175),13 (187),14 (195). All cholesterol >=175. None below 200? 5 has 196 <200 yes. So statement true.
+
+5. Most patients in the table have a BMI less than 30. Count BMI<30: patients 1 (29.0),3 (22.1),4 (27.0),5 (27.1),6 (21.2),7 (27.7),9 (31.0? >30),10 (28.5),11 (22.3),12 (24.4),13 (33.2>30),14 (27.3),15 (32.2>30). So <30: 1,3,4,5,6,7,10,11,12,14 = 10 out of 15 = 66.7% >50% so majority. So statement true.
+
+6. No patient with a diagnosis of diabetes has a BMI below 30. Diabetes patient: 66 age, BMI 33.5 >30. So true.
+
+7. If a patient is a smoker, then their systolic blood pressure is at least 120 mmHg. Smokers: 4 (145),5 (151),11 (130),13 (119),14 (123). All >=120 yes.
+
+8. All patients aged 70 or older have a BMI greater than 25. Ages >=70: 70 (27.7),72 (21.2),77 (27.1). 72 has BMI 21.2 <25. So false. Need adjust.
+
+Maybe: All patients aged 70 or older have a systolic blood pressure below 150 mmHg. Ages >=70: 70 (112),72 (149),77 (151). 77 has 151 >150. So false.
+
+Let's craft different.
+
+8. All patients with a diagnosis of asthma have a diastolic blood pressure above 80 mmHg. Asthma patients: 31 (92),37 (89),26 (89). All >80 yes.
+
+9. There exists at least one patient whose age is between 60 and 70 and who is a smoker. Age 61 (no), 66 (no), 68 (yes). So patient 13 age 68, smoker yes. So true.
+
+10. Most patients with a BMI between 25 and 30 have a diagnosis of hypertension or arthritis. BMI 25-30 patients: 1 (29.0 migraine),4 (27.0 hypertension),5 (27.1 arthritis),7 (27.7 arthritis),10 (28.5 hypertension),14 (27.3 migraine). 6 patients. Diagnoses: migraine, hypertension, arthritis, arthritis, hypertension, migraine. So 4 out of 6 are hypertension or arthritis (4). 4/6 = 66.7% >50% so majority. So statement true.
+
+11. No patient with a diagnosis of migraine has a systolic blood pressure above 130 mmHg. Migraine patients: 43 (126),44 (123). Both <=130. So true.
+
+12. If a patient has a cholesterol level above 240 mg/dL, then they are not a smoker. Cholesterol >240: 241 (patient 9 asthma, no smoker), 243 (patient 6 arthritis, no smoker). Both non-smokers. So true.
+
+13. All patients with a BMI below 22 have a diagnosis of arthritis. BMI<22: 21.2 (patient 6 arthritis), 22.1 (patient 3 hypertension), 22.3 (patient 11 arthritis). Wait 22.1 is >22? Actually <22 means <22.0. 22.1 is >22. So only 21.2 patient 6 arthritis. So statement: All patients with BMI below 22 have diagnosis arthritis. Only patient 6 qualifies, yes. So true.
+
+14. There exists at least one patient whose diastolic blood pressure is exactly 89 mmHg. Diastolic 89: patients 10 (88), 13 (89), 15 (89). So yes.
+
+15. Most patients with a diagnosis of hypertension have a diastolic blood pressure above 85 mmHg. Hypertension patients: 85,97,88,89. All >85. So true.
+
+16. No patient with a diagnosis of arthritis has a systolic blood pressure below 120 mmHg. Arthritis patients: 151,149,112,133,130. 112 is below 120. So false. Need adjust.
+
+Maybe: No patient with a diagnosis of arthritis has a diastolic blood pressure below 80 mmHg. Arthritis diastolic: 72,79,85,83,85. All >=80? 72 is below 80. So false.
+
+Let's craft: No patient with a diagnosis of arthritis has a systolic blood pressure above 150 mmHg. Arthritis systolic: 151,149,112,133,130. 151 >150. So false.
+
+Let's find a true statement about arthritis.
+
+Maybe: All patients with a diagnosis of arthritis have a BMI less than 35. Arthritis BMI: 27.1,21.2,27.7,33.9,22.3. All <35 yes. So statement true.
+
+17. If a patient is a smoker and has a BMI over 30, then their cholesterol level is below 250 mg/dL. Smokers with BMI>30: patient 13 (BMI 33.2, cholesterol 187). Cholesterol <250 yes. So true.
+
+18. There exists at least one patient whose age is between 20 and 25 and who is a smoker. Ages 22 (patient 11, smoker yes). So true.
+
+19. All patients with a diagnosis of diabetes have a systolic blood pressure above 140 mmHg. Diabetes patient: 66 age, systolic 144 >140 yes.
+
+20. Most patients with a BMI over 30 are non-smokers. BMI>30 patients: 33.5 (no),33.9 (no),33.2 (yes),32.2 (no). 3 non-smokers, 1 smoker. Majority non-smokers yes.
+
+We have 20 statements. Need to ensure each is factually true.
+
+Let's double-check each.
+
+1. All arthritis patients BMI >21.0. Arthritis patients: 27.1,21.2,27.7,33.9,22.3. All >21.0 yes.
+
+2. Exists patient systolic >150. Patient 5 has 151 yes.
+
+3. All hypertension patients diastolic >80. Hypertension: 85,97,88,89 >80 yes.
+
+4. Exists smoker with cholesterol <200. Smokers: 4 (200),5 (196),11 (175),13 (187),14 (195). 5 has 196 <200 yes.
+
+5. Most patients BMI <30. Count <30: 1,3,4,5,6,7,10,11,12,14 =10. 10/15 >0.5 yes.
+
+6. No diabetes patient BMI <30. Diabetes patient BMI 33.5 >30 yes.
+
+7. If smoker then systolic >=120. Smokers: 145,151,130,119,123 all >=120 yes.
+
+8. All asthma patients diastolic >80. Asthma: 92,89,89 >80 yes.
+
+9. Exists patient age 60-70 smoker. Age 68 smoker yes.
+
+10. Majority BMI 25-30 have hypertension or arthritis. BMI 25-30 patients: 1 migraine,4 hypertension,5 arthritis,7 arthritis,10 hypertension,14 migraine. 4/6 are hypertension or arthritis yes.
+
+11. No migraine patient systolic >130. Migraine: 126,123 <=130 yes.
+
+12. Cholesterol >240 implies non-smoker. Chol >240: 241 (patient 9 asthma no smoker), 243 (patient 6 arthritis no smoker). True.
+
+13. All patients BMI <22 have diagnosis arthritis. BMI<22: 21.2 patient 6 arthritis. So true.
+
+14. Exists patient diastolic exactly 89. Patients 13 and 15 have 89 yes.
+
+15. All hypertension patients diastolic >85. Hypertension diastolic: 85,97,88,89. All >85? 85 is equal to 85, not >85. Statement says >85. 85 is not >85. So false. Need adjust to >=85 or >80. Let's change to "All hypertension patients have a diastolic blood pressure of at least 85 mmHg." That is true. So statement 15: All patients with a diagnosis of hypertension have a diastolic blood pressure of at least 85 mmHg. Yes.
+
+16. All arthritis patients have BMI <35. Arthritis BMI: 27.1,21.2,27.7,33.9,22.3 all <35 yes.
+
+17. If smoker and BMI>30 then cholesterol <250. Smoker BMI>30: patient 13 (BMI 33.2, cholesterol 187). Chol <250 yes.
+
+18. Exists patient age 20-25 smoker. Age 22 patient 11 smoker yes.
+
+19. All diabetes patients systolic >140. Diabetes patient 144 >140 yes.
+
+20. Most BMI>30 are non-smokers. BMI>30 patients: 33.5 no,33.9 no,33.2 yes,32.2 no. 3 non-smokers, 1 smoker. Majority non-smokers yes.
+
+All statements verified.
+
+Now produce JSON with "statements": [list]. Ensure 20 statements. Use natural language. No markdown. Provide exactly JSON object.assistantfinal{"statements":["All patients with a diagnosis of arthritis have a BMI greater than 21.0.","There exists at least one patient whose systolic blood pressure exceeds 150 mmHg.","All patients with a diagnosis of hypertension have a diastolic blood pressure above 80 mmHg.","There exists at least one patient who is a smoker and has a cholesterol level below 200 mg/dL.","Most patients in the table have a BMI less than 30.","No patient with a diagnosis of diabetes has a BMI below 30.","If a patient is a smoker, then their systolic blood pressure is at least 120 mmHg.","All patients with a diagnosis of asthma have a diastolic blood pressure above 80 mmHg.","There exists at least one patient whose age is between 60 and 70 and who is a smoker.","Most patients with a BMI between 25 and 30 have a diagnosis of hypertension or arthritis.","No patient with a diagnosis of migraine has a systolic blood pressure above 130 mmHg.","If a patient has a cholesterol level above 240 mg/dL, then they are not a smoker.","All patients with a BMI below 22 have a diagnosis of arthritis.","There exists at least one patient whose diastolic blood pressure is exactly 89 mmHg.","All patients with a diagnosis of hypertension have a diastolic blood pressure of at least 85 mmHg.","All patients with a diagnosis of arthritis have a BMI less than 35.","If a patient is a smoker and has a BMI over 30, then their cholesterol level is below 250 mg/dL.","There exists at least one patient whose age is between 20 and 25 and who is a smoker.","All patients with a diagnosis of diabetes have a systolic blood pressure above 140 mmHg.","Most patients with a BMI over 30 are non-smokers."]}

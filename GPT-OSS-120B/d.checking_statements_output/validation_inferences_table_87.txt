@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All residential sensors have an average temperature below 26 °C.
+  - Explanation: All 4 residential sensors have avg_temp_c < 26°C.
+
+Statement 2: TRUE
+  - 2. All downtown sensors have average temperatures between 21.9 °C and 25.0 °C.
+  - Explanation: All 5 downtown sensors are within 21.9‑25.0°C.
+
+Statement 3: TRUE
+  - 3. All industrial sensors have average temperatures of 24.3 °C or lower.
+  - Explanation: All 2 industrial sensors have avg_temp_c ≤ 24.3°C.
+
+Statement 4: TRUE
+  - 4. The park sensor with the highest average temperature records 28.3 °C.
+  - Explanation: The highest park temperature is exactly 28.3°C.
+
+Statement 5: TRUE
+  - 5. The highest PM2.5 reading in the table is 34.7 µg/m³ at a park sensor.
+  - Explanation: Maximum PM2.5 is 34.7 µg/m³ and occurs at park sensor(s).
+
+Statement 6: TRUE
+  - 6. The lowest PM2.5 reading is 11.2 µg/m³ at a downtown sensor.
+  - Explanation: Minimum PM2.5 is 11.2 µg/m³ and occurs at downtown sensor(s).
+
+Statement 7: TRUE
+  - 7. The maximum noise level recorded is 75.2 dB at a downtown sensor.
+  - Explanation: Maximum noise is 75.2 dB and occurs at downtown sensor(s).
+
+Statement 8: TRUE
+  - 8. The minimum noise level recorded is 42.3 dB at a park sensor.
+  - Explanation: Minimum noise is 42.3 dB and occurs at park sensor(s).
+
+Statement 9: TRUE
+  - 9. The industrial sensor records the highest foot traffic of 1,364 visitors.
+  - Explanation: Highest foot traffic is 1,364 and belongs to industrial sensor(s).
+
+Statement 10: TRUE
+  - 10. The downtown sensor with the lowest foot traffic records 439 visitors.
+  - Explanation: Lowest downtown foot traffic is exactly 439 visitors.
+
+Statement 11: TRUE
+  - 11. The residential sensor SN087001 has the highest power consumption of 433.6 kWh.
+  - Explanation: SN087001 has power_use_kwh 433.6 kWh and is the maximum.
+
+Statement 12: TRUE
+  - 12. The downtown sensor SN087012 has the lowest power consumption of 155.9 kWh.
+  - Explanation: SN087012 has power_use_kwh 155.9 kWh and is the minimum.
+
+Statement 13: TRUE
+  - 13. All sensors with average temperature of at least 28 °C are located in parks.
+  - Explanation: All 1 sensors with >=28°C are in parks.
+
+Statement 14: TRUE
+  - 14. All sensors with PM2.5 greater than 30 µg/m³ are in residential or park zones.
+  - Explanation: All 3 high PM2.5 sensors are in allowed zones.
+
+Statement 15: TRUE
+  - 15. Most sensors (13 out of 15) have average humidity above 50 %.
+  - Explanation: Exactly 13 of 15 sensors have humidity >50%.
+
+Statement 16: TRUE
+  - 16. Most sensors (12 out of 15) have noise levels below 70 dB.
+  - Explanation: Exactly 12 of 15 sensors have noise <70 dB.
+
+Statement 17: TRUE
+  - 17. There exists at least one industrial sensor with foot traffic exceeding 1,000.
+  - Explanation: At least one industrial sensor has foot_traffic >1000.
+
+Statement 18: TRUE
+  - 18. There exists at least one residential sensor with power consumption above 400 kWh.
+  - Explanation: At least one residential sensor has power_use_kwh >400.
+
+Statement 19: TRUE
+  - 19. No downtown sensor has an average temperature below 21 °C.
+  - Explanation: All downtown sensors have avg_temp_c >= 21°C.
+
+Statement 20: TRUE
+  - 20. All sensors with noise levels of at least 75 dB are located in downtown.
+  - Explanation: All 1 sensors with noise >=75 dB are downtown.

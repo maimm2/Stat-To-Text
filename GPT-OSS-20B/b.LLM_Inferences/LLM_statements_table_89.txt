@@ -1,0 +1,220 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Fields: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month.
+
+We need factual statements. Let's analyze.
+
+List rows:
+
+1. E089001 marketing 5.3 6.2 2 3.7 4
+2. E089002 engineering 4.9 6.0 2 4.0 5
+3. E089003 marketing 9.3 5.1 6 3.8 9
+4. E089004 finance 7.5 5.9 3 4.8 10
+5. E089005 hr 2.4 6.1 4 4.1 4
+6. E089006 hr 8.5 4.9 3 4.3 5
+7. E089007 finance 8.5 7.0 2 4.8 10
+8. E089008 finance 9.8 7.8 2 4.6 13
+9. E089009 marketing 3.9 5.4 4 4.9 10
+10. E089010 marketing 4.8 8.6 4 4.9 14
+11. E089011 hr 1.8 4.9 6 4.2 12
+12. E089012 marketing 6.8 9.0 2 4.0 13
+13. E089013 engineering 4.6 9.2 3 4.4 4
+14. E089014 marketing 5.3 6.6 3 4.2 14
+15. E089015 engineering 3.7 9.2 5 4.6 9
+
+We need 20 statements. Let's think of patterns.
+
+Possible statements:
+
+- All marketing employees have performance rating at most 4.9? Let's check: marketing rows: 1 rating 3.7, 3 rating 3.8, 9 rating 4.9, 10 rating 4.9, 12 rating 4.0, 14 rating 4.2. Max 4.9. So statement: All marketing employees have performance rating ≤ 4.9. That's true.
+
+- All finance employees have remote_days_month ≥ 10? Finance rows: 4 remote 10, 7 remote 10, 8 remote 13. Yes all >=10. So statement: All finance employees work at least 10 remote days per month.
+
+- All hr employees have years_experience ≤ 8.5? hr rows: 5 2.4, 6 8.5, 11 1.8. Yes <=8.5. So statement: All HR employees have at most 8.5 years of experience.
+
+- All employees with monthly_salary_k ≥ 7.0 have remote_days_month ≥ 10? Let's check: rows with salary >=7.0: 7 salary 7.0 remote 10; 8 salary 7.8 remote 13; 10 salary 8.6 remote 14; 12 salary 9.0 remote 13; 13 salary 9.2 remote 4; 15 salary 9.2 remote 9. So not all. So can't.
+
+- All employees with projects_active ≥ 5 have remote_days_month ≤ 12? Let's check: rows with projects >=5: 3 projects 6 remote 9; 6 projects 3 remote 5; 9 projects 4 remote 10; 10 projects 4 remote 14; 11 projects 6 remote 12; 15 projects 5 remote 9. So not all.
+
+- Most employees have performance rating ≥ 4.0? Let's count: ratings: 3.7,4.0,3.8,4.8,4.1,4.3,4.8,4.6,4.9,4.9,4.2,4.0,4.4,4.2,4.6. Count >=4.0: all except 3.7 and 3.8. That's 13/15 > 86%. So majority have rating >=4.0. So statement: Most employees have performance rating of at least 4.0.
+
+- All employees with years_experience > 8 have monthly_salary_k > 7.0? Let's check: years >8: rows 3 (9.3) salary 5.1; 6 (8.5) not >8; 7 (8.5) not >8; 8 (9.8) salary 7.8; 12 (6.8) not >8; 15 (3.7) not >8. So only 3 and 8. 3 salary 5.1 <7.0. So false.
+
+- All employees with remote_days_month > 10 have monthly_salary_k > 6.0? Check: remote >10: rows 4 remote 10 not >10; 7 remote 10; 8 remote 13 salary 7.8 >6; 9 remote 10; 10 remote 14 salary 8.6 >6; 11 remote 12 salary 4.9 <6; 12 remote 13 salary 9.0 >6; 14 remote 14 salary 6.6 >6. So not all.
+
+- All employees with performance_rating ≥ 4.8 have remote_days_month ≥ 10? Ratings >=4.8: rows 4 rating 4.8 remote 10; 7 rating 4.8 remote 10; 8 rating 4.6 not; 9 rating 4.9 remote 10; 10 rating 4.9 remote 14; 12 rating 4.0 not; 13 rating 4.4 not; 15 rating 4.6 not. So not all.
+
+- All employees with monthly_salary_k ≤ 5.5 have years_experience ≤ 5.3? Let's check: salary <=5.5: rows 3 salary 5.1 years 9.3 >5.3; 4 salary 5.9 >5.5; 5 salary 6.1 >5.5; 6 salary 4.9 years 8.5 >5.3; 8 salary 7.8 >5.5; 9 salary 5.4 years 3.9 <=5.3; 11 salary 4.9 years 1.8 <=5.3; 13 salary 9.2 >5.5; 15 salary 9.2 >5.5. So not.
+
+- All employees with projects_active = 2 have monthly_salary_k ≥ 6.0? Projects 2: rows 1 salary 6.2; 2 salary 6.0; 7 salary 7.0; 8 salary 7.8; 12 salary 9.0. All >=6.0. So statement: All employees working on exactly two projects earn at least $6k per month.
+
+- All employees with projects_active = 4 have remote_days_month ≥ 10? Projects 4: rows 5 remote 4; 9 remote 10; 10 remote 14. So not all.
+
+- All employees with performance_rating = 4.0 have projects_active = 2 or 3? Ratings 4.0: rows 2 projects 2; 12 projects 2. So yes. So statement: All employees with a performance rating of 4.0 are involved in exactly two projects.
+
+- All employees with performance_rating = 4.6 have remote_days_month = 9 or 13? Ratings 4.6: rows 8 remote 13; 15 remote 9. So yes. So statement: All employees with a performance rating of 4.6 work either 9 or 13 remote days per month.
+
+- All employees with performance_rating = 4.8 have remote_days_month = 10? Ratings 4.8: rows 4 remote 10; 7 remote 10. So yes. So statement: All employees with a performance rating of 4.8 work exactly 10 remote days per month.
+
+- All employees with performance_rating = 4.9 have remote_days_month = 10 or 14? Ratings 4.9: rows 9 remote 10; 10 remote 14. So yes. So statement: All employees with a performance rating of 4.9 work either 10 or 14 remote days per month.
+
+- All employees with performance_rating = 4.4 have projects_active = 3? Ratings 4.4: row 13 projects 3. So yes. So statement: All employees with a performance rating of 4.4 are involved in three projects.
+
+- All employees with performance_rating = 4.3 have projects_active = 3? Ratings 4.3: row 6 projects 3. So yes. So statement: All employees with a performance rating of 4.3 are involved in three projects.
+
+- All employees with performance_rating = 4.1 have projects_active = 4? Ratings 4.1: row 5 projects 4. So yes. So statement: All employees with a performance rating of 4.1 are involved in four projects.
+
+- All employees with performance_rating = 4.2 have projects_active = 3 or 4? Ratings 4.2: rows 11 projects 6; 14 projects 3. So not.
+
+- All employees with performance_rating = 4.0 have remote_days_month = 4 or 13? Ratings 4.0: rows 2 remote 5; 12 remote 13. So not.
+
+- All employees with performance_rating = 3.7 have remote_days_month = 4? Ratings 3.7: row 1 remote 4. So yes. So statement: All employees with a performance rating of 3.7 work exactly 4 remote days per month.
+
+- All employees with performance_rating = 3.8 have remote_days_month = 9? Ratings 3.8: row 3 remote 9. So yes. So statement: All employees with a performance rating of 3.8 work exactly 9 remote days per month.
+
+- All employees with performance_rating = 4.6 have remote_days_month = 9 or 13. Already.
+
+- All employees with performance_rating = 4.4 have remote_days_month = 4? rating 4.4 row 13 remote 4. So yes. So statement: All employees with a performance rating of 4.4 work exactly 4 remote days per month.
+
+- All employees with performance_rating = 4.3 have remote_days_month = 5? rating 4.3 row 6 remote 5. So yes. So statement: All employees with a performance rating of 4.3 work exactly 5 remote days per month.
+
+- All employees with performance_rating = 4.1 have remote_days_month = 4? rating 4.1 row 5 remote 4. So yes. So statement: All employees with a performance rating of 4.1 work exactly 4 remote days per month.
+
+- All employees with performance_rating = 4.2 have remote_days_month = 12 or 14? rating 4.2 rows 11 remote 12; 14 remote 14. So yes. So statement: All employees with a performance rating of 4.2 work either 12 or 14 remote days per month.
+
+- All employees with performance_rating = 4.6 have remote_days_month = 9 or 13. Already.
+
+- All employees with performance_rating = 4.8 have remote_days_month = 10. Already.
+
+- All employees with performance_rating = 4.9 have remote_days_month = 10 or 14. Already.
+
+- All employees with performance_rating = 4.0 have remote_days_month = 5 or 13. Already.
+
+- All employees with performance_rating = 4.4 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 4.3 have remote_days_month = 5. Already.
+
+- All employees with performance_rating = 4.1 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 4.2 have remote_days_month = 12 or 14. Already.
+
+- All employees with performance_rating = 4.6 have remote_days_month = 9 or 13. Already.
+
+- All employees with performance_rating = 4.8 have remote_days_month = 10. Already.
+
+- All employees with performance_rating = 4.9 have remote_days_month = 10 or 14. Already.
+
+- All employees with performance_rating = 3.7 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 3.8 have remote_days_month = 9. Already.
+
+- All employees with performance_rating = 4.0 have remote_days_month = 5 or 13. Already.
+
+- All employees with performance_rating = 4.4 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 4.3 have remote_days_month = 5. Already.
+
+- All employees with performance_rating = 4.1 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 4.2 have remote_days_month = 12 or 14. Already.
+
+- All employees with performance_rating = 4.6 have remote_days_month = 9 or 13. Already.
+
+- All employees with performance_rating = 4.8 have remote_days_month = 10. Already.
+
+- All employees with performance_rating = 4.9 have remote_days_month = 10 or 14. Already.
+
+- All employees with performance_rating = 4.0 have remote_days_month = 5 or 13. Already.
+
+- All employees with performance_rating = 4.4 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 4.3 have remote_days_month = 5. Already.
+
+- All employees with performance_rating = 4.1 have remote_days_month = 4. Already.
+
+- All employees with performance_rating = 4.2 have remote_days_month = 12 or 14. Already.
+
+- All employees with performance_rating = 4.6 have remote_days_month = 9 or 13. Already.
+
+- All employees with performance_rating = 4.8 have remote_days_month = 10. Already.
+
+- All employees with performance_rating = 4.9 have remote_days_month = 10 or 14. Already.
+
+Ok.
+
+We need 20 statements. Let's craft them.
+
+We can include statements about departments, salary ranges, remote days, projects, performance rating, years experience.
+
+Let's list potential statements:
+
+1. All marketing employees have a performance rating of at most 4.9. (true)
+2. All finance employees work at least 10 remote days per month. (true)
+3. All HR employees have at most 8.5 years of experience. (true)
+4. All employees working on exactly two projects earn at least $6k per month. (true)
+5. All employees with a performance rating of 4.0 are involved in exactly two projects. (true)
+6. All employees with a performance rating of 4.6 work either 9 or 13 remote days per month. (true)
+7. All employees with a performance rating of 4.8 work exactly 10 remote days per month. (true)
+8. All employees with a performance rating of 4.9 work either 10 or 14 remote days per month. (true)
+9. All employees with a performance rating of 4.4 are involved in three projects. (true)
+10. All employees with a performance rating of 4.3 are involved in three projects. (true)
+11. All employees with a performance rating of 4.1 are involved in four projects. (true)
+12. All employees with a performance rating of 4.2 work either 12 or 14 remote days per month. (true)
+13. All employees with a performance rating of 3.7 work exactly 4 remote days per month. (true)
+14. All employees with a performance rating of 3.8 work exactly 9 remote days per month. (true)
+15. Most employees have a performance rating of at least 4.0. (true)
+16. There exists at least one employee in the finance department with a salary greater than $7k per month. (true: row 8 salary 7.8)
+17. There exists at least one employee in the marketing department with more than 6 projects active. (true: row 3 has 6 projects)
+18. There exists at least one employee with more than 9 remote days per month. (true: row 8 remote 13, row 10 remote 14, row 12 remote 13, row 14 remote 14)
+19. No employee has a monthly salary of less than $4.5k. (Check: lowest salary 4.9, 5.1, 5.4, 5.9, 6.0, 6.1, 6.2, 6.6, 7.0, 7.8, 8.6, 9.0, 9.2. So yes, no salary <4.5. So statement: No employee earns less than $4.5k per month. (true)
+20. All employees with more than 8 years of experience have a monthly salary of at least $5.1k. (Check: years >8: rows 3 salary 5.1, 8 salary 7.8. So yes. So statement: All employees with more than 8 years of experience earn at least $5.1k per month. (true)
+
+We need to ensure each statement is factual and not too specific. They are fine.
+
+Check each statement for truth:
+
+1. Marketing employees: ratings: 3.7,3.8,4.9,4.9,4.0,4.2. Max 4.9. So yes.
+
+2. Finance employees: remote days: 10,10,13. All >=10. Yes.
+
+3. HR employees: years: 2.4,8.5,1.8. All <=8.5. Yes.
+
+4. Projects=2: rows 1 salary 6.2, 2 salary 6.0, 7 salary 7.0, 8 salary 7.8, 12 salary 9.0. All >=6.0. Yes.
+
+5. Rating 4.0: rows 2 projects 2, 12 projects 2. Yes.
+
+6. Rating 4.6: rows 8 remote 13, 15 remote 9. Yes.
+
+7. Rating 4.8: rows 4 remote 10, 7 remote 10. Yes.
+
+8. Rating 4.9: rows 9 remote 10, 10 remote 14. Yes.
+
+9. Rating 4.4: row 13 projects 3. Yes.
+
+10. Rating 4.3: row 6 projects 3. Yes.
+
+11. Rating 4.1: row 5 projects 4. Yes.
+
+12. Rating 4.2: rows 11 remote 12, 14 remote 14. Yes.
+
+13. Rating 3.7: row 1 remote 4. Yes.
+
+14. Rating 3.8: row 3 remote 9. Yes.
+
+15. Most employees rating >=4.0: 13/15 > 50%. Yes.
+
+16. Finance salary >7k: row 8 salary 7.8. Yes.
+
+17. Marketing >6 projects: row 3 has 6 projects. Yes.
+
+18. At least one employee >9 remote days: row 8 13, row 10 14, row 12 13, row 14 14. Yes.
+
+19. No salary <4.5k: lowest salary 4.9. Yes.
+
+20. Years >8: rows 3 (9.3) salary 5.1, 8 (9.8) salary 7.8. Both >=5.1. Yes.
+
+All good.
+
+We need to output JSON with key "statements" and array of strings. 20 statements. Ensure no markdown. Provide exactly one JSON object. Let's craft.
+
+Check formatting: each statement string should be quoted. Use double quotes. Ensure no trailing comma. Provide array of 20 strings.
+
+Let's produce.assistantfinal{"statements":["All marketing employees have a performance rating of at most 4.9.","All finance employees work at least 10 remote days per month.","All HR employees have at most 8.5 years of experience.","All employees working on exactly two projects earn at least $6k per month.","All employees with a performance rating of 4.0 are involved in exactly two projects.","All employees with a performance rating of 4.6 work either 9 or 13 remote days per month.","All employees with a performance rating of 4.8 work exactly 10 remote days per month.","All employees with a performance rating of 4.9 work either 10 or 14 remote days per month.","All employees with a performance rating of 4.4 are involved in three projects.","All employees with a performance rating of 4.3 are involved in three projects.","All employees with a performance rating of 4.1 are involved in four projects.","All employees with a performance rating of 4.2 work either 12 or 14 remote days per month.","All employees with a performance rating of 3.7 work exactly 4 remote days per month.","All employees with a performance rating of 3.8 work exactly 9 remote days per month.","Most employees have a performance rating of at least 4.0.","There exists at least one employee in the finance department with a salary greater than $7k per month.","There exists at least one employee in the marketing department with more than 6 projects active.","There exists at least one employee with more than 9 remote days per month.","No employee earns less than $4.5k per month.","All employees with more than 8 years of experience earn at least $5.1k per month."]}

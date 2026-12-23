@@ -1,0 +1,20 @@
+1. All employees in the marketing department have a monthly salary less than or equal to $9.2k.
+2. There exists at least one employee in the finance department with a performance rating of 4.8.
+3. Most employees with more than 5 years of experience have a monthly salary greater than $6.0k.
+4. If an employee is in the engineering department, then their monthly salary is greater than or equal to $6.0k.
+5. No employees in the hr department have a monthly salary greater than $6.2k.
+6. All employees with more than 10 remote days per month have a monthly salary greater than $5.9k.
+7. There exists at least one employee in the marketing department with a performance rating of 4.9.
+8. Most employees with a performance rating of 4.8 or higher have more than 5 years of experience.
+9. If an employee has more than 5 projects active, then they are in the marketing or engineering department.
+10. All employees with a monthly salary greater than $7.0k have more than 2 projects active.
+11. There exists at least one employee in the finance department with a monthly salary greater than $7.8k.
+12. Most employees in the marketing department have a monthly salary less than or equal to $8.6k.
+13. If an employee is in the hr department, then they have fewer than 6 projects active.
+14. No employees with a performance rating of 4.9 or higher have fewer than 4 projects active.
+15. All employees with more than 12 remote days per month have a monthly salary greater than $6.1k.
+16. There exists at least one employee in the engineering department with a monthly salary greater than $9.2k.
+17. Most employees with a monthly salary greater than $6.0k have more than 2 projects active.
+18. If an employee has more than 8 years of experience, then they have a monthly salary greater than $5.1k.
+19. All employees with a performance rating of 4.0 or higher have more than 2 years of experience.
+20. There exists at least one employee in the finance department with more than 13 remote days per month.

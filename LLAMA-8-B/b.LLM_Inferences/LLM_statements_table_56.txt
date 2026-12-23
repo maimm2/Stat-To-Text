@@ -1,0 +1,20 @@
+1. All players are either a center, forward, or guard.
+2. There exists at least one player who is a center.
+3. Most players have played more than 60 games.
+4. No player has played less than 60 games.
+5. If a player is a center, then their age is 23, 28, 31, or 32.
+6. There exists at least one player who is a forward and has played more than 70 games.
+7. For all players, if their age is 23, then they are a center.
+8. Most players have an average of more than 10 rebounds per game.
+9. No player has an average of more than 35 minutes per game.
+10. If a player is a guard, then their age is 26, 27, or 34.
+11. There exists at least one player who is a center and has an average of more than 10 rebounds per game.
+12. For all players, if they are a center, then their age is 23, 28, 31, or 32.
+13. Most players have an average of more than 15 points per game.
+14. No player has an average of more than 25 points per game.
+15. If a player is a forward, then their age is 21, 24, 27, or 31.
+16. There exists at least one player who is a guard and has an average of more than 20 points per game.
+17. For all players, if their age is 31, then they are either a center or a forward.
+18. Most players have played more than 60 minutes per game.
+19. No player has played less than 60 minutes per game.
+20. If a player is a center, then their age is 23, 28, 31, or 32.

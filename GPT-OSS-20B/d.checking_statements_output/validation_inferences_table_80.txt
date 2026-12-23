@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students with study_hours_week greater than 10 have test_score above 88.
+  - Explanation: All 3 students with study_hours_week > 10 have test_score > 88.
+
+Statement 2: FALSE
+  - 2. There exists at least one student who is a club member and has attendance_rate below 90.
+  - Explanation: No club member has attendance_rate below 90.
+
+Statement 3: TRUE
+  - 3. Most students have attendance_rate above 85.
+  - Explanation: 13 out of 15 students have attendance_rate > 85.
+
+Statement 4: TRUE
+  - 4. No student has study_hours_week less than 2.0.
+  - Explanation: All students have study_hours_week >= 2.0.
+
+Statement 5: TRUE
+  - 5. If a student is in grade 12, then their test_score is at least 72.
+  - Explanation: All 3 grade 12 students have test_score >= 72.
+
+Statement 6: FALSE
+  - 6. There exists at least one club member with test_score below 85.
+  - Explanation: No club member has test_score below 85.
+
+Statement 7: TRUE
+  - 7. All students with study_hours_week less than 3 have attendance_rate above 90.
+  - Explanation: All 3 students with study_hours_week < 3 have attendance_rate > 90.
+
+Statement 8: TRUE
+  - 8. All students with attendance_rate above 95 have test_score 96 or higher.
+  - Explanation: All 1 students with attendance_rate > 95 have test_score >= 96.
+
+Statement 9: TRUE
+  - 9. There exists at least one student in grade 9 with test_score below 70.
+  - Explanation: Found 2 grade 9 student(s) with test_score < 70.
+
+Statement 10: TRUE
+  - 10. Most students have study_hours_week between 5 and 11.
+  - Explanation: 12 out of 15 students have study_hours_week between 5 and 11.
+
+Statement 11: TRUE
+  - 11. No student has test_score above 100.
+  - Explanation: All students have test_score <= 100.
+
+Statement 12: TRUE
+  - 12. If a student is a club member, then their attendance_rate is at most 94.5.
+  - Explanation: No club members, vacuously true.
+
+Statement 13: TRUE
+  - 13. All students with grade_level 10 have study_hours_week at least 2.2.
+  - Explanation: All 6 grade 10 students have study_hours_week >= 2.2.
+
+Statement 14: TRUE
+  - 14. There exists at least one student with attendance_rate exactly 90.6.
+  - Explanation: Found 1 student(s) with attendance_rate exactly 90.6.
+
+Statement 15: TRUE
+  - 15. There exists at least one student with test_score above 97.
+  - Explanation: Found 1 student(s) with test_score > 97.
+
+Statement 16: FALSE
+  - 16. If a student has study_hours_week greater than 9, then their test_score is at least 89.
+  - Explanation: 1 student(s) with study_hours_week > 9 violate the rule.
+
+Statement 17: TRUE
+  - 17. All students with club_member no have test_score at least 69.
+  - Explanation: All 15 non-club members have test_score >= 69.
+
+Statement 18: TRUE
+  - 18. There exists at least one student in grade 11 with study_hours_week less than 8.
+  - Explanation: Found 2 grade 11 student(s) with study_hours_week < 8.
+
+Statement 19: TRUE
+  - 19. All students with attendance_rate below 85 have test_score below 90.
+  - Explanation: All 2 students with attendance_rate < 85 have test_score < 90.
+
+Statement 20: TRUE
+  - 20. If a student is in grade 9, then their attendance_rate is at least 88.
+  - Explanation: All 4 grade 9 students have attendance_rate >= 88.

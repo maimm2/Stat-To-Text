@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a grade level between 9 and 12.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table who is a club member.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. For all students with a test score above 80, their attendance rate is above 84.1.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 91, 'attendance_rate': 84.1}].
+
+Statement 4: TRUE
+  - 4. Most students in the table have a study hours per week between 2.5 and 11.1.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: TRUE
+  - 5. No students in the table have a test score above 98 and are not club members.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 6: FALSE
+  - 6. If a student has a test score above 85, then their study hours per week are above 3.3.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 87, 'study_hours_week': 2.2}].
+
+Statement 7: FALSE
+  - 7. All students with a grade level of 9 have a study hours per week between 2.5 and 7.7.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 9, 'study_hours_week': 11.1}].
+
+Statement 8: FALSE
+  - 8. There exists at least one student in the table who is not a club member and has a test score above 80.
+  - Explanation: Found 7 violating rows. Violating rows: [{'club_member': False, 'test_score': 91}, {'club_member': False, 'test_score': 91}, {'club_member': False, 'test_score': 81}, {'club_member': False, 'test_score': 86}, {'club_member': False, 'test_score': 98}, {'club_member': False, 'test_score': 87}, {'club_member': False, 'test_score': 85}].
+
+Statement 9: FALSE
+  - 9. For all students with a study hours per week above 6.3, their test score is above 86.
+  - Explanation: Found 4 violating rows. Violating rows: [{'study_hours_week': 6.6, 'test_score': 86}, {'study_hours_week': 7.7, 'test_score': 65}, {'study_hours_week': 9.8, 'test_score': 84}, {'study_hours_week': 8.2, 'test_score': 70}].
+
+Statement 10: TRUE
+  - 10. Most students in the table have an attendance rate above 87.6.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: FALSE
+  - 11. If a student has a study hours per week above 4.4, then their test score is above 87.
+  - Explanation: Found 5 violating rows. Violating rows: [{'study_hours_week': 6.6, 'test_score': 86}, {'study_hours_week': 7.7, 'test_score': 65}, {'study_hours_week': 9.8, 'test_score': 84}, {'study_hours_week': 8.2, 'test_score': 70}, {'study_hours_week': 5.1, 'test_score': 85}].
+
+Statement 12: TRUE
+  - 12. All students with a test score above 88 have a study hours per week above 3.8.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 13: FALSE
+  - 13. There exists at least one student in the table who is a club member and has a test score above 86.
+  - Explanation: Found 2 violating rows. Violating rows: [{'club_member': True, 'test_score': 88}, {'club_member': True, 'test_score': 88}].
+
+Statement 14: FALSE
+  - 14. For all students with a grade level of 11, their study hours per week are above 2.2.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 11, 'study_hours_week': 2.2}].
+
+Statement 15: FALSE
+  - 15. No students in the table have a test score above 91 and a study hours per week below 4.6.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 98, 'study_hours_week': 4.4}].
+
+Statement 16: TRUE
+  - 16. If a student has an attendance rate above 94.6, then their test score is above 65.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 17: TRUE
+  - 17. All students with a study hours per week above 8.2 have a test score above 70.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 18: FALSE
+  - 18. There exists at least one student in the table who is not a club member and has a study hours per week above 6.6.
+  - Explanation: Found 2 violating rows. Violating rows: [{'club_member': False, 'study_hours_week': 11.1}, {'club_member': False, 'study_hours_week': 7.7}].
+
+Statement 19: FALSE
+  - 19. For all students with a test score above 85, their attendance rate is above 90.8.
+  - Explanation: Found 5 violating rows. Violating rows: [{'test_score': 88, 'attendance_rate': 87.8}, {'test_score': 91, 'attendance_rate': 86.2}, {'test_score': 91, 'attendance_rate': 84.1}, {'test_score': 86, 'attendance_rate': 88.7}, {'test_score': 88, 'attendance_rate': 89.1}].
+
+Statement 20: TRUE
+  - 20. Most students in the table have a test score above 80.
+  - Explanation: No violations found. Checked 15 rows.

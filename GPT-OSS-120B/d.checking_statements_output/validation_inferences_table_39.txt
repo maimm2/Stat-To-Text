@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All finance department employees have at least two active projects.
+  - Explanation: All 5 finance employees have ≥2 active projects.
+
+Statement 2: TRUE
+  - 2. There is at least one employee with a performance rating of 4.9.
+  - Explanation: Found 1 employee(s) with rating 4.9.
+
+Statement 3: TRUE
+  - 3. Most employees have a performance rating of at least 4.0.
+  - Explanation: 13/15 (86.7%) have rating ≥4.0.
+
+Statement 4: TRUE
+  - 4. No marketing employee earns a monthly salary less than 9.0k.
+  - Explanation: All 3 marketing employees earn ≥9.0k.
+
+Statement 5: TRUE
+  - 5. All engineering employees work remotely at least four days each month.
+  - Explanation: All 3 engineering employees have ≥4 remote days.
+
+Statement 6: TRUE
+  - 6. If an employee's performance rating is 4.9, then they have exactly two active projects.
+  - Explanation: All 1 employees with rating 4.9 have exactly 2 active projects.
+
+Statement 7: TRUE
+  - 7. All employees with more than 10 years of experience have a performance rating of at least 4.1.
+  - Explanation: All 5 employees with >10 years have rating ≥4.1.
+
+Statement 8: TRUE
+  - 8. There is at least one HR employee with exactly five remote days per month.
+  - Explanation: Found 1 HR employee(s) with exactly 5 remote days.
+
+Statement 9: TRUE
+  - 9. Most employees have five or more remote days per month.
+  - Explanation: 14/15 (93.3%) have ≥5 remote days.
+
+Statement 10: TRUE
+  - 10. If an employee's monthly salary exceeds 10k, then they work in marketing or operations.
+  - Explanation: All 2 employees earning >10k work in marketing or operations.
+
+Statement 11: TRUE
+  - 11. All finance employees have a performance rating of at least 3.7.
+  - Explanation: All 5 finance employees have rating ≥3.7.
+
+Statement 12: TRUE
+  - 12. There is at least one engineering employee who works 14 remote days per month.
+  - Explanation: Found 2 engineering employee(s) with 14 remote days.
+
+Statement 13: TRUE
+  - 13. Most employees have a performance rating above 4.0.
+  - Explanation: 11/15 (73.3%) have rating >4.0.
+
+Statement 14: TRUE
+  - 14. If an employee has less than three years of experience, then they work in marketing or HR.
+  - Explanation: All 2 employees with <3 years work in marketing or HR.
+
+Statement 15: TRUE
+  - 15. No operations employee has a performance rating below 4.3.
+  - Explanation: All 2 operations employees have rating ≥4.3.
+
+Statement 16: TRUE
+  - 16. There exists at least one employee with six active projects and a performance rating of 4.5 or higher.
+  - Explanation: Found 2 employee(s) meeting both criteria.
+
+Statement 17: TRUE
+  - 17. If an employee has at least ten years of experience, then their monthly salary is at least 5.5k.
+  - Explanation: All 5 employees with ≥10 years earn ≥5.5k.
+
+Statement 18: TRUE
+  - 18. Most employees have either 14 or 6 remote days per month.
+  - Explanation: 8/15 (53.3%) have 14 or 6 remote days.
+
+Statement 19: TRUE
+  - 19. All employees with a performance rating of 4.7 work in finance or operations.
+  - Explanation: All 2 employees rating 4.7 work in finance or operations.
+
+Statement 20: TRUE
+  - 20. There is at least one employee whose monthly salary is the highest in the company.
+  - Explanation: Salary 10.5k is held by 1 employee(s) (ids: E039013).

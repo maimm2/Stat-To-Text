@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with crop_type wheat have soil quality index greater than 70.
+  - Explanation: All 6 wheat farms have soil quality index > 70.
+
+Statement 2: TRUE
+  - 2. All farms with crop_type corn have irrigation hours greater than 10.
+  - Explanation: All 4 corn farms have irrigation hours > 10.
+
+Statement 3: TRUE
+  - 3. All farms with crop_type soybean have fertilizer greater than 800 kg.
+  - Explanation: All 4 soybean farms have fertilizer > 800 kg.
+
+Statement 4: TRUE
+  - 4. All farms with crop_type rice have irrigation hours less than 15.
+  - Explanation: All 1 rice farms have irrigation hours < 15.
+
+Statement 5: TRUE
+  - 5. All farms with crop_type rice have fertilizer greater than 800 kg.
+  - Explanation: All 1 rice farms have fertilizer > 800 kg.
+
+Statement 6: TRUE
+  - 6. All farms with crop_type corn have yield less than 500 tons.
+  - Explanation: All 4 corn farms have yield < 500 tons.
+
+Statement 7: TRUE
+  - 7. All farms with crop_type wheat have yield greater than 290 tons.
+  - Explanation: All 6 wheat farms have yield > 290 tons.
+
+Statement 8: TRUE
+  - 8. All farms with crop_type soybean have yield greater than 240 tons.
+  - Explanation: All 4 soybean farms have yield > 240 tons.
+
+Statement 9: TRUE
+  - 9. All farms with organic = yes have fertilizer greater than 600 kg.
+  - Explanation: All 8 organic=yes farms have fertilizer > 600 kg.
+
+Statement 10: TRUE
+  - 10. All farms with organic = no have fertilizer greater than 600 kg.
+  - Explanation: All 7 organic=no farms have fertilizer > 600 kg.
+
+Statement 11: TRUE
+  - 11. All farms with irrigation hours greater than 15 have fertilizer greater than 600 kg.
+  - Explanation: All 8 farms with irrigation > 15 have fertilizer > 600 kg.
+
+Statement 12: FALSE
+  - 12. All farms with irrigation hours greater than 15 have yield greater than 290 tons.
+  - Explanation: 1 farms with irrigation > 15 violate the rule (yield: 245.6).
+
+Statement 13: FALSE
+  - 13. All farms with irrigation hours greater than 15 have crop_type not soybean.
+  - Explanation: 2 farms with irrigation > 15 are soybean (crop_type: soybean, soybean).
+
+Statement 14: TRUE
+  - 14. All farms with irrigation hours greater than 15 have acreage greater than 80.
+  - Explanation: All 8 farms with irrigation > 15 have acreage > 80.
+
+Statement 15: TRUE
+  - 15. There exists at least one farm with irrigation hours greater than 19.
+  - Explanation: 2 farm(s) have irrigation hours > 19.
+
+Statement 16: TRUE
+  - 16. There exists at least one farm with yield per acre less than 2.5.
+  - Explanation: 4 farm(s) have yield per acre < 2.5.
+
+Statement 17: TRUE
+  - 17. Most farms have yield per acre greater than 2.5.
+  - Explanation: 11/15 farms (73.33%) have yield per acre > 2.5.
+
+Statement 18: TRUE
+  - 18. No farm has soil quality index less than 68.5.
+  - Explanation: All farms have soil quality index >= 68.5.
+
+Statement 19: FALSE
+  - 19. If a farm has irrigation hours greater than 15, then its yield is greater than 290 tons.
+  - Explanation: 1 farms with irrigation > 15 violate the rule (yield: 245.6).
+
+Statement 20: TRUE
+  - 20. If a farm has soil quality index greater than 80, then its yield is greater than 300 tons.
+  - Explanation: All 4 farms with soil quality index > 80 have yield > 300 tons.

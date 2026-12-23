@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the table have a star level of 3 or higher.
+  - Explanation: All hotels have a star level of 3 or higher.
+
+Statement 2: TRUE
+  - 2. There exists at least one hotel in the table with a cancellation rate of 9.1%.
+  - Explanation: There exists at least one hotel with a cancellation rate of 9.1%.
+
+Statement 3: TRUE
+  - 3. For all hotels in the table, if the city is Boston, then the occupancy rate is greater than 78%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 4: TRUE
+  - 4. Most hotels in the table have an average nightly rate greater than $150.
+  - Explanation: Most hotels have an average nightly rate greater than $150.
+
+Statement 5: FALSE
+  - 5. No hotels in the table have a cancellation rate greater than 14.4%.
+  - Explanation: Found hotels with a cancellation rate greater than 14.4%. Violating rows: [{'hotel_id': 'HT085015', 'cancellation_rate': 14.6}].
+
+Statement 6: TRUE
+  - 6. If a hotel is in Miami, then its average nightly rate is greater than $157.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 7: FALSE
+  - 7. All hotels in the table with a star level of 5 have an occupancy rate greater than 78.6%.
+  - Explanation: Found 2 violating rows. Violating rows: [{'hotel_id': 'HT085001', 'star_level': 5, 'occupancy_rate': 78.6}, {'hotel_id': 'HT085014', 'star_level': 5, 'occupancy_rate': 71.6}].
+
+Statement 8: TRUE
+  - 8. There exists at least one hotel in the table with a staff count of 31.
+  - Explanation: There exists at least one hotel with a staff count of 31.
+
+Statement 9: TRUE
+  - 9. For all hotels in the table, if the city is Austin, then the star level is 4 or 5.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 10: TRUE
+  - 10. Most hotels in the table have a cancellation rate greater than 8.8%.
+  - Explanation: Most hotels have a cancellation rate greater than 8.8%.
+
+Statement 11: TRUE
+  - 11. If a hotel is in Phoenix, then its average nightly rate is between $136.1 and $182.9.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 12: FALSE
+  - 12. All hotels in the table with a cancellation rate of 9.1% have a city of Boston.
+  - Explanation: Found 1 violating rows. Violating rows: [{'hotel_id': 'HT085001', 'cancellation_rate': 9.1, 'city': 'boston'}].
+
+Statement 13: TRUE
+  - 13. There exists at least one hotel in the table with a bookings month of 694.
+  - Explanation: There exists at least one hotel with a bookings month of 694.
+
+Statement 14: FALSE
+  - 14. For all hotels in the table, if the star level is 3, then the staff count is less than 41.
+  - Explanation: Found 2 violating rows. Violating rows: [{'hotel_id': 'HT085002', 'star_level': 3, 'staff_count': 43}, {'hotel_id': 'HT085007', 'star_level': 3, 'staff_count': 41}].
+
+Statement 15: TRUE
+  - 15. Most hotels in the table have a staff count greater than 30.
+  - Explanation: Most hotels have a staff count greater than 30.
+
+Statement 16: TRUE
+  - 16. If a hotel is in Atlanta, then its average nightly rate is greater than $115.6.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 17: FALSE
+  - 17. All hotels in the table with a star level of 5 have a city of Boston or Austin.
+  - Explanation: Found 4 violating rows. Violating rows: [{'hotel_id': 'HT085001', 'star_level': 5, 'city': 'boston'}, {'hotel_id': 'HT085005', 'star_level': 5, 'city': 'portland'}, {'hotel_id': 'HT085011', 'star_level': 5, 'city': 'austin'}, {'hotel_id': 'HT085014', 'star_level': 5, 'city': 'phoenix'}].
+
+Statement 18: TRUE
+  - 18. There exists at least one hotel in the table with a cancellation rate of 14.6%.
+  - Explanation: There exists at least one hotel with a cancellation rate of 14.6%.
+
+Statement 19: TRUE
+  - 19. For all hotels in the table, if the city is Denver, then the occupancy rate is less than 64.5%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 20: TRUE
+  - 20. Most hotels in the table have a bookings month greater than 694.
+  - Explanation: Most hotels have a bookings month greater than 694.

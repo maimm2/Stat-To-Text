@@ -1,0 +1,20 @@
+1. All farms with organic practices have a soil quality index greater than 68.7.
+2. There exists at least one farm that does not use irrigation.
+3. Most farms with a yield of over 400 tons have an acreage of over 100.
+4. No farms with a fertilizer application of over 700 kg have a soil quality index of less than 70.
+5. If a farm grows rice, then it has an irrigation hours per week of at least 12.1.
+6. All farms with a soil quality index of over 78 have an organic practice.
+7. There exists at least one farm that grows corn and has a yield of over 400 tons.
+8. Most farms with a fertilizer application of over 900 kg have a soil quality index of over 70.
+9. If a farm has an irrigation hours per week of over 16, then it grows rice or soybean.
+10. All farms with a yield of over 400 tons have a fertilizer application of over 600 kg.
+11. There exists at least one farm that grows wheat and has an acreage of over 100.
+12. Most farms with a soil quality index of over 70 have an irrigation hours per week of over 12.
+13. If a farm has an organic practice, then it has a soil quality index of over 68.7.
+14. All farms with a fertilizer application of over 1000 kg have a soil quality index of over 68.
+15. There exists at least one farm that grows corn and has a soil quality index of over 70.
+16. Most farms with a yield of over 400 tons have a fertilizer application of over 700 kg.
+17. If a farm grows soybean, then it has a fertilizer application of over 900 kg.
+18. All farms with an acreage of over 100 have a yield of over 300 tons.
+19. There exists at least one farm that grows rice and has a soil quality index of over 70.
+20. Most farms with a soil quality index of over 70 have a fertilizer application of over 600 kg.

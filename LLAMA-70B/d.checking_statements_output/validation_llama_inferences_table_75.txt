@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the dataset have an occupancy rate between 64.1 and 85.3 percent.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one hotel in Austin with an average nightly rate greater than $200.
+  - Explanation: No hotels in Austin have an average nightly rate greater than $200.
+
+Statement 3: TRUE
+  - 3. Most hotels in the dataset have a cancellation rate less than 15 percent.
+  - Explanation: Most hotels have a cancellation rate less than 15 percent.
+
+Statement 4: FALSE
+  - 4. If a hotel has a star level of 5, then its average nightly rate is greater than $150.
+  - Explanation: Found 2 violating rows. Violating rows: [{'star_level': 5, 'avg_nightly_rate': 135.5}, {'star_level': 5, 'avg_nightly_rate': 147.7}].
+
+Statement 5: FALSE
+  - 5. No hotel in the dataset has a staff count greater than 43.
+  - Explanation: Found 0 hotels with a staff count greater than 43. Hotels: [].
+
+Statement 6: FALSE
+  - 6. All hotels in Phoenix have a star level of 3.
+  - Explanation: Found 0 hotels in Phoenix with a star level not equal to 3. Hotels: [].
+
+Statement 7: FALSE
+  - 7. There exists at least one hotel in Chicago with a star level of 4.
+  - Explanation: No hotels in Chicago have a star level of 4.
+
+Statement 8: TRUE
+  - 8. Most hotels in the dataset have an occupancy rate greater than 70 percent.
+  - Explanation: Most hotels have an occupancy rate greater than 70 percent.
+
+Statement 9: FALSE
+  - 9. If a hotel has an occupancy rate greater than 80 percent, then its staff count is greater than 30.
+  - Explanation: Found 2 violating rows. Violating rows: [{'occupancy_rate': 82.7, 'staff_count': 30}, {'occupancy_rate': 85.3, 'staff_count': 26}].
+
+Statement 10: FALSE
+  - 10. All hotels in Boston have an average nightly rate greater than $150.
+  - Explanation: Found 0 hotels in Boston with an average nightly rate not greater than $150. Hotels: [].
+
+Statement 11: FALSE
+  - 11. There exists at least one hotel in Austin with an occupancy rate less than 75 percent.
+  - Explanation: No hotels in Austin have an occupancy rate less than 75 percent.
+
+Statement 12: FALSE
+  - 12. No hotel in the dataset has a cancellation rate greater than 16 percent.
+  - Explanation: Found 0 hotels with a cancellation rate greater than 16 percent. Hotels: [].
+
+Statement 13: FALSE
+  - 13. All hotels with a star level of 5 have an average nightly rate greater than $180.
+  - Explanation: Found 4 hotels with a star level of 5 and an average nightly rate not greater than $180. Hotels: [{'star_level': 5, 'avg_nightly_rate': 158.5}, {'star_level': 5, 'avg_nightly_rate': 135.5}, {'star_level': 5, 'avg_nightly_rate': 167.0}, {'star_level': 5, 'avg_nightly_rate': 147.7}].
+
+Statement 14: TRUE
+  - 14. Most hotels in the dataset have a bookings month greater than 700.
+  - Explanation: Most hotels have a bookings month greater than 700.
+
+Statement 15: FALSE
+  - 15. If a hotel has a staff count greater than 35, then its occupancy rate is greater than 75 percent.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 43, 'occupancy_rate': 72.3}].
+
+Statement 16: FALSE
+  - 16. There exists at least one hotel in Dallas with a star level of 3.
+  - Explanation: No hotels in Dallas have a star level of 3.
+
+Statement 17: FALSE
+  - 17. All hotels in Miami have a star level of 3.
+  - Explanation: Found 0 hotels in Miami with a star level not equal to 3. Hotels: [].
+
+Statement 18: FALSE
+  - 18. No hotel in the dataset has an average nightly rate less than $130.
+  - Explanation: Found 0 hotels with an average nightly rate less than $130. Hotels: [].
+
+Statement 19: TRUE
+  - 19. Most hotels in the dataset have a staff count greater than 25.
+  - Explanation: Most hotels have a staff count greater than 25.
+
+Statement 20: TRUE
+  - 20. If a hotel has an occupancy rate greater than 80 percent, then its bookings month is greater than 750.
+  - Explanation: No violations found. Checked 3 applicable rows.

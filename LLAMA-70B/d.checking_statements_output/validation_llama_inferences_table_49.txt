@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the operations department have a monthly salary less than $8k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one employee in the engineering department with a performance rating greater than 4.4.
+  - Explanation: Found 1 satisfying rows. Satisfying rows: [{'department': 'engineering', 'performance_rating': 4.5}].
+
+Statement 3: TRUE
+  - 3. Most employees with more than 5 years of experience have a monthly salary greater than $6k.
+  - Explanation: No violations found. Checked 11 applicable rows.
+
+Statement 4: TRUE
+  - 4. If an employee is in the hr department, then they have a monthly salary less than $11k.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 5: TRUE
+  - 5. No employees in the marketing department have a monthly salary less than $8k.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 6: FALSE
+  - 6. All employees with more than 8 years of experience have a monthly salary greater than $6k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 8.2, 'monthly_salary_k': 5.6}].
+
+Statement 7: TRUE
+  - 7. There exists at least one employee in the finance department with a performance rating greater than 4.3.
+  - Explanation: Found 1 satisfying rows. Satisfying rows: [{'department': 'finance', 'performance_rating': 4.7}].
+
+Statement 8: TRUE
+  - 8. Most employees with a monthly salary greater than $8k have a performance rating greater than 4.0.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 9: TRUE
+  - 9. If an employee is in the engineering department, then they have a monthly salary greater than $5k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 10: TRUE
+  - 10. All employees with a performance rating greater than 4.5 have a monthly salary greater than $6k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one employee in the operations department with a monthly salary greater than $7k.
+  - Explanation: Found 1 satisfying rows. Satisfying rows: [{'department': 'operations', 'monthly_salary_k': 7.5}].
+
+Statement 12: TRUE
+  - 12. Most employees with more than 4 years of experience have a monthly salary greater than $6k.
+  - Explanation: No violations found. Checked 13 applicable rows.
+
+Statement 13: TRUE
+  - 13. No employees in the hr department have a monthly salary greater than $11k.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 14: FALSE
+  - 14. All employees with a monthly salary greater than $10k have a performance rating greater than 4.0.
+  - Explanation: Found 2 violating rows. Violating rows: [{'monthly_salary_k': 10.8, 'performance_rating': 4.0}, {'monthly_salary_k': 10.1, 'performance_rating': 4.0}].
+
+Statement 15: TRUE
+  - 15. There exists at least one employee in the finance department with a monthly salary less than $7k.
+  - Explanation: Found 2 satisfying rows. Satisfying rows: [{'department': 'finance', 'monthly_salary_k': 6.8}, {'department': 'finance', 'monthly_salary_k': 5.6}].
+
+Statement 16: TRUE
+  - 16. Most employees with a performance rating greater than 4.0 have a monthly salary greater than $6k.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 17: TRUE
+  - 17. If an employee is in the marketing department, then they have a monthly salary greater than $8k.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 18: FALSE
+  - 18. All employees with more than 9 years of experience have a monthly salary greater than $7k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 10.9, 'monthly_salary_k': 6.8}].
+
+Statement 19: TRUE
+  - 19. There exists at least one employee in the hr department with a monthly salary greater than $7k.
+  - Explanation: Found 4 satisfying rows. Satisfying rows: [{'department': 'hr', 'monthly_salary_k': 7.6}, {'department': 'hr', 'monthly_salary_k': 10.8}, {'department': 'hr', 'monthly_salary_k': 8.6}, {'department': 'hr', 'monthly_salary_k': 7.3}].
+
+Statement 20: TRUE
+  - 20. Most employees with a monthly salary greater than $7k have a performance rating greater than 4.0.
+  - Explanation: No violations found. Checked 9 applicable rows.

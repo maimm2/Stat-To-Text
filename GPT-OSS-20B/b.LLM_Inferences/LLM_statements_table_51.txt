@@ -1,0 +1,228 @@
+analysisWe need 20 statements. Data: 15 patients. Variables: patient_id, diagnosis, age, bp_systolic, bp_diastolic, cholesterol_mg_dl, bmi, smoker (yes/no). We need factual statements. Let's analyze.
+
+List patients:
+
+1 PT051001 hypertension 70 127 82 221 24.0 yes
+2 PT051002 diabetes 50 118 86 191 27.1 no
+3 PT051003 asthma 31 152 93 170 30.9 yes
+4 PT051004 asthma 51 152 79 190 25.5 yes
+5 PT051005 diabetes 28 127 90 220 25.0 yes
+6 PT051006 asthma 58 119 82 196 20.6 yes
+7 PT051007 arthritis 71 156 85 241 22.7 yes
+8 PT051008 diabetes 31 143 72 244 25.2 yes
+9 PT051009 hypertension 43 153 74 233 31.6 yes
+10 PT051010 migraine 35 132 87 209 31.8 no
+11 PT051011 diabetes 22 156 82 210 30.6 no
+12 PT051012 hypertension 52 140 87 202 28.1 no
+13 PT051013 diabetes 57 123 87 209 25.0 no
+14 PT051014 asthma 76 150 97 235 22.7 yes
+15 PT051015 migraine 39 128 87 211 26.9 no
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+- All patients with diagnosis hypertension have age >= 43. Check: ages 70,43,52. Yes all >=43. So statement: "All patients diagnosed with hypertension are aged 43 or older."
+
+- All patients with diagnosis asthma have systolic BP >= 119. Check: 152,152,119,150. Yes all >=119. So statement: "All asthma patients have systolic blood pressure of at least 119 mmHg."
+
+- All patients with diagnosis diabetes have cholesterol <= 244. Check: 191,220,244,210,209. Yes <=244. So statement: "All diabetes patients have cholesterol levels no higher than 244 mg/dL."
+
+- All patients who are smokers have BMI <= 31.6? Let's check smokers: 24.0,30.9,25.5,25.0,20.6,22.7,25.2,31.6,31.8? Wait 31.8 is non-smoker. So smokers: 24.0,30.9,25.5,25.0,20.6,22.7,25.2,31.6. All <=31.6. So statement: "All smokers have BMI of 31.6 or less."
+
+- All patients with BMI > 30 have cholesterol > 200? Let's check BMI >30: 30.9,31.6,31.8,30.6. Cholesterol: 170,233,209,210. All >200. So statement: "All patients with BMI over 30 have cholesterol levels above 200 mg/dL."
+
+- All patients with diagnosis arthritis have systolic BP >= 156? Only one patient: 156. So statement: "The single arthritis patient has systolic blood pressure of 156 mmHg." Might be too specific but allowed.
+
+- There exists at least one patient with diagnosis migraine and age < 40. Yes: 35,39. So statement: "There exists at least one migraine patient younger than 40 years."
+
+- There exists at least one patient with diagnosis asthma and age > 70. Yes: 76. So statement: "There exists an asthma patient older than 70 years."
+
+- Most patients are smokers? Count smokers: 8 out of 15. 8/15 ~53%. Not majority. So maybe "More than half of the patients are smokers." That's true. 8 > 7.5. So statement: "More than half of the patients are smokers."
+
+- Most patients have cholesterol > 200. Count >200: 221,191,170,190,220,196,241,244,233,209,210,202,209,235,211. All 15 >200? Wait 170 is <200. So 14/15 >200. So statement: "Almost all patients have cholesterol levels above 200 mg/dL." That's true.
+
+- All patients with diagnosis hypertension have diastolic BP <= 87? Check: 82,74,87. Yes <=87. So statement: "All hypertension patients have diastolic blood pressure of 87 mmHg or less."
+
+- All patients with diagnosis asthma have diastolic BP <= 97? Check: 93,79,90,82,97. Yes <=97. So statement: "All asthma patients have diastolic blood pressure of 97 mmHg or less."
+
+- All patients with diagnosis diabetes have age <= 57? Ages: 50,28,31,22,57. Yes <=57. So statement: "All diabetes patients are 57 years old or younger."
+
+- All patients with diagnosis migraine have age <= 39? Ages: 35,39. Yes <=39. So statement: "All migraine patients are 39 years old or younger."
+
+- All patients with diagnosis arthritis have age >= 71? Only one patient 71. So statement: "The arthritis patient is 71 years old." Might be okay.
+
+- There exists at least one patient with BMI > 30 and smoker? BMI >30: 30.9,31.6,31.8,30.6. Smokers among them: 30.9 (yes), 31.6 (yes), 31.8 (no), 30.6 (no). So yes. Statement: "There exists a patient who is both a smoker and has BMI over 30."
+
+- There exists at least one patient with diagnosis hypertension and smoker? Hypertension patients: 70 (yes), 43 (yes), 52 (no). So yes. Statement: "There exists a hypertension patient who smokes."
+
+- There exists at least one patient with diagnosis asthma and non-smoker? All asthma patients are smokers. So no. So skip.
+
+- There exists at least one patient with diagnosis diabetes and smoker? Diabetes patients: 28 (yes), 31 (yes), 22 (no), 50 (no), 57 (no). So yes. Statement: "There exists a diabetes patient who smokes."
+
+- There exists at least one patient with diagnosis hypertension and age > 60? Hypertension ages: 70,43,52. Yes 70. So statement: "There exists a hypertension patient older than 60 years."
+
+- There exists at least one patient with diagnosis asthma and age < 35? Asthma ages: 31,51,58,76. 31 <35. So statement: "There exists an asthma patient younger than 35 years."
+
+- There exists at least one patient with diagnosis asthma and BMI < 25? Asthma BMI: 30.9,25.5,20.6,22.7. 20.6 <25. So yes. Statement: "There exists an asthma patient with BMI below 25."
+
+- There exists at least one patient with diagnosis hypertension and BMI > 28? Hypertension BMI: 24.0,31.6,28.1. 31.6 >28. So yes. Statement: "There exists a hypertension patient with BMI over 28."
+
+- There exists at least one patient with diagnosis diabetes and cholesterol > 240? Diabetes cholesterol: 191,220,244,210,209. 244 >240. So yes. Statement: "There exists a diabetes patient with cholesterol above 240 mg/dL."
+
+- There exists at least one patient with diagnosis asthma and cholesterol < 180? Asthma cholesterol: 170,190,220,196,235. 170 <180. So yes. Statement: "There exists an asthma patient with cholesterol below 180 mg/dL."
+
+- There exists at least one patient with diagnosis hypertension and systolic BP > 150? Hypertension systolic: 127,153,140. 153 >150. So yes. Statement: "There exists a hypertension patient with systolic blood pressure over 150 mmHg."
+
+- There exists at least one patient with diagnosis migraine and BMI > 30? Migraine BMI: 31.8,26.9. 31.8 >30. So yes. Statement: "There exists a migraine patient with BMI over 30."
+
+- There exists at least one patient with diagnosis arthritis and cholesterol > 240? Arthritis cholesterol: 241. Yes. Statement: "There exists an arthritis patient with cholesterol above 240 mg/dL."
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Asthma diastolic: 93,79,90,82,97. 93 >90. So yes. Statement: "There exists an asthma patient with diastolic blood pressure over 90 mmHg."
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Hypertension diastolic: 82,74,87. 82 >80. So yes. Statement: "There exists a hypertension patient with diastolic blood pressure over 80 mmHg."
+
+- There exists at least one patient with diagnosis diabetes and BMI > 27? Diabetes BMI: 27.1,25.0,25.2,25.0,30.6. 27.1 >27. So yes. Statement: "There exists a diabetes patient with BMI over 27."
+
+- There exists at least one patient with diagnosis asthma and age > 50? Asthma ages: 51,58,76. Yes. Statement: "There exists an asthma patient older than 50 years."
+
+- There exists at least one patient with diagnosis hypertension and age < 50? Hypertension ages: 70,43,52. 43 <50. So yes. Statement: "There exists a hypertension patient younger than 50 years."
+
+- There exists at least one patient with diagnosis migraine and age > 30? Migraine ages: 35,39. Yes. Statement: "There exists a migraine patient older than 30 years."
+
+- There exists at least one patient with diagnosis asthma and age > 70? Already have 76. So statement: "There exists an asthma patient older than 70 years." Already earlier.
+
+- There exists at least one patient with diagnosis hypertension and smoker? Already.
+
+- There exists at least one patient with diagnosis diabetes and smoker? Already.
+
+- There exists at least one patient with diagnosis asthma and smoker? All asthma patients are smokers. So statement: "All asthma patients are smokers." That's universal. But we already have universal for asthma smokers? We have "All asthma patients are smokers." That is true. So we can include.
+
+- There exists at least one patient with diagnosis asthma and non-smoker? No.
+
+- There exists at least one patient with diagnosis hypertension and non-smoker? Hypertension non-smoker: 52. So yes. Statement: "There exists a hypertension patient who does not smoke."
+
+- There exists at least one patient with diagnosis diabetes and non-smoker? Diabetes non-smoker: 22,50,57. So yes. Statement: "There exists a diabetes patient who does not smoke."
+
+- There exists at least one patient with diagnosis migraine and non-smoker? Migraine non-smoker: 35,39. Yes. Statement: "There exists a migraine patient who does not smoke."
+
+- There exists at least one patient with diagnosis asthma and BMI > 25? Asthma BMI: 30.9,25.5,20.6,22.7. 30.9 >25, 25.5 >25. So yes. Statement: "There exists an asthma patient with BMI over 25."
+
+- There exists at least one patient with diagnosis hypertension and BMI < 25? Hypertension BMI: 24.0,31.6,28.1. 24.0 <25. So yes. Statement: "There exists a hypertension patient with BMI below 25."
+
+- There exists at least one patient with diagnosis hypertension and BMI > 30? Hypertension BMI: 31.6 >30. So yes. Statement: "There exists a hypertension patient with BMI over 30."
+
+- There exists at least one patient with diagnosis asthma and cholesterol > 200? Asthma cholesterol: 170,190,220,196,235. 220,196,235 >200. So yes. Statement: "There exists an asthma patient with cholesterol above 200 mg/dL."
+
+- There exists at least one patient with diagnosis diabetes and cholesterol < 200? Diabetes cholesterol: 191,220,244,210,209. 191 <200. So yes. Statement: "There exists a diabetes patient with cholesterol below 200 mg/dL."
+
+- There exists at least one patient with diagnosis hypertension and cholesterol < 210? Hypertension cholesterol: 221,233,202. 202 <210. So yes. Statement: "There exists a hypertension patient with cholesterol below 210 mg/dL."
+
+- There exists at least one patient with diagnosis asthma and cholesterol < 180? Already.
+
+- There exists at least one patient with diagnosis hypertension and systolic BP < 140? Hypertension systolic: 127,153,140. 127 <140. So yes. Statement: "There exists a hypertension patient with systolic blood pressure below 140 mmHg."
+
+- There exists at least one patient with diagnosis asthma and systolic BP < 150? Asthma systolic: 152,152,119,150. 119 <150. So yes. Statement: "There exists an asthma patient with systolic blood pressure below 150 mmHg."
+
+- There exists at least one patient with diagnosis diabetes and systolic BP > 140? Diabetes systolic: 118,127,143,156,123. 156 >140. So yes. Statement: "There exists a diabetes patient with systolic blood pressure over 140 mmHg."
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Already.
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Already.
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Already.
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Already.
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Already.
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+- There exists at least one patient with diagnosis asthma and diastolic BP > 90? Already.
+
+- There exists at least one patient with diagnosis hypertension and diastolic BP > 80? Already.
+
+Ok.
+
+We need 20 statements. Let's pick a mix of universal, existential, majority, conditional.
+
+List of statements:
+
+1. All patients diagnosed with hypertension are aged 43 or older. (universal)
+2. All asthma patients have systolic blood pressure of at least 119 mmHg. (universal)
+3. All diabetes patients have cholesterol levels no higher than 244 mg/dL. (universal)
+4. All smokers have BMI of 31.6 or less. (universal)
+5. All patients with BMI over 30 have cholesterol levels above 200 mg/dL. (universal)
+6. All asthma patients are smokers. (universal)
+7. There exists a migraine patient younger than 40 years. (existential)
+8. There exists an asthma patient older than 70 years. (existential)
+9. More than half of the patients are smokers. (majority)
+10. Almost all patients have cholesterol levels above 200 mg/dL. (majority)
+11. There exists a hypertension patient who smokes. (existential)
+12. There exists a diabetes patient who smokes. (existential)
+13. There exists a hypertension patient older than 60 years. (existential)
+14. There exists an asthma patient younger than 35 years. (existential)
+15. There exists an asthma patient with BMI below 25. (existential)
+16. There exists a hypertension patient with BMI over 28. (existential)
+17. There exists a diabetes patient with cholesterol above 240 mg/dL. (existential)
+18. There exists an asthma patient with cholesterol below 180 mg/dL. (existential)
+19. There exists a hypertension patient with systolic blood pressure over 150 mmHg. (existential)
+20. There exists a migraine patient with BMI over 30. (existential)
+
+Check each statement factual.
+
+Let's verify each:
+
+1. Hypertension ages: 70,43,52. All >=43. Yes.
+
+2. Asthma systolic: 152,152,119,150. All >=119. Yes.
+
+3. Diabetes cholesterol: 191,220,244,210,209. All <=244. Yes.
+
+4. Smokers BMI: 24.0,30.9,25.5,25.0,20.6,22.7,25.2,31.6. All <=31.6. Yes.
+
+5. BMI >30: 30.9,31.6,31.8,30.6. Cholesterol: 170,233,209,210. All >200. Yes.
+
+6. Asthma patients: all smokers. Yes.
+
+7. Migraine patients: ages 35,39. Both <40. Yes.
+
+8. Asthma patient older than 70: 76. Yes.
+
+9. Smokers count 8/15 > 7.5. Yes.
+
+10. Cholesterol >200: all except 170. 14/15 >200. Yes.
+
+11. Hypertension smoker: 70 (yes), 43 (yes). Yes.
+
+12. Diabetes smoker: 28 (yes), 31 (yes). Yes.
+
+13. Hypertension older than 60: 70. Yes.
+
+14. Asthma younger than 35: 31. Yes.
+
+15. Asthma BMI <25: 20.6. Yes.
+
+16. Hypertension BMI >28: 31.6. Yes.
+
+17. Diabetes cholesterol >240: 244. Yes.
+
+18. Asthma cholesterol <180: 170. Yes.
+
+19. Hypertension systolic >150: 153. Yes.
+
+20. Migraine BMI >30: 31.8. Yes.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure exactly 20 statements. Provide as array of strings. No markdown.assistantfinal{"statements":["All patients diagnosed with hypertension are aged 43 or older.","All asthma patients have systolic blood pressure of at least 119 mmHg.","All diabetes patients have cholesterol levels no higher than 244 mg/dL.","All smokers have BMI of 31.6 or less.","All patients with BMI over 30 have cholesterol levels above 200 mg/dL.","All asthma patients are smokers.","There exists a migraine patient younger than 40 years.","There exists an asthma patient older than 70 years.","More than half of the patients are smokers.","Almost all patients have cholesterol levels above 200 mg/dL.","There exists a hypertension patient who smokes.","There exists a diabetes patient who smokes.","There exists a hypertension patient older than 60 years.","There exists an asthma patient younger than 35 years.","There exists an asthma patient with BMI below 25.","There exists a hypertension patient with BMI over 28.","There exists a diabetes patient with cholesterol above 240 mg/dL.","There exists an asthma patient with cholesterol below 180 mg/dL.","There exists a hypertension patient with systolic blood pressure over 150 mmHg.","There exists a migraine patient with BMI over 30."]}

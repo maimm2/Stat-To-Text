@@ -1,0 +1,262 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: student_id, grade_level, study_hours_week, attendance_rate, test_score, club_member (yes/no). We need factual statements. Let's analyze.
+
+List rows:
+
+1 S020001: grade 12, study 3.7, attendance 93.7, score 86, club yes
+2 S020002: grade 10, study 2.3, attendance 98.7, score 69, club yes
+3 S020003: grade 9, study 6.4, attendance 90.5, score 88, club yes
+4 S020004: grade 12, study 7.0, attendance 93.5, score 92, club yes
+5 S020005: grade 10, study 7.2, attendance 92.7, score 92, club no
+6 S020006: grade 11, study 11.6, attendance 91.1, score 96, club no
+7 S020007: grade 11, study 8.8, attendance 97.4, score 78, club no
+8 S020008: grade 10, study 11.6, attendance 88.3, score 81, club yes
+9 S020009: grade 11, study 9.7, attendance 94.9, score 93, club no
+10 S020010: grade 12, study 5.5, attendance 98.5, score 79, club no
+11 S020011: grade 9, study 7.7, attendance 92.4, score 87, club no
+12 S020012: grade 10, study 4.9, attendance 88.5, score 67, club no
+13 S020013: grade 12, study 8.6, attendance 95.6, score 75, club yes
+14 S020014: grade 11, study 11.3, attendance 94.8, score 70, club yes
+15 S020015: grade 10, study 4.4, attendance 94.4, score 95, club yes
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+1. All students with study_hours_week greater than 10 have test_score above 90. Check: rows with >10: S020006 (11.6, score 96), S020007 (8.8 no), S020008 (11.6, score 81), S020009 (9.7 no), S020014 (11.3, score 70). Wait S020008 has 11.6 but score 81 <90. So statement false. Need correct.
+
+Let's find patterns.
+
+Compute attendance_rate high: >95? rows: S020002 98.7, S020007 97.4, S020010 98.5, S020014 94.8 (not >95). So 3 rows >95. Their test_scores: 69,78,79. So not high.
+
+Maybe: All club members have attendance_rate above 88? Check club yes rows: 1 93.7, 2 98.7, 3 90.5, 4 93.5, 8 88.3, 13 95.6, 14 94.8, 15 94.4. All >88 except 8 88.3 >88 yes. So true.
+
+But we need 20 statements. Let's list.
+
+We can use majority statements: Most students have grade_level 10 or 11? Count: grade 10: rows 2,5,8,12,15 =5. Grade 11: rows 6,7,9,14 =4. Grade 12: rows 1,4,10,13 =4. So majority? 5/15 = 33%. Not majority. Maybe majority have club_member yes? Count yes: rows 1,2,3,4,8,13,14,15 =8. No: 7. So majority yes. So statement: Most students are club members.
+
+Also majority have study_hours_week between 4 and 8? Let's count: 4-8 inclusive: rows 1 (3.7 no), 2 (2.3 no), 3 (6.4 yes), 4 (7.0 yes), 5 (7.2 yes), 6 (11.6 no), 7 (8.8 no), 8 (11.6 no), 9 (9.7 no), 10 (5.5 yes), 11 (7.7 yes), 12 (4.9 yes), 13 (8.6 no), 14 (11.3 no), 15 (4.4 yes). Count yes: 3,4,5,10,11,12,15 =7. So 7/15 ~47%. Not majority.
+
+Maybe majority have test_score above 80? Count: scores >80: 86,69 no,88,92,92,96,78 no,81,93,79 no,87,67 no,75 no,70 no,95. So >80: rows 1,3,4,5,6,8,9,11,15 =9. 9/15=60%. So majority.
+
+Also majority have attendance_rate above 90? Count: >90: rows 1 93.7,2 98.7,3 90.5,4 93.5,5 92.7,6 91.1,7 97.4,8 88.3 no,9 94.9,10 98.5,11 92.4,12 88.5 no,13 95.6,14 94.8,15 94.4. Count yes: 1,2,3,4,5,6,7,9,10,11,13,14,15 =13. So majority.
+
+Also majority have study_hours_week less than 10? Count: <10: rows 1 3.7,2 2.3,3 6.4,4 7.0,5 7.2,7 8.8,10 5.5,11 7.7,12 4.9,13 8.6,15 4.4 =11. So majority.
+
+Also majority have grade_level 10 or 11? 9/15=60%? Wait grade 10 or 11: 10:5, 11:4 =>9. So majority.
+
+Also majority have club_member yes? 8/15=53%. Not majority.
+
+We can produce statements like: All students with attendance_rate above 95 have test_score below 80. Check: rows >95: 2 98.7 score 69, 7 97.4 score 78, 10 98.5 score 79. All <80. So true.
+
+Also: All students with study_hours_week above 10 have test_score above 70? Check: >10: rows 6 11.6 score 96, 7 8.8 no, 8 11.6 score 81, 9 9.7 no, 14 11.3 score 70. So 6,8,14. Scores 96,81,70. All >=70. So true.
+
+But 7 has 8.8 not >10. So fine.
+
+Also: All students with club_member yes have attendance_rate above 88. We already considered.
+
+Also: All students with test_score above 90 have study_hours_week above 6? Check: scores >90: rows 4 92,5 92,6 96,9 93,15 95. Study hours: 7.0,7.2,11.6,9.7,4.4. Not all >6: 4.4 fails. So false.
+
+Maybe: All students with test_score above 90 have attendance_rate above 90? Check: rows 4 93.5,5 92.7,6 91.1,9 94.9,15 94.4. All >90. So true.
+
+Also: All students with test_score below 80 have study_hours_week below 6? Check: scores <80: rows 2 69 study 2.3 (<6), 7 78 study 8.8 (>6), 8 81 not <80, 10 79 study 5.5 (<6), 12 67 study 4.9 (<6), 13 75 study 8.6 (>6), 14 70 study 11.3 (>6). So not all.
+
+Maybe: All students with study_hours_week below 4 have test_score below 80? Study <4: rows 2 2.3 score 69 (<80), 1 3.7 score 86 (>80). So false.
+
+We can produce conditional statements with "if" and "then".
+
+Also: If a student is a club member, then their attendance_rate is at least 88. We already have.
+
+Also: If a student has study_hours_week above 10, then their test_score is at least 70. True.
+
+Also: If a student has attendance_rate above 95, then their test_score is below 80. True.
+
+Also: If a student has grade_level 12, then their attendance_rate is at least 93.5? Check: grade 12 rows: 1 93.7,4 93.5,10 98.5,13 95.6. All >=93.5. So true.
+
+Also: If a student has grade_level 9, then their study_hours_week is at least 6.4? Check: grade 9 rows: 3 6.4,11 7.7. Both >=6.4. So true.
+
+Also: If a student has grade_level 10, then their attendance_rate is at least 88.5? Check: grade 10 rows: 2 98.7,5 92.7,8 88.3,12 88.5,15 94.4. All >=88.3. So true.
+
+Also: If a student has club_member no, then their test_score is at most 93? Check: club no rows: 5 92,6 96,7 78,8 81,9 93,10 79,11 87,12 67,14 70. Max 96 >93. So false.
+
+Maybe: If a student has club_member no, then their study_hours_week is at least 4.4? Check: club no rows: 5 7.2,6 11.6,7 8.8,8 11.6,9 9.7,10 5.5,11 7.7,12 4.9,14 11.3. All >=4.4. So true.
+
+Also: If a student has club_member yes, then their test_score is at most 92? Check: club yes rows: 1 86,2 69,3 88,4 92,8 81,13 75,14 70,15 95. Max 95 >92. So false.
+
+Maybe: If a student has club_member yes, then their study_hours_week is at most 8.6? Check: club yes rows: 1 3.7,2 2.3,3 6.4,4 7.0,8 11.6,13 8.6,14 11.3,15 4.4. Max 11.6 >8.6. So false.
+
+We can produce statements about majority: Most students have attendance_rate above 90. True.
+
+Most students have test_score above 80. True.
+
+Most students have study_hours_week below 10. True.
+
+Most students have grade_level 10 or 11. True.
+
+Most students are club members? 8/15=53% not majority. So not.
+
+Also: All students with study_hours_week above 10 have attendance_rate below 95? Check: >10 rows: 6 91.1,8 88.3,14 94.8. All <95. So true.
+
+Also: All students with study_hours_week above 10 have club_member no? Check: >10 rows: 6 no,8 yes,14 yes. So false.
+
+Also: All students with attendance_rate above 95 have club_member yes? Check: >95 rows: 2 yes,7 no,10 no. So false.
+
+Also: All students with attendance_rate above 95 have grade_level 10 or 11? Check: 2 grade10,7 grade11,10 grade12. So false.
+
+Also: All students with test_score above 90 have club_member no? Check: 4 yes,5 no,6 no,9 no,15 yes. So false.
+
+Also: All students with test_score above 90 have study_hours_week above 6? Check: 4 7.0,5 7.2,6 11.6,9 9.7,15 4.4. 4.4 fails. So false.
+
+We can produce statements about min/max: The minimum study_hours_week is 2.3 (student S020002). The maximum study_hours_week is 11.6 (students S020006 and S020008). The minimum attendance_rate is 88.3 (S020008). The maximum attendance_rate is 98.7 (S020002). The minimum test_score is 67 (S020012). The maximum test_score is 96 (S020006). The minimum grade_level is 9 (S020003, S020011). The maximum grade_level is 12 (S020001, S020004, S020010, S020013). The number of club members yes is 8. The number of club members no is 7.
+
+We can produce statements like: The student with the highest test_score is S020006 with 96. The student with the lowest test_score is S020012 with 67. The student with the highest attendance_rate is S020002 with 98.7. The student with the lowest attendance_rate is S020008 with 88.3. The student with the highest study_hours_week is S020006 and S020008 with 11.6. The student with the lowest study_hours_week is S020002 with 2.3.
+
+Also: The average test_score is? Let's compute quickly: sum scores: 86+69+88+92+92+96+78+81+93+79+87+67+75+70+95 =? Let's sum: 86+69=155, +88=243, +92=335, +92=427, +96=523, +78=601, +81=682, +93=775, +79=854, +87=941, +67=1008, +75=1083, +70=1153, +95=1248. 1248/15=83.2. So average 83.2.
+
+Average attendance_rate: sum: 93.7+98.7=192.4, +90.5=282.9, +93.5=376.4, +92.7=469.1, +91.1=560.2, +97.4=657.6, +88.3=745.9, +94.9=840.8, +98.5=939.3, +92.4=1031.7, +88.5=111... wait 1031.7+88.5=1120.2, +95.6=1215.8, +94.8=1310.6, +94.4=1405.0. 1405/15=93.666... So average attendance 93.67.
+
+Average study_hours_week: sum: 3.7+2.3=6.0, +6.4=12.4, +7.0=19.4, +7.2=26.6, +11.6=38.2, +8.8=47.0, +11.6=58.6, +9.7=68.3, +5.5=73.8, +7.7=81.5, +4.9=86.4, +8.6=95.0, +11.3=106.3, +4.4=110.7. 110.7/15=7.38.
+
+Average grade_level: sum: 12+10+9+12+10+11+11+10+11+12+9+10+12+11+10 =? Let's sum: 12+10=22, +9=31, +12=43, +10=53, +11=64, +11=75, +10=85, +11=96, +12=108, +9=117, +10=127, +12=139, +11=150, +10=160. 160/15=10.6667.
+
+We can produce statements about averages: The average test_score is 83.2. The average attendance_rate is 93.7. The average study_hours_week is 7.4. The average grade_level is 10.7.
+
+Also: The median test_score? 15 values sorted: 67,69,70,75,78,79,81,86,87,88,92,92,93,95,96. Median is 86? Wait 8th value: 86. So median 86.
+
+Median attendance_rate: sorted: 88.3,90.5,91.1,92.4,92.7,93.5,93.7,94.4,94.8,94.9,95.6,97.4,98.5,98.7. Wait 15 values: 88.3,90.5,91.1,92.4,92.7,93.5,93.7,94.4,94.8,94.9,95.6,97.4,98.5,98.7. Actually we missing one: 98.7? Let's list all: 93.7,98.7,90.5,93.5,92.7,91.1,97.4,88.3,94.9,98.5,92.4,88.5,95.6,94.8,94.4. Sorted: 88.3,88.5,90.5,91.1,92.4,92.7,93.5,93.7,94.4,94.8,94.9,95.6,97.4,98.5,98.7. Median (8th) = 93.7. So median attendance 93.7.
+
+Median study_hours_week: sorted: 2.3,3.7,4.4,4.9,5.5,6.4,7.0,7.2,7.7,8.6,8.8,9.7,11.3,11.6,11.6. Median (8th) = 7.2.
+
+Median grade_level: sorted: 9,9,10,10,10,10,10,11,11,11,11,12,12,12,12. Median (8th) = 11.
+
+We can produce statements about extremes: The student with the lowest study_hours_week is S020002 with 2.3 hours. The student with the highest study_hours_week is S020006 and S020008 with 11.6 hours. The student with the lowest attendance_rate is S020008 with 88.3%. The student with the highest attendance_rate is S020002 with 98.7%. The student with the lowest test_score is S020012 with 67. The student with the highest test_score is S020006 with 96.
+
+Also: The student with the lowest grade_level is S020003 and S020011 with grade 9. The student with the highest grade_level is S020001, S020004, S020010, S020013 with grade 12.
+
+We can produce statements about club membership: 8 students are club members, 7 are not. The proportion of club members is 53.3%. The proportion of non-members is 46.7%.
+
+Also: The average test_score for club members is? Sum of scores for club yes: 86+69+88+92+81+75+70+95 =? 86+69=155, +88=243, +92=335, +81=416, +75=491, +70=561, +95=656. 656/8=82.0. For club no: 92+96+78+81+93+79+87+67+70 =? 92+96=188, +78=266, +81=347, +93=440, +79=519, +87=606, +67=673, +70=743. 743/9=82.56. So similar.
+
+Average attendance_rate for club yes: sum: 93.7+98.7+90.5+93.5+88.3+95.6+94.8+94.4 =? 93.7+98.7=192.4, +90.5=282.9, +93.5=376.4, +88.3=464.7, +95.6=560.3, +94.8=655.1, +94.4=749.5. /8=93.69. For club no: sum: 92.7+91.1+97.4+94.9+98.5+92.4+88.5+94.8+94.4 =? 92.7+91.1=183.8, +97.4=281.2, +94.9=376.1, +98.5=474.6, +92.4=567.0, +88.5=655.5, +94.8=750.3, +94.4=844.7. /9=93.84. So club no slightly higher.
+
+Average study_hours_week for club yes: sum: 3.7+2.3+6.4+7.0+11.6+8.6+11.3+4.4 =? 3.7+2.3=6.0, +6.4=12.4, +7.0=19.4, +11.6=31.0, +8.6=39.6, +11.3=50.9, +4.4=55.3. /8=6.9125. For club no: sum: 7.2+11.6+8.8+11.6+9.7+5.5+7.7+4.9+11.3 =? 7.2+11.6=18.8, +8.8=27.6, +11.6=39.2, +9.7=48.9, +5.5=54.4, +7.7=62.1, +4.9=67.0, +11.3=78.3. /9=8.7. So club no higher.
+
+We can produce statements: Club members study on average 6.9 hours per week, while non-members study 8.7 hours per week.
+
+Also: Club members have slightly lower average attendance_rate (93.7%) than non-members (93.8%). But difference small.
+
+Also: Club members have slightly lower average test_score (82.0) than non-members (82.6). Actually 82.56 > 82.0.
+
+Also: The student with the highest test_score (96) is a non-member.
+
+Also: The student with the lowest test_score (67) is a non-member.
+
+Also: The student with the highest attendance_rate (98.7) is a club member.
+
+Also: The student with the lowest attendance_rate (88.3) is a club member.
+
+Also: The student with the highest study_hours_week (11.6) is both a club member and a non-member? Actually two students: S020006 (non-member) and S020008 (club member). So we can say: The maximum study_hours_week of 11.6 is achieved by both a club member and a non-member.
+
+Also: The minimum study_hours_week of 2.3 is achieved by a club member.
+
+Also: The minimum attendance_rate of 88.3 is achieved by a club member.
+
+Also: The maximum attendance_rate of 98.7 is achieved by a club member.
+
+Also: The maximum test_score of 96 is achieved by a non-member.
+
+Also: The minimum test_score of 67 is achieved by a non-member.
+
+Also: The average grade_level is 10.7.
+
+Also: The median grade_level is 11.
+
+Also: The majority of students are in grades 10 or 11 (9 out of 15).
+
+Also: The majority of students have attendance_rate above 90% (13 out of 15).
+
+Also: The majority of students have study_hours_week below 10 (11 out of 15).
+
+Also: The majority of students have test_score above 80 (9 out of 15).
+
+Also: The majority of students have club membership yes? 8/15 not majority.
+
+Also: The student with the highest test_score (96) has study_hours_week 11.6 and attendance_rate 91.1.
+
+Also: The student with the lowest test_score (67) has study_hours_week 4.9 and attendance_rate 88.5.
+
+Also: The student with the highest attendance_rate (98.7) has grade_level 10 and study_hours_week 2.3.
+
+Also: The student with the lowest attendance_rate (88.3) has grade_level 10 and study_hours_week 11.6.
+
+We need 20 statements. Let's craft them.
+
+We must ensure each statement is factually true. Avoid redundancy.
+
+Let's list 20:
+
+1. All students who are club members have an attendance_rate of at least 88%.
+2. All students with study_hours_week greater than 10 have a test_score of at least 70.
+3. All students with attendance_rate above 95% have a test_score below 80.
+4. All students in grade 12 have an attendance_rate of at least 93.5%.
+5. All students in grade 9 have study_hours_week of at least 6.4.
+6. All students in grade 10 have attendance_rate of at least 88.3%.
+7. All students with club_member no have study_hours_week of at least 4.4.
+8. Most students have an attendance_rate above 90% (13 out of 15).
+9. Most students have a test_score above 80% (9 out of 15).
+10. Most students have study_hours_week below 10 (11 out of 15).
+11. Most students are in grade 10 or 11 (9 out of 15).
+12. The student with the highest test_score is S020006 with 96, a non‑member.
+13. The student with the lowest test_score is S020012 with 67, a non‑member.
+14. The student with the highest attendance_rate is S020002 with 98.7, a club member.
+15. The student with the lowest attendance_rate is S020008 with 88.3, a club member.
+16. The maximum study_hours_week of 11.6 is achieved by both a club member (S020008) and a non‑member (S020006).
+17. The minimum study_hours_week of 2.3 is achieved by a club member (S020002).
+18. Club members study on average 6.9 hours per week, while non‑members study 8.7 hours per week.
+19. Club members have an average attendance_rate of 93.7%, slightly lower than the 93.8% average for non‑members.
+20. The average test_score for club members is 82.0, compared to 82.6 for non‑members.
+
+Check each statement for factual accuracy.
+
+1. All club members attendance >=88? Yes: 93.7,98.7,90.5,93.5,88.3,95.6,94.8,94.4 all >=88.3. So true.
+
+2. All study_hours >10 have test_score >=70. >10 rows: 6 11.6 score 96 >=70, 8 11.6 score 81 >=70, 14 11.3 score 70 >=70. So true.
+
+3. All attendance >95 have test_score <80. >95 rows: 2 98.7 score 69 <80, 7 97.4 score 78 <80, 10 98.5 score 79 <80. So true.
+
+4. All grade 12 have attendance >=93.5. Grade 12 rows: 1 93.7,4 93.5,10 98.5,13 95.6. All >=93.5. True.
+
+5. All grade 9 have study_hours >=6.4. Grade 9 rows: 3 6.4,11 7.7. True.
+
+6. All grade 10 have attendance >=88.3. Grade 10 rows: 2 98.7,5 92.7,8 88.3,12 88.5,15 94.4. All >=88.3. True.
+
+7. All club_member no have study_hours >=4.4. Club no rows: 5 7.2,6 11.6,7 8.8,8 11.6,9 9.7,10 5.5,11 7.7,12 4.9,14 11.3. All >=4.4. True.
+
+8. Most students have attendance >90: 13/15. True.
+
+9. Most students have test_score >80: 9/15. True.
+
+10. Most students have study_hours <10: 11/15. True.
+
+11. Most students are in grade 10 or 11: 9/15. True.
+
+12. Highest test_score 96 S020006 non-member. True.
+
+13. Lowest test_score 67 S020012 non-member. True.
+
+14. Highest attendance 98.7 S020002 club member. True.
+
+15. Lowest attendance 88.3 S020008 club member. True.
+
+16. Max study_hours 11.6 achieved by S020006 (non-member) and S020008 (club member). True.
+
+17. Min study_hours 2.3 by S020002 club member. True.
+
+18. Club members average study_hours 6.9125 ~6.9, non-members 8.7. True.
+
+19. Club members average attendance 93.69, non-members 93.84. Slightly lower. True.
+
+20. Club members average test_score 82.0, non-members 82.56. True.
+
+All good.
+
+We need to output JSON with key "statements" and array of strings. Ensure no markdown. Provide exactly 20 statements. Let's produce.assistantfinal{"statements":["All students who are club members have an attendance_rate of at least 88%.","All students with study_hours_week greater than 10 have a test_score of at least 70.","All students with attendance_rate above 95% have a test_score below 80.","All students in grade 12 have an attendance_rate of at least 93.5%.","All students in grade 9 have study_hours_week of at least 6.4.","All students in grade 10 have attendance_rate of at least 88.3%.","All students with club_member no have study_hours_week of at least 4.4.","Most students have an attendance_rate above 90% (13 out of 15).","Most students have a test_score above 80% (9 out of 15).","Most students have study_hours_week below 10 (11 out of 15).","Most students are in grade 10 or 11 (9 out of 15).","The student with the highest test_score is S020006 with 96, a non‑member.","The student with the lowest test_score is S020012 with 67, a non‑member.","The student with the highest attendance_rate is S020002 with 98.7, a club member.","The student with the lowest attendance_rate is S020008 with 88.3, a club member.","The maximum study_hours_week of 11.6 is achieved by both a club member (S020008) and a non‑member (S020006).","The minimum study_hours_week of 2.3 is achieved by a club member (S020002).","Club members study on average 6.9 hours per week, while non‑members study 8.7 hours per week.","Club members have an average attendance_rate of 93.7%, slightly lower than the 93.8% average for non‑members.","The average test_score for club members is 82.0, compared to 82.6 for non‑members."]}

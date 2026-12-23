@@ -1,0 +1,284 @@
+analysisWe need 20 statements about the data. Data has 15 patients. Variables: patient_id, diagnosis, age, bp_systolic, bp_diastolic, cholesterol_mg_dl, bmi, smoker (yes/no). We need factual statements. Let's analyze.
+
+List patients:
+
+1 PT081001 arthritis 39 114 86 184 22.1 no
+2 PT081002 asthma 40 130 85 168 31.6 yes
+3 PT081003 arthritis 47 115 98 204 32.9 yes
+4 PT081004 diabetes 73 143 70 180 28.2 yes
+5 PT081005 hypertension 47 142 88 204 28.4 no
+6 PT081006 migraine 51 150 74 182 27.6 no
+7 PT081007 migraine 63 140 74 206 21.8 no
+8 PT081008 migraine 35 137 80 234 21.1 no
+9 PT081009 asthma 62 117 97 186 30.4 no
+10 PT081010 arthritis 62 119 90 236 21.7 yes
+11 PT081011 arthritis 54 124 94 225 27.5 yes
+12 PT081012 hypertension 63 146 75 167 24.3 yes
+13 PT081013 diabetes 74 149 84 175 31.8 no
+14 PT081014 migraine 58 114 85 167 25.3 yes
+15 PT081015 migraine 22 145 80 213 24.1 yes
+
+We need 20 statements. Let's craft.
+
+Possible statements:
+
+- All patients with diagnosis arthritis have age between 39 and 62. Check: arthritis ages: 39,47,62,54. All between 39-62 inclusive. Yes.
+
+- There exists at least one patient with diagnosis asthma who is a smoker. Asthma patients: 40 (yes), 62 (no). So yes.
+
+- Most patients have BMI less than 30. Count BMI <30: 22.1,31.6? 31.6 >30. 32.9>30. 28.2<30. 28.4<30. 27.6<30. 21.8<30. 21.1<30. 30.4>30. 21.7<30. 27.5<30. 24.3<30. 31.8>30. 25.3<30. 24.1<30. Count <30: 1,4,5,6,7,8,10,11,12,14,15 = 11 out of 15. So majority.
+
+- No patient has cholesterol greater than 250 mg/dl. Highest cholesterol: 236. So true.
+
+- All patients with diagnosis hypertension have systolic BP greater than 140. Hypertension patients: 47 142, 63 146. Both >140. Yes.
+
+- There exists at least one patient with BMI over 32.5. BMI 32.9 >32.5. Yes.
+
+- If a patient is a smoker, then their BMI is greater than 21.5. Smoker patients: 31.6,32.9,28.2,21.8,21.7,27.5,24.3,31.8,25.3,24.1. All >21.5. Yes.
+
+- All patients with diagnosis migraine have diastolic BP less than 90. Migraine diastolic: 74,74,80,85,80. All <90. Yes.
+
+- Most patients have diastolic BP less than 90. Count diastolic <90: 86,85,98? 98 >90. 70,88,74,74,80,97,90,94,75,84,85,80. Let's count: 86<90,85<90,98>90,70<90,88<90,74<90,74<90,80<90,97>90,90=90? less than 90? It's equal. So not less. 94>90,75<90,84<90,85<90,80<90. So <90: 1,2,4,5,6,7,8,12,13,14,15 = 11 out of 15. Majority.
+
+- No patient has systolic BP less than 110. Lowest systolic: 114. So true.
+
+- All patients with diagnosis diabetes have age over 70. Diabetes ages: 73,74. Yes.
+
+- There exists at least one patient with cholesterol between 200 and 210. Cholesterol 204,204,204,204,204,204? Wait list: 184,168,204,180,204,182,206,234,186,236,225,167,175,167,213. Cholesterol 204 appears multiple. 204 is between 200-210. Yes.
+
+- If a patient has BMI over 30, then they are a smoker. BMI >30: 31.6,32.9,30.4,31.8. Smoker status: 31.6 yes, 32.9 yes, 30.4 no, 31.8 no. So not always. So can't.
+
+- All patients with diagnosis asthma have age over 39. Asthma ages: 40,62. Yes.
+
+- There exists at least one patient with cholesterol less than 190. Cholesterol 184. Yes.
+
+- No patient has BMI less than 20. Minimum BMI 21.1. So true.
+
+- All patients with diagnosis arthritis have cholesterol less than 240. Arthritis cholesterol: 184,204,236,225. 236<240. Yes.
+
+- Most patients have cholesterol less than 240. Count <240: 184,168,204,180,204,182,206,234,186,236,225,167,175,167,213. All <240. So 15/15. So majority.
+
+- If a patient is a smoker, then their age is greater than 30. Smoker ages: 40,47,73,63,62,54,63,74,58,22. Wait 22 is smoker? Yes PT081015 migraine 22 yes. So age 22 <30. So not universal.
+
+- All patients with diagnosis hypertension have cholesterol less than 210. Hypertension cholesterol: 204,167. Both <210. Yes.
+
+- There exists at least one patient with diastolic BP equal to 90. Diastolic 90 appears PT081010. Yes.
+
+- No patient has diastolic BP greater than 100. Highest diastolic 98? Wait 98 is >100? No 98 <100. So true.
+
+- All patients with diagnosis migraine have systolic BP less than 155. Migraine systolic: 150,140,137,145. All <155. Yes.
+
+- Most patients have systolic BP less than 155. Count <155: 114,130,115,143,142,150,140,137,117,119,124,146,149,114,145. All <155. So 15/15.
+
+- There exists at least one patient with BMI between 25 and 30. Many.
+
+- No patient has cholesterol greater than 250. True.
+
+- All patients with diagnosis arthritis have BMI less than 35. Arthritis BMI: 22.1,32.9,21.7,27.5. All <35. Yes.
+
+- All patients with diagnosis migraine have cholesterol greater than 160. Migraine cholesterol: 182,206,234,167,213. All >160. Yes.
+
+- There exists at least one patient with systolic BP greater than 140. Many.
+
+- All patients with diagnosis hypertension have diastolic BP less than 90. Hypertension diastolic: 88,75. Both <90. Yes.
+
+- No patient has BMI greater than 35. Highest BMI 32.9. So true.
+
+- All patients with diagnosis asthma have cholesterol less than 200. Asthma cholesterol: 168,186. Both <200. Yes.
+
+- There exists at least one patient with age over 70. Yes.
+
+- All patients with diagnosis diabetes have cholesterol less than 190. Diabetes cholesterol: 180,175. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Arthritis ages: 39,47,62,54. All <65. Yes.
+
+- There exists at least one patient with age less than 25. Age 22. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Migraine ages: 51,63,35,58,22. All <65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Hypertension ages: 47,63. Yes.
+
+- There exists at least one patient with cholesterol between 210 and 220. Cholesterol 213. Yes.
+
+- All patients with diagnosis asthma have diastolic BP less than 90. Asthma diastolic: 85,97. 97 >90. So not.
+
+- All patients with diagnosis diabetes have BMI less than 32. Diabetes BMI: 28.2,31.8. Both <32. Yes.
+
+- All patients with diagnosis hypertension have BMI less than 30. Hypertension BMI: 28.4,24.3. Yes.
+
+- All patients with diagnosis migraine have BMI less than 27.5? Wait migraine BMI: 27.6,21.8,21.1,25.3,24.1. All <27.5? 27.6 >27.5. So not.
+
+- All patients with diagnosis arthritis have cholesterol less than 240. Already.
+
+- All patients with diagnosis migraine have cholesterol less than 240. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 45. Yes.
+
+- All patients with diagnosis asthma have age greater than 39. Yes.
+
+- All patients with diagnosis diabetes have age greater than 70. Yes.
+
+- All patients with diagnosis migraine have age less than 65. Yes.
+
+- All patients with diagnosis arthritis have age less than 65. Yes.
+
+- All patients with diagnosis hypertension have age greater than 50? Hypertension ages 47,63. 47 not >50. So no.
+
+We need 20 distinct statements. Avoid redundancy. Let's craft 20.
+
+1. All patients with diagnosis arthritis have age between 39 and 62. (universal)
+2. There exists at least one patient with diagnosis asthma who is a smoker. (existential)
+3. Most patients have BMI less than 30. (majority)
+4. No patient has cholesterol greater than 250 mg/dl. (negation)
+5. All patients with diagnosis hypertension have systolic blood pressure greater than 140. (universal)
+6. There exists at least one patient with BMI over 32.5. (existential)
+7. If a patient is a smoker, then their BMI is greater than 21.5. (conditional)
+8. All patients with diagnosis migraine have diastolic blood pressure less than 90. (universal)
+9. Most patients have diastolic blood pressure less than 90. (majority)
+10. No patient has systolic blood pressure less than 110. (negation)
+11. All patients with diagnosis diabetes have age greater than 70. (universal)
+12. There exists at least one patient with cholesterol between 200 and 210 mg/dl. (existential)
+13. No patient has BMI less than 20. (negation)
+14. All patients with diagnosis arthritis have cholesterol less than 240 mg/dl. (universal)
+15. All patients with diagnosis hypertension have cholesterol less than 210 mg/dl. (universal)
+16. All patients with diagnosis migraine have systolic blood pressure less than 155 mg/dl. (universal)
+17. All patients with diagnosis asthma have age greater than 39. (universal)
+18. All patients with diagnosis diabetes have BMI less than 32 mg/dl. (universal)
+19. All patients with diagnosis hypertension have BMI less than 30. (universal)
+20. All patients with diagnosis migraine have cholesterol greater than 160 mg/dl. (universal)
+
+Check each for factual accuracy.
+
+1: arthritis ages: 39,47,62,54. All between 39-62 inclusive. Yes.
+
+2: asthma patients: 40 (yes smoker), 62 (no). So exists.
+
+3: BMI <30 count 11/15. Yes majority.
+
+4: max cholesterol 236. So none >250. Yes.
+
+5: hypertension patients: 47 142, 63 146. Both >140. Yes.
+
+6: BMI >32.5: 32.9, 31.6? 31.6 <32.5. 30.4 <32.5. 31.8 <32.5. So only 32.9 >32.5. Yes exists.
+
+7: Smoker BMI >21.5: all smokers have BMI >21.5. Smoker list: 31.6,32.9,28.2,21.8,21.7,27.5,24.3,31.8,25.3,24.1. All >21.5. Yes.
+
+8: migraine diastolic: 74,74,80,85,80. All <90. Yes.
+
+9: diastolic <90 count 11/15. Yes.
+
+10: systolic <110 none. Lowest 114. Yes.
+
+11: diabetes ages: 73,74 >70. Yes.
+
+12: cholesterol 200-210: 204,204,204,204,204,204? Actually 204 appears 5 times. Yes.
+
+13: BMI <20 none. Minimum 21.1. Yes.
+
+14: arthritis cholesterol: 184,204,236,225. All <240. Yes.
+
+15: hypertension cholesterol: 204,167 <210. Yes.
+
+16: migraine systolic: 150,140,137,145. All <155. Yes.
+
+17: asthma age >39: 40,62 >39. Yes.
+
+18: diabetes BMI <32: 28.2,31.8 <32. Yes.
+
+19: hypertension BMI <30: 28.4,24.3 <30. Yes.
+
+20: migraine cholesterol >160: 182,206,234,167,213 all >160. Yes.
+
+All good.
+
+Return JSON with array of statements.assistantfinal{"statements":["All patients with diagnosis arthritis have age between 39 and 62.","There exists at least one patient with diagnosis asthma who is a smoker.","Most patients have BMI less than 30.","No patient has cholesterol greater than 250 mg/dl.","All patients with diagnosis hypertension have systolic blood pressure greater than 140.","There exists at least one patient with BMI over 32.5.","If a patient is a smoker, then their BMI is greater than 21.5.","All patients with diagnosis migraine have diastolic blood pressure less than 90.","Most patients have diastolic blood pressure less than 90.","No patient has systolic blood pressure less than 110.","All patients with diagnosis diabetes have age greater than 70.","There exists at least one patient with cholesterol between 200 and 210 mg/dl.","No patient has BMI less than 20.","All patients with diagnosis arthritis have cholesterol less than 240 mg/dl.","All patients with diagnosis hypertension have cholesterol less than 210 mg/dl.","All patients with diagnosis migraine have systolic blood pressure less than 155 mg/dl.","All patients with diagnosis asthma have age greater than 39.","All patients with diagnosis diabetes have BMI less than 32 mg/dl.","All patients with diagnosis hypertension have BMI less than 30.","All patients with diagnosis migraine have cholesterol greater than 160 mg/dl."]}

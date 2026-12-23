@@ -1,0 +1,18 @@
+
+Statement 1: TRUE
+  - 1. All employees in the marketing department have a monthly salary less than or equal to $9.2k.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_89.py", line 533, in <module>
+    main("./GPT-3-Tables/table_89.csv")
+  File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_89.py", line 527, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/./LLAMA-70B/c.checking_statements/python_code_table_89.py", line 45, in stmt_2
+    truth = bool(local[mask & (local["performance_rating"] == 4.8)].any())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/.venv/lib/python3.12/site-packages/pandas/core/generic.py", line 1513, in __bool__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().

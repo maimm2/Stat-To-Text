@@ -1,0 +1,20 @@
+1. All stores in the table have a customer satisfaction rating of 3.6 or higher.
+2. There exists at least one store in the south region with a customer satisfaction rating of 4.5.
+3. For all stores with a staff count of 13 or more, the average basket size is 54.0 or higher.
+4. Most stores in the table have a monthly sales figure of 133.2 or higher.
+5. No store in the table has a customer satisfaction rating of 3.0 or lower.
+6. If a store is located in the north region, then its average basket size is 50.9 or higher.
+7. All stores with a staff count of 10 or less have a customer satisfaction rating of 4.0 or higher.
+8. There exists at least one store in the west region with a customer satisfaction rating of 4.3.
+9. For all stores with a monthly sales figure of 160.4 or higher, the staff count is 24 or higher.
+10. Most stores in the table have a customer satisfaction rating of 4.0 or higher.
+11. If a store is located in the east region, then its customer satisfaction rating is 4.0 or higher.
+12. Every store with a staff count of 14 or more has a customer satisfaction rating of 4.0.
+13. For all stores with a customer satisfaction rating of 4.5, the region is either north or south.
+14. There exists at least one store in the south region with a staff count of 26 or higher.
+15. If a store has a customer satisfaction rating of 4.3, then its region is either west or south.
+16. All stores with a monthly sales figure of 122.4 or higher have a staff count of 14 or higher.
+17. Most stores in the table have a staff count of 13 or higher.
+18. No store in the table has a customer satisfaction rating of 4.8 or higher.
+19. If a store is located in the west region, then its average basket size is 49.2 or higher.
+20. For all stores with a customer satisfaction rating of 4.0, the region is either north or west.

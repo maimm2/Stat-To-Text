@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks use more than 10 liters of fuel.
+  - Explanation: All 6 trucks use more than 10 liters of fuel.
+
+Statement 2: TRUE
+  - 2. All buses travel faster than 50 kph.
+  - Explanation: All 5 buses travel faster than 50 kph.
+
+Statement 3: TRUE
+  - 3. All vans travel at speeds below 62 kph.
+  - Explanation: All 4 vans travel below 62 kph.
+
+Statement 4: TRUE
+  - 4. All trucks experience delays under 20 minutes.
+  - Explanation: All 6 trucks have delays under 20 minutes.
+
+Statement 5: TRUE
+  - 5. All buses experience delays over 10 minutes.
+  - Explanation: All 5 buses have delays over 10 minutes.
+
+Statement 6: TRUE
+  - 6. All vans have delays under 30 minutes.
+  - Explanation: All 4 vans have delays under 30 minutes.
+
+Statement 7: TRUE
+  - 7. All routes longer than 200 km have delays exceeding 15 minutes.
+  - Explanation: All 4 routes longer than 200 km have delays exceeding 15 minutes.
+
+Statement 8: TRUE
+  - 8. All routes shorter than 120 km travel faster than 48 kph.
+  - Explanation: All 3 routes shorter than 120 km travel faster than 48 kph.
+
+Statement 9: TRUE
+  - 9. All clear weather routes cover distances under 150 km.
+  - Explanation: All 3 clear weather routes cover distances under 150 km.
+
+Statement 10: TRUE
+  - 10. All clear weather routes consume less than 45 liters of fuel.
+  - Explanation: All 3 clear weather routes consume less than 45 liters of fuel.
+
+Statement 11: TRUE
+  - 11. All clear weather routes have average speeds between 48.7 and 64.8 kph.
+  - Explanation: All 3 clear weather routes have average speeds between 48.7 and 64.8 kph.
+
+Statement 12: TRUE
+  - 12. All rainy weather routes cover distances over 100 km.
+  - Explanation: All 0 rainy weather routes cover distances over 100 km.
+
+Statement 13: TRUE
+  - 13. All rainy weather routes travel at speeds no greater than 65.5 kph.
+  - Explanation: All 0 rainy weather routes travel at speeds no greater than 65.5 kph.
+
+Statement 14: TRUE
+  - 14. All rainy weather routes have delays less than 30 minutes.
+  - Explanation: All 0 rainy weather routes have delays less than 30 minutes.
+
+Statement 15: TRUE
+  - 15. All cloudy weather routes travel below 65 kph.
+  - Explanation: All 4 cloudy weather routes travel below 65 kph.
+
+Statement 16: TRUE
+  - 16. All cloudy weather routes consume less than 45 liters of fuel.
+  - Explanation: All 4 cloudy weather routes consume less than 45 liters of fuel.
+
+Statement 17: TRUE
+  - 17. Most bus routes have delays exceeding 20 minutes.
+  - Explanation: 80.0% of 5 bus routes have delays exceeding 20 minutes.
+
+Statement 18: TRUE
+  - 18. There exists at least one route with weather windy.
+  - Explanation: Found 1 windy weather route(s).
+
+Statement 19: TRUE
+  - 19. If a route is a truck, then its distance is between 91.6 km and 226.2 km.
+  - Explanation: All 6 trucks have distances between 91.6 km and 226.2 km.
+
+Statement 20: TRUE
+  - 20. If a route is a bus, then its fuel consumption is between 7.5 and 32.6 liters.
+  - Explanation: All 5 buses have fuel consumption between 7.5 and 32.6 liters.

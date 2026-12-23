@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All Denver hotels have occupancy rates below 78%.
+  - Explanation: All 0 Denver hotels satisfy the condition.
+
+Statement 2: TRUE
+  - 2. All Denver hotels have staff counts above 35.
+  - Explanation: All 0 Denver hotels satisfy the condition.
+
+Statement 3: TRUE
+  - 3. All Denver hotels have cancellation rates below 10%.
+  - Explanation: All 0 Denver hotels satisfy the condition.
+
+Statement 4: TRUE
+  - 4. All Denver hotels have average nightly rates above $170.00.
+  - Explanation: All 0 Denver hotels satisfy the condition.
+
+Statement 5: TRUE
+  - 5. All Denver hotels have bookings months above 700.
+  - Explanation: All 0 Denver hotels satisfy the condition.
+
+Statement 6: TRUE
+  - 6. All Phoenix hotels have average nightly rates above $140.00.
+  - Explanation: All 0 Phoenix hotels satisfy the condition.
+
+Statement 7: TRUE
+  - 7. All star 5 hotels have average nightly rates above $170.00.
+  - Explanation: All 3 star 5 hotels satisfy the condition.
+
+Statement 8: TRUE
+  - 8. All star 3 hotels have cancellation rates below 15%.
+  - Explanation: All 6 star 3 hotels satisfy the condition.
+
+Statement 9: FALSE
+  - 9. All star 4 hotels have occupancy rates above 65%.
+  - Explanation: 1 star 4 hotels violate the condition.
+
+Statement 10: TRUE
+  - 10. All hotels with average nightly rates below $120.00 have occupancy rates above 70%.
+  - Explanation: All 2 hotels with avg nightly rate < $120 satisfy the condition.
+
+Statement 11: TRUE
+  - 11. All hotels with average nightly rates below $120.00 have cancellation rates below 15%.
+  - Explanation: All 2 hotels with avg nightly rate < $120 satisfy the condition.
+
+Statement 12: TRUE
+  - 12. All hotels with average nightly rates above $170.00 have bookings months above 700.
+  - Explanation: All 9 hotels with avg nightly rate > $170 satisfy the condition.
+
+Statement 13: FALSE
+  - 13. All hotels with staff counts above 40 have average nightly rates above $170.00.
+  - Explanation: 2 hotels with staff count > 40 violate the condition.
+
+Statement 14: TRUE
+  - 14. All hotels in Boston have occupancy rates at most 78.3%.
+  - Explanation: All 0 Boston hotels satisfy the condition.
+
+Statement 15: TRUE
+  - 15. All hotels in Chicago have cancellation rates at most 14.1%.
+  - Explanation: All 0 Chicago hotels satisfy the condition.
+
+Statement 16: TRUE
+  - 16. There exists at least one hotel with cancellation rate above 15%.
+  - Explanation: 1 hotel(s) have cancellation rate > 15%.
+
+Statement 17: TRUE
+  - 17. There exists at least one hotel with staff count exactly 46.
+  - Explanation: 1 hotel(s) have staff count exactly 46.
+
+Statement 18: TRUE
+  - 18. Most star 4 hotels have cancellation rates below 12%.
+  - Explanation: 83.3% of star 4 hotels have cancellation rate < 12%.
+
+Statement 19: TRUE
+  - 19. No hotel has occupancy rate above 90%.
+  - Explanation: No hotel has occupancy rate > 90%.
+
+Statement 20: TRUE
+  - 20. If a hotel is in Atlanta, then its star level is at most 4.
+  - Explanation: All 0 Atlanta hotels satisfy the condition.

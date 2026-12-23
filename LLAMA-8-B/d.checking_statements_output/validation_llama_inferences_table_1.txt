@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All individuals in the table have a diagnosis of either asthma, diabetes, arthritis, hypertension, or migraine.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one individual in the table who is a smoker.
+  - Explanation: Found 10 violating rows. Violating rows: [{'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}, {'smoker': 'no'}].
+
+Statement 3: TRUE
+  - 3. For all individuals with a diagnosis of asthma, their age is between 25 and 76 years.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 4: FALSE
+  - 4. Most individuals in the table have a systolic blood pressure greater than 120 mmHg.
+  - Explanation: Found 3 violating rows. Violating rows: [{'bp_systolic': 119}, {'bp_systolic': 112}, {'bp_systolic': 116}].
+
+Statement 5: FALSE
+  - 5. If an individual has a diagnosis of diabetes, then their age is greater than 24 years.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'diabetes', 'age': 24}].
+
+Statement 6: FALSE
+  - 6. All individuals with a BMI greater than 30 have a systolic blood pressure greater than 120 mmHg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bmi': 31.2, 'bp_systolic': 116}].
+
+Statement 7: FALSE
+  - 7. There exists at least one individual in the table who has a cholesterol level greater than 200 mg/dL.
+  - Explanation: Found 7 violating rows. Violating rows: [{'cholesterol_mg_dl': 192}, {'cholesterol_mg_dl': 198}, {'cholesterol_mg_dl': 182}, {'cholesterol_mg_dl': 179}, {'cholesterol_mg_dl': 185}, {'cholesterol_mg_dl': 178}, {'cholesterol_mg_dl': 179}].
+
+Statement 8: TRUE
+  - 8. For all individuals with a diagnosis of arthritis, their age is between 25 and 76 years.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 9: TRUE
+  - 9. No individuals in the table have a BMI less than 20.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 10: FALSE
+  - 10. If an individual has a systolic blood pressure greater than 140 mmHg, then they have a diagnosis of either diabetes or hypertension.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bp_systolic': 143, 'diagnosis': 'arthritis'}].
+
+Statement 11: FALSE
+  - 11. Most individuals in the table have a BMI between 22.5 and 33.8.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bmi': 34.4}].
+
+Statement 12: FALSE
+  - 12. If an individual is a smoker, then their age is greater than 24 years.
+  - Explanation: Found 1 violating rows. Violating rows: [{'smoker': 'yes', 'age': 24}].
+
+Statement 13: TRUE
+  - 13. All individuals with a diagnosis of asthma have a systolic blood pressure greater than 120 mmHg.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 14: FALSE
+  - 14. There exists at least one individual in the table who has a cholesterol level less than 200 mg/dL.
+  - Explanation: Found 8 violating rows. Violating rows: [{'cholesterol_mg_dl': 223}, {'cholesterol_mg_dl': 245}, {'cholesterol_mg_dl': 241}, {'cholesterol_mg_dl': 212}, {'cholesterol_mg_dl': 237}, {'cholesterol_mg_dl': 233}, {'cholesterol_mg_dl': 232}, {'cholesterol_mg_dl': 204}].
+
+Statement 15: TRUE
+  - 15. For all individuals with a BMI between 20 and 30, their age is between 24 and 76 years.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 16: FALSE
+  - 16. If an individual has a diagnosis of hypertension, then their systolic blood pressure is greater than 119 mmHg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'hypertension', 'bp_systolic': 119}].
+
+Statement 17: FALSE
+  - 17. Most individuals in the table have a diagnosis of either arthritis or diabetes.
+  - Explanation: Found 5 violating rows. Violating rows: [{'diagnosis': 'asthma'}, {'diagnosis': 'hypertension'}, {'diagnosis': 'asthma'}, {'diagnosis': 'migraine'}, {'diagnosis': 'migraine'}].
+
+Statement 18: FALSE
+  - 18. If an individual has a systolic blood pressure less than 120 mmHg, then they have a diagnosis of either asthma or migraine.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bp_systolic': 119, 'diagnosis': 'hypertension'}, {'bp_systolic': 112, 'diagnosis': 'arthritis'}].
+
+Statement 19: TRUE
+  - 19. All individuals with a diagnosis of diabetes have a systolic blood pressure greater than 120 mmHg.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 20: FALSE
+  - 20. There exists at least one individual in the table who has a BMI greater than 30.
+  - Explanation: Found 6 violating rows. Violating rows: [{'bmi': 22.5}, {'bmi': 27.6}, {'bmi': 22.7}, {'bmi': 30.0}, {'bmi': 26.9}, {'bmi': 26.1}].

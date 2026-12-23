@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - All forwards have minutes per game greater than 27.
+  - Explanation: All 7 forwards satisfy minutes_per_game > 27.
+
+Statement 2: TRUE
+  - All centers have rebounds per game at least 3.4.
+  - Explanation: All 3 centers have rebounds_per_game >= 3.4.
+
+Statement 3: TRUE
+  - All guards have points per game less than 25.
+  - Explanation: All 5 guards have points_per_game < 25.
+
+Statement 4: TRUE
+  - Most players have rebounds per game greater than 6.
+  - Explanation: 11 out of 15 players (73.3%) have rebounds_per_game > 6.
+
+Statement 5: TRUE
+  - There exists at least one guard with assists per game above 6.
+  - Explanation: At least one guard satisfies assists_per_game > 6.
+
+Statement 6: TRUE
+  - There exists at least one forward with points per game above 23.
+  - Explanation: At least one forward satisfies points_per_game > 23.
+
+Statement 7: TRUE
+  - No center has minutes per game below 24.
+  - Explanation: All 3 centers have minutes_per_game >= 24.
+
+Statement 8: TRUE
+  - If a guard is aged 23, then his points per game are above 22.
+  - Explanation: All 2 guards aged 23 have points_per_game > 22.
+
+Statement 9: TRUE
+  - If a player has rebounds per game above 10, then he is a guard.
+  - Explanation: All players with rebounds_per_game > 10 are guards.
+
+Statement 10: TRUE
+  - All players with minutes per game above 35 have points per game above 17.
+  - Explanation: All 1 players with minutes_per_game > 35 satisfy points_per_game > 17.
+
+Statement 11: TRUE
+  - All players with games played equal to 75 have points per game above 23.
+  - Explanation: All 1 players with games_played == 75 have points_per_game > 23.
+
+Statement 12: TRUE
+  - All players with rebounds per game above 9 are guards.
+  - Explanation: All players with rebounds_per_game > 9 are guards.
+
+Statement 13: TRUE
+  - Most forwards have points per game above 12.
+  - Explanation: 6 out of 7 forwards (85.7%) have points_per_game > 12.
+
+Statement 14: TRUE
+  - Most guards have assists per game below 5.
+  - Explanation: 3 out of 5 guards (60.0%) have assists_per_game < 5.
+
+Statement 15: TRUE
+  - There exists at least one center with points per game above 20.
+  - Explanation: At least one center satisfies points_per_game > 20.
+
+Statement 16: TRUE
+  - There exists at least one forward with rebounds per game above 8.
+  - Explanation: At least one forward satisfies rebounds_per_game > 8.
+
+Statement 17: TRUE
+  - No guard has minutes per game below 26.
+  - Explanation: All 5 guards have minutes_per_game >= 26.
+
+Statement 18: TRUE
+  - No player is older than 34.
+  - Explanation: All 15 players are aged 34 or younger.
+
+Statement 19: TRUE
+  - If a center is aged under 28, then his assists per game are at least 4.8.
+  - Explanation: All 2 centers under 28 have assists_per_game >= 4.8.
+
+Statement 20: TRUE
+  - Most players have minutes per game above 30.
+  - Explanation: 9 out of 15 players (60.0%) have minutes_per_game > 30.

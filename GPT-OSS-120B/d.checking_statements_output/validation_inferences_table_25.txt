@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels located in Austin have a cancellation rate of at least 11%.
+  - Explanation: All 0 Austin hotels satisfy the condition.
+
+Statement 2: TRUE
+  - 2. All hotels with an average nightly rate below 130 have a star level of 5.
+  - Explanation: All 2 cheap hotels have 5 stars.
+
+Statement 3: FALSE
+  - 3. There exists at least one hotel in Miami with a cancellation rate below 10%.
+  - Explanation: No Miami hotel has cancellation rate below 10%.
+
+Statement 4: TRUE
+  - 4. There exists a 3-star hotel with an occupancy rate above 80%.
+  - Explanation: Found 1 hotel(s) (hotel_id(s): HT025015).
+
+Statement 5: TRUE
+  - 5. Most hotels have an average nightly rate above 150.
+  - Explanation: 11 out of 15 hotels (73.3%) have avg nightly rate >150.
+
+Statement 6: TRUE
+  - 6. No hotel in Portland has a star level below 5.
+  - Explanation: All 0 Portland hotels have star level >=5.
+
+Statement 7: TRUE
+  - 7. If a hotel has a cancellation rate of 8.7%, then its average nightly rate is either 222.0 or 145.1.
+  - Explanation: All 2 hotels with 8.7% cancellation have allowed rates.
+
+Statement 8: TRUE
+  - 8. If a hotel is in Chicago, then its star level is 5.
+  - Explanation: All 0 Chicago hotels have 5 stars.
+
+Statement 9: TRUE
+  - 9. If a hotel has an average nightly rate above 210, then its star level is either 3 or 4.
+  - Explanation: All 2 expensive hotels have star level 3 or 4.
+
+Statement 10: TRUE
+  - 10. There exists a hotel with exactly 34 staff members and a star level of 5.
+  - Explanation: Found 2 hotel(s) (hotel_id(s): HT025005, HT025011).
+
+Statement 11: FALSE
+  - 11. There exists a hotel in Seattle with a cancellation rate of 8.7%.
+  - Explanation: No Seattle hotel has cancellation rate 8.7%.
+
+Statement 12: TRUE
+  - 12. More hotels have a cancellation rate below 12% than have a cancellation rate of 12% or higher.
+  - Explanation: 10 hotels <12% vs 5 hotels >=12%.
+
+Statement 13: TRUE
+  - 13. If a hotel is in Atlanta, then its occupancy rate exceeds 74%.
+  - Explanation: All 0 Atlanta hotels exceed 74% occupancy.
+
+Statement 14: TRUE
+  - 14. If a hotel has star level 5, then its bookings per month are at least 626.
+  - Explanation: All 9 5-star hotels have bookings >=626.
+
+Statement 15: TRUE
+  - 15. All hotels with staff count of 34 have an average nightly rate of either 143.0, 191.4, or 209.1.
+  - Explanation: All 3 hotels with 34 staff have allowed rates.
+
+Statement 16: TRUE
+  - 16. There exists a hotel with an occupancy rate exactly 68.5%.
+  - Explanation: Found 1 hotel(s) (hotel_id(s): HT025004).
+
+Statement 17: TRUE
+  - 17. No hotel in Dallas has a star level of 5.
+  - Explanation: All 0 Dallas hotels lack 5 stars.
+
+Statement 18: FALSE
+  - 18. If a hotel's cancellation rate is 14.7%, then it is located in Austin.
+  - Explanation: 2 hotel(s) violate (hotel_id(s): HT025002, HT025003, city: austin, austin).
+
+Statement 19: TRUE
+  - 19. The majority of hotels have a star level of 5.
+  - Explanation: 9 out of 15 hotels (60.0%) have 5 stars.
+
+Statement 20: TRUE
+  - 20. If a hotel is in Miami, then its average nightly rate is below 180.
+  - Explanation: All 0 Miami hotels have avg nightly rate <180.

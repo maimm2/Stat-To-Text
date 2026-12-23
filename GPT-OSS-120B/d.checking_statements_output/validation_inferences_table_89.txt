@@ -1,0 +1,6 @@
+
+[ERROR] Script exited with code 1
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_89.py", line 78
+    expl = f"{len(viol)} employee(s) with 14 remote days are not in marketing (departments: {', '.join(viol['department'].tolist()))})."
+                                                                                                                                   ^
+SyntaxError: f-string: unmatched ')'

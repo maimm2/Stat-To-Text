@@ -1,0 +1,20 @@
+1. All employees in the hr department have a performance rating of 4.0 or higher.
+2. There exists at least one employee with 10 or more years of experience who has a monthly salary of $10k or more.
+3. For all employees with 5 or more projects active, their monthly salary is $8k or more.
+4. If an employee is in the finance department, then their performance rating is 4.3 or higher.
+5. Most employees with 8 or more years of experience have a monthly salary of $8k or more.
+6. No employees with a performance rating of 4.5 have less than 3 projects active.
+7. If an employee has a monthly salary of $10k or more, then they have 4 or more years of experience.
+8. All employees with a performance rating of 4.0 have 3 or more projects active.
+9. There exists at least one employee in the operations department with a monthly salary of $7k or more.
+10. For all employees with a monthly salary of $8k or more, their remote days per month are 5 or less.
+11. If an employee has 2 or more years of experience, then their performance rating is 4.0 or higher.
+12. Most employees with a performance rating of 4.5 have 4 or more years of experience.
+13. No employees with a monthly salary of $6k or less have a performance rating of 4.7.
+14. If an employee is in the engineering department, then their remote days per month are 8 or more.
+15. All employees with 3 or more projects active have a performance rating of 4.0 or higher.
+16. There exists at least one employee with a monthly salary of $10k or more who has 2 or more projects active.
+17. For all employees with a performance rating of 4.2, their years of experience are 8 or more.
+18. If an employee has a monthly salary of $7k or more, then they have 5 or more years of experience.
+19. Most employees with a monthly salary of $8k or more have 5 or more years of experience.
+20. No employees with a performance rating of 4.0 have a monthly salary of $5k or less.

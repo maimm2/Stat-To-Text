@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All forwards play at least 25.3 minutes per game.
+  - Explanation: All 7 forwards have minutes >= 25.3.
+
+Statement 2: TRUE
+  - 2. No center averages fewer than 5.7 assists per game.
+  - Explanation: All 3 centers have assists >= 5.7.
+
+Statement 3: TRUE
+  - 3. The player with the highest points per game (22.8) is a forward aged 30.
+  - Explanation: Highest points = 22.8 belongs to a forward aged 30.
+
+Statement 4: TRUE
+  - 4. Most guards average more than 15 points per game.
+  - Explanation: 60.0% of guards have >15 pts.
+
+Statement 5: TRUE
+  - 5. All players aged 30 or older play at least 29 minutes per game.
+  - Explanation: All 5 players age>=30 have minutes >=29.
+
+Statement 6: TRUE
+  - 6. There is at least one guard whose rebounds per game are below 5.
+  - Explanation: Found 1 guard(s) with rebounds <5.
+
+Statement 7: TRUE
+  - 7. No forward averages more than 7.2 assists per game.
+  - Explanation: All 7 forwards have assists <=7.2.
+
+Statement 8: TRUE
+  - 8. The player with the most rebounds per game (11.2) is a center aged 29.
+  - Explanation: Highest rebounds = 11.2 belongs to a center aged 29.
+
+Statement 9: TRUE
+  - 9. Every player who averages more than 33 minutes per game records no more than 7.2 assists per game.
+  - Explanation: All 5 players with >33 minutes have assists <=7.2.
+
+Statement 10: TRUE
+  - 10. All players younger than 25 score between 11 and 17 points per game.
+  - Explanation: All 3 players age<25 have points between 11 and 17.
+
+Statement 11: TRUE
+  - 11. There exists a center with rebounds per game above 9.0.
+  - Explanation: At least one center has rebounds >9.0.
+
+Statement 12: TRUE
+  - 12. No guard averages more than 7.0 assists per game.
+  - Explanation: All 5 guards have assists <=7.0.
+
+Statement 13: TRUE
+  - 13. Forwards have an average points per game exceeding 17.
+  - Explanation: Average points for forwards = 17.34.
+
+Statement 14: TRUE
+  - 14. Any player who averages at least 10 rebounds per game is either a center or a forward.
+  - Explanation: All 2 players with rebounds >=10 are center or forward.
+
+Statement 15: TRUE
+  - 15. There is a player aged 28 who scores more than 16 points per game.
+  - Explanation: At least one player age 28 has points >16.
+
+Statement 16: TRUE
+  - 16. No player older than 32 averages fewer than 2.1 assists per game.
+  - Explanation: All 2 players age>32 have assists >=2.1.
+
+Statement 17: TRUE
+  - 17. Most forwards have rebounds per game above 5.0.
+  - Explanation: 85.7% of forwards have rebounds >5.0.
+
+Statement 18: TRUE
+  - 18. Every player with points per game above 22 also has minutes per game above 33.
+  - Explanation: All 1 players with >22 pts have minutes >33.
+
+Statement 19: TRUE
+  - 19. There is at least one player whose assists per game equal 7.2.
+  - Explanation: At least one player has assists = 7.2.
+
+Statement 20: TRUE
+  - 20. No player who has played fewer than 60 games averages under 26.7 minutes per game.
+  - Explanation: All 1 players with <60 games have minutes >=26.7.

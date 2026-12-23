@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households with rent_k of 2.2 are either urban or rural.
+  - Explanation: All 3 households with rent_k 2.2 are in urban or rural regions.
+
+Statement 2: TRUE
+  - 2. There exists at least one suburban household with three vehicles.
+  - Explanation: Found at least one matching household.
+
+Statement 3: TRUE
+  - 3. Most households have at least one vehicle.
+  - Explanation: 11/15 households have ≥1 vehicle.
+
+Statement 4: TRUE
+  - 4. If a household's internet type is fiber, then its utility cost is below 230.
+  - Explanation: All 3 fiber households have utility_cost < 230.
+
+Statement 5: TRUE
+  - 5. No rural household has a rent_k below 1.5.
+  - Explanation: All 4 rural households have rent_k ≥ 1.5.
+
+Statement 6: TRUE
+  - 6. All households with monthly_income_k greater than 10 have rent_k of at least 2.2.
+  - Explanation: All 3 high-income households meet rent_k ≥ 2.2.
+
+Statement 7: TRUE
+  - 7. There exists at least one urban household with zero vehicles.
+  - Explanation: Found at least one matching household.
+
+Statement 8: FALSE
+  - 8. The most frequent household size in the data is six members.
+  - Explanation: Most common size is 3 (count 4).
+
+Statement 9: TRUE
+  - 9. If a household's rent_k is 0.8, then its region is suburban.
+  - Explanation: All 1 households with rent_k 0.8 are suburban.
+
+Statement 10: TRUE
+  - 10. No household with utility cost above 220 has a vehicle count of zero.
+  - Explanation: All 2 households with utility_cost > 220 have at least one vehicle.
+
+Statement 11: TRUE
+  - 11. All households with internet type satellite have utility cost below 215.
+  - Explanation: All 3 satellite households have utility_cost < 215.
+
+Statement 12: TRUE
+  - 12. There exists at least one suburban household with rent_k of 1.0.
+  - Explanation: Found at least one matching household.
+
+Statement 13: TRUE
+  - 13. More households have internet type cable than any other single type.
+  - Explanation: Cable: 6, max other: 3.
+
+Statement 14: TRUE
+  - 14. If a household's region is rural, then its vehicle count is at most 2.
+  - Explanation: All 4 rural households have vehicle_count ≤ 2.
+
+Statement 15: TRUE
+  - 15. No suburban household has a utility cost exceeding 230.
+  - Explanation: All 5 suburban households have utility_cost ≤ 230.
+
+Statement 16: TRUE
+  - 16. All households with household_size of 1 have monthly_income_k greater than 3.
+  - Explanation: All 2 size‑1 households have monthly_income_k > 3.
+
+Statement 17: TRUE
+  - 17. If a household's internet type is DSL, then its rent_k is at most 1.5.
+  - Explanation: All 0 DSL households have rent_k ≤ 1.5.
+
+Statement 18: TRUE
+  - 18. There exists at least one household with vehicle count of three and internet type cable.
+  - Explanation: Found at least one matching household.
+
+Statement 19: TRUE
+  - 19. More households are located in urban areas than in suburban areas.
+  - Explanation: Urban: 6, Suburban: 5.
+
+Statement 20: TRUE
+  - 20. If a household's monthly_income_k is below 4, then its utility cost is below 200.
+  - Explanation: All 4 low‑income households have utility_cost < 200.

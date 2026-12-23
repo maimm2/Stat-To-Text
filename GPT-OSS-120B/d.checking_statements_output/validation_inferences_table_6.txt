@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All forwards average at least 14.4 points per game.
+  - Explanation: All 9 forwards have ≥14.4 PPG.
+
+Statement 2: TRUE
+  - 2. The highest assists per game (6.7) is recorded by a 21-year-old forward.
+  - Explanation: Max assists = 6.7 by a 21‑year‑old forward.
+
+Statement 3: TRUE
+  - 3. Two players logged the maximum minutes per game of 35.6 minutes.
+  - Explanation: Maximum minutes = 35.6 logged by exactly 2 players.
+
+Statement 4: TRUE
+  - 4. The maximum games played (77) is achieved by a guard and a forward.
+  - Explanation: Max games = 77 achieved by guard(s) and forward(s).
+
+Statement 5: TRUE
+  - 5. All players older than 30 are forwards.
+  - Explanation: All 3 players >30 are forwards.
+
+Statement 6: TRUE
+  - 6. All centers are aged between 20 and 28 inclusive.
+  - Explanation: All 3 centers are aged 20‑28.
+
+Statement 7: TRUE
+  - 7. No guard averages more than 11 rebounds per game.
+  - Explanation: All 3 guards have ≤11 rebounds.
+
+Statement 8: TRUE
+  - 8. At least one forward has rebounds per game above 11 (11.6).
+  - Explanation: 1 forward(s) have >11 rebounds.
+
+Statement 9: TRUE
+  - 9. All players with minutes per game above 35 have points per game of at least 13.5.
+  - Explanation: All 4 players >35 min have ≥13.5 PPG.
+
+Statement 10: TRUE
+  - 10. The maximum rebounds per game (11.6) is recorded by a 21-year-old forward.
+  - Explanation: Max rebounds = 11.6 by a 21‑year‑old forward.
+
+Statement 11: TRUE
+  - 11. Centers have the highest average minutes per game (≈31.7) among positions.
+  - Explanation: Center avg minutes = 31.70 (highest).
+
+Statement 12: TRUE
+  - 12. Guards have the highest average assists per game (≈5.8) among positions.
+  - Explanation: Guard avg assists = 5.77 (highest).
+
+Statement 13: TRUE
+  - 13. All players with rebounds per game above 10 are forwards.
+  - Explanation: All 2 players >10 rebounds are forwards.
+
+Statement 14: TRUE
+  - 14. All players with assists per game above 6 are forwards or guards.
+  - Explanation: All 3 players >6 assists are forwards or guards.
+
+Statement 15: TRUE
+  - 15. At least one center averages more than 20 points per game.
+  - Explanation: At least one center exceeds 20 PPG.
+
+Statement 16: TRUE
+  - 16. All players who played exactly 77 games have points per game above 20.
+  - Explanation: All 2 players with 77 games have >20 PPG.
+
+Statement 17: FALSE
+  - 17. Most players (12 of 15) have points per game above 14.
+  - Explanation: Dataset has 15 players, 13 have >14 PPG (expected 12 of 15).
+
+Statement 18: TRUE
+  - 18. All players younger than 25 have minutes per game at least 24.3.
+  - Explanation: All 7 players <25 have ≥24.3 minutes.
+
+Statement 19: TRUE
+  - 19. Centers have a slightly higher average points per game (≈17.7) than guards (≈17.5).
+  - Explanation: Center avg PPG = 17.70 > Guard avg PPG = 17.53.
+
+Statement 20: TRUE
+  - 20. The youngest players (age 20) include a forward who scores 24.8 points per game.
+  - Explanation: A 20‑year‑old forward with 24.8 PPG exists.

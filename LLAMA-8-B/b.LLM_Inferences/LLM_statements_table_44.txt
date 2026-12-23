@@ -1,0 +1,20 @@
+1. All households in the table have a monthly income of at least 3.1k.
+2. There exists at least one household in the table with a vehicle count of 3.
+3. For all households in the table, if the household size is 4 or more, then the monthly income is at least 7.5k.
+4. Most households in the table have a utility cost of less than 200k.
+5. No households in the table have a vehicle count of 0 and a monthly income of less than 5k.
+6. If a household is in the suburban region, then the internet type is not fiber.
+7. All households in the table with a monthly income of at least 8.4k have a vehicle count of at least 1.
+8. There exists at least one household in the table with a monthly income of less than 4k.
+9. For all households in the table, if the household size is 2, then the monthly income is at least 4.7k.
+10. Most households in the table have a household size of 4 or more.
+11. No households in the table have a monthly income of at least 10.6k and a utility cost of less than 150k.
+12. If a household is in the rural region, then the internet type is not dsl.
+13. All households in the table with a vehicle count of at least 2 have a monthly income of at least 3.4k.
+14. There exists at least one household in the table with a monthly income of at least 7.9k.
+15. For all households in the table, if the household size is 5 or more, then the monthly income is at least 4.1k.
+16. Most households in the table have a monthly income of less than 8k.
+17. No households in the table have a vehicle count of 1 and a monthly income of at least 7.6k.
+18. If a household is in the urban region, then the internet type is not cable.
+19. All households in the table with a monthly income of at least 4.9k have a household size of at least 3.
+20. There exists at least one household in the table with a monthly income of at least 8.7k.

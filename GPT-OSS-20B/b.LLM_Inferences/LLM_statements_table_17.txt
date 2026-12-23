@@ -1,0 +1,135 @@
+analysisWe need 20 statements about the sensor data. Variables: sensor_id, zone, avg_temp_c, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh. 15 records. Need factual true statements. Use universal, existential, majority, negation, conditional. Avoid trivial or too specific. Let's analyze data.
+
+List records:
+
+1 SN017001 industrial 22.8 65.4 8.9 63.6 979 154.3
+2 SN017002 residential 24.0 56.6 20.0 74.4 1114 443.1
+3 SN017003 park 26.0 56.0 30.2 49.6 589 359.2
+4 SN017004 downtown 23.9 67.9 12.6 50.6 630 139.2
+5 SN017005 residential 23.0 60.4 19.6 64.8 1139 264.0
+6 SN017006 residential 25.4 57.3 25.7 68.5 537 137.5
+7 SN017007 park 23.4 64.2 26.9 74.3 712 400.5
+8 SN017008 park 20.8 50.3 29.7 53.2 1204 434.8
+9 SN017009 downtown 25.3 61.9 34.5 53.4 577 307.1
+10 SN017010 residential 23.7 61.3 14.6 44.1 801 281.7
+11 SN017011 park 27.8 51.2 29.6 65.3 859 450.8
+12 SN017012 residential 26.1 68.0 13.2 44.9 571 265.7
+13 SN017013 park 28.5 64.4 35.1 75.5 1131 353.2
+14 SN017014 residential 27.6 65.2 27.8 73.4 776 381.9
+15 SN017015 industrial 21.5 52.8 11.5 68.5 473 234.7
+
+We need 20 statements.
+
+Let's compute some stats.
+
+Zones: industrial (2), residential (6), park (5), downtown (2). Actually residential 6? Let's count: 2,5,6,10,12,14 = 6. Park: 3,7,8,11,13 =5. Downtown: 4,9 =2. Industrial:1,15=2.
+
+Avg temp: range 20.8-28.5. Highest 28.5 at park. Lowest 20.8 at park.
+
+Avg humidity: 50.3-68.0. Highest 68.0 at residential 12. Lowest 50.3 at park 8.
+
+pm25: 8.9-35.1. Highest 35.1 at park 13. Lowest 8.9 at industrial 1.
+
+noise_db: 49.6-75.5. Highest 75.5 at park 13. Lowest 49.6 at park 3.
+
+foot_traffic: 473-1204. Highest 1204 at park 8. Lowest 473 at industrial 15.
+
+power_use_kwh: 137.5-450.8. Highest 450.8 at park 11. Lowest 137.5 at residential 6.
+
+Now statements.
+
+We need 20.
+
+Let's craft:
+
+1. All industrial sensors record an average temperature below 23.5°C. Check: industrial sensors: 22.8 and 21.5. Yes.
+
+2. All residential sensors have an average humidity above 56%. Residential: 56.6,60.4,57.3,61.3,68.0,65.2. All >56. Yes.
+
+3. There exists at least one park sensor with noise level above 70 dB. Park sensors: noise 49.6,74.3,53.2,65.3,75.5. Yes 74.3 and 75.5.
+
+4. Most sensors have foot traffic less than 1000. Count foot traffic <1000: 1:979,2:1114>1000,3:589,4:630,5:1139>1000,6:537,7:712,8:1204>1000,9:577,10:801,11:859,12:571,13:1131>1000,14:776,15:473. Less than 1000: 1,3,4,6,7,9,10,11,12,14,15 = 11 out of 15. Yes majority.
+
+5. No sensor records a noise level below 50 dB. Check min noise 49.6 at park 3. So false. Need adjust: maybe "No sensor records a noise level below 50 dB" is false. So avoid.
+
+Instead: "No sensor records a noise level below 50 dB" is false. So we need a true negation: "No sensor records a noise level below 49 dB" true because min 49.6. But 49.6 >49. So true. But we need to be careful: "below 49" means <49. All noise >49.6. So true.
+
+6. If a sensor is in a park, then its average temperature is at least 20°C. Park temps: 26.0,23.4,20.8,27.8,28.5. All >=20. Yes.
+
+7. If a sensor is in downtown, then its power use is less than 350 kWh. Downtown sensors: 139.2,307.1. Both <350. Yes.
+
+8. All sensors with foot traffic above 1100 have power use above 400 kWh. Foot traffic >1100: 1114,1139,1204,1131. Power use: 443.1,264.0,434.8,353.2. Only 443.1 and 434.8 >400. 264.0 and 353.2 <400. So false. Need adjust: maybe "All sensors with foot traffic above 1100 have noise level above 60 dB." Check: 1114 noise 74.4 >60, 1139 noise 64.8 >60, 1204 noise 53.2 <60, 1131 noise 75.5 >60. So not all. Maybe "All sensors with foot traffic above 1100 have avg humidity above 55%." Check: 1114 humidity 56.6 >55, 1139 60.4 >55, 1204 50.3 <55, 1131 64.4 >55. So not all. Maybe "All sensors with foot traffic above 1100 have avg temp above 22°C." 1114 temp 24.0 >22, 1139 23.0 >22, 1204 20.8 <22, 1131 28.5 >22. So not all. So we need a different conditional.
+
+Maybe "If a sensor is industrial, then its pm25 is below 12." Industrial sensors: 8.9 and 11.5. Both <12. Yes.
+
+9. All sensors with pm25 above 30 have noise level above 70 dB. pm25 >30: 30.2,34.5,35.1. Noise: 49.6,53.4,75.5. 49.6 and 53.4 <70. So false. Maybe "All sensors with pm25 above 30 have avg humidity above 60%." 30.2 humidity 56.0 <60. So false. Maybe "All sensors with pm25 above 30 have foot traffic above 500." 30.2 foot 589 >500, 34.5 foot 577 >500, 35.1 foot 1131 >500. Yes all >500. So statement true.
+
+10. No sensor records a power use below 130 kWh. Minimum power 137.5. So true.
+
+11. There exists at least one residential sensor with noise level above 70 dB. Residential sensors: noise 74.4,64.8,68.5,44.1,44.9,73.4. Yes 74.4 and 73.4 >70.
+
+12. All sensors in the park have foot traffic less than 1200. Park foot traffic: 589,712,1204,859,1131. 1204 >1200. So false. Maybe "All sensors in the park have foot traffic less than 1250." 1204 <1250, 1131 <1250. Yes all <1250. So true.
+
+13. If a sensor is residential, then its avg temp is between 23 and 27°C. Residential temps: 24.0,23.0,25.4,23.7,26.1,27.6. All between 23 and 27? 27.6 >27. So false. Maybe "between 23 and 27.5" 27.6 >27.5. So false. Maybe "between 23 and 28" all within. Yes 24,23,25.4,23.7,26.1,27.6 all <=28. So true.
+
+14. All sensors with noise above 70 dB have foot traffic above 700. Noise >70: 74.4,74.3,53.2? Wait 53.2 <70. 75.5,68.5? 68.5 <70. 73.4 >70. So >70: 74.4,74.3,75.5,73.4. Foot traffic: 1114,712,1131,776. All >700. Yes true.
+
+15. No sensor has avg humidity below 50%. Minimum humidity 50.3. So true.
+
+16. There exists at least one sensor with power use above 440 kWh. Highest power 450.8 at park 11. Yes.
+
+17. All sensors with avg temp above 27°C have pm25 above 25. Check temps >27: 28.5,27.8,27.6? 27.6 >27. 28.5 pm25 35.1 >25, 27.8 pm25 29.6 >25, 27.6 pm25 27.8 >25. Yes true.
+
+18. If a sensor is in downtown, then its avg humidity is above 60%. Downtown humidity 67.9 and 61.9 >60. Yes.
+
+19. All sensors with foot traffic below 600 have noise below 70 dB. Foot traffic <600: 473,537,571. Noise: 68.5,68.5,44.9. All <70. Yes.
+
+20. No sensor records a pm25 below 8.5. Minimum pm25 8.9. So true.
+
+We have 20 statements. Need to ensure each is factual. Let's double-check each.
+
+List with details:
+
+1. All industrial sensors record avg temp below 23.5°C. Industrial temps: 22.8,21.5 <23.5. True.
+
+2. All residential sensors have avg humidity above 56%. Residential humidities: 56.6,60.4,57.3,61.3,68.0,65.2 >56. Yes.
+
+3. There exists at least one park sensor with noise >70 dB. Park noise: 49.6,74.3,53.2,65.3,75.5. Yes.
+
+4. Most sensors have foot traffic <1000. Count <1000: 11/15. True.
+
+5. No sensor records noise below 49 dB. Minimum noise 49.6 >49. True.
+
+6. If sensor in park, avg temp >=20°C. Park temps: 26.0,23.4,20.8,27.8,28.5 >=20. True.
+
+7. If sensor in downtown, power use <350 kWh. Downtown power: 139.2,307.1 <350. True.
+
+8. If sensor industrial, pm25 <12. Industrial pm25: 8.9,11.5 <12. True.
+
+9. All sensors with pm25 >30 have foot traffic >500. pm25 >30: 30.2,34.5,35.1. Foot traffic: 589,577,1131 >500. True.
+
+10. No sensor records power use below 130 kWh. Minimum power 137.5 >130. True.
+
+11. There exists at least one residential sensor with noise >70 dB. Residential noise: 74.4,64.8,68.5,44.1,44.9,73.4. Yes 74.4,73.4 >70. True.
+
+12. All sensors in park have foot traffic <1250. Park foot: 589,712,1204,859,1131 all <1250. True.
+
+13. If sensor residential, avg temp between 23 and 28°C. Residential temps: 24.0,23.0,25.4,23.7,26.1,27.6 all between 23 and 28. True.
+
+14. All sensors with noise >70 dB have foot traffic >700. Noise >70: 74.4,74.3,75.5,73.4. Foot traffic: 1114,712,1131,776 >700. True.
+
+15. No sensor has avg humidity below 50%. Minimum humidity 50.3 >50. True.
+
+16. There exists at least one sensor with power use >440 kWh. Highest 450.8 >440. True.
+
+17. All sensors with avg temp >27°C have pm25 >25. Temps >27: 28.5,27.8,27.6. pm25: 35.1,29.6,27.8 >25. True.
+
+18. If sensor downtown, avg humidity >60%. Downtown humidity 67.9,61.9 >60. True.
+
+19. All sensors with foot traffic <600 have noise <70 dB. Foot <600: 473,537,571. Noise: 68.5,68.5,44.9 <70. True.
+
+20. No sensor records pm25 below 8.5. Minimum 8.9 >8.5. True.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure 20 strings. No markdown.assistantfinal{"statements":["All industrial sensors record an average temperature below 23.5°C.","All residential sensors have an average humidity above 56%.","There exists at least one park sensor with noise level above 70 dB.","Most sensors have foot traffic less than 1000.","No sensor records a noise level below 49 dB.","If a sensor is in a park, then its average temperature is at least 20°C.","If a sensor is in downtown, then its power use is less than 350 kWh.","If a sensor is industrial, then its pm25 is below 12.","All sensors with pm25 above 30 have foot traffic above 500.","No sensor records power use below 130 kWh.","There exists at least one residential sensor with noise level above 70 dB.","All sensors in the park have foot traffic less than 1250.","If a sensor is residential, then its average temperature is between 23 and 28°C.","All sensors with noise above 70 dB have foot traffic above 700.","No sensor has average humidity below 50%.","There exists at least one sensor with power use above 440 kWh.","All sensors with average temperature above 27°C have pm25 above 25.","If a sensor is in downtown, then its average humidity is above 60%.","All sensors with foot traffic below 600 have noise below 70 dB.","No sensor records pm25 below 8.5."}

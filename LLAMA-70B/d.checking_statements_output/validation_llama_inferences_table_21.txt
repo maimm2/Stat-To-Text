@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All individuals in the table have a cholesterol level greater than 179 mg/dl.
+  - Explanation: Found 1 violating rows. Violating rows: [{'cholesterol_mg_dl': 179}].
+
+Statement 2: TRUE
+  - 2. There exists at least one individual with a diagnosis of diabetes who is 24 years old.
+  - Explanation: Found at least one matching row.
+
+Statement 3: TRUE
+  - 3. For all individuals with a diagnosis of hypertension, their age is greater than 45.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 4: TRUE
+  - 4. If an individual is a smoker, then their BMI is greater than 20.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 5: TRUE
+  - 5. Most individuals in the table have a systolic blood pressure greater than 120.
+  - Explanation: Found 12 matching rows out of 15.
+
+Statement 6: TRUE
+  - 6. No individual in the table has a diastolic blood pressure less than 70.
+  - Explanation: No matching rows found. Checked 15 rows.
+
+Statement 7: FALSE
+  - 7. All individuals with a BMI greater than 30 have a diagnosis of diabetes or hypertension.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bmi': 31.6, 'diagnosis': 'asthma'}].
+
+Statement 8: TRUE
+  - 8. There exists at least one individual with a diagnosis of asthma who is 77 years old.
+  - Explanation: Found at least one matching row.
+
+Statement 9: FALSE
+  - 9. For all individuals with a diagnosis of arthritis, their age is greater than 50.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'arthritis', 'age': 50}].
+
+Statement 10: FALSE
+  - 10. If an individual has a cholesterol level greater than 230 mg/dl, then they are a smoker.
+  - Explanation: Found 1 violating rows. Violating rows: [{'cholesterol_mg_dl': 238, 'smoker': 'no'}].
+
+Statement 11: TRUE
+  - 11. Most individuals in the table have a systolic blood pressure less than 155.
+  - Explanation: Found 15 matching rows out of 15.
+
+Statement 12: TRUE
+  - 12. All individuals with a diagnosis of diabetes have a BMI greater than 24.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 13: TRUE
+  - 13. There exists at least one individual with a diagnosis of hypertension who is 46 years old.
+  - Explanation: Found at least one matching row.
+
+Statement 14: TRUE
+  - 14. No individual in the table has a systolic blood pressure greater than 155 and is a non-smoker.
+  - Explanation: No matching rows found. Checked 15 rows.
+
+Statement 15: TRUE
+  - 15. For all individuals with a BMI less than 25, their age is less than 60.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 16: FALSE
+  - 16. If an individual is a smoker, then their diastolic blood pressure is greater than 75.
+  - Explanation: Found 3 violating rows. Violating rows: [{'smoker': 'yes', 'bp_diastolic': 71}, {'smoker': 'yes', 'bp_diastolic': 70}, {'smoker': 'yes', 'bp_diastolic': 70}].
+
+Statement 17: TRUE
+  - 17. Most individuals in the table have a cholesterol level greater than 200 mg/dl.
+  - Explanation: Found 12 matching rows out of 15.
+
+Statement 18: TRUE
+  - 18. All individuals with a diagnosis of asthma have a BMI less than 32.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 19: TRUE
+  - 19. There exists at least one individual with a diagnosis of diabetes who is 60 years old.
+  - Explanation: Found at least one matching row.
+
+Statement 20: TRUE
+  - 20. No individual in the table has a diastolic blood pressure less than 70 and is a non-smoker.
+  - Explanation: No matching rows found. Checked 15 rows.

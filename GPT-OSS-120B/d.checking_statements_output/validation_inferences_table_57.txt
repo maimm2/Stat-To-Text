@@ -1,0 +1,32 @@
+
+Statement 1: TRUE
+  - 1. All sensors in the industrial zone have average temperatures at or below 20.9°C.
+  - Explanation: All 0 industrial sensors satisfy the temperature limit.
+
+Statement 2: FALSE
+  - 2. The downtown zone contains the sensor with the highest recorded noise level of 70.8 dB.
+  - Explanation: No sensor with 70.8 dB is located in downtown.
+
+Statement 3: TRUE
+  - 3. All park sensors have average humidity of at least 50.2%.
+  - Explanation: All 0 park sensors meet the humidity threshold.
+
+Statement 4: FALSE
+  - 4. There exists at least one residential sensor with foot traffic exceeding 1100.
+  - Explanation: No residential sensor exceeds 1100 foot traffic.
+
+Statement 5: TRUE
+  - 5. Most sensors have average humidity above 50%.
+  - Explanation: 14/15 sensors (93.3%) have humidity > 50%.
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_57.py", line 288, in <module>
+    main()
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_57.py", line 284, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/mnt/home/ayush.singh/inlg/./GPT-OSS-120B/c.checking_statements/python_code_table_57.py", line 76, in stmt_6
+    expl = f"{len(viol)} sensor(s) with foot traffic > 1100 are not residential (zones: {', '.join(viol['zone'].unique())})."
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: sequence item 0: expected str instance, numpy.float64 found

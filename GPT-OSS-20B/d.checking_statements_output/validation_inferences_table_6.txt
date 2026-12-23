@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All centers play at least 58 games.
+  - Explanation: All 3 centers play at least 58 games.
+
+Statement 2: TRUE
+  - 2. All forwards have points per game of at least 14.4.
+  - Explanation: All 9 forwards have points per game ≥ 14.4.
+
+Statement 3: TRUE
+  - 3. All guards have assists per game of at least 5.2.
+  - Explanation: All 3 guards have assists per game ≥ 5.2.
+
+Statement 4: TRUE
+  - 4. There exists at least one player with more than 35 minutes per game.
+  - Explanation: Player PL006005 has 35.4 minutes per game.
+
+Statement 5: TRUE
+  - 5. Most players have rebounds per game less than 10.
+  - Explanation: 86.7% of players have rebounds per game < 10.
+
+Statement 6: TRUE
+  - 6. No player has assists per game greater than 6.7.
+  - Explanation: All players have assists per game ≤ 6.7.
+
+Statement 7: TRUE
+  - 7. If a player is a center, then their age is between 20 and 28.
+  - Explanation: All 3 centers have age between 20 and 28.
+
+Statement 8: TRUE
+  - 8. If a player is a forward, then their minutes per game are at most 35.6.
+  - Explanation: All 9 forwards have minutes per game ≤ 35.6.
+
+Statement 9: TRUE
+  - 9. Most guards have minutes per game greater than 30.
+  - Explanation: 66.7% of guards have minutes per game > 30.
+
+Statement 10: TRUE
+  - 10. There exists at least one player with assists per game greater than 6.5.
+  - Explanation: Player PL006012 has 6.7 assists per game.
+
+Statement 11: TRUE
+  - 11. All players with age over 30 have points per game at least 20.
+  - Explanation: All 3 players over 30 have points per game ≥ 20.
+
+Statement 12: TRUE
+  - 12. No player has rebounds per game less than 3.4.
+  - Explanation: All players have rebounds per game ≥ 3.4.
+
+Statement 13: TRUE
+  - 13. If a player has more than 70 games played, then their age is at most 33.
+  - Explanation: All 9 players with >70 games have age ≤ 33.
+
+Statement 14: TRUE
+  - 14. Most players have points per game less than 25.
+  - Explanation: 100.0% of players have points per game < 25.
+
+Statement 15: TRUE
+  - 15. If a player is a guard, then their rebounds per game are at least 4.5.
+  - Explanation: All 3 guards have rebounds per game ≥ 4.5.
+
+Statement 16: TRUE
+  - 16. There exists at least one forward with rebounds per game greater than 10.
+  - Explanation: Forward PL006003 has 10.5 rebounds per game.
+
+Statement 17: TRUE
+  - 17. Most players have minutes per game less than 35.
+  - Explanation: 73.3% of players have minutes per game < 35.
+
+Statement 18: TRUE
+  - 18. No player has points per game less than 13.5.
+  - Explanation: All players have points per game ≥ 13.5.
+
+Statement 19: TRUE
+  - 19. All centers have minutes per game of at least 24.8.
+  - Explanation: All 3 centers have minutes per game ≥ 24.8.
+
+Statement 20: TRUE
+  - 20. Most players have assists per game less than 6.5.
+  - Explanation: 86.7% of players have assists per game < 6.5.

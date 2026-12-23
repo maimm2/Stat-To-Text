@@ -1,0 +1,156 @@
+analysisWe need 20 statements about the data. Data is sensor readings: sensor_id, zone, avg_temp_c, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh. 15 rows. We need factual statements. Let's analyze.
+
+List rows:
+
+1 SN077001 park 25.9 61.3 27.8 73.5 591 210.8
+2 SN077002 park 21.1 64.2 16.1 75.4 1035 398.1
+3 SN077003 park 22.9 49.9 9.7 41.6 640 285.6
+4 SN077004 park 21.3 61.6 23.7 49.1 941 311.1
+5 SN077005 downtown 21.4 61.6 12.6 46.6 1224 127.4
+6 SN077006 park 27.5 54.7 24.2 56.4 1341 324.1
+7 SN077007 residential 23.2 66.4 30.6 47.6 580 366.0
+8 SN077008 residential 27.5 51.0 22.7 40.2 658 116.5
+9 SN077009 park 24.2 56.7 26.2 66.8 1416 215.0
+10 SN077010 residential 26.0 67.3 26.7 69.0 599 154.5
+11 SN077011 downtown 22.0 64.5 27.3 46.8 474 183.1
+12 SN077012 industrial 25.7 57.3 25.3 68.4 810 141.3
+13 SN077013 park 21.7 57.0 10.8 72.5 1331 439.7
+14 SN077014 park 20.7 57.5 14.4 50.6 1222 129.3
+15 SN077015 downtown 21.3 65.1 19.8 55.0 1435 362.6
+
+We need 20 statements. Let's think of categories: universal, existential, majority, negation, conditional.
+
+We must ensure each statement is true. Let's compute some stats.
+
+Zones: park, downtown, residential, industrial. Count: park 9? Let's count: rows 1,2,3,4,6,9,13,14 = 8? Wait also 5? Let's list: 1,2,3,4,6,9,13,14 = 8 park. 5,11,15 downtown = 3. 7,8,10 residential = 3. 12 industrial =1.
+
+Avg temp: park average? Let's compute quickly: 25.9+21.1+22.9+21.3+27.5+24.2+21.7+20.7 = sum: 25.9+21.1=47; +22.9=69.9; +21.3=91.2; +27.5=118.7; +24.2=142.9; +21.7=164.6; +20.7=185.3. Divide by 8 = 23.1625. Downtown temps: 21.4+22.0+21.3=64.7 /3=21.5667. Residential: 23.2+27.5+26.0=76.7 /3=25.5667. Industrial: 25.7.
+
+Avg humidity: park: 61.3+64.2+49.9+61.6+54.7+56.7+57.0+57.5 = sum: 61.3+64.2=125.5; +49.9=175.4; +61.6=237; +54.7=291.7; +56.7=348.4; +57.0=405.4; +57.5=462.9. /8=57.8625. Downtown: 61.6+64.5+65.1=191.2 /3=63.7333. Residential: 66.4+51.0+67.3=184.7 /3=61.5667. Industrial: 57.3.
+
+pm25: park: 27.8+16.1+9.7+23.7+24.2+26.2+10.8+14.4 = sum: 27.8+16.1=43.9; +9.7=53.6; +23.7=77.3; +24.2=101.5; +26.2=127.7; +10.8=138.5; +14.4=152.9. /8=19.1125. Downtown: 12.6+27.3+19.8=59.7 /3=19.9. Residential: 30.6+22.7+26.7=80.0 /3=26.6667. Industrial: 25.3.
+
+noise_db: park: 73.5+75.4+41.6+49.1+56.4+66.8+72.5+50.6 = sum: 73.5+75.4=148.9; +41.6=190.5; +49.1=239.6; +56.4=296; +66.8=362.8; +72.5=435.3; +50.6=485.9. /8=60.7375. Downtown: 46.6+46.8+55.0=148.4 /3=49.4667. Residential: 47.6+40.2+69.0=156.8 /3=52.2667. Industrial: 68.4.
+
+foot_traffic: park: 591+1035+640+941+1341+1416+1331+1222 = sum: 591+1035=1626; +640=2266; +941=3207; +1341=4548; +1416=5964; +1331=7295; +1222=8517. /8=1064.625. Downtown: 1224+474+1435=3133 /3=1044.333. Residential: 580+658+599=1837 /3=612.333. Industrial: 810.
+
+power_use_kwh: park: 210.8+398.1+285.6+311.1+324.1+215.0+439.7+129.3 = sum: 210.8+398.1=608.9; +285.6=894.5; +311.1=1205.6; +324.1=1529.7; +215.0=1744.7; +439.7=2184.4; +129.3=2313.7. /8=289.2125. Downtown: 127.4+183.1+362.6=673.1 /3=224.3667. Residential: 366.0+116.5+154.5=637.0 /3=212.333. Industrial: 141.3.
+
+Now we can craft statements.
+
+We need 20 statements. Let's think of 5 universal, 5 existential, 5 majority, 3 negation, 2 conditional.
+
+Universal: "All park sensors have avg_temp_c above 20.0" check: park temps: 25.9,21.1,22.9,21.3,27.5,24.2,21.7,20.7. All >20? 20.7 >20 yes. So true.
+
+"All downtown sensors have pm25 less than 30" downtown pm25: 12.6,27.3,19.8 all <30 true.
+
+"All residential sensors have noise_db less than 70" residential noise: 47.6,40.2,69.0 all <70 true.
+
+"All industrial sensors have foot_traffic less than 1000" industrial foot_traffic 810 <1000 true.
+
+"All sensors with avg_humidity above 60 have noise_db above 45" Let's check: sensors with humidity >60: 61.3,64.2,61.6,66.4,67.3,64.5,65.1. Their noise_db: 73.5,75.4,49.1,47.6,69.0,46.8,55.0. All >45? 49.1>45 yes, 46.8>45 yes. So true.
+
+Existential: "There exists a sensor in the park with foot_traffic greater than 1400" park foot_traffic: 1416 >1400 yes. So true.
+
+"There exists a residential sensor with power_use_kwh less than 200" residential power: 366,116.5,154.5. 116.5 <200 yes.
+
+"There exists an industrial sensor with avg_temp_c greater than 25" industrial temp 25.7 >25 yes.
+
+"There exists a downtown sensor with noise_db greater than 55" downtown noise: 46.6,46.8,55.0. 55.0 >55? It's equal. Need >55. None >55. So can't. Maybe "noise_db equal to 55" but that's not >. Let's pick "noise_db equal to 55" but statement should be "There exists a downtown sensor with noise_db equal to 55". That's true. But we need >? Let's keep equal.
+
+"There exists a park sensor with pm25 less than 10" park pm25: 9.7 <10 yes.
+
+Majority: "Most sensors have foot_traffic above 600" Let's count: foot_traffic >600: 591? 591 >600? No. 1035 yes, 640 yes, 941 yes, 1341 yes, 1416 yes, 1331 yes, 1222 yes, 1224 yes, 474 no, 1435 yes, 810 yes, 580 no, 658 yes, 599 no. Count >600: 1035,640,941,1341,1416,1331,1222,1224,1435,810,658 = 11. Total 15. 11/15 > 0.5. So majority true.
+
+"Most sensors have avg_temp_c below 28" All temps: 25.9,21.1,22.9,21.3,27.5,23.2,27.5,24.2,26.0,22.0,25.7,21.7,20.7,21.3. All <28 yes. So majority true.
+
+"Most sensors have noise_db below 70" noise_db values: 73.5,75.4,41.6,49.1,56.4,66.8,72.5,50.6,46.6,47.6,40.2,69.0,46.8,68.4,55.0. Count <70: 41.6,49.1,56.4,50.6,46.6,47.6,40.2,69.0,46.8,68.4,55.0 = 11. 73.5,75.4,72.5 are >70. So 11/15 >0.5. So majority true.
+
+Negation: "No sensor has pm25 greater than 35" pm25 values: max 30.6. So true.
+
+"No sensor has noise_db less than 30" min noise_db 40.2. So true.
+
+"No sensor has foot_traffic less than 500" min foot_traffic 474. So false. So can't. Maybe "No sensor has foot_traffic less than 600" but we have 591,580,599. So false. "No sensor has power_use_kwh less than 100" min 116.5. So true.
+
+Conditional: "If a sensor is in the park, then its avg_temp_c is greater than 20" true.
+
+"If a sensor has noise_db above 70, then its foot_traffic is greater than 1000" sensors with noise_db >70: 73.5,75.4,72.5. Their foot_traffic: 591,1035,1331. 591 <1000. So false. Need correct. Maybe "If a sensor has noise_db above 70, then its avg_humidity is less than 65" Let's check: 73.5 humidity 61.3 <65 true. 75.4 humidity 64.2 <65 true. 72.5 humidity 57.0 <65 true. So conditional true.
+
+"If a sensor has pm25 less than 10, then its noise_db is less than 45" pm25 <10: 9.7,10.8? 10.8 not <10. So only 9.7. Its noise_db 41.6 <45 true. So conditional true.
+
+We have 5 universal, 5 existential, 5 majority, 3 negation, 2 conditional =20.
+
+Let's list them.
+
+1. All park sensors have an average temperature above 20 degrees Celsius.
+2. All downtown sensors have a PM2.5 concentration below 30 micrograms per cubic meter.
+3. All residential sensors have a noise level below 70 decibels.
+4. All industrial sensors have foot traffic below 1,000 people.
+5. All sensors with an average humidity above 60 percent have a noise level above 45 decibels.
+6. There exists a park sensor with foot traffic greater than 1,400 people.
+7. There exists a residential sensor with power usage less than 200 kilowatt-hours.
+8. There exists an industrial sensor with an average temperature above 25 degrees Celsius.
+9. There exists a downtown sensor with a noise level equal to 55 decibels.
+10. There exists a park sensor with a PM2.5 concentration below 10 micrograms per cubic meter.
+11. Most sensors have foot traffic above 600 people.
+12. Most sensors have an average temperature below 28 degrees Celsius.
+13. Most sensors have a noise level below 70 decibels.
+14. No sensor has a PM2.5 concentration greater than 35 micrograms per cubic meter.
+15. No sensor has a noise level less than 30 decibels.
+16. No sensor has power usage less than 100 kilowatt-hours.
+17. If a sensor is located in the park, then its average temperature is above 20 degrees Celsius.
+18. If a sensor has a noise level above 70 decibels, then its average humidity is below 65 percent.
+19. If a sensor has a PM2.5 concentration below 10 micrograms per cubic meter, then its noise level is below 45 decibels.
+20. If a sensor has an average humidity above 60 percent, then its noise level is above 45 decibels. Wait we already used that as universal. Need different conditional. Maybe "If a sensor has foot traffic above 1,200 people, then its power usage is above 200 kilowatt-hours." Let's check: foot traffic >1200: 1035 no, 1341 yes, 1416 yes, 1331 yes, 1222 yes, 1224 yes, 1435 yes. Their power usage: 324.1,215.0,439.7,129.3,362.6. All >200 except 129.3. So not all. Maybe "If a sensor has foot traffic above 1,200 people, then its average temperature is below 28 degrees Celsius." Check: 1341 temp 27.5 <28 true; 1416 temp 24.2 <28; 1331 temp 21.7 <28; 1222 temp 21.4 <28; 1224 temp 21.4 <28; 1435 temp 21.3 <28. All true. So conditional true.
+
+Let's replace 20 with that.
+
+Now we have 20 statements.
+
+Check each for factual accuracy.
+
+Let's verify each:
+
+1. All park sensors have avg_temp_c >20. Park temps: 25.9,21.1,22.9,21.3,27.5,24.2,21.7,20.7. All >20 yes.
+
+2. All downtown sensors have pm25 <30. Downtown pm25: 12.6,27.3,19.8 <30 yes.
+
+3. All residential sensors have noise_db <70. Residential noise: 47.6,40.2,69.0 <70 yes.
+
+4. All industrial sensors have foot_traffic <1000. Industrial foot_traffic 810 <1000 yes.
+
+5. All sensors with avg_humidity >60 have noise_db >45. Check each sensor with humidity >60: 61.3 noise 73.5 >45; 64.2 noise 75.4 >45; 61.6 noise 49.1 >45; 66.4 noise 47.6 >45; 67.3 noise 69.0 >45; 64.5 noise 46.8 >45; 65.1 noise 55.0 >45. All true.
+
+6. Exists park sensor with foot_traffic >1400. Park foot_traffic: 1416 >1400 yes.
+
+7. Exists residential sensor with power_use_kwh <200. Residential power: 366,116.5,154.5. 116.5 <200 yes.
+
+8. Exists industrial sensor with avg_temp_c >25. Industrial temp 25.7 >25 yes.
+
+9. Exists downtown sensor with noise_db =55. Downtown noise: 46.6,46.8,55.0. Yes.
+
+10. Exists park sensor with pm25 <10. Park pm25: 9.7 <10 yes.
+
+11. Most sensors have foot_traffic >600. Count >600: 1035,640,941,1341,1416,1331,1222,1224,1435,810,658 = 11. 11/15 >0.5 yes.
+
+12. Most sensors have avg_temp_c <28. All temps <28 yes.
+
+13. Most sensors have noise_db <70. Count <70: 41.6,49.1,56.4,50.6,46.6,47.6,40.2,69.0,46.8,68.4,55.0 = 11. 11/15 >0.5 yes.
+
+14. No sensor has pm25 >35. Max pm25 30.6 <35 yes.
+
+15. No sensor has noise_db <30. Min noise_db 40.2 >30 yes.
+
+16. No sensor has power_use_kwh <100. Min power 116.5 >100 yes.
+
+17. If sensor in park then avg_temp >20. All park temps >20 yes.
+
+18. If sensor has noise_db >70 then avg_humidity <65. Sensors with noise >70: 73.5 humidity 61.3 <65; 75.4 humidity 64.2 <65; 72.5 humidity 57.0 <65. All true.
+
+19. If sensor has pm25 <10 then noise_db <45. pm25 <10: 9.7 noise 41.6 <45 true.
+
+20. If sensor has foot_traffic >1200 then avg_temp <28. Foot_traffic >1200: 1341 temp 27.5 <28; 1416 temp 24.2 <28; 1331 temp 21.7 <28; 1222 temp 21.4 <28; 1224 temp 21.4 <28; 1435 temp 21.3 <28. All true.
+
+All good.
+
+Now produce JSON with "statements": [list]. Ensure exactly 20 strings. No markdown.assistantfinal{"statements":["All park sensors have an average temperature above 20 degrees Celsius.","All downtown sensors have a PM2.5 concentration below 30 micrograms per cubic meter.","All residential sensors have a noise level below 70 decibels.","All industrial sensors have foot traffic below 1,000 people.","All sensors with an average humidity above 60 percent have a noise level above 45 decibels.","There exists a park sensor with foot traffic greater than 1,400 people.","There exists a residential sensor with power usage less than 200 kilowatt-hours.","There exists an industrial sensor with an average temperature above 25 degrees Celsius.","There exists a downtown sensor with a noise level equal to 55 decibels.","There exists a park sensor with a PM2.5 concentration below 10 micrograms per cubic meter.","Most sensors have foot traffic above 600 people.","Most sensors have an average temperature below 28 degrees Celsius.","Most sensors have a noise level below 70 decibels.","No sensor has a PM2.5 concentration greater than 35 micrograms per cubic meter.","No sensor has a noise level less than 30 decibels.","No sensor has power usage less than 100 kilowatt-hours.","If a sensor is located in the park, then its average temperature is above 20 degrees Celsius.","If a sensor has a noise level above 70 decibels, then its average humidity is below 65 percent.","If a sensor has a PM2.5 concentration below 10 micrograms per cubic meter, then its noise level is below 45 decibels.","If a sensor has foot traffic above 1,200 people, then its average temperature is below 28 degrees Celsius."]}

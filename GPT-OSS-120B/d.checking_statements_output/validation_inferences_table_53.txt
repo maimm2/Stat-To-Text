@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. The highest average speed among all routes is 65.7 kph, achieved by a van (route R053004).
+  - Explanation: Maximum speed is 65.7 kph and route R053004 (van) attains it.
+
+Statement 2: TRUE
+  - 2. There exists at least one route with a delay of 22 minutes (routes R053011 and R053014).
+  - Explanation: Routes with 22‑min delay: R053011, R053014.
+
+Statement 3: TRUE
+  - 3. Most routes (9 out of 15) have a delay of at least 15 minutes.
+  - Explanation: 9 out of 15 routes have delay ≥15 min.
+
+Statement 4: FALSE
+  - 4. If the weather is rain, the average speed never exceeds 52.5 kph.
+  - Explanation: Maximum speed on rainy routes is 64.3 kph.
+
+Statement 5: TRUE
+  - 5. All bus routes use at least 21.1 liters of fuel.
+  - Explanation: Minimum fuel among buses is 21.1 L.
+
+Statement 6: TRUE
+  - 6. Every route longer than 200 km has an average speed between 45.8 kph and 65.7 kph.
+  - Explanation: All 6 long routes satisfy the speed range.
+
+Statement 7: TRUE
+  - 7. All routes with clear weather have an average speed of at least 45.8 kph.
+  - Explanation: Minimum speed on clear routes is 45.8 kph.
+
+Statement 8: TRUE
+  - 8. There is at least one van with a distance under 70 km (routes R053003 and R053004).
+  - Explanation: Vans under 70 km: R053003, R053004.
+
+Statement 9: TRUE
+  - 9. No truck has a delay of less than 13 minutes.
+  - Explanation: Minimum truck delay is 13 min.
+
+Statement 10: TRUE
+  - 10. The majority of routes (10 out of 15) consume more than 20 liters of fuel.
+  - Explanation: 10 out of 15 routes use >20 L.
+
+Statement 11: TRUE
+  - 11. If the weather is windy, at least one route records an average speed above 60 kph (route R053002).
+  - Explanation: Windy routes above 60 kph: R053002.
+
+Statement 12: TRUE
+  - 12. All vans experience a delay of no more than 20 minutes.
+  - Explanation: Maximum van delay is 20 min.
+
+Statement 13: TRUE
+  - 13. There exists a route that used exactly 14.1 liters of fuel (route R053015).
+  - Explanation: Route R053015 uses exactly 14.1 L.
+
+Statement 14: TRUE
+  - 14. All routes shorter than 100 km have an average speed below 66 kph.
+  - Explanation: Maximum speed among short routes is 65.7 kph.
+
+Statement 15: TRUE
+  - 15. No bus route has a delay of less than 4 minutes.
+  - Explanation: Minimum bus delay is 4 min.
+
+Statement 16: TRUE
+  - 16. If fuel consumption exceeds 40 liters, the distance is at least 180 km.
+  - Explanation: Minimum distance among high‑fuel routes is 180.6 km.
+
+Statement 17: TRUE
+  - 17. All rainy routes have a delay of at least 3 minutes.
+  - Explanation: Minimum rainy‑route delay is 3 min.
+
+Statement 18: TRUE
+  - 18. Every truck uses less than 47 liters of fuel.
+  - Explanation: Maximum truck fuel consumption is 46.7 L.
+
+Statement 19: TRUE
+  - 19. There is at least one clear‑weather route with a delay of 22 minutes (route R053011).
+  - Explanation: Route R053011 satisfies the condition.
+
+Statement 20: TRUE
+  - 20. For all routes, if the vehicle type is truck then the average speed is between 49.8 kph and 61.5 kph.
+  - Explanation: All 5 trucks have speed within 49.8‑61.5 kph.

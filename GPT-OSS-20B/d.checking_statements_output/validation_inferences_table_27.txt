@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All residential sensors have avg_temp_c between 23.8 and 28.2.
+  - Explanation: All 4 residential sensors have avg_temp_c in the range 23.8–28.2.
+
+Statement 2: TRUE
+  - 2. All park sensors have pm25 greater than 12.7.
+  - Explanation: All 6 park sensors have pm25 > 12.7.
+
+Statement 3: TRUE
+  - 3. All industrial sensors have noise_db between 47.7 and 59.9.
+  - Explanation: All 2 industrial sensors have noise_db in the range 47.7–59.9.
+
+Statement 4: TRUE
+  - 4. Most sensors have foot_traffic above 800.
+  - Explanation: 80.0% of sensors have foot_traffic above 800.
+
+Statement 5: FALSE
+  - 5. No sensor has avg_temp_c below 22.4.
+  - Explanation: 1 sensors violate the rule (avg_temp_c: 21.6).
+
+Statement 6: TRUE
+  - 6. If a sensor is residential, then its avg_humidity is between 52.9 and 67.3.
+  - Explanation: All 4 residential sensors have avg_humidity in the range 52.9–67.3.
+
+Statement 7: TRUE
+  - 7. If a sensor is park, then its noise_db is between 44.1 and 63.1.
+  - Explanation: All 6 park sensors have noise_db in the range 44.1–63.1.
+
+Statement 8: TRUE
+  - 8. If a sensor is downtown, then its avg_temp_c is between 23.3 and 25.9.
+  - Explanation: All 3 downtown sensors have avg_temp_c in the range 23.3–25.9.
+
+Statement 9: TRUE
+  - 9. If a sensor has avg_temp_c greater than 26, then its foot_traffic is above 800.
+  - Explanation: All 2 sensors with avg_temp_c > 26 have foot_traffic > 800.
+
+Statement 10: TRUE
+  - 10. If a sensor has avg_temp_c greater than 26, then its noise_db is below 60.
+  - Explanation: All 2 sensors with avg_temp_c > 26 have noise_db < 60.
+
+Statement 11: TRUE
+  - 11. If a sensor has pm25 less than 10, then its avg_humidity is above 55.
+  - Explanation: All 2 sensors with pm25 < 10 have avg_humidity > 55.
+
+Statement 12: TRUE
+  - 12. If a sensor has pm25 less than 10, then its noise_db is below 60.
+  - Explanation: All 2 sensors with pm25 < 10 have noise_db < 60.
+
+Statement 13: FALSE
+  - 13. If a sensor has pm25 less than 10, then its power_use_kwh is below 300.
+  - Explanation: 1 sensors with pm25 < 10 violate the rule (power_use_kwh: 367.8).
+
+Statement 14: TRUE
+  - 14. If a sensor has noise_db greater than 70, then its foot_traffic is above 700.
+  - Explanation: All 1 sensors with noise_db > 70 have foot_traffic > 700.
+
+Statement 15: TRUE
+  - 15. If a sensor has noise_db greater than 70, then its avg_temp_c is below 24.
+  - Explanation: All 1 sensors with noise_db > 70 have avg_temp_c < 24.
+
+Statement 16: TRUE
+  - 16. If a sensor has noise_db greater than 70, then its avg_humidity is above 55.
+  - Explanation: All 1 sensors with noise_db > 70 have avg_humidity > 55.
+
+Statement 17: TRUE
+  - 17. If a sensor has noise_db greater than 70, then its power_use_kwh is below 300.
+  - Explanation: All 1 sensors with noise_db > 70 have power_use_kwh < 300.
+
+Statement 18: TRUE
+  - 18. If a sensor has pm25 greater than 30, then its noise_db is greater than 44.
+  - Explanation: All 4 sensors with pm25 > 30 have noise_db > 44.
+
+Statement 19: TRUE
+  - 19. If a sensor has pm25 greater than 30, then its power_use_kwh is between 251.1 and 435.6.
+  - Explanation: All 4 sensors with pm25 > 30 have power_use_kwh in the range 251.1–435.6.
+
+Statement 20: TRUE
+  - 20. If a sensor has pm25 greater than 30, then its foot_traffic is between 1122 and 1433.
+  - Explanation: All 4 sensors with pm25 > 30 have foot_traffic in the range 1122–1433.

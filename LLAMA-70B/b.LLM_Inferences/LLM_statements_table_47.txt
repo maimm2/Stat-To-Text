@@ -1,0 +1,20 @@
+1. All sensors in the industrial zone have an average temperature between 22.4 and 27.7 degrees Celsius.
+2. There exists at least one sensor in the park zone with an average humidity greater than 65.
+3. Most sensors in the residential zone have an average noise level between 54.5 and 65.0 decibels.
+4. If a sensor is in the downtown zone, then its average PM2.5 level is greater than 28.
+5. No sensor in the industrial zone has an average PM2.5 level greater than 35.
+6. All sensors with an average temperature greater than 27 degrees Celsius have an average humidity less than 65.
+7. There exists at least one sensor in the park zone with an average foot traffic greater than 900.
+8. Most sensors in the industrial zone have an average power use less than 300 kWh.
+9. If a sensor is in the residential zone, then its average noise level is less than 65 decibels.
+10. No sensor in the park zone has an average temperature less than 20 degrees Celsius.
+11. All sensors with an average humidity greater than 65 have an average temperature less than 25 degrees Celsius.
+12. There exists at least one sensor in the downtown zone with an average foot traffic greater than 1100.
+13. Most sensors in the park zone have an average PM2.5 level less than 30.
+14. If a sensor is in the industrial zone, then its average noise level is greater than 48 decibels.
+15. No sensor in the residential zone has an average power use less than 200 kWh.
+16. All sensors with an average foot traffic greater than 1000 have an average temperature greater than 25 degrees Celsius.
+17. There exists at least one sensor in the park zone with an average humidity less than 60.
+18. Most sensors in the downtown zone have an average noise level less than 60 decibels.
+19. If a sensor is in the residential zone, then its average PM2.5 level is less than 36.
+20. No sensor in the industrial zone has an average foot traffic greater than 950.

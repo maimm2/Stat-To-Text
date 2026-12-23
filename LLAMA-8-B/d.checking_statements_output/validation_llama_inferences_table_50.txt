@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a grade level between 9 and 12.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table who is a club member.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. For all students with a test score above 80, their attendance rate is above 90.
+  - Explanation: Found 4 violating rows. Violating rows: [{'test_score': 97, 'attendance_rate': 86.9}, {'test_score': 93, 'attendance_rate': 88.2}, {'test_score': 96, 'attendance_rate': 84.8}, {'test_score': 93, 'attendance_rate': 86.3}].
+
+Statement 4: TRUE
+  - 4. Most students in the table have a study hours per week between 4 and 10.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: TRUE
+  - 5. No students in the table have a test score above 97 and attendance rate below 90.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: FALSE
+  - 6. If a student is in grade level 10, then their study hours per week are between 4 and 11.
+  - Explanation: Found 2 violating rows. Violating rows: [{'grade_level': 10, 'study_hours_week': 11.7}, {'grade_level': 10, 'study_hours_week': 3.9}].
+
+Statement 7: FALSE
+  - 7. All students who are club members have a test score above 77.
+  - Explanation: Found 1 violating rows. Violating rows: [{'club_member': True, 'test_score': 67}].
+
+Statement 8: TRUE
+  - 8. There exists at least one student in the table who is not a club member.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 9: FALSE
+  - 9. For all students with a test score above 93, their grade level is 11 or 12.
+  - Explanation: Found 2 violating rows. Violating rows: [{'test_score': 97, 'grade_level': 9}, {'test_score': 96, 'grade_level': 9}].
+
+Statement 10: TRUE
+  - 10. Most students in the table have an attendance rate above 85.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 11: FALSE
+  - 11. If a student is in grade level 9, then their study hours per week are between 4 and 7.
+  - Explanation: Found 1 violating rows. Violating rows: [{'grade_level': 9, 'study_hours_week': 7.5}].
+
+Statement 12: FALSE
+  - 12. Every student with a test score above 80 has a study hours per week above 4.
+  - Explanation: Found 2 violating rows. Violating rows: [{'test_score': 96, 'study_hours_week': 2.2}, {'test_score': 86, 'study_hours_week': 3.9}].
+
+Statement 13: FALSE
+  - 13. For all students with a study hours per week above 8, their test score is above 79.
+  - Explanation: Found 3 violating rows. Violating rows: [{'study_hours_week': 8.5, 'test_score': 79}, {'study_hours_week': 11.7, 'test_score': 70}, {'study_hours_week': 9.0, 'test_score': 67}].
+
+Statement 14: TRUE
+  - 14. There exists at least one student in the table who has a test score above 93.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 15: TRUE
+  - 15. No students in the table have a study hours per week above 11 and attendance rate below 88.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 16: TRUE
+  - 16. If a student is in grade level 12, then their study hours per week are between 4 and 10.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 17: FALSE
+  - 17. All students who have a test score above 86 have a study hours per week above 4.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 96, 'study_hours_week': 2.2}].
+
+Statement 18: TRUE
+  - 18. There exists at least one student in the table who has a study hours per week above 10.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 19: FALSE
+  - 19. For all students with a test score above 80, their grade level is 11 or 12.
+  - Explanation: Found 4 violating rows. Violating rows: [{'test_score': 97, 'grade_level': 9}, {'test_score': 93, 'grade_level': 9}, {'test_score': 96, 'grade_level': 9}, {'test_score': 86, 'grade_level': 10}].
+
+Statement 20: TRUE
+  - 20. Most students in the table have a test score above 77.
+  - Explanation: No violations found. Checked 15 rows.

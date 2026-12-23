@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the west region have monthly sales greater than 100k.
+  - Explanation: All 5 west stores have monthly sales > 100k.
+
+Statement 2: TRUE
+  - 2. All stores in the east region have monthly sales less than 200k.
+  - Explanation: All 2 east stores have monthly sales < 200k.
+
+Statement 3: TRUE
+  - 3. There exists at least one store with customer satisfaction of 4.8.
+  - Explanation: 1 store(s) have customer satisfaction of 4.8.
+
+Statement 4: TRUE
+  - 4. There exists at least one store with staff count of 10.
+  - Explanation: 1 store(s) have staff count of 10.
+
+Statement 5: TRUE
+  - 5. Most stores have customer satisfaction above 4.0.
+  - Explanation: 8 out of 15 stores have customer satisfaction > 4.0.
+
+Statement 6: TRUE
+  - 6. No store has monthly sales below 90k.
+  - Explanation: All stores have monthly sales >= 90k.
+
+Statement 7: TRUE
+  - 7. If a store has staff count greater than 20, then its monthly sales are above 100k.
+  - Explanation: All stores with staff count > 20 have monthly sales > 100k.
+
+Statement 8: TRUE
+  - 8. If a store is in the north region, then its average basket size is at least 50.0.
+  - Explanation: All 4 north stores have avg basket size >= 50.0.
+
+Statement 9: TRUE
+  - 9. All stores with customer satisfaction of 3.6 have monthly sales above 170k.
+  - Explanation: All 1 stores with CS 3.6 have monthly sales > 170k.
+
+Statement 10: TRUE
+  - 10. There exists at least one store with transactions exceeding 2600.
+  - Explanation: 2 store(s) have transactions > 2600.
+
+Statement 11: TRUE
+  - 11. All stores with avg_basket_size above 65 have staff count less than 25.
+  - Explanation: All 1 stores with avg basket > 65 have staff count < 25.
+
+Statement 12: TRUE
+  - 12. All west stores have staff count at least 13.
+  - Explanation: All 5 west stores have staff count >= 13.
+
+Statement 13: TRUE
+  - 13. All east stores have avg_basket_size between 50 and 65.
+  - Explanation: All 2 east stores have avg basket size between 50 and 65.
+
+Statement 14: TRUE
+  - 14. There exists at least one store with monthly sales between 170k and 180k.
+  - Explanation: 3 store(s) have monthly sales between 170k and 180k.
+
+Statement 15: TRUE
+  - 15. No store has avg_basket_size below 49.0.
+  - Explanation: All stores have avg basket size >= 49.0.
+
+Statement 16: TRUE
+  - 16. If a store has monthly sales above 170k, then its staff count is at least 13.
+  - Explanation: All stores with monthly sales > 170k have staff count >= 13.
+
+Statement 17: TRUE
+  - 17. If a store has avg_basket_size below 55, then its monthly sales are above 90k.
+  - Explanation: All stores with avg basket size < 55 have monthly sales > 90k.
+
+Statement 18: TRUE
+  - 18. All stores with staff count less than 15 have monthly sales above 90k.
+  - Explanation: All 7 stores with staff count < 15 have monthly sales > 90k.
+
+Statement 19: TRUE
+  - 19. No store has customer satisfaction below 3.5.
+  - Explanation: All stores have customer satisfaction >= 3.5.
+
+Statement 20: TRUE
+  - 20. There exists at least one store with avg_basket_size below 55 and staff count above 20.
+  - Explanation: 2 store(s) have avg basket size < 55 and staff count > 20.

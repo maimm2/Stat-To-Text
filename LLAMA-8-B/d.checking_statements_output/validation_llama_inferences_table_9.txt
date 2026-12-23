@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All employees in the engineering department have a performance rating of 4.3 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'engineering', 'performance_rating': 4.2}].
+
+Statement 2: FALSE
+  - 2. There exists at least one employee with 10 or more years of experience who earns a monthly salary of $10.7k or more.
+  - Explanation: Found 1 violating rows. Violating rows: [{'years_experience': 10.6, 'monthly_salary_k': 10.7}].
+
+Statement 3: FALSE
+  - 3. For all employees with 5 or more projects active, their monthly salary is $5.7k or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'projects_active': 6, 'monthly_salary_k': 5.0}].
+
+Statement 4: FALSE
+  - 4. If an employee is in the hr department, then they have 3 or fewer projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'hr', 'projects_active': 4}].
+
+Statement 5: FALSE
+  - 5. Most employees have a performance rating of 4.0 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'performance_rating': 3.8}].
+
+Statement 6: TRUE
+  - 6. No employees in the finance department have a performance rating of 4.0 or lower.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 7: FALSE
+  - 7. If an employee has a performance rating of 4.7, then they are in the hr department.
+  - Explanation: Found 3 violating rows. Violating rows: [{'performance_rating': 4.7, 'department': 'finance'}, {'performance_rating': 4.7, 'department': 'finance'}, {'performance_rating': 4.7, 'department': 'operations'}].
+
+Statement 8: FALSE
+  - 8. All employees with a monthly salary of $7.6k or higher have 5 or more projects active.
+  - Explanation: Found 6 violating rows. Violating rows: [{'monthly_salary_k': 10.7, 'projects_active': 3}, {'monthly_salary_k': 8.4, 'projects_active': 3}, {'monthly_salary_k': 9.5, 'projects_active': 4}, {'monthly_salary_k': 8.7, 'projects_active': 3}, {'monthly_salary_k': 8.6, 'projects_active': 4}, {'monthly_salary_k': 9.4, 'projects_active': 2}].
+
+Statement 9: FALSE
+  - 9. There exists at least one employee in the operations department with a performance rating of 4.2 or higher.
+  - Explanation: Found 13 violating rows. Violating rows: [{'department': 'engineering', 'performance_rating': 4.3}, {'department': 'hr', 'performance_rating': 4.2}, {'department': 'hr', 'performance_rating': 4.7}, {'department': 'hr', 'performance_rating': 4.7}, {'department': 'finance', 'performance_rating': 4.7}, {'department': 'operations', 'performance_rating': 4.2}, {'department': 'engineering', 'performance_rating': 4.2}, {'department': 'marketing', 'performance_rating': 4.9}, {'department': 'engineering', 'performance_rating': 4.8}, {'department': 'finance', 'performance_rating': 4.7}, {'department': 'operations', 'performance_rating': 4.7}, {'department': 'operations', 'performance_rating': 4.9}, {'department': 'hr', 'performance_rating': 4.2}].
+
+Statement 10: FALSE
+  - 10. For all employees with 8 or more remote days per month, their performance rating is 4.2 or higher.
+  - Explanation: Found 2 violating rows. Violating rows: [{'remote_days_month': 10, 'performance_rating': 4.0}, {'remote_days_month': 8, 'performance_rating': 3.8}].
+
+Statement 11: FALSE
+  - 11. If an employee is in the marketing department, then they have 5 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'marketing', 'projects_active': 3}].
+
+Statement 12: FALSE
+  - 12. Every employee with a performance rating of 4.0 or higher has 4 or more projects active.
+  - Explanation: Found 4 violating rows. Violating rows: [{'performance_rating': 4.2, 'projects_active': 3}, {'performance_rating': 4.7, 'projects_active': 3}, {'performance_rating': 4.7, 'projects_active': 2}, {'performance_rating': 4.2, 'projects_active': 2}].
+
+Statement 13: FALSE
+  - 13. For all employees with a monthly salary of $6.2k or higher, their years of experience are 10.6 or higher.
+  - Explanation: Found 8 violating rows. Violating rows: [{'monthly_salary_k': 8.4, 'years_experience': 3.2}, {'monthly_salary_k': 9.5, 'years_experience': 4.9}, {'monthly_salary_k': 6.8, 'years_experience': 6.6}, {'monthly_salary_k': 7.6, 'years_experience': 4.7}, {'monthly_salary_k': 8.7, 'years_experience': 5.7}, {'monthly_salary_k': 7.2, 'years_experience': 8.2}, {'monthly_salary_k': 6.7, 'years_experience': 5.4}, {'monthly_salary_k': 8.6, 'years_experience': 1.8}].
+
+Statement 14: FALSE
+  - 14. No employees with a performance rating of 4.7 have fewer than 3 projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'performance_rating': 4.7, 'projects_active': 2}].
+
+Statement 15: TRUE
+  - 15. If an employee has 4 or more projects active, then their monthly salary is $5.0k or higher.
+  - Explanation: No violations found. Checked 10 applicable rows.
+
+Statement 16: FALSE
+  - 16. All employees in the operations department have 5 or more projects active.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'operations', 'projects_active': 4}].
+
+Statement 17: FALSE
+  - 17. There exists at least one employee with a performance rating of 4.9 who earns a monthly salary of $9.4k or more.
+  - Explanation: Found 3 violating rows. Violating rows: [{'performance_rating': 4.2, 'monthly_salary_k': 10.7}, {'performance_rating': 4.7, 'monthly_salary_k': 9.5}, {'performance_rating': 4.2, 'monthly_salary_k': 9.4}].
+
+Statement 18: FALSE
+  - 18. For all employees with 6 or more remote days per month, their years of experience are 10.6 or higher.
+  - Explanation: Found 8 violating rows. Violating rows: [{'remote_days_month': 8, 'years_experience': 8.4}, {'remote_days_month': 8, 'years_experience': 3.2}, {'remote_days_month': 8, 'years_experience': 4.9}, {'remote_days_month': 9, 'years_experience': 6.6}, {'remote_days_month': 14, 'years_experience': 4.7}, {'remote_days_month': 9, 'years_experience': 6.7}, {'remote_days_month': 8, 'years_experience': 5.7}, {'remote_days_month': 14, 'years_experience': 8.2}].
+
+Statement 19: FALSE
+  - 19. If an employee is in the engineering department, then their years of experience are 8.4 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'department': 'engineering', 'years_experience': 4.7}].
+
+Statement 20: FALSE
+  - 20. Most employees have a monthly salary of $5.7k or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'monthly_salary_k': 5.0}].

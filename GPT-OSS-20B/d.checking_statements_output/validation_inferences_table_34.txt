@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households with internet_type fiber pay rent of 1.5k or less.
+  - Explanation: All 3 fiber households have rent <= 1.5.
+
+Statement 2: TRUE
+  - 2. All households with internet_type cable have utility_cost of at least 147.2.
+  - Explanation: All 6 cable households have utility_cost >= 147.2.
+
+Statement 3: TRUE
+  - 3. All households in rural region have monthly_income_k of 8.4 or more.
+  - Explanation: All 4 rural households have monthly_income_k >= 8.4.
+
+Statement 4: TRUE
+  - 4. All households with household_size 1 have internet_type dsl or fiber.
+  - Explanation: All 2 households of size 1 have internet_type dsl or fiber.
+
+Statement 5: TRUE
+  - 5. All households with vehicle_count 0 have utility_cost of 220.5k or less.
+  - Explanation: All 4 households with 0 vehicles have utility_cost <= 220.5.
+
+Statement 6: TRUE
+  - 6. All households with monthly_income_k greater than 10 have rent_k of 2.8k or less.
+  - Explanation: All 3 households with monthly_income_k > 10 have rent_k <= 2.8.
+
+Statement 7: TRUE
+  - 7. All households with internet_type satellite have monthly_income_k of 9 or more.
+  - Explanation: All 3 satellite households have monthly_income_k >= 9.
+
+Statement 8: TRUE
+  - 8. All households with internet_type satellite have rent_k of 2.8k or less.
+  - Explanation: All 3 satellite households have rent_k <= 2.8.
+
+Statement 9: TRUE
+  - 9. All households with internet_type satellite have utility_cost of 211.1k or less.
+  - Explanation: All 3 satellite households have utility_cost <= 211.1.
+
+Statement 10: TRUE
+  - 10. All households with internet_type satellite have household_size of 5 or less.
+  - Explanation: All 3 satellite households have household_size <= 5.
+
+Statement 11: TRUE
+  - 11. All households with internet_type satellite have vehicle_count of 3 or fewer.
+  - Explanation: All 3 satellite households have vehicle_count <= 3.
+
+Statement 12: TRUE
+  - 12. Most households have internet_type cable or fiber.
+  - Explanation: 9 out of 15 households (60.00%) are cable or fiber.
+
+Statement 13: TRUE
+  - 13. There exists at least one household with household_size 6 and utility_cost of 97.8k.
+  - Explanation: At least one household satisfies the condition.
+
+Statement 14: TRUE
+  - 14. There exists at least one household with vehicle_count 3 and monthly_income_k of 4.0k.
+  - Explanation: At least one household satisfies the condition.
+
+Statement 15: TRUE
+  - 15. No household with internet_type dsl has utility_cost exceeding 220.5k.
+  - Explanation: All 3 dsl households have utility_cost <= 220.5.
+
+Statement 16: TRUE
+  - 16. If a household has rent_k greater than 2.0k, then its internet_type is cable or satellite.
+  - Explanation: All 7 households with rent_k > 2.0 have internet_type cable or satellite.
+
+Statement 17: TRUE
+  - 17. If a household has internet_type fiber, then its rent_k is 1.5k or less.
+  - Explanation: All 3 fiber households have rent_k <= 1.5.
+
+Statement 18: TRUE
+  - 18. If a household has household_size 6, then its utility_cost is 97.8k or more.
+  - Explanation: All 4 households of size 6 have utility_cost >= 97.8.
+
+Statement 19: TRUE
+  - 19. If a household has vehicle_count 3, then its monthly_income_k is 9.2k or less.
+  - Explanation: All 3 households with 3 vehicles have monthly_income_k <= 9.2.
+
+Statement 20: TRUE
+  - 20. If a household has region suburban, then its monthly_income_k is 9.8k or less.
+  - Explanation: All 5 suburban households have monthly_income_k <= 9.8.

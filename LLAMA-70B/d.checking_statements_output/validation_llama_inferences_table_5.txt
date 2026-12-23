@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in phoenix have an occupancy rate greater than 70%.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one hotel in atlanta with an occupancy rate greater than 85%.
+  - Explanation: Found at least one violating row. Violating rows: [{'city': 'atlanta', 'occupancy_rate': 69.5}, {'city': 'atlanta', 'occupancy_rate': 84.8}, {'city': 'atlanta', 'occupancy_rate': 75.9}].
+
+Statement 3: FALSE
+  - 3. Most hotels with a star level of 5 have an occupancy rate greater than 80%.
+  - Explanation: Found 3 violating rows. Violating rows: [{'star_level': 5, 'occupancy_rate': 69.5}, {'star_level': 5, 'occupancy_rate': 78.9}, {'star_level': 5, 'occupancy_rate': 75.9}].
+
+Statement 4: TRUE
+  - 4. If a hotel is in phoenix, then its average nightly rate is less than $130.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 5: TRUE
+  - 5. No hotel with a star level of 3 has an occupancy rate greater than 80%.
+  - Explanation: No hotels with a star level of 3 have an occupancy rate greater than 80%.
+
+Statement 6: FALSE
+  - 6. All hotels with a staff count greater than 40 have a star level of 5.
+  - Explanation: Found 3 violating rows. Violating rows: [{'staff_count': 44, 'star_level': 4}, {'staff_count': 46, 'star_level': 3}, {'staff_count': 44, 'star_level': 3}].
+
+Statement 7: TRUE
+  - 7. There exists at least one hotel in denver with a cancellation rate less than 10%.
+  - Explanation: Found at least one violating row. Violating rows: [{'city': 'denver', 'cancellation_rate': 11.1}].
+
+Statement 8: TRUE
+  - 8. Most hotels with a star level of 4 have an average nightly rate greater than $150.
+  - Explanation: Most hotels with a star level of 4 have an average nightly rate greater than $150.
+
+Statement 9: FALSE
+  - 9. If a hotel is in atlanta, then its cancellation rate is greater than 10%.
+  - Explanation: Found 1 violating rows. Violating rows: [{'city': 'atlanta', 'cancellation_rate': 8.1}].
+
+Statement 10: TRUE
+  - 10. All hotels with an occupancy rate greater than 85% have a star level of 5.
+  - Explanation: All hotels with an occupancy rate greater than 85% have a star level of 5.
+
+Statement 11: TRUE
+  - 11. There exists at least one hotel in chicago with a staff count greater than 40.
+  - Explanation: Found at least one violating row. Violating rows: [{'city': 'chicago', 'staff_count': 35}].
+
+Statement 12: FALSE
+  - 12. No hotel with a star level of 3 has an average nightly rate greater than $150.
+  - Explanation: Found 1 violating rows. Violating rows: [{'star_level': 3, 'avg_nightly_rate': 186.3}].
+
+Statement 13: TRUE
+  - 13. Most hotels with a star level of 5 have a staff count greater than 35.
+  - Explanation: Most hotels with a star level of 5 have a staff count greater than 35.
+
+Statement 14: FALSE
+  - 14. If a hotel has a star level of 4, then its occupancy rate is greater than 75%.
+  - Explanation: Found 2 violating rows. Violating rows: [{'star_level': 4, 'occupancy_rate': 70.9}, {'star_level': 4, 'occupancy_rate': 74.4}].
+
+Statement 15: TRUE
+  - 15. All hotels in phoenix have a cancellation rate less than 15%.
+  - Explanation: All hotels in phoenix have a cancellation rate less than 15%.
+
+Statement 16: FALSE
+  - 16. There exists at least one hotel in austin with an occupancy rate less than 75%.
+  - Explanation: No hotels in austin have an occupancy rate less than 75%.
+
+Statement 17: TRUE
+  - 17. Most hotels with a staff count greater than 35 have a star level of 4 or 5.
+  - Explanation: Most hotels with a staff count greater than 35 have a star level of 4 or 5.
+
+Statement 18: TRUE
+  - 18. If a hotel has a star level of 5, then its average nightly rate is greater than $120.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 19: FALSE
+  - 19. No hotel with a star level of 3 has a staff count greater than 40.
+  - Explanation: Found 2 violating rows. Violating rows: [{'star_level': 3, 'staff_count': 46}, {'star_level': 3, 'staff_count': 44}].
+
+Statement 20: TRUE
+  - 20. All hotels with an average nightly rate greater than $200 have a star level of 4 or 5.
+  - Explanation: All hotels with an average nightly rate greater than $200 have a star level of 4 or 5.

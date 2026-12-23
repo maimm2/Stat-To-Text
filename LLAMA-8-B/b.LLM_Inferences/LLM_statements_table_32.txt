@@ -1,0 +1,20 @@
+1. All stores in the table are located in one of the following regions: west, south, north, or east.
+2. There exists at least one store in the table with monthly sales of $146.9.
+3. For all stores in the table, if the region is west, then the average basket size is greater than 50.
+4. Most stores in the table have a staff count of 15 or more.
+5. No stores in the table have a customer satisfaction rating of 5.0.
+6. If a store is located in the west region, then its monthly sales are greater than $100.
+7. All stores in the table have a staff count of 11 or more.
+8. There exists at least one store in the table with a customer satisfaction rating of 4.8.
+9. For all stores in the table, if the staff count is 15 or more, then the average basket size is greater than 52.
+10. Most stores in the table have a customer satisfaction rating of 4.0 or more.
+11. If a store is located in the south region, then its monthly sales are less than $150.
+12. All stores in the table have a region of either west, south, north, or east.
+13. There exists at least one store in the table with a staff count of 22.
+14. For all stores in the table, if the average basket size is greater than 60, then the staff count is 17 or more.
+15. No stores in the table have a customer satisfaction rating of 3.5 or less.
+16. If a store is located in the west region, then its transactions are greater than 1600.
+17. All stores in the table have a customer satisfaction rating of 3.6 or more.
+18. There exists at least one store in the table with a monthly sales of $168.6.
+19. For all stores in the table, if the staff count is 20 or more, then the average basket size is greater than 65.
+20. Most stores in the table have a region of either west or south.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All wheat farms have soil quality index values that are at least 72.9.
+  - Explanation: All 4 wheat farms have soil quality index >= 72.9.
+
+Statement 2: TRUE
+  - 2. There exists at least one soybean farm with irrigation hours per week greater than 18.
+  - Explanation: Found 2 soybean farm(s) with irrigation > 18 hours/week.
+
+Statement 3: TRUE
+  - 3. Most farms apply more than 600 kg of fertilizer.
+  - Explanation: 14 out of 15 farms (93.33%) use >600 kg fertilizer.
+
+Statement 4: TRUE
+  - 4. No rice farm has irrigation hours per week less than 16.5.
+  - Explanation: All 2 rice farms have irrigation >= 16.5 hours/week.
+
+Statement 5: FALSE
+  - 5. All organic farms grow crops other than rice.
+  - Explanation: 2 organic farm(s) grow rice.
+
+Statement 6: TRUE
+  - 6. There exists at least one corn farm with yield less than 300 tons.
+  - Explanation: Found 2 corn farm(s) with yield < 300 tons.
+
+Statement 7: TRUE
+  - 7. The average yield of wheat farms is higher than the average yield of soybean farms.
+  - Explanation: Avg yield wheat (380.00) > avg yield soybean (340.65).
+
+Statement 8: TRUE
+  - 8. The farm with the largest acreage is a corn farm.
+  - Explanation: Farm with largest acreage (149) is a corn farm.
+
+Statement 9: TRUE
+  - 9. No farm has irrigation hours per week greater than 19 and fertilizer less than 600 kg.
+  - Explanation: No farm satisfies both irrigation > 19 and fertilizer < 600 kg.
+
+Statement 10: TRUE
+  - 10. The average irrigation hours per week for rice farms is higher than for corn farms.
+  - Explanation: Avg irrigation rice (16.95) > avg irrigation corn (15.67).
+
+Statement 11: TRUE
+  - 11. There exists at least one soybean farm with soil quality index below 70.
+  - Explanation: Found 2 soybean farm(s) with soil quality index < 70.
+
+Statement 12: FALSE
+  - 12. There exists at least one farm with yield greater than 400 tons that is not organic.
+  - Explanation: No farm has yield > 400 tons and is not organic.
+
+Statement 13: TRUE
+  - 13. The average fertilizer usage of soybean farms is higher than that of corn farms.
+  - Explanation: Avg fertilizer soybean (789.83) > avg fertilizer corn (763.67).
+
+Statement 14: TRUE
+  - 14. The farm with the lowest soil quality index is a soybean farm.
+  - Explanation: Farm with lowest soil quality index (68.0) is a soybean farm.
+
+Statement 15: TRUE
+  - 15. No wheat farm uses less than 600 kg of fertilizer.
+  - Explanation: All 4 wheat farms use >= 600 kg fertilizer.
+
+Statement 16: TRUE
+  - 16. The average acreage of wheat farms is less than the average acreage of corn farms.
+  - Explanation: Avg acreage wheat (101.25) < avg acreage corn (107.00).
+
+Statement 17: TRUE
+  - 17. There exists at least one farm with soil quality index above 80.
+  - Explanation: Found 1 farm(s) with soil quality index > 80.
+
+Statement 18: TRUE
+  - 18. All farms with irrigation hours per week greater than 17 have fertilizer greater than 600 kg.
+  - Explanation: All 7 farms with irrigation > 17 hours/week have fertilizer > 600 kg.
+
+Statement 19: TRUE
+  - 19. No farm has both yield less than 250 tons and soil quality index above 80.
+  - Explanation: No farm satisfies both yield < 250 tons and soil quality index > 80.
+
+Statement 20: FALSE
+  - 20. The farm with the lowest irrigation hours per week is a wheat farm.
+  - Explanation: Farm with lowest irrigation hours/week (10.0) is a soybean farm.

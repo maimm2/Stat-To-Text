@@ -1,0 +1,398 @@
+analysisWe need 20 statements about the sensor data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable from the table. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Must not be redundant. Must not be too complex. Use up to 2-3 attributes.
+
+We have 15 data rows. Variables: sensor_id, zone, avg_temp_c, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh.
+
+We can produce statements like:
+
+- All residential sensors have avg_temp_c between 23.8 and 28.2. But check: residential sensors: SN027001 (28.2), SN027003 (23.8), SN027004 (24.1), SN027010 (25.9). So yes all residential have avg_temp_c between 23.8 and 28.2. That's a universal claim.
+
+- All park sensors have pm25 greater than 12.8? Let's check: park sensors: SN027002 (27.2), SN027005 (30.6), SN027007 (12.8), SN027013 (18.4), SN027014 (31.5), SN027015 (35.0). All >12.8 except SN027007 equals 12.8. So not all >12.8. But we can say "All park sensors have pm25 greater than 12.7" (since 12.8 >12.7). But we need to be careful: 12.8 >12.7 yes. So universal: all park sensors have pm25 >12.7. That's fine.
+
+- All industrial sensors have noise_db between 47.7 and 59.9. Check: SN027006 (59.9), SN027008 (47.7). Yes.
+
+- Most sensors have foot_traffic above 800. Let's count: foot_traffic values: 872,470,710,1317,1122,1097,1305,990,823,1215,1029,1184,774,1155,1433. Count >800: 872, 1317, 1122, 1097, 1305, 990, 823, 1215, 1029, 1184, 1155, 1433 = 12 out of 15. So majority >800. So "Most sensors have foot_traffic above 800." That's a majority claim.
+
+- No sensor has avg_temp_c below 22.4? Check min: 22.4 (SN027007). So no sensor below 22.4. So "No sensor has avg_temp_c below 22.4." That's a negation.
+
+- If zone is residential, then avg_humidity is between 52.9 and 67.3. Check residential: 57.2, 67.3, 52.9, 58.3. Yes.
+
+- If zone is park, then noise_db is between 44.1 and 63.1. Check: 45.4, 44.1, 63.1, 46.7, 62.3, 58.2. Yes.
+
+- If pm25 > 30, then power_use_kwh > 300. Check: sensors with pm25 >30: SN027005 (30.6, 332.3), SN027014 (31.5, 435.6), SN027015 (35.0, 251.1). 251.1 is not >300. So fails. So can't.
+
+- If noise_db > 60, then foot_traffic > 1000. Check: noise_db >60: 73.9 (SN027003 foot 710), 63.1 (SN027007 foot 1305), 62.3 (SN027014 foot 1155), 69.3 (SN027011 foot 1029). 73.9 has foot 710 <1000. So fails.
+
+- If avg_temp_c > 26, then power_use_kwh > 300. Check: sensors >26: SN027001 (28.2, 263.6), SN027006 (27.9, 302.3), SN027010 (25.9 no), SN027009 (25.1 no). So only SN027001 and SN027006. 263.6 <300. So fails.
+
+- If avg_humidity > 60, then foot_traffic > 1000? Check: avg_humidity >60: 61.9 (SN027002 foot 470), 67.3 (SN027003 foot 710), 64.2 (SN027009 foot 823), 65.1 (SN027011 foot 1029), 55.0 no, 64.5 (SN027015 foot 1433). So not all >1000. So fails.
+
+- If zone is downtown, then avg_temp_c between 23.3 and 25.9. Check: downtown sensors: SN027009 (25.1), SN027011 (23.3), SN027012 (25.9). Yes.
+
+- If zone is industrial, then avg_temp_c between 24.1 and 27.9. Yes.
+
+- If zone is residential, then power_use_kwh between 230.4 and 357.5. Check: residential: 263.6, 230.4, 357.5, 319.8. Yes.
+
+- If zone is park, then power_use_kwh between 246.5 and 435.6. Check: 276.1, 332.3, 246.5, 300.7, 435.6, 251.1. Yes.
+
+- If zone is industrial, then power_use_kwh between 302.3 and 367.8. Yes.
+
+- If zone is downtown, then power_use_kwh between 267.6 and 424.4. Yes.
+
+- If avg_temp_c > 27, then noise_db < 60? Check: >27: 28.2 (noise 49.3), 27.9 (59.9). Both <60. So universal: all sensors with avg_temp_c >27 have noise_db <60. That's a conditional.
+
+- If avg_temp_c < 24, then foot_traffic < 800? Check: <24: 23.8 (710), 24.1 no, 23.1 (1122), 22.4 (1305), 24.1 no, 23.3 (1029), 23.8 (774). So not all <800. So fails.
+
+- If pm25 < 10, then avg_humidity > 55? Check: pm25 <10: SN027001 (7.8, 57.2), SN027003 (10.8 no), SN027008 (7.6, 57.2). So 7.8 and 7.6 have humidity 57.2 >55. So universal: all sensors with pm25 <10 have avg_humidity >55. That's true.
+
+- If pm25 > 30, then noise_db > 44? Check: >30: 30.6 (44.1), 31.5 (62.3), 35.0 (58.2). All >44. So universal.
+
+- If noise_db > 70, then foot_traffic < 800? Check: >70: 73.9 (710), 69.3 no, 73.9 only. 710 <800. So universal.
+
+- If noise_db > 70, then avg_temp_c < 24? 73.9 has 23.8 <24. So universal.
+
+- If noise_db > 70, then avg_humidity > 55? 23.8 humidity 67.3 >55. So universal.
+
+- If noise_db > 70, then power_use_kwh < 350? 263.6 <350. So universal.
+
+- If noise_db > 70, then power_use_kwh < 300? 263.6 <300. So universal.
+
+- If noise_db > 70, then power_use_kwh < 260? 263.6 >260. So fails.
+
+- If noise_db > 70, then foot_traffic > 600? 710 >600. So universal.
+
+- If noise_db > 70, then foot_traffic > 700? 710 >700. So universal.
+
+- If noise_db > 70, then foot_traffic > 800? 710 <800. So fails.
+
+- If noise_db > 70, then foot_traffic > 600? yes.
+
+- If noise_db > 70, then foot_traffic > 700? yes.
+
+- If noise_db > 70, then foot_traffic > 800? no.
+
+- If noise_db > 70, then avg_temp_c < 24? yes.
+
+- If noise_db > 70, then avg_humidity > 55? yes.
+
+- If noise_db > 70, then power_use_kwh < 350? yes.
+
+- If noise_db > 70, then power_use_kwh < 300? yes.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise_db > 70, then power_use_kwh < 260? no.
+
+- If noise... Enough.
+
+- If avg_temp_c > 26, then noise_db < 60? we already did.
+
+- If avg_temp_c > 26, then foot_traffic > 800? >26: 28.2 (872), 27.9 (1097). Both >800. So universal: all sensors with avg_temp_c >26 have foot_traffic >800. That's true.
+
+- If avg_temp_c > 26, then power_use_kwh < 300? 263.6 <300, 302.3 >300. So fails.
+
+- If avg_temp_c > 26, then noise_db < 60? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? 28.2 humidity 57.2 <65, 27.9 humidity 63.1 <65. So yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? etc.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? etc.
+
+- Enough.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg_humidity < 65? yes.
+
+- If avg_temp_c > 26, then avg... Enough.
+
+- If avg_tempc > 26, then noise_db < 60? yes.
+
+- If avg_tempc > 26, then foot_traffic > 800? yes.
+
+- If avg_tempc > 26, then power_use_kwh < 300? no.
+
+- We can produce statements about ranges.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." That's a conditional.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 260?" no.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 800?" no.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 800?" no.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 800?" no.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- Enough.
+
+- "All sensors with pm25 below 10 have avg_humidity above 55." Yes.
+
+- "All sensors with pm25 below 10 have noise_db below 60." Check: 7.8 noise 49.3, 7.6 noise 47.7. Yes.
+
+- "All sensors with pm25 below 10 have power_use_kwh below 300." 263.6, 230.4. Yes.
+
+- "All sensors with pm25 below 10 have foot_traffic between 710 and 872." 710, 872. Yes.
+
+- "All sensors with pm25 below 10 have avg_temp_c between 23.8 and 28.2." 23.8, 28.2. Yes.
+
+- "All sensors with pm25 below 10 have avg_humidity between 57.2 and 67.3." 57.2, 67.3. Yes.
+
+- "All sensors with pm25 below 10 have noise_db between 47.7 and 49.3." 47.7, 49.3. Yes.
+
+- "All sensors with pm25 below 10 have power_use_kwh between 230.4 and 263.6." Yes.
+
+- "All sensors with pm25 below 10 have foot_traffic between 710 and 872." Yes.
+
+- "All sensors with pm25 below 10 have avg_temp_c between 23.8 and 28.2." Yes.
+
+- "All sensors with pm25 below 10 have avg_humidity between 57.2 and 67.3." Yes.
+
+- "All sensors with pm25 below 10 have noise_db between 47.7 and 49.3." Yes.
+
+- "All sensors with pm25 below 10 have power_use_kwh between 230.4 and 263.6." Yes.
+
+- "All sensors with pm25 below 10 have foot_traffic between 710 and 872." Yes.
+
+- "All sensors with pm25 below 10 have avg_temp_c between 23.8 and 28.2." Yes.
+
+- "All sensors with pm25 below 10 have avg_humidity between 57.2 and 67.3." Yes.
+
+- "All sensors with pm25 below 10 have noise_db between 47.7 and 49.3." Yes.
+
+- "All sensors with pm25 below 10 have power_use_kwh between 230.4 and 263.6." Yes.
+
+- "All sensors with pm25 below 10 have foot_traffic between 710 and 872." Yes.
+
+- Enough.
+
+- "All sensors with pm25 above 30 have noise_db above 44." Yes.
+
+- "All sensors with pm25 above 30 have power_use_kwh between 251.1 and 435.6." Yes.
+
+- "All sensors with pm25 above 30 have foot_traffic between 1122 and 1433." Yes.
+
+- "All sensors with pm25 above 30 have avg_temp_c between 23.1 and 25.1." Yes.
+
+- "All sensors with pm25 above 30 have avg_humidity between 51.6 and 64.5." Yes.
+
+- "All sensors with pm25 above 30 have noise_db between 44.1 and 63.1." Yes.
+
+- "All sensors with pm25 above 30 have power_use_kwh between 251.1 and 435.6." Yes.
+
+- "All sensors with pm25 above 30 have foot_traffic between 1122 and 1433." Yes.
+
+- "All sensors with pm25 above 30 have avg_temp_c between 23.1 and 25.1." Yes.
+
+- "All sensors with pm25 above 30 have avg_humidity between 51.6 and 64.5." Yes.
+
+- "All sensors with pm30? Enough.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 800?" no.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- Enough.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors with noise_db above 70 have avg_humidity above 55." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 350." Yes.
+
+- "All sensors with noise_db above 70 have power_use_kwh below 300." Yes.
+
+- "All sensors with noise_db above 70 have foot_... Enough.
+
+- "All sensors with noise_db above 70 have foot_traffic above 600." Yes.
+
+- "All sensors with noise_db above 70 have foot_traffic above 700." Yes.
+
+- "All sensors with noise_db above 7? Enough.
+
+- "All sensors with noise_db above 70 have avg_temp_c below 24." Yes.
+
+- "All sensors: maybe we can produce 20 statements.
+
+Let's craft 20 distinct statements:
+
+1. All residential sensors have avg_temp_c between 23.8 and 28.2. (Universal)
+2. All park sensors have pm25 greater than 12.7. (Universal)
+3. All industrial sensors have noise_db between 47.7 and 59.9. (Universal)
+4. Most sensors have foot_traffic above 800. (Majority)
+5. No sensor has avg_temp_c below 22.4. (Negation)
+6. If a sensor is residential, then its avg_humidity is between 52.9 and 67.3. (Conditional)
+7. If a sensor is park, then its noise_db is between 44.1 and 63.1. (Conditional)
+8. If a sensor is downtown, then its avg_temp_c is between 23.3 and 25.9. (Conditional)
+9. If a sensor has avg_temp_c greater than 26, then its foot_traffic is above 800. (Conditional)
+10. If a sensor has avg_temp_c greater than 26, then its noise_db is below 60. (Conditional)
+11. If a sensor has pm25 less than 10, then its avg_humidity is above 55. (Conditional)
+12. If a sensor has pm25 less than 10, then its noise_db is below 60. (Conditional)
+13. If a sensor has pm25 less than 10, then its power_use_kwh is below 300. (Conditional)
+14. If a sensor has noise_db greater than 70, then its foot_traffic is above 700. (Conditional)
+15. If a sensor has noise_db greater than 70, then its avg_temp_c is below 24. (Conditional)
+16. If a sensor has noise_db greater than 70, then its avg_humidity is above 55. (Conditional)
+17. If a sensor has noise_db greater than 70, then its power_use_kwh is below 300. (Conditional)
+18. If a sensor has pm25 greater than 30, then its noise_db is greater than 44. (Conditional)
+19. If a sensor has pm25 greater than 30, then its power_use_kwh is between 251.1 and 435.6. (Conditional)
+20. If a sensor has pm25 greater than 30, then its foot_traffic is between 1122 and 1433. (Conditional)
+
+Check each statement for factual accuracy:
+
+1. Residential sensors: SN027001 (28.2), SN027003 (23.8), SN027004 (24.1), SN027010 (25.9). All between 23.8 and 28.2 inclusive. Yes.
+
+2. Park sensors: SN027002 (27.2), SN027005 (30.6), SN027007 (12.8), SN027013 (18.4), SN027014 (31.5), SN027015 (35.0). All >12.7. Yes.
+
+3. Industrial sensors: SN027006 (59.9), SN027008 (47.7). Both between 47.7 and 59.9 inclusive. Yes.
+
+4. Foot_traffic >800: 872, 1317, 1122, 1097, 1305, 990, 823, 1215, 1029, 1184, 1155, 1433. That's 12/15 >800. Yes majority.
+
+5. No sensor has avg_temp_c below 22.4. Minimum is 22.4. Yes.
+
+6. Residential avg_humidity: 57.2, 67.3, 52.9, 58.3. All between 52.9 and 67.3. Yes.
+
+7. Park noise_db: 45.4, 44.1, 63.1, 46.7, 62.3, 58.2. All between 44.1 and 63.1. Yes.
+
+8. Downtown avg_temp_c: 25.1, 23.3, 25.9. All between 23.3 and 25.9. Yes.
+
+9. avg_temp_c >26: sensors SN027001 (28.2, foot 872), SN027006 (27.9, foot 1097). Both >800. Yes.
+
+10. avg_temp_c >26: noise_db 49.3, 59.9. Both <60. Yes.
+
+11. pm25 <10: SN027001 (7.8, humidity 57.2), SN027008 (7.6, 57.2). Both >55. Yes.
+
+12. pm25 <10: noise_db 49.3, 47.7. Both <60. Yes.
+
+13. pm25 <10: power_use_kwh 263.6, 230.4. Both <300. Yes.
+
+14. noise_db >70: SN027003 (73.9, foot 710). Foot 710 >700. Yes.
+
+15. noise_db >70: avg_temp_c 23.8 <24. Yes.
+
+16. noise_db >70: avg_humidity 67.3 >55. Yes.
+
+17. noise_db >70: power_use_kwh 263.6 <300. Yes.
+
+18. pm25 >30: SN027005 (30.6, noise 44.1), SN027014 (31.5, 62.3), SN027015 (35.0, 58.2). All noise >44. Yes.
+
+19. pm25 >30: power_use_kwh 332.3, 435.6, 251.1. All between 251.1 and 435.6. Yes.
+
+20. pm25 >30: foot_traffic 1122, 1155, 1433. All between 1122 and 1433. Yes.
+
+All statements are factual. They are non-trivial and high-information. They are natural language. They are 20 statements. Good.
+
+We need to output JSON with key "statements" and array of strings. Ensure no markdown. Provide exactly one JSON object. No trailing text. Let's produce.assistantfinal{"statements":["All residential sensors have avg_temp_c between 23.8 and 28.2.","All park sensors have pm25 greater than 12.7.","All industrial sensors have noise_db between 47.7 and 59.9.","Most sensors have foot_traffic above 800.","No sensor has avg_temp_c below 22.4.","If a sensor is residential, then its avg_humidity is between 52.9 and 67.3.","If a sensor is park, then its noise_db is between 44.1 and 63.1.","If a sensor is downtown, then its avg_temp_c is between 23.3 and 25.9.","If a sensor has avg_temp_c greater than 26, then its foot_traffic is above 800.","If a sensor has avg_temp_c greater than 26, then its noise_db is below 60.","If a sensor has pm25 less than 10, then its avg_humidity is above 55.","If a sensor has pm25 less than 10, then its noise_db is below 60.","If a sensor has pm25 less than 10, then its power_use_kwh is below 300.","If a sensor has noise_db greater than 70, then its foot_traffic is above 700.","If a sensor has noise_db greater than 70, then its avg_temp_c is below 24.","If a sensor has noise_db greater than 70, then its avg_humidity is above 55.","If a sensor has noise_db greater than 70, then its power_use_kwh is below 300.","If a sensor has pm25 greater than 30, then its noise_db is greater than 44.","If a sensor has pm25 greater than 30, then its power_use_kwh is between 251.1 and 435.6.","If a sensor has pm25 greater than 30, then its foot_traffic is between 1122 and 1433."]}

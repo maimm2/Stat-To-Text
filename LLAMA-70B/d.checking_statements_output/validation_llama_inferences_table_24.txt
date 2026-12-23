@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households in the suburban region have a monthly income greater than $2.9k.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one household in the urban region with a rent of $1.1k.
+  - Explanation: Found at least one matching row. Matching row: [{'region': 'urban', 'rent_k': 1.1}, {'region': 'urban', 'rent_k': 1.1}].
+
+Statement 3: FALSE
+  - 3. Most households with a household size of 5 or more have a monthly income greater than $7.6k.
+  - Explanation: Found 3 violating rows. Violating rows: [{'household_size': 6, 'monthly_income_k': 7.6}, {'household_size': 6, 'monthly_income_k': 3.2}, {'household_size': 5, 'monthly_income_k': 4.1}].
+
+Statement 4: TRUE
+  - 4. If a household has a vehicle count of 3, then they are located in a rural region.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 5: TRUE
+  - 5. No households in the rural region have a utility cost less than $102.1.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 6: TRUE
+  - 6. All households with a monthly income greater than $9.8k have a household size of 1 or 5.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one household in the suburban region with a utility cost greater than $154.9.
+  - Explanation: Found at least one matching row. Matching row: [{'region': 'suburban', 'utility_cost': 193.2}, {'region': 'suburban', 'utility_cost': 164.5}].
+
+Statement 8: FALSE
+  - 8. If a household has a household size of 6, then they have a monthly income greater than $3.2k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 6, 'monthly_income_k': 3.2}].
+
+Statement 9: TRUE
+  - 9. Most households with a rent of $2.0k or less have a household size of 4 or more.
+  - Explanation: No violations found. Checked 10 applicable rows.
+
+Statement 10: FALSE
+  - 10. All households with a utility cost less than $127.0 have a household size of 3 or 4.
+  - Explanation: Found 3 violating rows. Violating rows: [{'utility_cost': 106.6, 'household_size': 6}, {'utility_cost': 102.1, 'household_size': 6}, {'utility_cost': 84.4, 'household_size': 1}].
+
+Statement 11: TRUE
+  - 11. There exists at least one household in the urban region with a vehicle count of 0.
+  - Explanation: Found at least one matching row. Matching row: [{'region': 'urban', 'vehicle_count': 0}].
+
+Statement 12: FALSE
+  - 12. If a household has a monthly income greater than $7.6k, then they have a household size of 4 or more.
+  - Explanation: Found 2 violating rows. Violating rows: [{'monthly_income_k': 9.8, 'household_size': 1}, {'monthly_income_k': 8.5, 'household_size': 1}].
+
+Statement 13: TRUE
+  - 13. No households in the suburban region have a utility cost greater than $193.2.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 14: FALSE
+  - 14. All households with a vehicle count of 1 have a monthly income greater than $4.1k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'vehicle_count': 1, 'monthly_income_k': 3.2}].
+
+Statement 15: TRUE
+  - 15. There exists at least one household in the rural region with a rent of $2.6k.
+  - Explanation: Found at least one matching row. Matching row: [{'region': 'rural', 'rent_k': 2.6}].
+
+Statement 16: FALSE
+  - 16. If a household has a household size of 1, then they have a monthly income greater than $6.0k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 1, 'monthly_income_k': 6.0}].
+
+Statement 17: FALSE
+  - 17. Most households with a utility cost greater than $143.0 have a household size of 5 or more.
+  - Explanation: Found 4 violating rows. Violating rows: [{'utility_cost': 193.2, 'household_size': 1}, {'utility_cost': 154.9, 'household_size': 2}, {'utility_cost': 164.5, 'household_size': 1}, {'utility_cost': 192.9, 'household_size': 1}].
+
+Statement 18: TRUE
+  - 18. All households with a monthly income greater than $9.9k have a household size of 5.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 19: TRUE
+  - 19. There exists at least one household in the suburban region with a utility cost less than $83.4.
+  - Explanation: Found at least one matching row. Matching row: [].
+
+Statement 20: FALSE
+  - 20. If a household has a vehicle count of 2, then they have a household size of 2 or 6.
+  - Explanation: Found 4 violating rows. Violating rows: [{'vehicle_count': 2, 'household_size': 4}, {'vehicle_count': 2, 'household_size': 1}, {'vehicle_count': 2, 'household_size': 1}, {'vehicle_count': 2, 'household_size': 5}].

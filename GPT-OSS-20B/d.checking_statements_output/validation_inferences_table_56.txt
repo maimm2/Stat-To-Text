@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All centers play at least 62 games.
+  - Explanation: All 0 centers play at least 62 games.
+
+Statement 2: TRUE
+  - 2. All forwards play at least 21 games.
+  - Explanation: All 0 forwards play at least 21 games.
+
+Statement 3: TRUE
+  - 3. All guards play at least 65 games.
+  - Explanation: All 0 guards play at least 65 games.
+
+Statement 4: TRUE
+  - 4. There exists at least one player who averages more than 35 minutes per game.
+  - Explanation: At least one player averages 35.60 minutes per game.
+
+Statement 5: TRUE
+  - 5. There exists at least one player who averages fewer than 12 points per game.
+  - Explanation: At least one player averages 11.90 points per game.
+
+Statement 6: TRUE
+  - 6. Most players average more than 7 rebounds per game.
+  - Explanation: 86.7% of players average more than 7 rebounds per game.
+
+Statement 7: TRUE
+  - 7. No player averages more than 10 assists per game.
+  - Explanation: No player averages more than 10 assists per game.
+
+Statement 8: TRUE
+  - 8. All forwards score at least 13 points per game.
+  - Explanation: All 0 forwards score at least 13 points per game.
+
+Statement 9: TRUE
+  - 9. All guards have 7.2 or fewer assists per game.
+  - Explanation: All 0 guards have 7.2 or fewer assists per game.
+
+Statement 10: TRUE
+  - 10. If a player is a center, then they average at least 24.8 minutes per game.
+  - Explanation: All 0 centers average at least 24.8 minutes per game.
+
+Statement 11: TRUE
+  - 11. If a player is a forward, then they play at least 63 games.
+  - Explanation: All 0 forwards play at least 63 games.
+
+Statement 12: TRUE
+  - 12. If a player is a guard, then they play at least 65 games.
+  - Explanation: All 0 guards play at least 65 games.
+
+Statement 13: TRUE
+  - 13. No player plays fewer than 62 games.
+  - Explanation: No player plays fewer than 62 games.
+
+Statement 14: TRUE
+  - 14. All players average at least 1.4 assists per game.
+  - Explanation: All players average at least 1.4 assists per game.
+
+Statement 15: TRUE
+  - 15. All players average at least 3.5 rebounds per game.
+  - Explanation: All players average at least 3.5 rebounds per game.
+
+Statement 16: TRUE
+  - 16. There exists at least one player who averages more than 20 points per game.
+  - Explanation: At least one player averages 24.40 points per game.
+
+Statement 17: TRUE
+  - 17. There exists at least one player who averages fewer than 4 assists per game.
+  - Explanation: At least one player averages 1.40 assists per game.
+
+Statement 18: TRUE
+  - 18. Most players average fewer than 35 minutes per game.
+  - Explanation: 93.3% of players average fewer than 35 minutes per game.
+
+Statement 19: TRUE
+  - 19. No player averages more than 36 minutes per game.
+  - Explanation: No player averages more than 36 minutes per game.
+
+Statement 20: TRUE
+  - 20. All players average at least 24.8 minutes per game.
+  - Explanation: All players average at least 24.8 minutes per game.

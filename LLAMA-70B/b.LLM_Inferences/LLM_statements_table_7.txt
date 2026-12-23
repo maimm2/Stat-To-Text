@@ -1,0 +1,20 @@
+1. All sensors in the downtown zone have an average temperature above 24 degrees Celsius.
+2. There exists at least one sensor in the residential zone with an average humidity above 58%.
+3. Most sensors in the industrial zone have a noise level above 60 decibels.
+4. If a sensor is in the park zone, then its foot traffic is above 500.
+5. No sensor in the downtown zone has a power usage above 250 kWh.
+6. All sensors with an average temperature above 25 degrees Celsius are in the industrial or park zone.
+7. There exists at least one sensor in the residential zone with a PM2.5 level below 17.
+8. Most sensors in the downtown zone have a foot traffic above 800.
+9. If a sensor is in the industrial zone, then its average humidity is above 55%.
+10. All sensors with a noise level above 70 decibels are in the downtown or industrial zone.
+11. There exists at least one sensor in the park zone with a power usage below 170 kWh.
+12. Most sensors in the residential zone have an average temperature below 25 degrees Celsius.
+13. If a sensor is in the downtown zone, then its PM2.5 level is below 35.
+14. No sensor in the park zone has a foot traffic below 500.
+15. All sensors with an average humidity above 60% are in the industrial or residential zone.
+16. There exists at least one sensor in the industrial zone with a noise level above 65 decibels.
+17. Most sensors in the park zone have a power usage below 300 kWh.
+18. If a sensor is in the residential zone, then its average temperature is below 26 degrees Celsius.
+19. All sensors with a PM2.5 level above 30 are in the park or downtown zone.
+20. There exists at least one sensor in the downtown zone with a foot traffic above 1400.

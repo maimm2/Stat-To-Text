@@ -1,0 +1,20 @@
+1. All individuals in the table have a cholesterol level greater than 169 mg/dL.
+2. There exists at least one individual with a diagnosis of asthma who is 72 years old.
+3. For all individuals with a diagnosis of hypertension, their systolic blood pressure is greater than 140.
+4. If an individual is a smoker, then their BMI is greater than 22.
+5. Most individuals in the table have a systolic blood pressure greater than 120.
+6. No individual in the table has a diastolic blood pressure greater than 100 and is a non-smoker.
+7. All individuals with a diagnosis of arthritis have a BMI greater than 26.
+8. There exists at least one individual with a diagnosis of migraine who is 27 years old.
+9. For all individuals with a systolic blood pressure greater than 140, their cholesterol level is greater than 200 mg/dL.
+10. If an individual has a diagnosis of asthma, then their age is either less than 30 or greater than 70.
+11. Most individuals in the table have a BMI greater than 25.
+12. No individual in the table has a cholesterol level less than 170 mg/dL and is a non-smoker.
+13. All individuals with a diagnosis of diabetes have a systolic blood pressure greater than 140.
+14. There exists at least one individual with a diagnosis of hypertension who is 63 years old.
+15. For all individuals with a BMI greater than 30, their systolic blood pressure is greater than 140.
+16. If an individual is a non-smoker, then their age is either less than 30 or greater than 60.
+17. Most individuals in the table have a diastolic blood pressure greater than 80.
+18. No individual in the table has a systolic blood pressure less than 120 and is a smoker.
+19. All individuals with a diagnosis of migraine have a BMI greater than 26.
+20. There exists at least one individual with a diagnosis of arthritis who is 64 years old.

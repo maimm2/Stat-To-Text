@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All students in the table have a test score between 65 and 98.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one student in the table who studies more than 10 hours per week.
+  - Explanation: Found at least one student who studies more than 10 hours per week.
+
+Statement 3: TRUE
+  - 3. Most students in the table have an attendance rate greater than 85%.
+  - Explanation: Most students have an attendance rate greater than 85%.
+
+Statement 4: TRUE
+  - 4. If a student is in grade level 12, then their test score is greater than or equal to 91.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 5: FALSE
+  - 5. No student in the table has a study hour per week greater than 11 and is a club member.
+  - Explanation: Found 1 violating rows. Violating rows: [{'study_hours_week': 11.1, 'club_member': 'yes'}].
+
+Statement 6: TRUE
+  - 6. All students who are club members have a test score less than or equal to 91.
+  - Explanation: All club members have a test score less than or equal to 91.
+
+Statement 7: TRUE
+  - 7. There exists at least one student in the table who has an attendance rate greater than 96%.
+  - Explanation: Found at least one student who has an attendance rate greater than 96%.
+
+Statement 8: TRUE
+  - 8. Most students in the table have a study hour per week less than 6.
+  - Explanation: Most students have a study hour per week less than 6.
+
+Statement 9: FALSE
+  - 9. If a student has a study hour per week greater than 6, then their test score is greater than or equal to 84.
+  - Explanation: Found 2 violating rows. Violating rows: [{'study_hours_week': 7.7, 'test_score': 65}, {'study_hours_week': 8.2, 'test_score': 70}].
+
+Statement 10: TRUE
+  - 10. All students in grade level 9 have a test score less than or equal to 98.
+  - Explanation: All students in grade level 9 have a test score less than or equal to 98.
+
+Statement 11: TRUE
+  - 11. There exists at least one student in the table who has a test score less than 70.
+  - Explanation: Found at least one student who has a test score less than 70.
+
+Statement 12: FALSE
+  - 12. No student in the table has a study hour per week greater than 11 and is in grade level 9.
+  - Explanation: Found 1 violating rows. Violating rows: [{'study_hours_week': 11.1, 'grade_level': 9}].
+
+Statement 13: TRUE
+  - 13. Most students in the table have an attendance rate greater than 90%.
+  - Explanation: Most students have an attendance rate greater than 90%.
+
+Statement 14: TRUE
+  - 14. If a student is a club member, then their study hour per week is greater than or equal to 2.7.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 15: FALSE
+  - 15. All students who are not club members have a test score greater than or equal to 80.
+  - Explanation: Found 1 violating rows. Violating rows: [{'test_score': 65, 'club_member': 'no'}].
+
+Statement 16: TRUE
+  - 16. There exists at least one student in the table who has an attendance rate less than 85%.
+  - Explanation: Found at least one student who has an attendance rate less than 85%.
+
+Statement 17: TRUE
+  - 17. Most students in the table have a study hour per week less than 8.
+  - Explanation: Most students have a study hour per week less than 8.
+
+Statement 18: TRUE
+  - 18. If a student has a study hour per week greater than 8, then their test score is less than or equal to 91.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 19: TRUE
+  - 19. All students in grade level 11 have a test score greater than or equal to 84.
+  - Explanation: All students in grade level 11 have a test score greater than or equal to 84.
+
+Statement 20: TRUE
+  - 20. No student in the table has a study hour per week less than 2.5 and is a club member.
+  - Explanation: No students have a study hour per week less than 2.5 and are a club member.

@@ -1,0 +1,20 @@
+1. All employees in the operations department have a monthly salary less than or equal to $10.7k.
+2. There exists at least one employee in the finance department with a monthly salary greater than $10k.
+3. Most employees in the engineering department have a performance rating greater than 4.0.
+4. If an employee has more than 5 years of experience, then they have a monthly salary greater than $5.9k.
+5. No employee in the hr department has a monthly salary less than $6.7k.
+6. All employees with more than 5 projects active have a performance rating greater than 4.0.
+7. There exists at least one employee in the operations department with a performance rating greater than 4.4.
+8. Most employees in the finance department have a monthly salary greater than $5.5k.
+9. If an employee has a monthly salary greater than $10k, then they have more than 3 years of experience.
+10. All employees with a performance rating greater than 4.4 have more than 2 years of experience.
+11. There exists at least one employee in the engineering department with a monthly salary less than $8.2k.
+12. Most employees in the operations department have a monthly salary less than $10k.
+13. If an employee has more than 10 years of experience, then they have a monthly salary greater than $9k.
+14. No employee in the finance department has a monthly salary less than $5.5k.
+15. All employees with a performance rating greater than 4.6 have more than 5 years of experience.
+16. There exists at least one employee in the hr department with a monthly salary greater than $10k.
+17. Most employees in the engineering department have a monthly salary greater than $6.4k.
+18. If an employee has a monthly salary greater than $9k, then they have more than 5 years of experience.
+19. All employees with more than 4 projects active have a monthly salary greater than $5k.
+20. There exists at least one employee in the operations department with a monthly salary greater than $9k.

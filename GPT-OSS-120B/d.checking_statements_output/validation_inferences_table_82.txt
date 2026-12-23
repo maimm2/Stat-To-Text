@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the west region have monthly sales of at least 102.9 k.
+  - Explanation: All 5 west stores meet the threshold.
+
+Statement 2: TRUE
+  - 2. No store in the east region has a customer satisfaction rating below 4.0.
+  - Explanation: All 2 east stores have satisfaction ≥4.0.
+
+Statement 3: TRUE
+  - 3. The highest customer satisfaction rating (4.8) belongs to a store in the west region.
+  - Explanation: Maximum rating is 4.8 and at least one such store is in the west.
+
+Statement 4: TRUE
+  - 4. There exists at least one store with an average basket size above 67.0.
+  - Explanation: Store B082010 has avg basket size 67.1.
+
+Statement 5: TRUE
+  - 5. All stores with a staff count of 24 or more have monthly sales above 150 k.
+  - Explanation: All 3 qualifying stores meet the sales threshold.
+
+Statement 6: TRUE
+  - 6. Most stores (11 out of 15) have a customer satisfaction rating of 4.0 or higher.
+  - Explanation: 11 out of 15 stores have rating ≥4.0.
+
+Statement 7: TRUE
+  - 7. If a store is in the north region, its average basket size is at least 50.9.
+  - Explanation: All 4 north stores meet the basket size threshold.
+
+Statement 8: TRUE
+  - 8. No store with monthly sales below 100 k has a customer satisfaction rating above 4.5.
+  - Explanation: All 2 low‑sales stores have satisfaction ≤4.5.
+
+Statement 9: TRUE
+  - 9. The store with the highest number of transactions (2,721) also has the lowest customer satisfaction (3.6).
+  - Explanation: Max transactions = 2721 and that store's satisfaction = 3.6, which is the minimum.
+
+Statement 10: TRUE
+  - 10. If a store has a customer satisfaction rating of 4.8, then its average basket size exceeds 64.
+  - Explanation: All 1 stores with rating 4.8 exceed basket size 64.
+
+Statement 11: TRUE
+  - 11. Exactly five stores are located in the west region.
+  - Explanation: 5 stores found in west region.
+
+Statement 12: TRUE
+  - 12. The average monthly sales of stores in the east region is greater than 130 k.
+  - Explanation: East average sales = 131.85 k.
+
+Statement 13: TRUE
+  - 13. All north‑region stores have a staff count of 18 or fewer.
+  - Explanation: All 4 north stores have staff ≤18.
+
+Statement 14: TRUE
+  - 14. The store with the lowest average basket size (49.2) is in the west region.
+  - Explanation: Minimum basket size is 49.2 and at least one such store is in west.
+
+Statement 15: TRUE
+  - 15. At least one store in the west region has monthly sales exceeding 180 k.
+  - Explanation: Store B082011 has sales 180.6 k.
+
+Statement 16: TRUE
+  - 16. At least eight stores have staff counts of 15 or more.
+  - Explanation: 8 stores have staff ≥15.
+
+Statement 17: TRUE
+  - 17. If a store’s monthly sales are above 170 k, its staff count is at least 13.
+  - Explanation: All 4 high‑sales stores meet staff ≥13.
+
+Statement 18: TRUE
+  - 18. The median customer satisfaction rating across all stores is 4.3.
+  - Explanation: Median satisfaction = 4.3.
+
+Statement 19: TRUE
+  - 19. The total number of transactions across all stores exceeds 30 000.
+  - Explanation: Total transactions = 33729.
+
+Statement 20: TRUE
+  - 20. The store with the smallest staff count (10) has a customer satisfaction rating of 3.9.
+  - Explanation: Minimum staff count is 10 and those store(s) have satisfaction 3.9.

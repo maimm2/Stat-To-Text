@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All players are either a center, forward, or guard.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one player who is a center.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. Most players have played more than 62 games.
+  - Explanation: Found 2 violating rows. Violating rows: [{'games_played': 62}, {'games_played': 62}].
+
+Statement 4: TRUE
+  - 4. No player has played less than 62 games.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 5: FALSE
+  - 5. If a player is a center, then their age is 34 or 29.
+  - Explanation: Found 2 violating rows. Violating rows: [{'position': 'center', 'age': 27}, {'position': 'center', 'age': 23}].
+
+Statement 6: FALSE
+  - 6. For all players, their minutes per game is greater than 24.5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'minutes_per_game': 24.5}].
+
+Statement 7: FALSE
+  - 7. There exists at least one player who has played 75 games.
+  - Explanation: Found 9 violating rows. Violating rows: [{'games_played': 62}, {'games_played': 67}, {'games_played': 62}, {'games_played': 68}, {'games_played': 70}, {'games_played': 72}, {'games_played': 73}, {'games_played': 70}, {'games_played': 71}].
+
+Statement 8: FALSE
+  - 8. If a player is a forward, then their rebounds per game is 4.5 or 5.2.
+  - Explanation: Found 3 violating rows. Violating rows: [{'position': 'forward', 'rebounds_per_game': 6.9}, {'position': 'forward', 'rebounds_per_game': 4.4}, {'position': 'forward', 'rebounds_per_game': 6.6}].
+
+Statement 9: TRUE
+  - 9. All players have an age between 22 and 34.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 10: FALSE
+  - 10. Most players have an age between 25 and 30.
+  - Explanation: Found 5 violating rows. Violating rows: [{'age': 34}, {'age': 22}, {'age': 23}, {'age': 32}, {'age': 34}].
+
+Statement 11: FALSE
+  - 11. If a player is a guard, then their points per game is 20.9 or 22.3.
+  - Explanation: Found 2 violating rows. Violating rows: [{'position': 'guard', 'points_per_game': 22.0}, {'position': 'guard', 'points_per_game': 25.3}].
+
+Statement 12: FALSE
+  - 12. For all players, their assists per game is less than 5.8.
+  - Explanation: Found 1 violating rows. Violating rows: [{'assists_per_game': 5.8}].
+
+Statement 13: FALSE
+  - 13. There exists at least one player who has 11.4 rebounds per game.
+  - Explanation: Found 14 violating rows. Violating rows: [{'rebounds_per_game': 4.5}, {'rebounds_per_game': 4.5}, {'rebounds_per_game': 5.2}, {'rebounds_per_game': 3.1}, {'rebounds_per_game': 6.9}, {'rebounds_per_game': 7.3}, {'rebounds_per_game': 8.2}, {'rebounds_per_game': 9.5}, {'rebounds_per_game': 10.6}, {'rebounds_per_game': 4.4}, {'rebounds_per_game': 6.6}, {'rebounds_per_game': 11.1}, {'rebounds_per_game': 9.0}, {'rebounds_per_game': 6.6}].
+
+Statement 14: FALSE
+  - 14. If a player is a center, then their points per game is 12.1 or 22.4.
+  - Explanation: Found 4 violating rows. Violating rows: [{'position': 'center', 'points_per_game': 25.2}, {'position': 'center', 'points_per_game': 17.4}, {'position': 'center', 'points_per_game': 19.5}, {'position': 'center', 'points_per_game': 23.0}].
+
+Statement 15: FALSE
+  - 15. All players have played more than 62 minutes per game.
+  - Explanation: Found 15 violating rows. Violating rows: [{'minutes_per_game': 34.9}, {'minutes_per_game': 27.2}, {'minutes_per_game': 29.8}, {'minutes_per_game': 31.4}, {'minutes_per_game': 28.6}, {'minutes_per_game': 27.6}, {'minutes_per_game': 27.5}, {'minutes_per_game': 27.4}, {'minutes_per_game': 26.2}, {'minutes_per_game': 33.6}, {'minutes_per_game': 25.7}, {'minutes_per_game': 24.9}, {'minutes_per_game': 30.5}, {'minutes_per_game': 35.0}, {'minutes_per_game': 24.5}].
+
+Statement 16: FALSE
+  - 16. Most players have played more than 70 games.
+  - Explanation: Found 6 violating rows. Violating rows: [{'games_played': 62}, {'games_played': 67}, {'games_played': 62}, {'games_played': 68}, {'games_played': 70}, {'games_played': 70}].
+
+Statement 17: FALSE
+  - 17. If a player is a forward, then their age is 26 or 30.
+  - Explanation: Found 3 violating rows. Violating rows: [{'position': 'forward', 'age': 22}, {'position': 'forward', 'age': 25}, {'position': 'forward', 'age': 32}].
+
+Statement 18: FALSE
+  - 18. For all players, their rebounds per game is greater than 3.1.
+  - Explanation: Found 1 violating rows. Violating rows: [{'rebounds_per_game': 3.1}].
+
+Statement 19: FALSE
+  - 19. There exists at least one player who has 6.9 rebounds per game.
+  - Explanation: Found 7 violating rows. Violating rows: [{'rebounds_per_game': 4.5}, {'rebounds_per_game': 4.5}, {'rebounds_per_game': 5.2}, {'rebounds_per_game': 3.1}, {'rebounds_per_game': 4.4}, {'rebounds_per_game': 6.6}, {'rebounds_per_game': 6.6}].
+
+Statement 20: FALSE
+  - 20. If a player is a guard, then their minutes per game is 26.2 or 27.4.
+  - Explanation: Found 2 violating rows. Violating rows: [{'position': 'guard', 'minutes_per_game': 27.5}, {'position': 'guard', 'minutes_per_game': 24.5}].

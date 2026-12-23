@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All bus routes have an average speed less than 60 kph.
+  - Explanation: Found 10 violating bus routes. Violating bus routes: [{'vehicle_type': 'bus', 'avg_speed_kph': 58.2}, {'vehicle_type': 'bus', 'avg_speed_kph': 47.2}, {'vehicle_type': 'bus', 'avg_speed_kph': 46.5}, {'vehicle_type': 'bus', 'avg_speed_kph': 46.8}, {'vehicle_type': 'bus', 'avg_speed_kph': 62.3}, {'vehicle_type': 'bus', 'avg_speed_kph': 60.1}, {'vehicle_type': 'bus', 'avg_speed_kph': 52.5}, {'vehicle_type': 'bus', 'avg_speed_kph': 61.1}, {'vehicle_type': 'bus', 'avg_speed_kph': 59.2}, {'vehicle_type': 'bus', 'avg_speed_kph': 46.8}].
+
+Statement 2: TRUE
+  - 2. There exists at least one van route with a delay of 24 minutes.
+  - Explanation: No violations found. Checked 2 van routes.
+
+Statement 3: TRUE
+  - 3. For all routes with a delay of 25 minutes, the weather is either rainy or windy.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 4: TRUE
+  - 4. If a route has a delay of 3 minutes, then the weather is not rainy.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 5: TRUE
+  - 5. Most routes have a fuel usage of less than 30 liters.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 6: FALSE
+  - 6. No routes with a delay of 28 minutes have a weather condition of clear.
+  - Explanation: Found 3 violating rows. Violating rows: [{'delay_minutes': 28, 'weather': 'cloudy'}, {'delay_minutes': 28, 'weather': 'cloudy'}, {'delay_minutes': 28, 'weather': 'cloudy'}].
+
+Statement 7: FALSE
+  - 7. If a route is a bus, then its average speed is less than 55 kph.
+  - Explanation: Found 5 violating rows. Violating rows: [{'vehicle_type': 'bus', 'avg_speed_kph': 58.2}, {'vehicle_type': 'bus', 'avg_speed_kph': 62.3}, {'vehicle_type': 'bus', 'avg_speed_kph': 60.1}, {'vehicle_type': 'bus', 'avg_speed_kph': 61.1}, {'vehicle_type': 'bus', 'avg_speed_kph': 59.2}].
+
+Statement 8: FALSE
+  - 8. There exists at least one route with a distance of 200 km.
+  - Explanation: Found 15 violating rows. Violating rows: [{'distance_km': 161.0}, {'distance_km': 141.4}, {'distance_km': 212.0}, {'distance_km': 124.7}, {'distance_km': 77.7}, {'distance_km': 178.4}, {'distance_km': 66.1}, {'distance_km': 217.7}, {'distance_km': 80.6}, {'distance_km': 93.1}, {'distance_km': 90.9}, {'distance_km': 164.6}, {'distance_km': 163.6}, {'distance_km': 139.3}, {'distance_km': 176.0}].
+
+Statement 9: TRUE
+  - 9. For all routes with a fuel usage of 10 liters, the weather is either clear or cloudy.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 10: TRUE
+  - 10. If a route has a delay of 12 minutes, then its weather is not windy.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 11: FALSE
+  - 11. All routes with a delay of 26 minutes have a weather condition of cloudy.
+  - Explanation: Found 1 violating rows. Violating rows: [{'delay_minutes': 26, 'weather': 'clear'}].
+
+Statement 12: FALSE
+  - 12. There exists at least one route with a distance of 150 km.
+  - Explanation: Found 15 violating rows. Violating rows: [{'distance_km': 161.0}, {'distance_km': 141.4}, {'distance_km': 212.0}, {'distance_km': 124.7}, {'distance_km': 77.7}, {'distance_km': 178.4}, {'distance_km': 66.1}, {'distance_km': 217.7}, {'distance_km': 80.6}, {'distance_km': 93.1}, {'distance_km': 90.9}, {'distance_km': 164.6}, {'distance_km': 163.6}, {'distance_km': 139.3}, {'distance_km': 176.0}].
+
+Statement 13: TRUE
+  - 13. For all routes with a delay of 15 minutes, the weather is clear.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 14: TRUE
+  - 14. If a route is a truck, then its average speed is greater than 50 kph.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 15: TRUE
+  - 15. Most routes have a delay of less than 25 minutes.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 16: FALSE
+  - 16. No routes with a delay of 3 minutes have a weather condition of cloudy.
+  - Explanation: Found 2 violating rows. Violating rows: [{'delay_minutes': 3, 'weather': 'windy'}, {'delay_minutes': 3, 'weather': 'windy'}].
+
+Statement 17: TRUE
+  - 17. If a route has a fuel usage of 30 liters, then its weather is not clear.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 18: TRUE
+  - 18. There exists at least one route with a delay of 24 minutes.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 19: TRUE
+  - 19. For all routes with a distance of 200 km, the average speed is less than 55 kph.
+  - Explanation: No violations found. Checked 15 routes.
+
+Statement 20: FALSE
+  - 20. If a route has a delay of 8 minutes, then its weather is not windy.
+  - Explanation: Found 1 violating rows. Violating rows: [{'delay_minutes': 8, 'weather': 'rain'}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with diagnosis asthma have systolic blood pressure between 113 and 149.
+  - Explanation: All 3 asthma patients satisfy the range.
+
+Statement 2: TRUE
+  - 2. There exists at least one patient with cholesterol above 240 mg/dL.
+  - Explanation: Found 1 patient(s) with cholesterol >240.
+
+Statement 3: TRUE
+  - 3. Most patients (more than half) are smokers.
+  - Explanation: 10/15 patients are smokers (66.7%).
+
+Statement 4: TRUE
+  - 4. No patient with diagnosis diabetes has a BMI below 22.
+  - Explanation: All 1 diabetes patients have BMI >=22.
+
+Statement 5: TRUE
+  - 5. If a patient is older than 60, then their systolic blood pressure is at least 143.
+  - Explanation: All 5 patients >60 have systolic >=143.
+
+Statement 6: TRUE
+  - 6. All patients with cholesterol between 170 and 180 have a diastolic pressure of at least 85.
+  - Explanation: All 3 patients in cholesterol range satisfy diastolic >=85.
+
+Statement 7: TRUE
+  - 7. There exists at least one patient with BMI over 34.
+  - Explanation: Found 1 patient(s) with BMI >34.
+
+Statement 8: TRUE
+  - 8. The majority of patients have cholesterol above 200 mg/dL.
+  - Explanation: 11/15 patients have cholesterol >200 (73.3%).
+
+Statement 9: TRUE
+  - 9. If a patient is a smoker, then their age is at least 27.
+  - Explanation: All 10 smokers are aged >=27.
+
+Statement 10: TRUE
+  - 10. No patient with diagnosis hypertension has a cholesterol below 170.
+  - Explanation: All 3 hypertension patients have cholesterol >=170.
+
+Statement 11: TRUE
+  - 11. All patients with BMI between 22 and 23 have cholesterol between 170 and 210.
+  - Explanation: All 2 patients with BMI 22-23 satisfy cholesterol range.
+
+Statement 12: TRUE
+  - 12. There exists at least one patient whose diastolic pressure is exactly 70.
+  - Explanation: Found 1 patient(s) with diastolic = 70.
+
+Statement 13: TRUE
+  - 13. More than half of the patients have systolic blood pressure of 120 or higher.
+  - Explanation: 11/15 patients have systolic >=120 (73.3%).
+
+Statement 14: TRUE
+  - 14. If a patient’s cholesterol is above 240, then they are a smoker.
+  - Explanation: All 1 patients with cholesterol >240 are smokers.
+
+Statement 15: TRUE
+  - 15. No patient with diagnosis asthma has a diastolic pressure below 70.
+  - Explanation: All 3 asthma patients have diastolic >=70.
+
+Statement 16: TRUE
+  - 16. All patients with diagnosis migraine have a BMI below 28.
+  - Explanation: All 5 migraine patients have BMI <28.
+
+Statement 17: TRUE
+  - 17. There exists at least one patient with both systolic and diastolic blood pressure equal to 151 and 91 respectively.
+  - Explanation: Found 1 patient(s) with systolic=151 and diastolic=91.
+
+Statement 18: TRUE
+  - 18. The majority of patients have a BMI of 27 or higher.
+  - Explanation: 9/15 patients have BMI >=27 (60.0%).
+
+Statement 19: TRUE
+  - 19. If a patient is older than 70, then they have asthma.
+  - Explanation: All 1 patients >70 have asthma.
+
+Statement 20: TRUE
+  - 20. All patients with diagnosis hypertension have diastolic pressure of at least 90.
+  - Explanation: All 3 hypertension patients have diastolic >=90.

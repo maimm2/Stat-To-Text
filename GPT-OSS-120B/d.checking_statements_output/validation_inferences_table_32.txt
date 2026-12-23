@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All west stores have at least 15 staff members.
+  - Explanation: All 10 west stores have staff >= 15.
+
+Statement 2: TRUE
+  - 2. No south store has more than 13 staff members.
+  - Explanation: All 2 south stores have staff <= 13.
+
+Statement 3: TRUE
+  - 3. All north stores have customer satisfaction of at least 4.6.
+  - Explanation: All 2 north stores satisfy cs >= 4.6.
+
+Statement 4: TRUE
+  - 4. The only east store (B032011) has the highest monthly sales (175.7k) among all stores.
+  - Explanation: East store B032011 has sales 175.7k which is the maximum.
+
+Statement 5: TRUE
+  - 5. The only east store also has the lowest average basket size (48.4) in the dataset.
+  - Explanation: East store basket size 48.4 is the minimum.
+
+Statement 6: TRUE
+  - 6. Most west stores (9 out of 10) have monthly sales exceeding 100k.
+  - Explanation: 9 of 10 west stores have sales > 100k.
+
+Statement 7: TRUE
+  - 7. Most stores (8 out of 15) have customer satisfaction of at least 4.0.
+  - Explanation: 8 of 15 stores have cs >= 4.0.
+
+Statement 8: TRUE
+  - 8. All stores with average basket size above 60 have monthly sales above 150k.
+  - Explanation: All 3 stores satisfy sales > 150k.
+
+Statement 9: TRUE
+  - 9. The three stores with the highest average basket sizes (66.1, 63.0, 60.3) all have monthly sales above 160k.
+  - Explanation: Top3 basket sizes match expected and all have sales > 160k.
+
+Statement 10: TRUE
+  - 10. No south store has monthly sales above 90k.
+  - Explanation: All 2 south stores have sales <= 90k.
+
+Statement 11: TRUE
+  - 11. All north stores have monthly sales above 96k.
+  - Explanation: All 2 north stores have sales > 96k.
+
+Statement 12: TRUE
+  - 12. Stores with staff count of exactly 15 have monthly sales between 130k and 150k.
+  - Explanation: All 2 stores with 15 staff have sales in [130,150]k.
+
+Statement 13: TRUE
+  - 13. The store with the highest staff count (22) has one of the lowest monthly sales (77.7k).
+  - Explanation: Store(s) with 22 staff have sales 77.7k, the minimum.
+
+Statement 14: TRUE
+  - 14. The two stores with transactions over 2600 each have monthly sales below 90k.
+  - Explanation: Exactly 2 stores exceed 2600 tx and both have sales < 90k.
+
+Statement 15: TRUE
+  - 15. Every west store with customer satisfaction below 4.0 has an average basket size above 53.
+  - Explanation: All 5 qualifying west stores have basket > 53.
+
+Statement 16: TRUE
+  - 16. All stores with staff count of 18 have customer satisfaction of either 3.9 or 4.6.
+  - Explanation: All 2 stores with 18 staff have cs 3.9 or 4.6.
+
+Statement 17: TRUE
+  - 17. The store with the lowest monthly sales (77.7k) is also the west store with the highest staff count (22).
+  - Explanation: Lowest-sales store is west with staff 22 (max).
+
+Statement 18: TRUE
+  - 18. Among stores with average basket size between 55 and 60, monthly sales span from 77.7k to 149.2k.
+  - Explanation: Observed sales range: 77.7k to 149.2k.
+
+Statement 19: TRUE
+  - 19. Every store in the north region has a higher customer satisfaction rating than any store in the south region.
+  - Explanation: North min cs=4.6, South max cs=4.3.
+
+Statement 20: TRUE
+  - 20. If a store is in the west region, its average basket size is between 49.8 and 66.1.
+  - Explanation: All 10 west stores have basket size within [49.8,66.1].

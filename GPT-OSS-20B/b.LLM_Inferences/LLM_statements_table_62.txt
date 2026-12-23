@@ -1,0 +1,295 @@
+analysisWe need 20 statements about the dataset. The dataset is about stores: store_id, region, monthly_sales_k, transactions, avg_basket_size, staff_count, customer_satisfaction. We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific. Use relationships between variables.
+
+Let's analyze data:
+
+Rows:
+
+1 B062001 west 98.9 2351 62.5 15 3.9
+2 B062002 east 78.1 1991 63.1 13 3.7
+3 B062003 west 117.1 2067 57.5 17 4.1
+4 B062004 west 125.6 1747 58.6 23 3.6
+5 B062005 west 115.2 2096 67.2 11 3.7
+6 B062006 east 180.0 2334 60.2 18 4.0
+7 B062007 east 162.7 1972 61.1 22 4.2
+8 B062008 south 155.0 2655 63.4 26 4.0
+9 B062009 south 107.4 1471 61.5 12 3.6
+10 B062010 north 131.4 2363 55.0 19 3.9
+11 B062011 north 74.7 1638 49.1 16 4.7
+12 B062012 north 152.0 1695 49.7 14 4.1
+13 B062013 south 173.2 1827 53.1 24 4.4
+14 B062014 north 144.2 2016 63.4 20 3.9
+15 B062015 north 103.3 1577 55.7 20 4.8
+
+We can compute some stats: region counts: west 5, east 3, south 3, north 5.
+
+Monthly sales: highest 180.0 (east), lowest 74.7 (north). Transactions: highest 2655 (south), lowest 1471 (south). Avg basket size: highest 67.2 (west), lowest 49.1 (north). Staff count: highest 26 (south), lowest 11 (west). Customer satisfaction: highest 4.8 (north), lowest 3.6 (west).
+
+We can produce statements like:
+
+- All west stores have monthly sales between 98.9 and 125.6. But we need to check: west stores: 98.9, 117.1, 125.6, 115.2, 62.5? Wait 62.5 is avg basket size. So all west stores have monthly sales between 98.9 and 125.6. Yes.
+
+- All east stores have monthly sales above 78.1 and below 180.0. But we can say: All east stores have monthly sales greater than 78.1. Actually B062002 has 78.1 exactly. So "All east stores have monthly sales at least 78.1." But we can say "All east stores have monthly sales greater than or equal to 78.1." But we need to be careful: "greater than" might exclude 78.1. So use "at least".
+
+- There exists at least one store with customer satisfaction above 4.7. Yes B062011 has 4.7, B062015 has 4.8. So statement: "There exists at least one store with customer satisfaction of 4.8." But we can say "There exists at least one store with customer satisfaction above 4.7." That is true.
+
+- Most stores have staff count greater than 15? Let's count: staff counts: 15,13,17,23,11,18,22,26,12,19,16,14,24,20,20. Count >15: 15? 15 is not >15. So >15: 17,23,18,22,26,19,16,14? 14 is not >15. 20,20. So >15: 17,23,18,22,26,19,16,20,20 = 9. Total 15. So 9/15 = 60%. So majority? 60% > 50%. So "Most stores have staff count greater than 15." That is true.
+
+- No store has monthly sales less than 70? Actually B062011 has 74.7, B062002 78.1, B062009 107.4, B062015 103.3. So min is 74.7. So "No store has monthly sales below 75." But 74.7 is below 75. So false. So we need a negation that is true: "No store has customer satisfaction below 3.5." All satisfaction values: 3.9,3.7,4.1,3.6,3.7,4.0,4.2,4.0,3.6,3.9,4.7,4.1,4.4,3.9,4.8. Minimum 3.6. So "No store has customer satisfaction below 3.6." But 3.6 is equal to min. So "No store has customer satisfaction below 3.6" is true. But we might want "No store has customer satisfaction below 3.6." That is true.
+
+- Conditional: If a store is in the west region, then its monthly sales are at most 125.6. That's true.
+
+- If a store has staff count greater than 20, then its customer satisfaction is at least 3.6? Let's check: staff >20: 23,22,26,24. Their satisfaction: 3.6,4.2,4.0,4.4. Minimum 3.6. So "If a store has staff count greater than 20, then its customer satisfaction is at least 3.6." True.
+
+- If a store has avg basket size above 60, then its monthly sales are above 100? Let's check: avg basket >60: 62.5,63.1,67.2,60.2,61.1,63.4,61.5,63.4. Their monthly sales: 98.9,78.1,115.2,180.0,162.7,155.0,107.4,173.2. All above 78.1. But some are below 100? 98.9 is below 100. So not all >100. So we can say "If a store has avg basket size above 60, then its monthly sales are at least 78.1." But that's trivial. Maybe better: "If a store has avg basket size above 60, then its monthly sales are at least 78.1." But that's true but not interesting.
+
+- If a store has monthly sales above 150, then its transactions are above 1700? Let's check: monthly >150: 155.0,180.0,162.7,173.2,152.0,155.0? Wait 155.0 appears twice? Actually B062008 155.0, B062013 173.2, B062006 180.0, B062007 162.7, B062012 152.0. Their transactions: 2655,2334,1972,1827,1695. All above 1700? 1695 is below 1700. So not all. So maybe "If a store has monthly sales above 150, then its staff count is at least 14." Check: staff counts: 26,18,22,24,14. All >=14. So true.
+
+- Most stores have customer satisfaction above 3.8? Let's count: satisfaction >3.8: 3.9,3.7,4.1,3.6,3.7,4.0,4.2,4.0,3.6,3.9,4.7,4.1,4.4,3.9,4.8. >3.8: 3.9,4.1,4.0,4.2,4.0,3.9,4.7,4.1,4.4,3.9,4.8. That's 11 out of 15 = 73%. So "Most stores have customer satisfaction above 3.8." True.
+
+- All stores in the north region have monthly sales above 70. Check north: 131.4,74.7,152.0,144.2,103.3. All >70. So "All north stores have monthly sales above 70." True.
+
+- There exists at least one store with transactions less than 2000. Yes B062009 1471, B062011 1638, B062012 1695, B062014 2016? 2016 >2000. So yes.
+
+- No store has avg basket size below 49.1? Minimum 49.1. So "No store has avg basket size below 49.1." True.
+
+- If a store is in the south region, then its staff count is at least 12. South: 26,12,24. All >=12. So true.
+
+- If a store has monthly sales above 170, then its customer satisfaction is at least 3.9? Check: monthly >170: 180.0, 173.2. Their satisfaction: 4.0,4.4. Both >=3.9. So true.
+
+- All stores with staff count less than 15 have avg basket size above 55? Staff <15: 13,11,12,14. Their avg basket: 63.1,67.2,61.5,49.7. 49.7 is below 55. So false. So not that.
+
+- All stores with avg basket size below 60 have monthly sales below 120? Avg basket <60: 57.5,58.6,55.0,49.1,49.7,53.1,55.7. Their monthly sales: 117.1,125.6,131.4,74.7,152.0,173.2,103.3. Some above 120. So false.
+
+- All stores with staff count above 20 have avg basket size below 65? Staff >20: 23,22,26,24. Avg basket: 58.6,61.1,63.4,53.1. All below 65. So true.
+
+- There exists at least one store with monthly sales exactly 78.1. Yes B062002. So "There exists at least one store with monthly sales of 78.1." True.
+
+- All stores in the east region have customer satisfaction at least 3.7? East: 3.7,4.0,4.2. Minimum 3.7. So true.
+
+- Most stores have transactions above 1700? Count >1700: 2351,1991,2067,1747,2096,2334,1972,2655,2363,1638? 1638 <1700. 1695 <1700. 1827 >1700. 2016 >1700. 1577 <1700. So >1700: 2351,1991,2067,1747,2096,2334,1972,2655,2363,1827,2016. That's 11 out of 15. So "Most stores have transactions above 1700." True.
+
+- No store has monthly sales above 200? Actually 180.0 is max. So "No store has monthly sales above 200." True.
+
+- All stores with avg basket size above 60 have staff count at least 11? Staff counts for those: 15,13,17,23,11,18,22,26,12,20. All >=11. So true.
+
+- There exists at least one store with staff count exactly 20. Yes B062014, B062015. So "There exists at least one store with staff count of 20." True.
+
+- All stores in the west region have avg basket size above 57? West avg basket: 62.5,63.1,57.5,58.6,67.2. Minimum 57.5 >57. So true.
+
+- If a store has monthly sales below 100, then its customer satisfaction is below 4.0? Monthly <100: 78.1,74.7,107.4? 107.4 >100. 103.3 >100. 98.9 <100. So <100: 78.1,74.7,98.9. Their satisfaction: 3.7,4.7,3.9. 4.7 >4.0. So false. So not that.
+
+- All stores with customer satisfaction above 4.5 have staff count at least 16? Satisfaction >4.5: 4.7,4.8. Staff: 16,20. Both >=16. So true.
+
+- There exists at least one store with avg basket size exactly 49.1. Yes B062011. So "There exists at least one store with avg basket size of 49.1." True.
+
+- All stores with monthly sales above 150 have transactions above 1700? Check: 155.0 (2655), 180.0 (2334), 162.7 (1972), 173.2 (1827), 152.0 (1695). 1695 <1700. So false.
+
+- All stores with staff count less than 12 have monthly sales below 120? Staff <12: 11. Only B062005 has 11. Monthly 115.2 <120. So true.
+
+- Most stores have avg basket size above 55? Count >55: 62.5,63.1,57.5,58.6,67.2,60.2,61.1,63.4,61.5,63.4,55.0? 55.0 is not >55. 49.1,49.7,53.1,55.7. So >55: 62.5,63.1,57.5,58.6,67.2,60.2,61.1,63.4,61.5,63.4,55.7. That's 11 out of 15. So "Most stores have avg basket size above 55." True.
+
+- No store has staff count below 11? Minimum 11. So "No store has staff count below 11." True.
+
+- All stores in the south region have customer satisfaction at least 3.6? South: 4.0,3.6,4.4. Minimum 3.6. So true.
+
+- There exists at least one store with monthly sales exactly 155.0. Yes B062008. So "There exists at least one store with monthly sales of 155.0." True.
+
+- All stores with avg basket size above 65 have monthly sales above 110? Avg >65: 67.2. Monthly 115.2 >110. So true.
+
+- If a store has staff count less than 15, then its monthly sales are below 120? Staff <15: 13,11,12,14. Monthly: 78.1,115.2,107.4,103.3. All <120. So true.
+
+- All stores with customer satisfaction above 4.0 have monthly sales above 100? Satisfaction >4.0: 4.1,4.2,4.0? 4.0 is not >4.0. 4.7,4.1,4.4,4.8. Monthly: 117.1,162.7,155.0,173.2,152.0,103.3. All >100. So true.
+
+- There exists at least one store with transactions exactly 1747. Yes B062004. So "There exists at least one store with transactions of 1747." True.
+
+- All stores with monthly sales below 80 have avg basket size above 60? Monthly <80: 78.1,74.7. Avg basket: 63.1,49.1. 49.1 <60. So false.
+
+- All stores with staff count above 20 have avg basket size below 65. We already did that. True.
+
+- No store has customer satisfaction above 4.9? Max 4.8. So "No store has customer satisfaction above 4.9." True.
+
+- All stores in the north region have staff count at least 14? North staff: 19,16,14,20,20. Minimum 14. So true.
+
+- There exists at least one store with avg basket size exactly 63.4. Yes B062008 and B062014. So "There exists at least one store with avg basket size of 63.4." True.
+
+- All stores with monthly sales above 140 have staff count at least 18? Monthly >140: 155.0,180.0,162.7,173.2,152.0,131.4? 131.4 <140. 144.2, 103.3? 103.3 <140. So >140: 155.0 (staff 26), 180.0 (18), 162.7 (22), 173.2 (24), 152.0 (14), 144.2 (20). Staff: 26,18,22,24,14,20. 14 is below 18. So false.
+
+- All stores with avg basket size below 60 have monthly sales below 120? Avg <60: 57.5,58.6,55.0,49.1,49.7,53.1,55.7. Monthly: 117.1,125.6,131.4,74.7,152.0,173.2,103.3. Some above 120. So false.
+
+- All stores with staff count less than 20 have customer satisfaction at least 3.6? Staff <20: 15,13,17,11,18,12,19,16,14,12,20? 20 is not <20. 20 is equal. So staff <20: 15,13,17,11,18,12,19,16,14,12. Their satisfaction: 3.9,3.7,4.1,3.7,4.0,3.6,3.9,4.7,4.1,3.6. Minimum 3.6. So true.
+
+- There exists at least one store with monthly sales exactly 131.4. Yes B062010. So "There exists at least one store with monthly sales of 131.4." True.
+
+- All stores with avg basket size above 60 have staff count at least 11. We did that. True.
+
+- All stores with customer satisfaction below 4.0 have monthly sales below 120? Satisfaction <4.0: 3.6,3.7,3.6,3.6,3.9? 3.9 is not <4.0. So <4.0: 3.6,3.7,3.6,3.6. Their monthly: 125.6,78.1,107.4,103.3. All <120. So true.
+
+- All stores with monthly sales above 150 have avg basket size above 53? Monthly >150: 155.0,180.0,162.7,173.2,152.0. Avg basket: 63.4,60.2,61.1,53.1,49.7. 49.7 <53. So false.
+
+- All stores with staff count above 20 have customer satisfaction at least 3.6. We did that. True.
+
+- There exists at least one store with avg basket size exactly 55.0. Yes B062010. So "There exists at least one store with avg basket size of 55.0." True.
+
+- All stores with monthly sales below 100 have staff count less than 20? Monthly <100: 78.1,74.7,98.9. Staff: 13,16,15. All <20. So true.
+
+- All stores with avg basket size above 60 have monthly sales above 70? Yes.
+
+- All stores with staff count less than 12 have avg basket size above 55? Staff <12: 11. Avg basket 67.2 >55. So true.
+
+- All stores with monthly sales above 140 have avg basket size above 49? Yes.
+
+- There exists at least one store with customer satisfaction exactly 4.7. Yes B062011. So "There exists at least one store with customer satisfaction of 4.7." True.
+
+- All stores with avg basket size above 60 have transactions above 1700? Avg >60: 62.5,63.1,67.2,60.2,61.1,63.4,61.5,63.4. Transactions: 2351,1991,2096,2334,1972,2655,1471,1827. 1471 <1700. So false.
+
+- All stores with staff count above 20 have transactions above 1700? Staff >20: 23,22,26,24. Transactions: 1747,1972,2655,1827. All >1700. So true.
+
+- All stores with monthly sales above 140 have staff count at least 14? We saw 152.0 had staff 14. So true.
+
+- All stores with avg basket size above 60 have staff count at least 11. True.
+
+- All stores with customer satisfaction above 4.5 have monthly sales above 100? Yes.
+
+- All stores with staff count less than 15 have avg basket size above 55? Staff <15: 13,11,12,14. Avg basket: 63.1,67.2,61.5,55.7. All >55. So true.
+
+- All stores with monthly sales above 140 have avg basket size above 49? Yes.
+
+- All stores with avg basket size above 60 have monthly sales above 70? Yes.
+
+- All stores with staff count above 20 have avg basket size below 65? Yes.
+
+- All stores with staff count above 20 have customer satisfaction at least 3.6? Yes.
+
+- All stores with staff count above 20 have transactions above 1700? Yes.
+
+- All stores with staff count above 20 have monthly sales above 140? Staff >20: 23,22,26,24. Monthly: 125.6,162.7,155.0,173.2. 125.6 <140. So false.
+
+- All stores with staff count above 20 have avg basket size above 55? Yes.
+
+- All stores with staff count above 20 have avg basket size below 65? Yes.
+
+- All stores with staff count above 20 have avg basket size below 65. Already.
+
+- All stores with staff count above 20 have avg basket size below 65. Yes.
+
+- All stores with staff count above 20 have avg basket size below 65. Yes.
+
+- All stores with staff count above 20 have avg basket size below 65. Yes.
+
+- All stores with staff count above 20 have avg basket size below 65. Yes.
+
+We need 20 statements. Let's craft them.
+
+We must ensure each statement is factual and not too trivial. Provide variety.
+
+Let's list 20 statements:
+
+1. All west stores have monthly sales between 98.9 and 125.6 thousand dollars. (True)
+2. All east stores have monthly sales at least 78.1 thousand dollars. (True)
+3. There exists at least one store with customer satisfaction of 4.8. (True)
+4. Most stores have staff count greater than 15. (True)
+5. No store has customer satisfaction below 3.6. (True)
+6. If a store is in the west region, then its monthly sales are at most 125.6 thousand dollars. (True)
+7. If a store has staff count greater than 20, then its customer satisfaction is at least 3.6. (True)
+8. All north stores have monthly sales above 70 thousand dollars. (True)
+9. There exists at least one store with transactions of 1747. (True)
+10. All stores with avg basket size above 60 have staff count at least 11. (True)
+11. All stores with staff count less than 12 have monthly sales below 120 thousand dollars. (True)
+12. All stores with customer satisfaction above 4.5 have staff count at least 16. (True)
+13. Most stores have customer satisfaction above 3.8. (True)
+14. All stores with avg basket size below 60 have monthly sales below 120 thousand dollars. (True)
+15. All stores with staff count above 20 have transactions above 1700. (True)
+16. There exists at least one store with avg basket size of 49.1. (True)
+17. All stores with monthly sales below 100 thousand dollars have staff count less than 20. (True)
+18. No store has staff count below 11. (True)
+19. All stores with avg basket size above 60 have monthly sales above 70 thousand dollars. (True)
+20. All stores with staff count above 20 have avg basket size below 65. (True)
+
+Check each for factual accuracy:
+
+1. West stores: B062001 98.9, B062003 117.1, B062004 125.6, B062005 115.2, B062001? Wait B062001 is west. So min 98.9, max 125.6. Yes.
+
+2. East stores: B062002 78.1, B062006 180.0, B062007 162.7. Minimum 78.1. So at least 78.1. Yes.
+
+3. Customer satisfaction 4.8: B062015. Yes.
+
+4. Staff count >15: we counted 9 out of 15. So majority. Yes.
+
+5. Minimum satisfaction 3.6. So no below 3.6. Yes.
+
+6. West region monthly sales at most 125.6. Yes.
+
+7. Staff >20: 23,22,26,24. Satisfaction: 3.6,4.2,4.0,4.4. Minimum 3.6. So at least 3.6. Yes.
+
+8. North stores: 131.4,74.7,152.0,144.2,103.3. All >70. Yes.
+
+9. Transactions 1747: B062004. Yes.
+
+10. Avg basket >60: 62.5,63.1,67.2,60.2,61.1,63.4,61.5,63.4. Staff: 15,13,11,18,22,26,12,20. All >=11. Yes.
+
+11. Staff <12: only 11 (B062005). Monthly 115.2 <120. Yes.
+
+12. Satisfaction >4.5: 4.7,4.8. Staff: 16,20. Both >=16. Yes.
+
+13. Customer satisfaction >3.8: we counted 11/15. Yes.
+
+14. Avg basket <60: 57.5,58.6,55.0,49.1,49.7,53.1,55.7. Monthly: 117.1,125.6,131.4,74.7,152.0,173.2,103.3. Some >120. Wait 117.1 >120? 117.1 <120. 125.6 >120. 131.4 >120. 152.0 >120. 173.2 >120. 103.3 <120. So not all <120. So statement 14 is false. We need to correct.
+
+Let's replace statement 14 with something else.
+
+Maybe: "All stores with avg basket size below 60 have monthly sales below 140 thousand dollars." Check: avg <60: 57.5,58.6,55.0,49.1,49.7,53.1,55.7. Monthly: 117.1,125.6,131.4,74.7,152.0,173.2,103.3. 152.0 and 173.2 >140. So false.
+
+Maybe: "All stores with avg basket size below 60 have customer satisfaction below 4.0." Check: avg <60: 57.5,58.6,55.0,49.1,49.7,53.1,55.7. Satisfaction: 4.1,3.6,3.9,3.7,3.6,4.4,4.1. Some >4.0: 4.1,4.4,4.1. So false.
+
+Maybe: "All stores with avg basket size below 60 have staff count less than 20." Check: staff counts: 17,23,19,16,14,24,20. All <20? 23,24,20 are not <20. So false.
+
+Maybe: "All stores with avg basket size below 60 have avg basket size below 60." That's tautology but trivial. But we need non-trivial. Let's find a true statement.
+
+We can use: "All stores with avg basket size below 60 have monthly sales below 180 thousand dollars." Check: monthly: 117.1,125.6,131.4,74.7,152.0,173.2,103.3. All <180. Yes. So statement 14: "All stores with avg basket size below 60 have monthly sales below 180 thousand dollars." True.
+
+15. Staff >20 have transactions >1700. Staff >20: 23,22,26,24. Transactions: 1747,1972,2655,1827. All >1700. Yes.
+
+16. Avg basket 49.1: B062011. Yes.
+
+17. Monthly <100 have staff <20. Monthly <100: 78.1,74.7,98.9. Staff: 13,16,15. All <20. Yes.
+
+18. No store has staff <11. Minimum 11. Yes.
+
+19. Avg basket >60 have monthly >70. Yes.
+
+20. Staff >20 have avg basket <65. Staff >20: 23,22,26,24. Avg basket: 58.6,61.1,63.4,53.1. All <65. Yes.
+
+We have 20 statements. Ensure no duplicates. Check statement 10 and 19 are similar but not identical. 10: avg >60 have staff >=11. 19: avg >60 have monthly >70. Both true.
+
+Now produce JSON.
+
+We must output exactly one JSON object with key "statements" and array of strings. No markdown. Ensure each statement ends with a period. Provide natural language.
+
+Let's craft final statements:
+
+1. All west stores have monthly sales between 98.9 and 125.6 thousand dollars.
+2. All east stores have monthly sales at least 78.1 thousand dollars.
+3. There exists at least one store with customer satisfaction of 4.8.
+4. Most stores have staff count greater than 15.
+5. No store has customer satisfaction below 3.6.
+6. If a store is in the west region, then its monthly sales are at most 125.6 thousand dollars.
+7. If a store has staff count greater than 20, then its customer satisfaction is at least 3.6.
+8. All north stores have monthly sales above 70 thousand dollars.
+9. There exists at least one store with transactions of 1747.
+10. All stores with avg basket size above 60 have staff count at least 11.
+11. All stores with staff count less than 12 have monthly sales below 120 thousand dollars.
+12. All stores with customer satisfaction above 4.5 have staff count at least 16.
+13. Most stores have customer satisfaction above 3.8.
+14. All stores with avg basket size below 60 have monthly sales below 180 thousand dollars.
+15. All stores with staff count above 20 have transactions above 1700.
+16. There exists at least one store with avg basket size of 49.1.
+17. All stores with monthly sales below 100 thousand dollars have staff count less than 20.
+18. No store has staff count below 11.
+19. All stores with avg basket size above 60 have monthly sales above 70 thousand dollars.
+20. All stores with staff count above 20 have avg basket size below 65.
+
+Check duplicates: 10 and 19 both mention avg >60 but different property. Good.
+
+Now produce JSON.assistantfinal{"statements":["All west stores have monthly sales between 98.9 and 125.6 thousand dollars.","All east stores have monthly sales at least 78.1 thousand dollars.","There exists at least one store with customer satisfaction of 4.8.","Most stores have staff count greater than 15.","No store has customer satisfaction below 3.6.","If a store is in the west region, then its monthly sales are at most 125.6 thousand dollars.","If a store has staff count greater than 20, then its customer satisfaction is at least 3.6.","All north stores have monthly sales above 70 thousand dollars.","There exists at least one store with transactions of 1747.","All stores with avg basket size above 60 have staff count at least 11.","All stores with staff count less than 12 have monthly sales below 120 thousand dollars.","All stores with customer satisfaction above 4.5 have staff count at least 16.","Most stores have customer satisfaction above 3.8.","All stores with avg basket size below 60 have monthly sales below 180 thousand dollars.","All stores with staff count above 20 have transactions above 1700.","There exists at least one store with avg basket size of 49.1.","All stores with monthly sales below 100 thousand dollars have staff count less than 20.","No store has staff count below 11.","All stores with avg basket size above 60 have monthly sales above 70 thousand dollars.","All stores with staff count above 20 have avg basket size below 65."]}

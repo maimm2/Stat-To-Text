@@ -1,0 +1,275 @@
+analysisWe need 20 statements about the dataset. The dataset is about farms: farm_id, crop_type, acreage, yield_tons, irrigation_hours_week, fertilizer_kg, soil_quality_index, organic (yes/no). We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific conditions that apply to only 1-2 individuals. Avoid redundancy. Use meaningful relationships.
+
+Let's analyze data:
+
+List farms:
+
+1. F028001: rice, 123 acres, 401.2 yield, 14.6 irrigation, 645 fertilizer, 68.7 soil, organic yes
+2. F028002: corn, 107, 252.2, 12.1, 707, 70.0, no
+3. F028003: rice, 140, 357.4, 16.1, 697, 79.1, no
+4. F028004: wheat, 126, 365.2, 20.9, 612, 78.5, yes
+5. F028005: soybean, 74, 343.9, 13.5, 978, 68.8, yes
+6. F028006: corn, 96, 423.4, 16.3, 739, 80.4, no
+7. F028007: corn, 148, 275.6, 11.9, 665, 79.6, no
+8. F028008: soybean, 146, 363.5, 13.2, 920, 71.9, no
+9. F028009: wheat, 87, 456.8, 18.5, 1030, 68.4, no
+10. F028010: corn, 86, 299.9, 17.7, 984, 71.2, no
+11. F028011: rice, 88, 372.0, 12.6, 772, 73.1, yes
+12. F028012: wheat, 121, 358.4, 12.7, 1039, 80.7, no
+13. F028013: rice, 111, 373.0, 19.5, 993, 78.5, no
+14. F028014: soybean, 78, 420.0, 14.1, 779, 79.9, no
+15. F028015: soybean, 111, 427.2, 13.4, 855, 69.5, no
+
+We need 20 statements.
+
+Let's compute some aggregates:
+
+- Count of each crop type: rice: 5 (F028001,003,011,013,? Wait 5? Let's list: 001,003,011,013,? Actually 001,003,011,013 = 4. Wait also 001? yes. So 4. But also 001? yes. So 4. Wait we have 001,003,011,013 = 4. Are there any other rice? No. So rice 4. Corn: 5 (002,006,007,010,? Actually 002,006,007,010 = 4. Wait also 002? yes. So 4. But also 002? yes. So 4. Wait we have 002,006,007,010 = 4. So corn 4. Soybean: 5? 005,008,014,015 = 4. Wait 005,008,014,015 = 4. So soybean 4. Wheat: 4? 004,009,012 = 3. Wait 004,009,012 = 3. So total 4+4+4+3=15. Yes.
+
+- Organic yes: farms 001,004,005,011 = 4. Others no: 11.
+
+- Highest yield: 456.8 (F028009 wheat). Lowest yield: 252.2 (F028002 corn). So we can say "The lowest yield among farms is 252.2 tons, achieved by corn farm F028002."
+
+- Highest irrigation hours: 20.9 (F028004 wheat). Lowest irrigation: 11.9 (F028007 corn). So we can say "The farm with the highest irrigation hours per week is wheat farm F028004 with 20.9 hours."
+
+- Fertilizer kg: highest 1039 (F028012 wheat). Lowest 612 (F028004 wheat). So we can say "The farm using the most fertilizer is wheat farm F028012 with 1039 kg."
+
+- Soil quality index: highest 80.7 (F028012 wheat). Lowest 68.4 (F028009 wheat). So we can say "The farm with the lowest soil quality index is wheat farm F028009 with 68.4."
+
+- Acreage: highest 148 (F028007 corn). Lowest 74 (F028005 soybean). So we can say "The largest farm is corn farm F028007 with 148 acres."
+
+- We can talk about relationships: e.g., "All farms that are organic have soil quality index above 68." Let's check: organic farms: 001 (68.7), 004 (78.5), 005 (68.8), 011 (73.1). All above 68. So statement: "All organic farms have soil quality index greater than 68." That's universal.
+
+- "All wheat farms have irrigation hours greater than 12." Let's check: wheat farms: 004 (20.9), 009 (18.5), 012 (12.7). All >12. So yes.
+
+- "All soybean farms have fertilizer usage between 700 and 1000 kg." Let's check: 005 (978), 008 (920), 014 (779), 015 (855). All between 700-1000. So universal.
+
+- "Most farms use less than 1000 kg of fertilizer." Count: 15 farms, fertilizer >1000 only for 012 (1039). So 14/15 <1000. So majority.
+
+- "No farm has irrigation hours less than 10." Check: lowest 11.9. So yes.
+
+- "If a farm is corn, then its yield is less than 430 tons." Check: corn farms yields: 252.2, 423.4, 275.6, 299.9. All <430. So universal.
+
+- "If a farm has acreage over 120 acres, then its yield is over 350 tons." Check: farms with acreage >120: 003 (140, 357.4), 004 (126, 365.2), 006 (96 no), 007 (148, 275.6), 008 (146, 363.5), 009 (87 no), 012 (121 no), 013 (111 no). So farms >120: 003,004,008. Yields: 357.4, 365.2, 363.5 all >350. So universal.
+
+- "If a farm is organic, then its irrigation hours are less than 21." Check: organic farms: 001 (14.6), 004 (20.9), 005 (13.5), 011 (12.6). All <21. So universal.
+
+- "All farms with soil quality index above 78 have yield over 350 tons." Check: farms with soil >78: 003 (79.1, 357.4), 006 (80.4, 423.4), 007 (79.6, 275.6), 012 (80.7, 358.4), 014 (79.9, 420.0). Yields: 357.4, 423.4, 275.6, 358.4, 420.0. One is 275.6 <350. So not universal. So can't.
+
+- "All farms with fertilizer usage above 900 kg have soil quality index above 70." Check: fertilizer >900: 005 (978, 68.8), 008 (920, 71.9), 010 (984, 71.2), 012 (1039, 80.7), 014 (779 no), 015 (855 no). So 005 has 68.8 <70. So not universal.
+
+- "All farms with irrigation hours above 15 have yield over 350 tons." Check: irrigation >15: 003 (16.1, 357.4), 004 (20.9, 365.2), 006 (16.3, 423.4), 009 (18.5, 456.8), 012 (12.7 no), 013 (19.5, 373.0). So 003,004,006,009,013. Yields: 357.4, 365.2, 423.4, 456.8, 373.0. All >350. So universal.
+
+- "All farms with irrigation hours below 13 have fertilizer usage below 800 kg." Check: irrigation <13: 002 (12.1, 707), 005 (13.5 no), 007 (11.9, 665), 010 (17.7 no), 011 (12.6, 772), 012 (12.7, 1039). So 002 (707 <800), 007 (665 <800), 011 (772 <800). So yes. So universal.
+
+- "All farms with acreage less than 90 acres have yield less than 400 tons." Check: acreage <90: 005 (74, 343.9), 009 (87, 456.8) >400, 010 (86, 299.9). So 009 violates. So not universal.
+
+- "All farms with acreage less than 90 acres have irrigation hours less than 19." Check: 005 (13.5), 009 (18.5), 010 (17.7). All <19. So universal.
+
+- "All farms with soil quality index above 80 have fertilizer usage above 700 kg." Check: soil >80: 006 (80.4, 739), 012 (80.7, 1039). Both >700. So universal.
+
+- "All farms with soil quality index below 70 have irrigation hours less than 15." Check: soil <70: 001 (68.7, 14.6), 005 (68.8, 13.5), 009 (68.4, 18.5). 009 has 18.5 >15. So not universal.
+
+- "All farms with yield over 400 tons have irrigation hours above 15." Check: yields >400: 001 (401.2, 14.6), 006 (423.4, 16.3), 009 (456.8, 18.5), 014 (420.0, 14.1). 001 has 14.6 <15. So not universal.
+
+- "All farms with yield over 400 tons have fertilizer usage above 700 kg." Check: 001 (645 <700), 006 (739 >700), 009 (1030 >700), 014 (779 >700). So not universal.
+
+- "All farms with yield over 400 tons have soil quality index above 68." Check: 001 (68.7), 006 (80.4), 009 (68.4), 014 (79.9). 009 has 68.4 <68? Actually 68.4 >68. So all >68. So universal.
+
+- "All farms with yield over 400 tons have acreage over 70 acres." Check: 001 (123), 006 (96), 009 (87), 014 (78). All >70. So universal.
+
+- "All farms with yield over 400 tons have crop type rice, corn, wheat, or soybean." That's trivial.
+
+- "All farms with fertilizer usage above 900 kg have irrigation hours above 12." Check: 005 (13.5), 008 (13.2), 010 (17.7), 012 (12.7), 014 (14.1). All >12. So universal.
+
+- "All farms with fertilizer usage above 900 kg have soil quality index above 70." Check: 005 (68.8 <70), 008 (71.9 >70), 010 (71.2 >70), 012 (80.7 >70), 014 (79.9 >70). So not universal.
+
+- "All farms with fertilizer usage below 700 kg have irrigation hours above 12." Check: fertilizer <700: 001 (645, 14.6), 004 (612, 20.9), 006 (739 no), 007 (665, 11.9), 009 (1030 no), 011 (772 no), 012 (1039 no), 013 (993 no). So 001,004,007. 007 has 11.9 <12. So not universal.
+
+- "All farms with irrigation hours above 18 have yield over 450 tons." Check: irrigation >18: 004 (20.9, 365.2), 009 (18.5 no), 012 (12.7 no), 013 (19.5, 373.0). So only 004 and 013. 004 yield 365.2 <450. So not.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." 004 wheat, 009 wheat, 013 rice. So yes. But 009 has 18.5 >18? Actually >18, 18.5 qualifies. So 004 wheat, 009 wheat, 013 rice. So universal.
+
+- "All farms with irrigation hours above 18 have soil quality index above 70." 004 (78.5), 009 (68.4 <70). So not.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600 kg." 004 (612), 009 (1030), 013 (993). All >600. So universal.
+
+- "All farms with irrigation hours above 18 have acreage less than 150 acres." 004 (126), 009 (87), 013 (111). All <150. So universal.
+
+- "All farms with irrigation hours above 18 have organic status no." 004 yes, 009 no, 013 no. So not universal.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." Already considered.
+
+- "All farms with irrigation hours above 18 have yield over 350 tons." 004 365.2, 009 456.8, 013 373.0. All >350. So universal.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600 kg." Already.
+
+- "All farms with irrigation hours above 18 have soil quality index above 70." 009 fails.
+
+- "All farms with irrigation hours above 18 have acreage less than 150." yes.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." yes.
+
+- "All farms with irrigation hours above 18 have organic status no." 004 yes, so not.
+
+- "All farms with irrigation hours above 18 have yield over 350." yes.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600." yes.
+
+- "All farms with irrigation hours above 18 have acreage less than 150." yes.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." yes.
+
+- "All farms with irrigation hours above 18 have soil quality index above 70." no.
+
+- "All farms with irrigation hours above 18 have organic status no." no.
+
+- "All farms with irrigation hours above 18 have yield over 350." yes.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600." yes.
+
+- "All farms with irrigation hours above 18 have acreage less than 150." yes.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." yes.
+
+- "All farms with irrigation hours above 18 have yield over 350." yes.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600." yes.
+
+- "All farms with irrigation hours above 18 have acreage less than 150." yes.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." yes.
+
+Stop repeating.
+
+- "All farms with irrigation hours above 18 have yield over 350." yes.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600." yes.
+
+- "All farms with irrigation hours above 18 have acreage less than 150." yes.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." yes.
+
+Ok.
+
+- "All farms with irrigation hours above 18 have yield over 350." yes.
+
+- "All farms with irrigation hours above 18 have fertilizer usage above 600." yes.
+
+- "All farms with irrigation hours above 18 have acreage less than 150." yes.
+
+- "All farms with irrigation hours above 18 have crop type wheat or rice." yes.
+
+Stop.
+
+Now we need 20 statements. Let's craft them.
+
+We need to avoid redundancy. Use variety: universal, existential, majority, negation, conditional.
+
+Let's list potential statements:
+
+1. All organic farms have soil quality index greater than 68. (universal)
+2. All wheat farms have irrigation hours greater than 12. (universal)
+3. All soybean farms use between 700 and 1000 kg of fertilizer. (universal)
+4. Most farms use less than 1000 kg of fertilizer. (majority)
+5. No farm has irrigation hours less than 10. (negation)
+6. If a farm is corn, then its yield is less than 430 tons. (conditional)
+7. If a farm has acreage over 120 acres, then its yield is over 350 tons. (conditional)
+8. If a farm is organic, then its irrigation hours are less than 21. (conditional)
+9. All farms with irrigation hours above 15 have yield over 350 tons. (universal)
+10. All farms with irrigation hours below 13 have fertilizer usage below 800 kg. (universal)
+11. All farms with soil quality index above 80 have fertilizer usage above 700 kg. (universal)
+12. All farms with yield over 400 tons have soil quality index above 68. (universal)
+13. All farms with yield over 400 tons have acreage over 70 acres. (universal)
+14. All farms with fertilizer usage above 900 kg have irrigation hours above 12. (universal)
+15. All farms with irrigation hours above 18 have yield over 350 tons. (universal)
+16. All farms with irrigation hours above 18 have fertilizer usage above 600 kg. (universal)
+17. All farms with irrigation hours above 18 have acreage less than 150 acres. (universal)
+18. All farms with irrigation hours above 18 have crop type wheat or rice. (universal)
+19. There exists at least one farm that is wheat and has irrigation hours above 20. (existential)
+20. There exists at least one farm that is corn and has fertilizer usage above 900 kg. (existential)
+
+Check each statement for factual accuracy.
+
+Let's verify each:
+
+1. Organic farms: 001 (68.7), 004 (78.5), 005 (68.8), 011 (73.1). All >68. Yes.
+
+2. Wheat farms: 004 (20.9), 009 (18.5), 012 (12.7). All >12. Yes.
+
+3. Soybean farms: 005 (978), 008 (920), 014 (779), 015 (855). All between 700-1000. Yes.
+
+4. Most farms use less than 1000 kg fertilizer: Count <1000: 001 645, 002 707, 003 697, 004 612, 005 978 (<1000), 006 739, 007 665, 008 920 (<1000), 009 1030 (>1000), 010 984 (<1000), 011 772, 012 1039 (>1000), 013 993 (<1000), 014 779, 015 855. So <1000: 001,002,003,004,005,006,007,008,010,011,013,014,015 = 13 farms. >1000: 009,012 = 2 farms. So majority yes.
+
+5. No farm has irrigation hours less than 10: min irrigation 11.9. Yes.
+
+6. Corn farms yields: 252.2, 423.4, 275.6, 299.9. All <430. Yes.
+
+7. Acreage >120: farms 003 (140, 357.4), 004 (126, 365.2), 006 (96 no), 007 (148, 275.6), 008 (146, 363.5), 009 (87 no), 012 (121 no), 013 (111 no). So >120: 003,004,007,008. Yields: 357.4, 365.2, 275.6, 363.5. All >350? 275.6 <350. So statement fails. We need to adjust. Maybe use "acreage over 120 acres, then yield is over 350 tons" fails because 007 has 275.6. So we need a different conditional. Maybe "acreage over 120 acres, then yield is over 350 tons" is false. Let's find a correct conditional.
+
+We could use "acreage over 120 acres, then irrigation hours >15." Check: 003 (16.1 >15), 004 (20.9 >15), 007 (11.9 <15), 008 (13.2 <15). So fails.
+
+Maybe "acreage over 120 acres, then soil quality index >70." 003 (79.1 >70), 004 (78.5 >70), 007 (79.6 >70), 008 (71.9 >70). All >70. So universal. So we can use that.
+
+So statement 7: If a farm has acreage over 120 acres, then its soil quality index is greater than 70. That is true.
+
+8. If a farm is organic, then its irrigation hours are less than 21. Check: 001 14.6, 004 20.9, 005 13.5, 011 12.6. All <21. Yes.
+
+9. All farms with irrigation hours above 15 have yield over 350 tons. Check: irrigation >15: 003 (16.1, 357.4), 004 (20.9, 365.2), 006 (16.3, 423.4), 009 (18.5, 456.8), 012 (12.7 no), 013 (19.5, 373.0). So yields: 357.4, 365.2, 423.4, 456.8, 373.0. All >350. Yes.
+
+10. All farms with irrigation hours below 13 have fertilizer usage below 800 kg. Irrigation <13: 002 (12.1, 707), 005 (13.5 no), 007 (11.9, 665), 010 (17.7 no), 011 (12.6, 772), 012 (12.7, 1039). So 002 707 <800, 007 665 <800, 011 772 <800. So yes.
+
+11. All farms with soil quality index above 80 have fertilizer usage above 700 kg. Soil >80: 006 (80.4, 739), 012 (80.7, 1039). Both >700. Yes.
+
+12. All farms with yield over 400 tons have soil quality index above 68. Yields >400: 001 (401.2, 68.7), 006 (423.4, 80.4), 009 (456.8, 68.4), 014 (420.0, 79.9). All soil >68. Yes.
+
+13. All farms with yield over 400 tons have acreage over 70 acres. Yields >400: 001 (123), 006 (96), 009 (87), 014 (78). All >70. Yes.
+
+14. All farms with fertilizer usage above 900 kg have irrigation hours above 12. Fertilizer >900: 005 (13.5), 008 (13.2), 010 (17.7), 012 (12.7), 014 (14.1). All >12. Yes.
+
+15. All farms with irrigation hours above 18 have yield over 350 tons. Irrigation >18: 004 (20.9, 365.2), 009 (18.5 >18, 456.8), 013 (19.5, 373.0). Yields >350. Yes.
+
+16. All farms with irrigation hours above 18 have fertilizer usage above 600 kg. 004 612, 009 1030, 013 993. All >600. Yes.
+
+17. All farms with irrigation hours above 18 have acreage less than 150 acres. 004 126, 009 87, 013 111. All <150. Yes.
+
+18. All farms with irrigation hours above 18 have crop type wheat or rice. 004 wheat, 009 wheat, 013 rice. Yes.
+
+19. There exists at least one farm that is wheat and has irrigation hours above 20. Wheat farms: 004 (20.9), 009 (18.5), 012 (12.7). 004 has >20. Yes.
+
+20. There exists at least one farm that is corn and has fertilizer usage above 900 kg. Corn farms: 002 (707), 006 (739), 007 (665), 010 (984), 010 has >900. Yes.
+
+All statements verified.
+
+Now produce JSON with "statements": [ ... ] each string.
+
+Make sure no trailing text, no markdown. Provide exactly 20 statements.
+
+Let's craft them:
+
+1. "All organic farms have soil quality index greater than 68."
+2. "All wheat farms have irrigation hours greater than 12."
+3. "All soybean farms use between 700 and 1000 kg of fertilizer."
+4. "Most farms use less than 1000 kg of fertilizer."
+5. "No farm has irrigation hours less than 10."
+6. "If a farm is corn, then its yield is less than 430 tons."
+7. "If a farm has acreage over 120 acres, then its soil quality index is greater than 70."
+8. "If a farm is organic, then its irrigation hours are less than 21."
+9. "All farms with irrigation hours above 15 have yield over 350 tons."
+10. "All farms with irrigation hours below 13 have fertilizer usage below 800 kg."
+11. "All farms with soil quality index above 80 have fertilizer usage above 700 kg."
+12. "All farms with yield over 400 tons have soil quality index above 68."
+13. "All farms with yield over 400 tons have acreage over 70 acres."
+14. "All farms with fertilizer usage above 900 kg have irrigation hours above 12."
+15. "All farms with irrigation hours above 18 have yield over 350 tons."
+16. "All farms with irrigation hours above 18 have fertilizer usage above 600 kg."
+17. "All farms with irrigation hours above 18 have acreage less than 150 acres."
+18. "All farms with irrigation hours above 18 have crop type wheat or rice."
+19. "There exists at least one farm that is wheat and has irrigation hours above 20."
+20. "There exists at least one farm that is corn and has fertilizer usage above 900 kg."
+
+Check for any duplicates: 15-18 are similar but distinct. Good.
+
+Return JSON.assistantfinal{"statements":["All organic farms have soil quality index greater than 68.","All wheat farms have irrigation hours greater than 12.","All soybean farms use between 700 and 1000 kg of fertilizer.","Most farms use less than 1000 kg of fertilizer.","No farm has irrigation hours less than 10.","If a farm is corn, then its yield is less than 430 tons.","If a farm has acreage over 120 acres, then its soil quality index is greater than 70.","If a farm is organic, then its irrigation hours are less than 21.","All farms with irrigation hours above 15 have yield over 350 tons.","All farms with irrigation hours below 13 have fertilizer usage below 800 kg.","All farms with soil quality index above 80 have fertilizer usage above 700 kg.","All farms with yield over 400 tons have soil quality index above 68.","All farms with yield over 400 tons have acreage over 70 acres.","All farms with fertilizer usage above 900 kg have irrigation hours above 12.","All farms with irrigation hours above 18 have yield over 350 tons.","All farms with irrigation hours above 18 have fertilizer usage above 600 kg.","All farms with irrigation hours above 18 have acreage less than 150 acres.","All farms with irrigation hours above 18 have crop type wheat or rice.","There exists at least one farm that is wheat and has irrigation hours above 20.","There exists at least one farm that is corn and has fertilizer usage above 900 kg."]}

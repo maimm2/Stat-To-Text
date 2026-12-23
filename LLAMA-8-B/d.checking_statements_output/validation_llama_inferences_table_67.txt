@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All sensors in the table are located in either industrial, park, residential, or downtown zones.
+  - Explanation: Found valid zones: ['industrial' 'park' 'residential' 'downtown'].
+
+Statement 2: TRUE
+  - 2. There exists at least one sensor in the table that measures an average temperature of 27.7 degrees Celsius.
+  - Explanation: Found a sensor with avg_temp_c = 27.7.
+
+Statement 3: FALSE
+  - 3. For all sensors in the industrial zone, the average humidity is greater than 54.8%.
+  - Explanation: Not all industrial sensors have avg_humidity > 54.8.
+
+Statement 4: TRUE
+  - 4. Most sensors in the table have a foot traffic count greater than 500.
+  - Explanation: Found a sensor with foot_traffic > 500.
+
+Statement 5: TRUE
+  - 5. No sensors in the table have a power use of less than 120 kWh.
+  - Explanation: No sensor with power_use_kwh < 120 found.
+
+Statement 6: FALSE
+  - 6. If a sensor is located in the downtown zone, then its average temperature is less than 25 degrees Celsius.
+  - Explanation: Found 3 violating rows. Violating rows: [{'zone': 'downtown', 'avg_temp_c': 25.8}, {'zone': 'downtown', 'avg_temp_c': 27.9}, {'zone': 'downtown', 'avg_temp_c': 26.4}].
+
+Statement 7: FALSE
+  - 7. All sensors in the residential zone have an average humidity of less than 60%.
+  - Explanation: Not all residential sensors have avg_humidity < 60.
+
+Statement 8: TRUE
+  - 8. There exists at least one sensor in the table that measures a noise level of 74.9 decibels.
+  - Explanation: Found a sensor with noise_db = 74.9.
+
+Statement 9: FALSE
+  - 9. For all sensors with a foot traffic count greater than 1000, the average temperature is less than 25 degrees Celsius.
+  - Explanation: Not all high traffic sensors have avg_temp_c < 25.
+
+Statement 10: TRUE
+  - 10. Most sensors in the table have a PM25 reading of less than 30.
+  - Explanation: Found a sensor with pm25 < 30.
+
+Statement 11: TRUE
+  - 11. If a sensor is located in the industrial zone, then its power use is greater than 250 kWh.
+  - Explanation: No violations found. Checked 4 industrial rows.
+
+Statement 12: FALSE
+  - 12. Every sensor in the table has a zone that is not 'park'.
+  - Explanation: Sensors in park zone found.
+
+Statement 13: FALSE
+  - 13. For all sensors in the downtown zone, the average humidity is greater than 55%.
+  - Explanation: Not all downtown sensors have avg_humidity > 55.
+
+Statement 14: TRUE
+  - 14. There exists at least one sensor in the table that measures a foot traffic count of 690.
+  - Explanation: Found a sensor with foot_traffic = 690.
+
+Statement 15: FALSE
+  - 15. If a sensor is located in the residential zone, then its average temperature is less than 24 degrees Celsius.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'residential', 'avg_temp_c': 28.3}].
+
+Statement 16: FALSE
+  - 16. All sensors in the table have a PM25 reading of at least 11.1.
+  - Explanation: Not all sensors have pm25 >= 11.1.
+
+Statement 17: TRUE
+  - 17. Most sensors in the table have a power use of less than 400 kWh.
+  - Explanation: Found a sensor with power_use_kwh < 400.
+
+Statement 18: TRUE
+  - 18. No sensors in the table have a noise level of less than 42.3 decibels.
+  - Explanation: No sensor with noise_db < 42.3 found.
+
+Statement 19: FALSE
+  - 19. If a sensor is located in the industrial zone, then its average humidity is less than 60%.
+  - Explanation: Found 2 violating rows. Violating rows: [{'zone': 'industrial', 'avg_humidity': 60.9}, {'zone': 'industrial', 'avg_humidity': 63.0}].
+
+Statement 20: FALSE
+  - 20. For all sensors with a power use of less than 200 kWh, the average temperature is less than 22 degrees Celsius.
+  - Explanation: Not all low power sensors have avg_temp_c < 22.

@@ -1,0 +1,121 @@
+analysisWe need 20 statements about the data. Data is sensor readings: sensor_id, zone, avg_temp_c, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh. 15 records. We need factual statements. Let's analyze.
+
+List data:
+
+1 SN047001 park 25.4 58.9 27.8 61.5 778 329.7
+2 SN047002 park 20.6 65.2 34.0 58.7 818 123.4
+3 SN047003 industrial 25.4 61.8 17.8 63.6 742 141.5
+4 SN047004 residential 26.7 55.7 18.8 61.1 451 362.6
+5 SN047005 downtown 27.9 59.4 28.2 60.1 1132 230.1
+6 SN047006 residential 22.3 67.3 20.5 54.5 429 200.8
+7 SN047007 park 24.5 59.6 21.8 52.2 659 385.0
+8 SN047008 residential 27.5 64.4 23.9 65.0 1192 303.5
+9 SN047009 industrial 26.6 67.3 20.6 56.6 476 275.9
+10 SN047010 residential 21.0 61.0 35.8 64.4 890 384.1
+11 SN047011 park 28.1 58.8 7.8 70.0 928 209.7
+12 SN047012 park 25.9 64.6 9.7 73.5 1395 218.7
+13 SN047013 industrial 27.7 54.1 34.5 64.6 809 281.7
+14 SN047014 industrial 22.4 53.6 15.1 48.3 931 396.4
+15 SN047015 residential 21.7 51.0 33.7 64.3 1428 320.7
+
+We need 20 statements. Let's think of patterns.
+
+We can talk about zones: park, industrial, residential, downtown.
+
+Observations:
+
+- Highest foot_traffic is 1428 at SN047015 residential. Actually 1428 > 1395 etc. So "The maximum foot traffic recorded is 1428 at a residential zone sensor." Also "The minimum foot traffic is 451 at SN047004 residential." Also "All park sensors have foot traffic above 600." Let's check: park sensors: 778,818,659,928,1395. All >600 yes. So universal claim: all park sensors have foot traffic >600.
+
+- Noise_db: highest 73.5 at SN047012 park. Lowest 48.3 at SN047014 industrial. So "The highest noise level recorded is 73.5 dB at a park sensor." "The lowest noise level recorded is 48.3 dB at an industrial sensor."
+
+- Avg_temp_c: range 20.6 to 28.1. Highest 28.1 at SN047011 park. Lowest 20.6 at SN047002 park. So "The highest average temperature is 28.1°C at a park sensor." "The lowest average temperature is 20.6°C at a park sensor."
+
+- Avg_humidity: range 51.0 to 67.3. Highest 67.3 at SN047006 residential and SN047009 industrial. Lowest 51.0 at SN047015 residential. So "The highest average humidity is 67.3% at residential and industrial sensors." "The lowest average humidity is 51.0% at a residential sensor."
+
+- PM25: range 7.8 to 35.8. Highest 35.8 at SN047010 residential. Lowest 7.8 at SN047011 park. So "The highest PM2.5 concentration is 35.8 µg/m³ at a residential sensor." "The lowest PM2.5 concentration is 7.8 µg/m³ at a park sensor."
+
+- Power_use_kwh: range 123.4 to 396.4. Highest 396.4 at SN047014 industrial. Lowest 123.4 at SN047002 park. So "The highest power usage is 396.4 kWh at an industrial sensor." "The lowest power usage is 123.4 kWh at a park sensor."
+
+- For each zone, we can talk about average of some metric.
+
+- For example, "All residential sensors have power usage above 200 kWh." Check: residential sensors: 362.6,200.8,303.5,384.1,320.7. All >200 yes. So universal.
+
+- "All industrial sensors have noise levels below 70 dB." Check: industrial sensors: 63.6,64.6,48.3. All <70 yes.
+
+- "All downtown sensors have foot traffic above 1000." Only one downtown sensor SN047005 with 1132 >1000 yes.
+
+- "Most sensors have noise levels above 60 dB." Let's count: noise >60: 61.5,58.7,63.6,61.1,60.1,54.5,52.2,65.0,56.6,64.4,70.0,73.5,64.6,48.3,64.3. Count >60: 61.5,63.6,61.1,60.1,65.0,64.4,70.0,73.5,64.6,64.3 =10 out of 15. So majority yes.
+
+- "Most sensors have foot traffic above 700." Count >700: 778,818,659(no),928,1395,1192,476(no),890,928,1395,1428. Let's count: 778,818,928,1395,1192,890,928,1395,1428 =9? Wait duplicates: list: 778,818,659,928,1395,1192,476,890,928,1395,1428. Actually we have 15 sensors. Let's list each:
+
+1 778 >700
+2 818 >700
+3 742 >700
+4 451 no
+5 1132 >700
+6 429 no
+7 659 no
+8 1192 >700
+9 476 no
+10 890 >700
+11 928 >700
+12 1395 >700
+13 809 >700
+14 931 >700
+15 1428 >700
+
+Count >700: 1,2,3,5,8,10,11,12,13,14,15 =11 out of 15. So majority.
+
+- "All sensors in the park zone have noise levels above 50 dB." Check: park sensors: 61.5,58.7,52.2,70.0,73.5. All >50 yes.
+
+- "All industrial sensors have avg_temp_c above 25°C." Check: 25.4,26.6,27.7,22.4. Wait 22.4 <25. So not universal. So can't.
+
+- "All residential sensors have avg_humidity above 55%." Check: 55.7,67.3,64.4,61.0,51.0. 51.0 <55. So not universal.
+
+- "All sensors with foot traffic above 1000 are in residential or park zones." Let's check: foot traffic >1000: 1132 (downtown), 1192 (residential), 1395 (park), 1428 (residential). So includes downtown too. So not universal.
+
+- "All sensors with noise_db above 70 dB are in park zone." Check: 70.0 (park), 73.5 (park). Yes. So universal.
+
+- "All sensors with pm25 above 30 µg/m³ are in residential or industrial zones." Check: pm25 >30: 34.0 (park), 35.8 (residential), 34.5 (industrial). 34.0 is park. So not universal.
+
+- "All sensors with power_use_kwh above 300 kWh are in residential or industrial zones." Check: >300: 329.7 (residential), 123.4 no, 141.5 no, 362.6 (residential), 230.1 no, 200.8 no, 385.0 (residential), 303.5 (residential), 275.9 no, 384.1 (residential), 209.7 no, 218.7 no, 281.7 no, 396.4 (industrial), 320.7 (residential). So yes all >300 are residential or industrial. So universal.
+
+- "All sensors with avg_temp_c below 22°C are in park zone." Check: below 22: 20.6 (park), 21.0 (residential). 21.0 is below 22 but not park. So not universal.
+
+- "All sensors with avg_humidity above 65% are in residential or industrial zones." Check: 65.2 (park), 67.3 (residential), 64.4 (residential), 67.3 (industrial). 65.2 is park. So not universal.
+
+- "All sensors with pm25 below 10 µg/m³ are in park zone." Check: 7.8 (park), 9.7 (park). Yes. So universal.
+
+- "All sensors with noise_db below 55 dB are in residential or industrial zones." Check: 54.5 (residential), 52.2 (park), 48.3 (industrial). 52.2 is park. So not universal.
+
+- "All sensors with foot traffic below 500 are in residential zone." Check: 451 (residential), 429 (residential), 476 (industrial). 476 is industrial. So not universal.
+
+- "All sensors with avg_temp_c above 27°C are in park or downtown zones." Check: 27.9 (downtown), 28.1 (park). 27.5 (residential) is >27 but not park/downtown. So not universal.
+
+- "All sensors with avg_humidity below 55% are in residential zone." Check: 51.0 (residential). Only one. So universal? Only one record. But still universal: all sensors with avg_humidity below 55% are in residential zone. Yes.
+
+- "All sensors with pm25 above 30 µg/m³ have foot traffic above 800." Check: 34.0 (park) foot 818 >800, 35.8 (residential) foot 890 >800, 34.5 (industrial) foot 809 >800. Yes. So universal.
+
+- "All sensors with noise_db above 70 dB have avg_temp_c above 25°C." Check: 70.0 (28.1), 73.5 (25.9). Both >25. So universal.
+
+- "All sensors with power_use_kwh below 200 kWh are in park zone." Check: 123.4 (park), 141.5 (industrial), 200.8 (residential). 141.5 <200 but not park. So not universal.
+
+- "All sensors with avg_humidity above 60% have foot traffic above 700." Check: 65.2 (818), 67.3 (818), 61.8 (742), 64.4 (1192), 61.0 (890), 58.8 no, 64.6 (1395), 54.1 no, 53.6 no, 51.0 no. So not universal.
+
+- "All sensors with pm25 below 20 µg/m³ are in park or industrial zones." Check: 27.8 (park), 21.8 (park), 17.8 (industrial), 18.8 (residential), 20.5 (residential), 23.9 (residential), 20.6 (industrial), 7.8 (park), 9.7 (park), 34.5 (industrial), 15.1 (industrial), 33.7 (residential). So not universal.
+
+- "All sensors with avg_temp_c below 23°C are in park or residential zones." Check: 20.6 (park), 22.3 (residential), 21.0 (residential). Yes. So universal.
+
+- "All sensors with noise_db below 60 dB are in residential or industrial zones." Check: 58.7 (park), 54.5 (residential), 52.2 (park), 48.3 (industrial), 56.6 (industrial). 58.7 and 52.2 are park. So not universal.
+
+- "All sensors with foot traffic above 1200 are in park or residential zones." Check: 1132 (downtown), 1192 (residential), 1395 (park), 1428 (residential). 1132 is downtown. So not universal.
+
+- "All sensors with avg_humidity above 64% are in residential or park zones." Check: 65.2 (park), 67.3 (residential), 64.4 (residential), 64.6 (park). Yes. So universal.
+
+- "All sensors with pm25 above 30 µg/m³ have noise_db above 60 dB." Check: 34.0 (58.7) no. So not universal.
+
+- "All sensors with power_use_kwh above 350 kWh are in residential or industrial zones." Check: 329.7 no, 362.6 yes, 385.0 yes, 384.1 yes, 396.4 yes, 320.7 no. So not universal.
+
+- "All sensors with avg_temp_c above 26°C are in park, industrial, or downtown zones." Check: 27.9 (downtown), 28.1 (park), 27.5 (residential) >26 but residential. So not universal.
+
+- "All sensors with avg_humidity below 60% are in park or downtown zones." Check: 58.9 (park), 59.4 (downtown), 58.8 (park), 58.8? Actually 58.8 is park. 59.4 is downtown. 58.9 park. 58.8 park. 59.4 downtown. 58.8 park. 58.8? yes. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58.8. 58

@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All farms with organic practices have a soil quality index above 71.5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'organic': 'yes', 'soil_quality_index': 71.5}].
+
+Statement 2: TRUE
+  - 2. There exists at least one farm that grows rice and has an acreage of 114.
+  - Explanation: Found violating rows. Violating rows: [{'farm_id': 'F008009', 'crop_type': 'rice', 'acreage': 114, 'yield_tons': 334.8, 'irrigation_hours_week': 13.2, 'fertilizer_kg': 613, 'soil_quality_index': 80.4, 'organic': 'no'}].
+
+Statement 3: FALSE
+  - 3. Most farms with irrigation hours per week above 16 have a yield tons above 300.
+  - Explanation: Found 2 violating rows. Violating rows: [{'irrigation_hours_week': 17.3, 'yield_tons': 295.4}, {'irrigation_hours_week': 18.2, 'yield_tons': 253.9}].
+
+Statement 4: FALSE
+  - 4. No farms with a soil quality index below 75 have organic practices.
+  - Explanation: Found 3 violating rows. Violating rows: [{'soil_quality_index': 71.5, 'organic': 'yes'}, {'soil_quality_index': 74.9, 'organic': 'yes'}, {'soil_quality_index': 73.6, 'organic': 'yes'}].
+
+Statement 5: TRUE
+  - 5. If a farm grows corn, then its yield tons are above 281.5.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 6: FALSE
+  - 6. All farms with a fertilizer kg above 900 have a soil quality index above 79.6.
+  - Explanation: Found 6 violating rows. Violating rows: [{'fertilizer_kg': 1025, 'soil_quality_index': 71.5}, {'fertilizer_kg': 936, 'soil_quality_index': 72.3}, {'fertilizer_kg': 1000, 'soil_quality_index': 76.1}, {'fertilizer_kg': 976, 'soil_quality_index': 74.9}, {'fertilizer_kg': 976, 'soil_quality_index': 78.9}, {'fertilizer_kg': 955, 'soil_quality_index': 73.6}].
+
+Statement 7: TRUE
+  - 7. There exists at least one farm that grows wheat and has an irrigation hours week of 13.
+  - Explanation: Found violating rows. Violating rows: [{'farm_id': 'F008003', 'crop_type': 'wheat', 'acreage': 77, 'yield_tons': 281.5, 'irrigation_hours_week': 13.0, 'fertilizer_kg': 943, 'soil_quality_index': 79.9, 'organic': 'no'}].
+
+Statement 8: FALSE
+  - 8. Most farms with a soil quality index above 78 have organic practices.
+  - Explanation: Found 6 violating rows. Violating rows: [{'soil_quality_index': 79.9, 'organic': 'no'}, {'soil_quality_index': 81.6, 'organic': 'no'}, {'soil_quality_index': 80.4, 'organic': 'no'}, {'soil_quality_index': 78.8, 'organic': 'no'}, {'soil_quality_index': 78.1, 'organic': 'no'}, {'soil_quality_index': 81.2, 'organic': 'no'}].
+
+Statement 9: FALSE
+  - 9. If a farm grows rice, then its yield tons are above 256.9.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'rice', 'yield_tons': 256.9}].
+
+Statement 10: FALSE
+  - 10. All farms with an acreage above 100 have a yield tons above 253.9.
+  - Explanation: Found 1 violating rows. Violating rows: [{'acreage': 143, 'yield_tons': 253.9}].
+
+Statement 11: TRUE
+  - 11. There exists at least one farm that grows soybean and has a fertilizer kg of 800.
+  - Explanation: Found violating rows. Violating rows: [{'farm_id': 'F008007', 'crop_type': 'soybean', 'acreage': 143, 'yield_tons': 253.9, 'irrigation_hours_week': 18.2, 'fertilizer_kg': 800, 'soil_quality_index': 75.3, 'organic': 'no'}].
+
+Statement 12: FALSE
+  - 12. Most farms with a fertilizer kg above 900 have a soil quality index above 79.9.
+  - Explanation: Found 7 violating rows. Violating rows: [{'fertilizer_kg': 1025, 'soil_quality_index': 71.5}, {'fertilizer_kg': 943, 'soil_quality_index': 79.9}, {'fertilizer_kg': 936, 'soil_quality_index': 72.3}, {'fertilizer_kg': 1000, 'soil_quality_index': 76.1}, {'fertilizer_kg': 976, 'soil_quality_index': 74.9}, {'fertilizer_kg': 976, 'soil_quality_index': 78.9}, {'fertilizer_kg': 955, 'soil_quality_index': 73.6}].
+
+Statement 13: FALSE
+  - 13. If a farm has organic practices, then its soil quality index is above 71.5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'organic': 'yes', 'soil_quality_index': 71.5}].
+
+Statement 14: FALSE
+  - 14. All farms with a yield tons above 418.3 have an acreage above 84.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 459.1, 'acreage': 73}].
+
+Statement 15: TRUE
+  - 15. There exists at least one farm that grows wheat and has a fertilizer kg of 707.
+  - Explanation: Found violating rows. Violating rows: [{'farm_id': 'F008013', 'crop_type': 'wheat', 'acreage': 96, 'yield_tons': 303.8, 'irrigation_hours_week': 11.0, 'fertilizer_kg': 707, 'soil_quality_index': 74.1, 'organic': 'no'}].
+
+Statement 16: FALSE
+  - 16. Most farms with an irrigation hours week above 16 have a yield tons above 364.8.
+  - Explanation: Found 4 violating rows. Violating rows: [{'irrigation_hours_week': 16.9, 'yield_tons': 364.8}, {'irrigation_hours_week': 17.3, 'yield_tons': 295.4}, {'irrigation_hours_week': 18.2, 'yield_tons': 253.9}, {'irrigation_hours_week': 20.4, 'yield_tons': 308.4}].
+
+Statement 17: FALSE
+  - 17. If a farm grows soybean, then its yield tons are above 253.9.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'soybean', 'yield_tons': 253.9}].
+
+Statement 18: FALSE
+  - 18. All farms with a soil quality index above 79.6 have a fertilizer kg above 898.
+  - Explanation: Found 2 violating rows. Violating rows: [{'soil_quality_index': 81.6, 'fertilizer_kg': 766}, {'soil_quality_index': 80.4, 'fertilizer_kg': 613}].
+
+Statement 19: TRUE
+  - 19. There exists at least one farm that grows rice and has a fertilizer kg of 613.
+  - Explanation: Found violating rows. Violating rows: [{'farm_id': 'F008009', 'crop_type': 'rice', 'acreage': 114, 'yield_tons': 334.8, 'irrigation_hours_week': 13.2, 'fertilizer_kg': 613, 'soil_quality_index': 80.4, 'organic': 'no'}].
+
+Statement 20: FALSE
+  - 20. Most farms with a yield tons above 281.5 have a soil quality index above 79.9.
+  - Explanation: Found 9 violating rows. Violating rows: [{'yield_tons': 418.3, 'soil_quality_index': 79.6}, {'yield_tons': 364.8, 'soil_quality_index': 71.5}, {'yield_tons': 376.6, 'soil_quality_index': 72.3}, {'yield_tons': 295.4, 'soil_quality_index': 76.1}, {'yield_tons': 464.3, 'soil_quality_index': 74.9}, {'yield_tons': 308.4, 'soil_quality_index': 78.9}, {'yield_tons': 314.2, 'soil_quality_index': 73.6}, {'yield_tons': 303.8, 'soil_quality_index': 74.1}, {'yield_tons': 459.1, 'soil_quality_index': 78.1}].

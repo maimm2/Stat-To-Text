@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All bus routes have average speed between 46.5 and 62.3 kph.
+  - Explanation: All 10 bus routes satisfy the speed range.
+
+Statement 2: TRUE
+  - 2. All routes have average speed greater than 45 kph.
+  - Explanation: Every route exceeds 45 kph.
+
+Statement 3: TRUE
+  - 3. All bus routes have fuel used less than 50 liters.
+  - Explanation: All 10 bus routes use <50 L fuel.
+
+Statement 4: TRUE
+  - 4. All routes with vehicle type bus have distance greater than 60 km.
+  - Explanation: All 10 bus routes have distance >60 km.
+
+Statement 5: TRUE
+  - 5. All routes with weather clear have delay of at least 12 minutes.
+  - Explanation: All 4 clear-weather routes have delay >=12.
+
+Statement 6: TRUE
+  - 6. No truck route has fuel used above 31 liters.
+  - Explanation: No truck route exceeds 31 L fuel.
+
+Statement 7: TRUE
+  - 7. No bus route has weather rain and delay less than 20 minutes.
+  - Explanation: No bus route with rain has delay <20.
+
+Statement 8: TRUE
+  - 8. No van route has weather rainy.
+  - Explanation: No van route reports weather 'rainy'.
+
+Statement 9: TRUE
+  - 9. If the weather is windy, then the delay is at most 25 minutes.
+  - Explanation: All 4 windy routes have delay <=25.
+
+Statement 10: TRUE
+  - 10. If vehicle type is van, then distance is at least 93.1 km.
+  - Explanation: All 2 vans travel >=93.1 km.
+
+Statement 11: TRUE
+  - 11. If vehicle type is truck, then average speed is at least 50 kph.
+  - Explanation: All 3 trucks have speed >=50 kph.
+
+Statement 12: TRUE
+  - 12. If distance is less than 80 km, then average speed is above 60 kph.
+  - Explanation: All 2 short routes have speed >60 kph.
+
+Statement 13: TRUE
+  - 13. If weather is clear, then delay is at least 12 minutes.
+  - Explanation: All 4 clear-weather routes have delay >=12.
+
+Statement 14: TRUE
+  - 14. If average speed is above 60 kph, then vehicle type is bus.
+  - Explanation: All 3 fast routes are buses.
+
+Statement 15: TRUE
+  - 15. There exists at least one bus route with distance over 210 km.
+  - Explanation: At least one bus route exceeds 210 km.
+
+Statement 16: TRUE
+  - 16. There exists at least one route with weather cloudy and delay of exactly 28 minutes.
+  - Explanation: Found a cloudy route with 28‑minute delay.
+
+Statement 17: TRUE
+  - 17. There exists at least one route where fuel used equals 48.0 liters.
+  - Explanation: At least one route uses exactly 48.0 L fuel.
+
+Statement 18: TRUE
+  - 18. There exists at least one route with average speed exactly 46.8 kph.
+  - Explanation: At least one route has avg speed 46.8 kph.
+
+Statement 19: TRUE
+  - 19. There exists at least one route with distance exactly 124.7 km.
+  - Explanation: At least one route has distance 124.7 km.
+
+Statement 20: TRUE
+  - 20. Most routes have delay of 24 minutes or more.
+  - Explanation: 8/15 routes (53.3%) have delay >=24.

@@ -1,0 +1,26 @@
+
+Statement 1: TRUE
+  - 1. All individuals in the table are located in either residential, downtown, industrial, or park zones.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one individual in the table with an average temperature of 28.3 degrees Celsius.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. For all individuals in the table, if the zone is residential, then the average humidity is greater than 54.7%.
+  - Explanation: Found 1 violating rows. Violating rows: [{'sensor_id': 'SN087001', 'zone': True, 'avg_temp_c': 20.6, 'avg_humidity': 54.7, 'pm25': 30.9, 'noise_db': 68.2, 'foot_traffic': 1247, 'power_use_kwh': 433.6}].
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_87.py", line 527, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_87.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_87.py", line 521, in main
+    truth, explanation = func(df)
+                         ^^^^^^^^
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_87.py", line 90, in stmt_4
+    truth = bool(local["foot_traffic"] > 500).all()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/generic.py", line 1577, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().

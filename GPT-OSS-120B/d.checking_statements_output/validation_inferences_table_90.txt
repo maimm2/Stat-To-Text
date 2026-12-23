@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 12th‑grade students who are club members have an attendance rate of at least 85 %.
+  - Explanation: All 7 qualifying students meet the attendance threshold.
+
+Statement 2: TRUE
+  - 2. There exists at least one 9th‑grade student with a test score above 70.
+  - Explanation: Found 1 such student(s).
+
+Statement 3: TRUE
+  - 3. Most students (more than half) have an attendance rate above 90 %.
+  - Explanation: 8 out of 15 students (53.3%) have attendance > 90%.
+
+Statement 4: TRUE
+  - 4. No student who studies less than 3 hours per week has a test score above 80.
+  - Explanation: No student with <3 study hours exceeds a test score of 80.
+
+Statement 5: TRUE
+  - 5. If a student is a club member, then their attendance rate is at least 84.8 %.
+  - Explanation: All 10 club members meet the attendance threshold.
+
+Statement 6: TRUE
+  - 6. If a student’s test score is 92 or higher, then they study at least 6.0 hours per week.
+  - Explanation: All 2 high‑scoring students study ≥6.0 hours.
+
+Statement 7: TRUE
+  - 7. If a student is in grade 10, then their attendance rate is at least 84.8 %.
+  - Explanation: All 5 10th‑graders meet the attendance threshold.
+
+Statement 8: TRUE
+  - 8. If a student is not a club member, then their weekly study hours are at most 9.5.
+  - Explanation: All 5 non‑club members study ≤9.5 hours.
+
+Statement 9: TRUE
+  - 9. All students with a grade level of 11 have test scores of at least 83.
+  - Explanation: All 2 11th‑graders have test scores ≥83.
+
+Statement 10: TRUE
+  - 10. There exists at least one student who studies more than 10 hours per week and is a club member.
+  - Explanation: Found 1 student(s) meeting both criteria.
+
+Statement 11: TRUE
+  - 11. There exists at least one club member whose test score is exactly 62.
+  - Explanation: Found 2 club member(s) with score 62.
+
+Statement 12: TRUE
+  - 12. No student with study hours below 4 has a test score above 80.
+  - Explanation: No student with <4 study hours exceeds a test score of 80.
+
+Statement 13: TRUE
+  - 13. All students who have a test score of 62 are club members.
+  - Explanation: All 2 students with score 62 are club members.
+
+Statement 14: TRUE
+  - 14. All 12th‑grade students with attendance above 95 % are club members.
+  - Explanation: All 2 qualifying 12th‑graders are club members.
+
+Statement 15: TRUE
+  - 15. Most non‑club members have attendance rates above 90 %.
+  - Explanation: 3 out of 5 non‑club members (60.0%) have attendance >90%.
+
+Statement 16: TRUE
+  - 16. If a student’s attendance rate is above 96 %, then they are a club member.
+  - Explanation: All 2 high‑attendance students are club members.
+
+Statement 17: TRUE
+  - 17. All students who study between 6 and 7 hours per week have attendance rates of at least 85 %.
+  - Explanation: All 4 students in the 6‑7 hour range meet attendance ≥85%.
+
+Statement 18: TRUE
+  - 18. No 10th‑grade student has a test score below 64.
+  - Explanation: All 10th‑graders have test scores ≥64.
+
+Statement 19: TRUE
+  - 19. If a student’s study hours are 9.5 or more, then their test score is at least 83.
+  - Explanation: All 3 students with ≥9.5 study hours have scores ≥83.
+
+Statement 20: TRUE
+  - 20. Most club members have attendance rates of at least 86 %.
+  - Explanation: 8 out of 10 club members (80.0%) have attendance ≥86%.

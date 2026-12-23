@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All employees in the hr department have a performance rating of at least 3.7.
+  - Explanation: All 5 HR employees have rating >= 3.7.
+
+Statement 2: TRUE
+  - 2. There exists at least one employee with more than 10 remote days per month.
+  - Explanation: 5 employee(s) have >10 remote days.
+
+Statement 3: TRUE
+  - 3. All employees have a monthly salary between 5.6k and 10.8k.
+  - Explanation: All employees have salary between 5.6k and 10.8k.
+
+Statement 4: TRUE
+  - 4. No employee has a performance rating below 3.7.
+  - Explanation: No employee has rating below 3.7.
+
+Statement 5: TRUE
+  - 5. If an employee has more than 5 years of experience, then they have at least 2 projects active.
+  - Explanation: All 11 employees with >5 years have >=2 projects.
+
+Statement 6: TRUE
+  - 6. All employees in the engineering department have a performance rating of 4.5 or lower.
+  - Explanation: All 3 engineering employees have rating <= 4.5.
+
+Statement 7: TRUE
+  - 7. There exists at least one employee in the operations department with exactly 6 projects active.
+  - Explanation: 1 employee(s) in operations have exactly 6 projects.
+
+Statement 8: TRUE
+  - 8. All employees have remote days between 4 and 14.
+  - Explanation: All employees have remote days between 4 and 14.
+
+Statement 9: TRUE
+  - 9. No employee has more than 10 projects active.
+  - Explanation: No employee has >10 projects.
+
+Statement 10: TRUE
+  - 10. If an employee works in finance, then their monthly salary is less than 9k.
+  - Explanation: All 3 finance employees have salary < 9k.
+
+Statement 11: TRUE
+  - 11. All employees with more than 8 years of experience have at least 2 projects active.
+  - Explanation: All 7 employees with >8 years have >=2 projects.
+
+Statement 12: TRUE
+  - 12. There exists at least one employee with a performance rating of exactly 4.7.
+  - Explanation: 2 employee(s) have rating exactly 4.7.
+
+Statement 13: TRUE
+  - 13. All employees in marketing have a monthly salary of at least 8.8k.
+  - Explanation: All 1 marketing employees have salary >= 8.8k.
+
+Statement 14: TRUE
+  - 14. Most employees have a performance rating between 4.0 and 4.7.
+  - Explanation: 80.0% of employees have rating between 4.0 and 4.7.
+
+Statement 15: TRUE
+  - 15. If an employee has exactly 6 projects active, then their performance rating is at most 4.6.
+  - Explanation: All 3 employees with 6 projects have rating <= 4.6.
+
+Statement 16: TRUE
+  - 16. All employees with remote days of 14 have a performance rating of at least 3.7.
+  - Explanation: All 3 employees with 14 remote days have rating >= 3.7.
+
+Statement 17: TRUE
+  - 17. There exists at least one employee with more than 9 years of experience.
+  - Explanation: 2 employee(s) have >9 years of experience.
+
+Statement 18: TRUE
+  - 18. There exists at least one employee in finance with a performance rating above 4.5.
+  - Explanation: 1 finance employee(s) have rating > 4.5.
+
+Statement 19: TRUE
+  - 19. If an employee has a monthly salary of 10.4k, then they work in engineering.
+  - Explanation: All 1 employees with salary 10.4k work in engineering.
+
+Statement 20: TRUE
+  - 20. All employees with a monthly salary of 10.8k work in the hr department.
+  - Explanation: All 1 employees with salary 10.8k work in HR.

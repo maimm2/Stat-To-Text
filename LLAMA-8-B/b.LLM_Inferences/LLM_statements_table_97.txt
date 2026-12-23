@@ -1,0 +1,20 @@
+1. All sensors in the table are located in either downtown, industrial, residential, or park zones.
+2. There exists at least one sensor in the table that measures an average temperature of 28.0 degrees Celsius.
+3. For all sensors in the downtown zone, the average humidity is greater than 62.0%.
+4. Most sensors in the table have a foot traffic count greater than 500.
+5. No sensors in the table have a power use of less than 150 kWh.
+6. If a sensor is located in the industrial zone, then its average temperature is less than 26.0 degrees Celsius.
+7. All sensors in the residential zone have an average humidity of less than 60.0%.
+8. There exists at least one sensor in the table that measures a PM2.5 level of 31.7.
+9. For all sensors with a foot traffic count greater than 1000, their power use is greater than 200 kWh.
+10. Most sensors in the table have a noise level of less than 70 dB.
+11. If a sensor is located in the park zone, then its average temperature is less than 25.0 degrees Celsius.
+12. Every sensor in the table has a PM2.5 level greater than 14.6.
+13. For all sensors in the downtown zone, their power use is greater than 300 kWh.
+14. There exists at least one sensor in the table that measures a foot traffic count of 1319.
+15. If a sensor is located in the residential zone, then its average humidity is less than 55.0%.
+16. All sensors in the industrial zone have a power use greater than 200 kWh.
+17. There exists at least one sensor in the table that measures a noise level of 75.6 dB.
+18. For all sensors with a power use greater than 400 kWh, their foot traffic count is greater than 1000.
+19. Most sensors in the table have an average temperature greater than 22.0 degrees Celsius.
+20. If a sensor is located in the downtown zone, then its average humidity is greater than 55.0%.

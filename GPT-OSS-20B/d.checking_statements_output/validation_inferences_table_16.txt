@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All guards have points per game less than 26.
+  - Explanation: All 5 guards have points per game < 26.
+
+Statement 2: TRUE
+  - 2. All forwards have points per game less than 23.
+  - Explanation: All 8 forwards have points per game < 23.
+
+Statement 3: TRUE
+  - 3. All centers have rebounds per game less than 11.
+  - Explanation: All 2 centers have rebounds per game < 11.
+
+Statement 4: TRUE
+  - 4. Most players have games played over 60.
+  - Explanation: 86.7% of players have games played > 60.
+
+Statement 5: TRUE
+  - 5. No player has assists per game over 8.
+  - Explanation: All players have assists per game <= 8.
+
+Statement 6: TRUE
+  - 6. If a player is a guard, then minutes per game is less than 33.
+  - Explanation: All 5 guards have minutes per game < 33.
+
+Statement 7: TRUE
+  - 7. If a player is a forward, then rebounds per game is at least 4.
+  - Explanation: All 8 forwards have rebounds per game >= 4.
+
+Statement 8: TRUE
+  - 8. If a player is a center, then points per game is at least 14.
+  - Explanation: All 2 centers have points per game >= 14.
+
+Statement 9: TRUE
+  - 9. There exists at least one player with minutes per game over 35.
+  - Explanation: 1 player(s) have minutes per game > 35.
+
+Statement 10: TRUE
+  - 10. There exists at least one player with assists per game less than 2.
+  - Explanation: 3 player(s) have assists per game < 2.
+
+Statement 11: TRUE
+  - 11. No player has rebounds per game over 12.
+  - Explanation: All players have rebounds per game <= 12.
+
+Statement 12: TRUE
+  - 12. All players with age 34 have points per game less than 21.
+  - Explanation: All 3 players aged 34 have points per game < 21.
+
+Statement 13: TRUE
+  - 13. Most players have points per game above 15.
+  - Explanation: 73.3% of players have points per game > 15.
+
+Statement 14: TRUE
+  - 14. All players with age 20 have rebounds per game less than 7.
+  - Explanation: All 2 players aged 20 have rebounds per game < 7.
+
+Statement 15: TRUE
+  - 15. All players with age 20 have games played over 60.
+  - Explanation: All 2 players aged 20 have games played > 60.
+
+Statement 16: TRUE
+  - 16. All players with age 20 have minutes per game less than 30.
+  - Explanation: All 2 players aged 20 have minutes per game < 30.
+
+Statement 17: TRUE
+  - 17. All players with minutes per game over 35 have points per game over 18.
+  - Explanation: All 1 players with minutes > 35 have points per game > 18.
+
+Statement 18: TRUE
+  - 18. All players with points per game over 25 have rebounds per game less than 7.
+  - Explanation: All 1 players with points > 25 have rebounds per game < 7.
+
+Statement 19: TRUE
+  - 19. All players with points per game over 25 have minutes per game over 30.
+  - Explanation: All 1 players with points > 25 have minutes per game > 30.
+
+Statement 20: TRUE
+  - 20. All players with points per game over 25 have games played over 70.
+  - Explanation: All 1 players with points > 25 have games played > 70.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All centers have rebounds per game of at least 3.5.
+  - Explanation: All 8 centers have rebounds >= 3.5.
+
+Statement 2: TRUE
+  - 2. No guard averages more than 22.0 points per game.
+  - Explanation: All 3 guards have points <= 22.0.
+
+Statement 3: TRUE
+  - 3. There exists at least one forward who records at least 7 assists per game.
+  - Explanation: At least one forward meets the assists threshold (e.g., PL056012).
+
+Statement 4: TRUE
+  - 4. Most players have minutes per game greater than 28.0.
+  - Explanation: 80.0% of players have minutes > 28.0.
+
+Statement 5: TRUE
+  - 5. All players older than 30 have points per game less than or equal to 24.4.
+  - Explanation: All 7 players >30 satisfy the points limit.
+
+Statement 6: TRUE
+  - 6. Exactly two centers average at least 10 rebounds per game.
+  - Explanation: 2 centers have rebounds >= 10.
+
+Statement 7: TRUE
+  - 7. The youngest player is a forward aged 21 with 21.4 points per game.
+  - Explanation: The unique youngest player matches the described forward.
+
+Statement 8: TRUE
+  - 8. All guards have assists per game of at least 1.9.
+  - Explanation: All 3 guards have assists >= 1.9.
+
+Statement 9: TRUE
+  - 9. There exists at least one player who played all 78 games and averaged more than 30 minutes per game.
+  - Explanation: Player(s) found: PL056004.
+
+Statement 10: TRUE
+  - 10. If a player is a center and is older than 32, then their rebounds per game are below 9.0.
+  - Explanation: All 2 qualifying centers have rebounds < 9.0.
+
+Statement 11: TRUE
+  - 11. All forwards have points per game above 13.
+  - Explanation: All 4 forwards have points > 13.
+
+Statement 12: FALSE
+  - 12. No player older than 33 averages more than 13 points per game.
+  - Explanation: 1 players >33 exceed 13 points (max: 16.4).
+
+Statement 13: TRUE
+  - 13. If a player is a guard, then their minutes per game are between 28.6 and 30.2.
+  - Explanation: All 3 guards have minutes within [28.6, 30.2].
+
+Statement 14: TRUE
+  - 14. There exists at least one center who averages more than 24 points per game.
+  - Explanation: Center(s) found: PL056001.
+
+Statement 15: TRUE
+  - 15. All players with rebounds per game above 10 have assists per game above 4.
+  - Explanation: All 3 players with rebounds >10 have assists >4.
+
+Statement 16: TRUE
+  - 16. The average age of guards is 29 years.
+  - Explanation: Average guard age = 29.00.
+
+Statement 17: TRUE
+  - 17. No player has both points per game below 12 and assists per game above 6.
+  - Explanation: No player meets the prohibited combination.
+
+Statement 18: TRUE
+  - 18. The player with the highest points per game is a center aged 23.
+  - Explanation: Unique top scorer is player PL056001 (center, age 23).
+
+Statement 19: FALSE
+  - 19. The player with the most rebounds per game is a center aged 32.
+  - Explanation: Top rebounder count=1; conditions met? center=False, age32=False.
+
+Statement 20: TRUE
+  - 20. All players with points per game above 22 also have assists per game of at least 1.6.
+  - Explanation: All 3 high‑scoring players meet the assists threshold.

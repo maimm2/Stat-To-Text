@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the table have a star level of 3 or higher.
+  - Explanation: All hotels have a star level of 3 or higher.
+
+Statement 2: TRUE
+  - 2. There exists at least one hotel in the table with a cancellation rate of 13.4 or higher.
+  - Explanation: There exists at least one hotel with a cancellation rate of 13.4 or higher.
+
+Statement 3: TRUE
+  - 3. For all hotels in the table, if the city is Boston, then the average nightly rate is less than $200.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 4: FALSE
+  - 4. Most hotels in the table have an occupancy rate of 80 or higher.
+  - Explanation: Most hotels do not have an occupancy rate of 80 or higher. Violating rows: [{'hotel_id': 'HT095001', 'occupancy_rate': 78.3}, {'hotel_id': 'HT095003', 'occupancy_rate': 77.0}, {'hotel_id': 'HT095004', 'occupancy_rate': 68.5}, {'hotel_id': 'HT095005', 'occupancy_rate': 65.0}, {'hotel_id': 'HT095006', 'occupancy_rate': 66.1}, {'hotel_id': 'HT095008', 'occupancy_rate': 75.1}, {'hotel_id': 'HT095009', 'occupancy_rate': 76.8}, {'hotel_id': 'HT095010', 'occupancy_rate': 67.5}, {'hotel_id': 'HT095011', 'occupancy_rate': 78.8}, {'hotel_id': 'HT095012', 'occupancy_rate': 73.5}].
+
+Statement 5: TRUE
+  - 5. No hotels in the table have a cancellation rate of 15 or higher and a star level of 3.
+  - Explanation: No hotels have a cancellation rate of 15 or higher and a star level of 3.
+
+Statement 6: TRUE
+  - 6. If a hotel is in Denver, then its average nightly rate is $175 or higher.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 7: FALSE
+  - 7. All hotels in the table with a star level of 4 or higher have an occupancy rate of 80 or higher.
+  - Explanation: Found 6 violating rows. Violating rows: [{'hotel_id': 'HT095004', 'star_level': 4, 'occupancy_rate': 68.5}, {'hotel_id': 'HT095005', 'star_level': 4, 'occupancy_rate': 65.0}, {'hotel_id': 'HT095008', 'star_level': 5, 'occupancy_rate': 75.1}, {'hotel_id': 'HT095010', 'star_level': 5, 'occupancy_rate': 67.5}, {'hotel_id': 'HT095011', 'star_level': 4, 'occupancy_rate': 78.8}, {'hotel_id': 'HT095012', 'star_level': 5, 'occupancy_rate': 73.5}].
+
+Statement 8: FALSE
+  - 8. There exists at least one hotel in the table with a cancellation rate of 10 or lower and a star level of 3.
+  - Explanation: Found hotels with a cancellation rate of 10 or lower and a star level of 3. Violating rows: [{'hotel_id': 'HT095003', 'cancellation_rate': 8.9, 'star_level': 3}].
+
+Statement 9: TRUE
+  - 9. For all hotels in the table, if the city is Atlanta, then the average nightly rate is $150 or higher.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 10: FALSE
+  - 10. Most hotels in the table have a staff count of 40 or higher.
+  - Explanation: Most hotels do not have a staff count of 40 or higher. Violating rows: [{'hotel_id': 'HT095001', 'staff_count': 39}, {'hotel_id': 'HT095002', 'staff_count': 38}, {'hotel_id': 'HT095004', 'staff_count': 36}, {'hotel_id': 'HT095005', 'staff_count': 39}, {'hotel_id': 'HT095006', 'staff_count': 39}, {'hotel_id': 'HT095007', 'staff_count': 38}, {'hotel_id': 'HT095008', 'staff_count': 33}, {'hotel_id': 'HT095009', 'staff_count': 29}, {'hotel_id': 'HT095011', 'staff_count': 39}, {'hotel_id': 'HT095012', 'staff_count': 30}].
+
+Statement 11: TRUE
+  - 11. No hotels in the table have a cancellation rate of 10 or lower and a star level of 5.
+  - Explanation: No hotels have a cancellation rate of 10 or lower and a star level of 5.
+
+Statement 12: TRUE
+  - 12. If a hotel is in Chicago, then its average nightly rate is $175 or higher.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 13: TRUE
+  - 13. All hotels in the table with an occupancy rate of 80 or higher have a star level of 3 or higher.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 14: FALSE
+  - 14. There exists at least one hotel in the table with a cancellation rate of 8 or lower and a star level of 4.
+  - Explanation: Found hotels with a cancellation rate of 8 or lower and a star level of 4. Violating rows: [{'hotel_id': 'HT095004', 'cancellation_rate': 8.0, 'star_level': 4}].
+
+Statement 15: TRUE
+  - 15. For all hotels in the table, if the city is Phoenix, then the average nightly rate is $200 or higher.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 16: FALSE
+  - 16. Most hotels in the table have a bookings month of 900 or higher.
+  - Explanation: Most hotels do not have a bookings month of 900 or higher. Violating rows: [{'hotel_id': 'HT095001', 'bookings_month': 652}, {'hotel_id': 'HT095004', 'bookings_month': 712}, {'hotel_id': 'HT095006', 'bookings_month': 772}, {'hotel_id': 'HT095007', 'bookings_month': 747}, {'hotel_id': 'HT095010', 'bookings_month': 730}, {'hotel_id': 'HT095012', 'bookings_month': 824}, {'hotel_id': 'HT095013', 'bookings_month': 724}, {'hotel_id': 'HT095015', 'bookings_month': 842}].
+
+Statement 17: FALSE
+  - 17. No hotels in the table have a cancellation rate of 15 or lower and a star level of 4.
+  - Explanation: Found hotels with a cancellation rate of 15 or lower and a star level of 4. Violating rows: [{'hotel_id': 'HT095002', 'cancellation_rate': 14.1, 'star_level': 4}, {'hotel_id': 'HT095004', 'cancellation_rate': 8.0, 'star_level': 4}, {'hotel_id': 'HT095005', 'cancellation_rate': 9.2, 'star_level': 4}, {'hotel_id': 'HT095007', 'cancellation_rate': 10.3, 'star_level': 4}, {'hotel_id': 'HT095011', 'cancellation_rate': 11.2, 'star_level': 4}, {'hotel_id': 'HT095013', 'cancellation_rate': 8.5, 'star_level': 4}].
+
+Statement 18: TRUE
+  - 18. If a hotel is in Austin, then its average nightly rate is $120 or higher.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 19: FALSE
+  - 19. All hotels in the table with a star level of 5 have an occupancy rate of 75 or higher.
+  - Explanation: Found 2 violating rows. Violating rows: [{'hotel_id': 'HT095010', 'star_level': 5, 'occupancy_rate': 67.5}, {'hotel_id': 'HT095012', 'star_level': 5, 'occupancy_rate': 73.5}].
+
+Statement 20: TRUE
+  - 20. There exists at least one hotel in the table with a cancellation rate of 8 or lower and a star level of 3.
+  - Explanation: No hotels have a cancellation rate of 8 or lower and a star level of 3.

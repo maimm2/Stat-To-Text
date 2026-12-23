@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the table have an occupancy rate between 66.3% and 86.6%.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one hotel in the table with an average nightly rate greater than $225.
+  - Explanation: No hotels found with average nightly rate greater than $225.
+
+Statement 3: FALSE
+  - 3. For all hotels with a star level of 5, their average nightly rate is greater than $173.
+  - Explanation: Found 2 violating rows. Violating rows: [{'avg_nightly_rate': 126.0, 'star_level': 5}, {'avg_nightly_rate': 166.8, 'star_level': 5}].
+
+Statement 4: TRUE
+  - 4. If a hotel is located in Seattle, then its staff count is greater than 28.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 5: TRUE
+  - 5. Most hotels in the table have a cancellation rate between 9% and 15%.
+  - Explanation: Most hotels have a cancellation rate between 9% and 15%.
+
+Statement 6: TRUE
+  - 6. No hotel in the table has a staff count greater than 46 and an occupancy rate less than 78%.
+  - Explanation: No hotels found with staff count greater than 46 and occupancy rate less than 78%.
+
+Statement 7: FALSE
+  - 7. All hotels with a bookings month greater than 900 have a star level of 5.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bookings_month': 918, 'star_level': 4}, {'bookings_month': 967, 'star_level': 4}].
+
+Statement 8: TRUE
+  - 8. There exists at least one hotel in the table with an occupancy rate less than 70% and a staff count less than 30.
+  - Explanation: Found at least one hotel with occupancy rate less than 70% and staff count less than 30.
+
+Statement 9: FALSE
+  - 9. For all hotels with a star level of 4, their average nightly rate is less than $195.
+  - Explanation: Found 2 violating rows. Violating rows: [{'avg_nightly_rate': 195.6, 'star_level': 4}, {'avg_nightly_rate': 214.5, 'star_level': 4}].
+
+Statement 10: TRUE
+  - 10. If a hotel is located in Atlanta, then its average nightly rate is greater than $110.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 11: TRUE
+  - 11. Every hotel with a bookings month greater than 800 has a cancellation rate greater than 9%.
+  - Explanation: No violations found. Checked 9 applicable rows.
+
+Statement 12: FALSE
+  - 12. For all hotels with a staff count greater than 35, their occupancy rate is greater than 80%.
+  - Explanation: Found 2 violating rows. Violating rows: [{'staff_count': 45, 'occupancy_rate': 72.2}, {'staff_count': 46, 'occupancy_rate': 78.9}].
+
+Statement 13: TRUE
+  - 13. There exists at least one hotel in the table with a star level of 3 and an occupancy rate greater than 85%.
+  - Explanation: Found at least one hotel with star level of 3 and occupancy rate greater than 85%.
+
+Statement 14: TRUE
+  - 14. No hotel in the table has a cancellation rate less than 8% and a bookings month greater than 700.
+  - Explanation: No hotels found with cancellation rate less than 8% and bookings month greater than 700.
+
+Statement 15: FALSE
+  - 15. All hotels with an average nightly rate greater than $200 have a star level of 5.
+  - Explanation: Found 1 violating rows. Violating rows: [{'avg_nightly_rate': 214.5, 'star_level': 4}].
+
+Statement 16: TRUE
+  - 16. Most hotels in the table have a staff count between 25 and 40.
+  - Explanation: Most hotels have a staff count between 25 and 40.
+
+Statement 17: TRUE
+  - 17. If a hotel is located in Portland, then its occupancy rate is greater than 68%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 18: FALSE
+  - 18. There exists at least one hotel in the table with a bookings month greater than 900 and a cancellation rate less than 12%.
+  - Explanation: No hotels found with bookings month greater than 900 and cancellation rate less than 12%.
+
+Statement 19: FALSE
+  - 19. For all hotels with a star level of 5, their staff count is greater than 25.
+  - Explanation: Found 2 violating rows. Violating rows: [{'star_level': 5, 'staff_count': 24}, {'star_level': 5, 'staff_count': 25}].
+
+Statement 20: TRUE
+  - 20. Every hotel with an occupancy rate greater than 80% has a bookings month greater than 600.
+  - Explanation: No violations found. Checked 8 applicable rows.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with arthritis have a systolic blood pressure greater than 110 mmHg.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one patient with hypertension whose age is greater than 60 years.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'hypertension', 'age': 63}].
+
+Statement 3: FALSE
+  - 3. For all patients with a BMI greater than 30, their cholesterol level is greater than 180 mg/dl.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bmi': 31.6, 'cholesterol_mg_dl': 168}, {'bmi': 31.8, 'cholesterol_mg_dl': 175}].
+
+Statement 4: FALSE
+  - 4. If a patient is a smoker, then their systolic blood pressure is greater than 120 mmHg.
+  - Explanation: Found 3 violating rows. Violating rows: [{'smoker': 'yes', 'bp_systolic': 115}, {'smoker': 'yes', 'bp_systolic': 119}, {'smoker': 'yes', 'bp_systolic': 114}].
+
+Statement 5: TRUE
+  - 5. Most patients with a diagnosis of asthma have a BMI greater than 30.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 6: FALSE
+  - 6. No patients with a diagnosis of arthritis are smokers.
+  - Explanation: Found 3 violating rows. Violating rows: [{'diagnosis': 'arthritis', 'smoker': 'yes'}, {'diagnosis': 'arthritis', 'smoker': 'yes'}, {'diagnosis': 'arthritis', 'smoker': 'yes'}].
+
+Statement 7: FALSE
+  - 7. For all patients with a systolic blood pressure greater than 140 mmHg, their age is greater than 45 years.
+  - Explanation: Found 1 violating rows. Violating rows: [{'bp_systolic': 145, 'age': 22}].
+
+Statement 8: FALSE
+  - 8. There exists at least one patient with a diagnosis of diabetes whose BMI is less than 30.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'diabetes', 'bmi': 28.2}].
+
+Statement 9: FALSE
+  - 9. If a patient is a non-smoker, then their diastolic blood pressure is less than 90 mmHg.
+  - Explanation: Found 1 violating rows. Violating rows: [{'smoker': 'no', 'bp_diastolic': 97}].
+
+Statement 10: FALSE
+  - 10. All patients with a BMI between 20 and 25 have a cholesterol level less than 200 mg/dl.
+  - Explanation: Found 4 violating rows. Violating rows: [{'bmi': 21.8, 'cholesterol_mg_dl': 206}, {'bmi': 21.1, 'cholesterol_mg_dl': 234}, {'bmi': 21.7, 'cholesterol_mg_dl': 236}, {'bmi': 24.1, 'cholesterol_mg_dl': 213}].
+
+Statement 11: FALSE
+  - 11. There exists at least one patient with a diagnosis of migraine whose age is greater than 50 years.
+  - Explanation: Found 3 violating rows. Violating rows: [{'diagnosis': 'migraine', 'age': 51}, {'diagnosis': 'migraine', 'age': 63}, {'diagnosis': 'migraine', 'age': 58}].
+
+Statement 12: FALSE
+  - 12. For all patients with a systolic blood pressure greater than 130 mmHg, their age is greater than 40 years.
+  - Explanation: Found 2 violating rows. Violating rows: [{'bp_systolic': 137, 'age': 35}, {'bp_systolic': 145, 'age': 22}].
+
+Statement 13: FALSE
+  - 13. Most patients with a diagnosis of arthritis have a systolic blood pressure greater than 115 mmHg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'diagnosis': 'arthritis', 'bp_systolic': 114}, {'diagnosis': 'arthritis', 'bp_systolic': 115}].
+
+Statement 14: FALSE
+  - 14. No patients with a diagnosis of hypertension have a BMI less than 25.
+  - Explanation: Found 1 violating rows. Violating rows: [{'diagnosis': 'hypertension', 'bmi': 28.4}].
+
+Statement 15: FALSE
+  - 15. If a patient is a woman, then their age is between 21 and 43 years.
+  - Explanation: Missing required columns: {'gender'}
+
+Statement 16: FALSE
+  - 16. There exists at least one patient with a diagnosis of asthma whose BMI is greater than 30.
+  - Explanation: Found 2 violating rows. Violating rows: [{'diagnosis': 'asthma', 'bmi': 31.6}, {'diagnosis': 'asthma', 'bmi': 30.4}].
+
+Statement 17: FALSE
+  - 17. For all patients with a cholesterol level greater than 200 mg/dl, their age is greater than 45 years.
+  - Explanation: Found 2 violating rows. Violating rows: [{'cholesterol_mg_dl': 234, 'age': 35}, {'cholesterol_mg_dl': 213, 'age': 22}].
+
+Statement 18: FALSE
+  - 18. There exists at least one patient with a diagnosis of diabetes whose systolic blood pressure is greater than 140 mmHg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'diagnosis': 'diabetes', 'bp_systolic': 143}, {'diagnosis': 'diabetes', 'bp_systolic': 149}].
+
+Statement 19: FALSE
+  - 19. If a patient is a smoker, then their BMI is greater than 30.
+  - Explanation: Found 6 violating rows. Violating rows: [{'smoker': 'yes', 'bmi': 28.2}, {'smoker': 'yes', 'bmi': 21.7}, {'smoker': 'yes', 'bmi': 27.5}, {'smoker': 'yes', 'bmi': 24.3}, {'smoker': 'yes', 'bmi': 25.3}, {'smoker': 'yes', 'bmi': 24.1}].
+
+Statement 20: TRUE
+  - 20. All patients with a systolic blood pressure less than 110 mmHg have a BMI less than 25.
+  - Explanation: No violations found. Checked 0 applicable rows.

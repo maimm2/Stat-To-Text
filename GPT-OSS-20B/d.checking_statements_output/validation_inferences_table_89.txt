@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All marketing employees have a performance rating of at most 4.9.
+  - Explanation: All 6 marketing employees have rating <= 4.9.
+
+Statement 2: TRUE
+  - 2. All finance employees work at least 10 remote days per month.
+  - Explanation: All 3 finance employees work >= 10 remote days.
+
+Statement 3: TRUE
+  - 3. All HR employees have at most 8.5 years of experience.
+  - Explanation: All 3 HR employees have <= 8.5 years experience.
+
+Statement 4: TRUE
+  - 4. All employees working on exactly two projects earn at least $6k per month.
+  - Explanation: All 5 employees with 2 projects earn >= $6k.
+
+Statement 5: TRUE
+  - 5. All employees with a performance rating of 4.0 are involved in exactly two projects.
+  - Explanation: All 2 employees with rating 4.0 have 2 projects.
+
+Statement 6: TRUE
+  - 6. All employees with a performance rating of 4.6 work either 9 or 13 remote days per month.
+  - Explanation: All 2 employees with rating 4.6 work 9 or 13 remote days.
+
+Statement 7: TRUE
+  - 7. All employees with a performance rating of 4.8 work exactly 10 remote days per month.
+  - Explanation: All 2 employees with rating 4.8 work 10 remote days.
+
+Statement 8: TRUE
+  - 8. All employees with a performance rating of 4.9 work either 10 or 14 remote days per month.
+  - Explanation: All 2 employees with rating 4.9 work 10 or 14 remote days.
+
+Statement 9: TRUE
+  - 9. All employees with a performance rating of 4.4 are involved in three projects.
+  - Explanation: All 1 employees with rating 4.4 have 3 projects.
+
+Statement 10: TRUE
+  - 10. All employees with a performance rating of 4.3 are involved in three projects.
+  - Explanation: All 1 employees with rating 4.3 have 3 projects.
+
+Statement 11: TRUE
+  - 11. All employees with a performance rating of 4.1 are involved in four projects.
+  - Explanation: All 1 employees with rating 4.1 have 4 projects.
+
+Statement 12: TRUE
+  - 12. All employees with a performance rating of 4.2 work either 12 or 14 remote days per month.
+  - Explanation: All 2 employees with rating 4.2 work 12 or 14 remote days.
+
+Statement 13: TRUE
+  - 13. All employees with a performance rating of 3.7 work exactly 4 remote days per month.
+  - Explanation: All 1 employees with rating 3.7 work 4 remote days.
+
+Statement 14: TRUE
+  - 14. All employees with a performance rating of 3.8 work exactly 9 remote days per month.
+  - Explanation: All 1 employees with rating 3.8 work 9 remote days.
+
+Statement 15: TRUE
+  - 15. Most employees have a performance rating of at least 4.0.
+  - Explanation: 13 out of 15 employees (86.67%) have rating >= 4.0.
+
+Statement 16: TRUE
+  - 16. There exists at least one employee in the finance department with a salary greater than $7k per month.
+  - Explanation: 1 finance employee(s) earn > $7k.
+
+Statement 17: FALSE
+  - 17. There exists at least one employee in the marketing department with more than 6 projects active.
+  - Explanation: No marketing employee has > 6 projects.
+
+Statement 18: TRUE
+  - 18. There exists at least one employee with more than 9 remote days per month.
+  - Explanation: 8 employee(s) have > 9 remote days.
+
+Statement 19: TRUE
+  - 19. No employee earns less than $4.5k per month.
+  - Explanation: All 15 employees earn >= $4.5k.
+
+Statement 20: FALSE
+  - 20. All employees with more than 8 years of experience earn at least $5.1k per month.
+  - Explanation: 1 employees with > 8 years experience earn < $5.1k.

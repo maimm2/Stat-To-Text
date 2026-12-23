@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All households in the table have a monthly income of less than $12k.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one household in the table with a household size of 6.
+  - Explanation: Found 3 matching rows. Matching rows: [{'household_size': 6}, {'household_size': 6}, {'household_size': 6}].
+
+Statement 3: TRUE
+  - 3. Most households in the table have a vehicle count of 2 or less.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 4: TRUE
+  - 4. If a household is in a rural region, then their rent is less than or equal to $2.8k.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 5: TRUE
+  - 5. All households with a household size of 1 have a monthly income of less than $7k.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 6: TRUE
+  - 6. There exists at least one household in the table with a utility cost greater than $200.
+  - Explanation: Found 1 matching rows. Matching rows: [{'utility_cost': 201.0}].
+
+Statement 7: TRUE
+  - 7. No household in the table has a monthly income greater than $12k and a household size of 1.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 8: TRUE
+  - 8. Most households in the table have a utility cost greater than $100.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 9: FALSE
+  - 9. If a household has a monthly income greater than $10k, then their household size is 4 or more.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 3, 'monthly_income_k': 10.8}].
+
+Statement 10: FALSE
+  - 10. All households with a vehicle count of 3 have a monthly income of $10k or more.
+  - Explanation: Found 2 violating rows. Violating rows: [{'vehicle_count': 3, 'monthly_income_k': 6.3}, {'vehicle_count': 3, 'monthly_income_k': 4.3}].
+
+Statement 11: TRUE
+  - 11. There exists at least one household in the table with a rent of less than $2k.
+  - Explanation: Found 7 matching rows. Matching rows: [{'rent_k': 1.2}, {'rent_k': 1.4}, {'rent_k': 1.9}, {'rent_k': 1.7}, {'rent_k': 1.7}, {'rent_k': 1.2}, {'rent_k': 1.6}].
+
+Statement 12: FALSE
+  - 12. No household in the table has a household size of 6 and a monthly income greater than $6k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 6, 'monthly_income_k': 10.3}].
+
+Statement 13: TRUE
+  - 13. Most households in the table have a household size of 4 or more.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 14: TRUE
+  - 14. If a household is in an urban region, then their monthly income is greater than $3k.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 15: TRUE
+  - 15. All households with a utility cost of less than $100 have a household size of 5 or more.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one household in the table with a vehicle count of 0.
+  - Explanation: Found 5 matching rows. Matching rows: [{'vehicle_count': 0}, {'vehicle_count': 0}, {'vehicle_count': 0}, {'vehicle_count': 0}, {'vehicle_count': 0}].
+
+Statement 17: TRUE
+  - 17. No household in the table has a monthly income of less than $4k and a household size of 6.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 18: TRUE
+  - 18. Most households in the table have a rent of less than $3k.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 19: TRUE
+  - 19. If a household has a household size of 3, then their monthly income is greater than $4k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 20: FALSE
+  - 20. All households with a monthly income of less than $4k have a household size of 4 or less.
+  - Explanation: Found 1 violating rows. Violating rows: [{'household_size': 5, 'monthly_income_k': 3.4}].

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All HR employees earn a monthly salary between 6.0k and 10.1k.
+  - Explanation: All 0 HR employees have salaries between 6.0k and 10.1k.
+
+Statement 2: TRUE
+  - 2. All finance employees earn a monthly salary no higher than 7.9k.
+  - Explanation: All 0 finance employees have salaries <= 7.9k.
+
+Statement 3: TRUE
+  - 3. All engineering employees earn a monthly salary of at least 6.7k.
+  - Explanation: All 0 engineering employees have salaries >= 6.7k.
+
+Statement 4: FALSE
+  - 4. The highest monthly salary in the table is 10.1k, earned by an HR employee.
+  - Explanation: Employees with max salary 10.1k are not all HR (ids: E079013).
+
+Statement 5: FALSE
+  - 5. The lowest monthly salary in the table is 5.5k, earned by a finance employee.
+  - Explanation: Employees with min salary 5.5k are not all Finance (ids: E079002).
+
+Statement 6: TRUE
+  - 6. All employees with more than five projects have a performance rating of at least 3.8.
+  - Explanation: All 4 employees with >5 projects have rating >= 3.8.
+
+Statement 7: TRUE
+  - 7. All employees with less than three years of experience have a performance rating of at least 3.9.
+  - Explanation: All 4 employees with <3 years experience have rating >= 3.9.
+
+Statement 8: FALSE
+  - 8. Four employees have a performance rating of 4.6 or higher.
+  - Explanation: There are 5 employees with rating >= 4.6.
+
+Statement 9: TRUE
+  - 9. Exactly one employee has a performance rating of 4.0.
+  - Explanation: There is exactly 1 employee with rating 4.0.
+
+Statement 10: FALSE
+  - 10. Six employees work more than ten remote days per month.
+  - Explanation: There are 7 employees with >10 remote days.
+
+Statement 11: FALSE
+  - 11. Five employees work fewer than ten remote days per month.
+  - Explanation: There are 6 employees with <10 remote days.
+
+Statement 12: TRUE
+  - 12. Four employees are assigned five projects.
+  - Explanation: There are exactly 4 employees with 5 projects.
+
+Statement 13: TRUE
+  - 13. The maximum number of remote days in a month is 14, achieved by three employees.
+  - Explanation: Maximum remote days is 14, achieved by 3 employees.
+
+Statement 14: FALSE
+  - 14. The minimum number of remote days in a month is 6, achieved by two employees.
+  - Explanation: Minimum remote days is 6 but achieved by 3 employees.
+
+Statement 15: TRUE
+  - 15. Two employees have more than eleven years of experience.
+  - Explanation: There are exactly 2 employees with >11 years experience.
+
+Statement 16: FALSE
+  - 16. Two employees have experience between three and five years.
+  - Explanation: There are 3 employees with experience between 3 and 5 years.
+
+Statement 17: TRUE
+  - 17. Two employees have experience between five and seven years.
+  - Explanation: There are exactly 2 employees with experience between 5 and 7 years.
+
+Statement 18: TRUE
+  - 18. Two employees have experience between eleven and thirteen years.
+  - Explanation: There are exactly 2 employees with experience between 11 and 13 years.
+
+Statement 19: TRUE
+  - 19. All employees with a salary above 8k work at most fourteen remote days per month.
+  - Explanation: All 5 employees with salary >8k have <=14 remote days.
+
+Statement 20: TRUE
+  - 20. All employees with a salary above 8k have at least four projects active.
+  - Explanation: All 5 employees with salary >8k have >=4 projects.

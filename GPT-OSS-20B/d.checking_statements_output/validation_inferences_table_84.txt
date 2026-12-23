@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All households with household_size <=2 have rent_k <=2.7.
+  - Explanation: 1 households with size <=2 violate the rule.
+
+Statement 2: TRUE
+  - 2. There exists at least one household with monthly_income_k greater than 10.0.
+  - Explanation: 1 household(s) have monthly_income_k > 10.0.
+
+Statement 3: TRUE
+  - 3. Most households (10 out of 15) have utility_cost greater than 140.
+  - Explanation: Out of 15 households, 11 have utility_cost > 140.
+
+Statement 4: TRUE
+  - 4. No household has vehicle_count greater than 3.
+  - Explanation: All households have vehicle_count <= 3.
+
+Statement 5: TRUE
+  - 5. If a household has vehicle_count 0, then its rent_k is at most 2.7.
+  - Explanation: All 6 households with vehicle_count 0 have rent_k <= 2.7.
+
+Statement 6: TRUE
+  - 6. There exists at least one household with utility_cost less than 100.
+  - Explanation: 3 household(s) have utility_cost < 100.
+
+Statement 7: TRUE
+  - 7. All rural households have monthly_income_k greater than 3.0.
+  - Explanation: All 3 rural households have monthly_income_k > 3.0.
+
+Statement 8: TRUE
+  - 8. All suburban households have monthly_income_k between 5 and 10.
+  - Explanation: All 7 suburban households have monthly_income_k between 5 and 10.
+
+Statement 9: TRUE
+  - 9. No household has rent_k greater than 3.0.
+  - Explanation: All households have rent_k <= 3.0.
+
+Statement 10: TRUE
+  - 10. If a household has internet_type fiber, then its utility_cost is at least 90.
+  - Explanation: All 7 fiber households have utility_cost >= 90.
+
+Statement 11: TRUE
+  - 11. There exists at least one household with vehicle_count 3.
+  - Explanation: 2 household(s) have vehicle_count 3.
+
+Statement 12: TRUE
+  - 12. All households with monthly_income_k less than 5 have internet_type fiber.
+  - Explanation: All 2 households with monthly_income_k < 5 have internet_type fiber.
+
+Statement 13: TRUE
+  - 13. Most households (14 out of 15) have utility_cost less than 200.
+  - Explanation: Out of 15 households, 14 have utility_cost < 200.
+
+Statement 14: TRUE
+  - 14. No household has utility_cost less than 90.
+  - Explanation: All households have utility_cost >= 90.
+
+Statement 15: TRUE
+  - 15. If a household has internet_type satellite, then its vehicle_count is 1 or 0.
+  - Explanation: All 2 satellite households have vehicle_count 0 or 1.
+
+Statement 16: TRUE
+  - 16. There exists at least one household with rent_k greater than 2.5.
+  - Explanation: 5 household(s) have rent_k > 2.5.
+
+Statement 17: FALSE
+  - 17. All households with vehicle_count 2 have rent_k <=2.7.
+  - Explanation: 1 household(s) with vehicle_count 2 violate the rule.
+
+Statement 18: TRUE
+  - 18. No household has monthly_income_k less than 3.0.
+  - Explanation: All households have monthly_income_k >= 3.0.
+
+Statement 19: TRUE
+  - 19. If a household has internet_type dsl, then its monthly_income_k is at least 9.0.
+  - Explanation: All 3 dsl households have monthly_income_k >= 9.0.
+
+Statement 20: TRUE
+  - 20. There exists at least one household with utility_cost greater than 190.
+  - Explanation: 2 household(s) have utility_cost > 190.

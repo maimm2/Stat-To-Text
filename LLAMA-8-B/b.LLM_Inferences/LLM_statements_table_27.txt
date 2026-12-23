@@ -1,0 +1,20 @@
+1. All residential zones have an average temperature between 23.1 and 28.2 degrees Celsius.
+2. There exists at least one industrial zone with an average humidity above 63%.
+3. For all zones with foot traffic above 1000, the average power use is above 250 kWh.
+4. If a zone has an average temperature above 25 degrees Celsius, then its average humidity is above 57%.
+5. Most zones with average temperatures above 24 degrees Celsius have an average humidity above 55%.
+6. No zones with average temperatures below 22 degrees Celsius have an average humidity above 65%.
+7. If a zone is a park, then its average temperature is below 25 degrees Celsius.
+8. All zones with average temperatures above 25 degrees Celsius have an average power use above 260 kWh.
+9. There exists at least one residential zone with an average temperature above 25 degrees Celsius.
+10. For all zones with average temperatures above 24 degrees Celsius, the average power use is above 270 kWh.
+11. If a zone has an average temperature above 26 degrees Celsius, then its average humidity is above 60%.
+12. Most zones with average temperatures above 24 degrees Celsius have an average power use above 280 kWh.
+13. No zones with average temperatures above 25 degrees Celsius have an average humidity below 55%.
+14. If a zone is industrial, then its average temperature is above 24.5 degrees Celsius.
+15. All zones with average temperatures above 25 degrees Celsius have an average temperature above 24.5 degrees Celsius.
+16. There exists at least one zone with an average temperature above 26 degrees Celsius and an average humidity above 62%.
+17. For all zones with average temperatures above 25 degrees Celsius, the average power use is above 290 kWh.
+18. If a zone has an average temperature above 27 degrees Celsius, then its average humidity is above 63%.
+19. Most zones with average temperatures above 24 degrees Celsius have an average temperature above 24.5 degrees Celsius.
+20. No zones with average temperatures above 25 degrees Celsius have an average power use below 260 kWh.

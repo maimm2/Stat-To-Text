@@ -1,0 +1,286 @@
+analysisWe need 20 statements about the dataset. The dataset is about stores: store_id, region, monthly_sales_k, transactions, avg_basket_size, staff_count, customer_satisfaction. We need factual statements that can be verified. Must be natural language, no markdown, no explanation, just JSON with "statements": [ ... ].
+
+We need 20 statements. They should be varied: universal, existential, majority, negation, conditional. Avoid overly specific. Use up to 2-3 attributes.
+
+Let's analyze data:
+
+List of rows:
+
+1. B032001, west, 146.9, 1717, 52.7, 18, 4.6
+2. B032002, west, 151.2, 2118, 54.4, 18, 3.9
+3. B032003, south, 87.4, 2647, 50.2, 13, 3.8
+4. B032004, west, 107.5, 1697, 58.7, 16, 4.1
+5. B032005, west, 101.9, 1695, 49.8, 19, 4.6
+6. B032006, north, 96.3, 2121, 51.0, 17, 4.8
+7. B032007, west, 130.0, 2062, 53.2, 15, 3.6
+8. B032008, west, 168.6, 2588, 63.0, 17, 3.7
+9. B032009, north, 162.8, 1736, 50.4, 11, 4.6
+10. B032010, south, 86.8, 2270, 55.4, 12, 4.3
+11. B032011, east, 175.7, 1603, 48.4, 12, 3.8
+12. B032012, west, 163.5, 1638, 66.1, 20, 3.7
+13. B032013, west, 77.7, 2625, 56.7, 22, 4.2
+14. B032014, west, 149.2, 1803, 55.1, 15, 3.9
+15. B032015, west, 171.8, 1520, 60.3, 17, 4.4
+
+We have 15 rows. Let's compute some stats.
+
+Regions: west (many), south (2), north (2), east (1). West count: 10? Let's count: rows 1,2,4,5,7,8,12,13,14,15 = 10. Yes.
+
+Transactions: we can find min, max. Let's list:
+
+1 1717
+2 2118
+3 2647
+4 1697
+5 1695
+6 2121
+7 2062
+8 2588
+9 1736
+10 2270
+11 1603
+12 1638
+13 2625
+14 1803
+15 1520
+
+Min transactions: 1520 (store 15). Max: 2647 (store 3). Also 2625 (store 13). 2588 (store 8). 2647 > 2625 > 2588.
+
+Avg basket size: list:
+
+1 52.7
+2 54.4
+3 50.2
+4 58.7
+5 49.8
+6 51.0
+7 53.2
+8 63.0
+9 50.4
+10 55.4
+11 48.4
+12 66.1
+13 56.7
+14 55.1
+15 60.3
+
+Max basket size: 66.1 (store 12). Min: 48.4 (store 11). 49.8 (store 5). 50.2 (store 3). 50.4 (store 9). 51.0 (store 6). 52.7 (store 1). 53.2 (store 7). 54.4 (store 2). 55.1 (store 14). 55.4 (store 10). 56.7 (store 13). 58.7 (store 4). 60.3 (store 15). 63.0 (store 8).
+
+Monthly sales: list:
+
+1 146.9
+2 151.2
+3 87.4
+4 107.5
+5 101.9
+6 96.3
+7 130.0
+8 168.6
+9 162.8
+10 86.8
+11 175.7
+12 163.5
+13 77.7
+14 149.2
+15 171.8
+
+Min sales: 77.7 (store 13). Max: 175.7 (store 11). 171.8 (store 15). 168.6 (store 8). 163.5 (store 12). 162.8 (store 9). 151.2 (store 2). 149.2 (store 14). 146.9 (store 1). 130.0 (store 7). 107.5 (store 4). 101.9 (store 5). 96.3 (store 6). 87.4 (store 3). 86.8 (store 10).
+
+Staff count: list:
+
+1 18
+2 18
+3 13
+4 16
+5 19
+6 17
+7 15
+8 17
+9 11
+10 12
+11 12
+12 20
+13 22
+14 15
+15 17
+
+Min staff: 11 (store 9). Max staff: 22 (store 13). 20 (store 12). 19 (store 5). 18 (store 1,2). 17 (store 6,8,15). 16 (store 4). 15 (store 7,14). 13 (store 3). 12 (store 10,11). 18? Already counted.
+
+Customer satisfaction: list:
+
+1 4.6
+2 3.9
+3 3.8
+4 4.1
+5 4.6
+6 4.8
+7 3.6
+8 3.7
+9 4.6
+10 4.3
+11 3.8
+12 3.7
+13 4.2
+14 3.9
+15 4.4
+
+Min satisfaction: 3.6 (store 7). Max: 4.8 (store 6). 4.6 appears many times (stores 1,5,9). 4.4 (store 15). 4.3 (store 10). 4.2 (store 13). 4.1 (store 4). 3.9 (stores 2,14). 3.8 (stores 3,11). 3.7 (stores 8,12). 4.6 (others). 4.8 only store 6.
+
+Now we need 20 statements. Let's craft them.
+
+We need to ensure each statement is factually true. Use universal, existential, majority, negation, conditional.
+
+Let's think of statements:
+
+1. All stores in the west region have monthly sales greater than 100k. Check: West stores: 1:146.9 >100, 2:151.2 >100, 4:107.5 >100, 5:101.9 >100, 7:130.0 >100, 8:168.6 >100, 12:163.5 >100, 13:77.7 <100, 14:149.2 >100, 15:171.8 >100. Wait store 13 has 77.7 <100. So not all. So can't say that.
+
+Maybe: All stores with staff count greater than 18 have customer satisfaction at least 4.0? Let's check: staff >18: store 5 (19) satisfaction 4.6 >=4.0 yes. store 12 (20) satisfaction 3.7 <4.0 no. store 13 (22) satisfaction 4.2 >=4.0 yes. So fails.
+
+Maybe: All stores with avg basket size above 60 have monthly sales above 150k? Let's check: basket >60: store 8 (63.0) sales 168.6 >150 yes. store 12 (66.1) sales 163.5 >150 yes. store 15 (60.3) >60? 60.3 >60 yes, sales 171.8 >150 yes. So all 3 satisfy. Good.
+
+So statement: All stores with an average basket size greater than 60 have monthly sales exceeding 150k. That's universal.
+
+2. There exists at least one store with customer satisfaction of 4.8. Yes store 6.
+
+3. Most stores have staff count less than 20. Let's count: staff <20: store 1 18, 2 18, 3 13, 4 16, 5 19, 6 17, 7 15, 8 17, 9 11, 10 12, 11 12, 12 20 (not <20), 13 22 (not), 14 15, 15 17. So 13 out of 15 have staff <20. That's majority. So statement: Most stores have fewer than 20 staff members.
+
+4. No store has monthly sales below 70k. Check min 77.7 >70. So statement: No store has monthly sales less than 70k.
+
+5. If a store is in the north region, then its monthly sales are at least 90k. North stores: 6:96.3 >90, 9:162.8 >90. So yes.
+
+6. If a store has more than 2500 transactions, then its average basket size is below 57. Let's check: stores with >2500 transactions: store 3:2647, basket 50.2 <57 yes. store 8:2588, basket 63.0 >57 fails. store 13:2625, basket 56.7 <57 yes. So fails due to store 8. So can't.
+
+Maybe: If a store has more than 2500 transactions, then its customer satisfaction is at most 4.3. Check: store 3: 2647, satisfaction 3.8 <=4.3 yes. store 8: 2588, satisfaction 3.7 <=4.3 yes. store 13: 2625, satisfaction 4.2 <=4.3 yes. So universal.
+
+7. There exists at least one store with avg basket size below 50. Yes store 5:49.8, store 11:48.4, store 3:50.2 not below, store 9:50.4 not below. So yes.
+
+8. All stores with customer satisfaction of 4.6 have monthly sales above 140k. Let's check: stores with 4.6: 1:146.9 >140 yes. 5:101.9 <140 fails. 9:162.8 >140 yes. So fails.
+
+Maybe: All stores with customer satisfaction of 4.6 have staff count at least 18? Check: store 1 staff 18 yes. store 5 staff 19 yes. store 9 staff 11 no. So fails.
+
+Maybe: All stores with customer satisfaction of 4.6 have avg basket size at least 50. Check: store 1 52.7 >=50 yes. store 5 49.8 <50 fails. So fails.
+
+Ok.
+
+9. Most stores have monthly sales between 80k and 170k. Let's check: 80-170 inclusive: store 1 146.9 yes, 2 151.2 yes, 3 87.4 yes, 4 107.5 yes, 5 101.9 yes, 6 96.3 yes, 7 130.0 yes, 8 168.6 yes, 9 162.8 yes, 10 86.8 yes, 11 175.7 no (above 170), 12 163.5 yes, 13 77.7 no (below 80), 14 149.2 yes, 15 171.8 no (above 170). Count: 1-10 all yes except maybe 3? 87.4 yes. 10 yes. So 10 out of 15 are within 80-170. That's majority. So statement: Most stores have monthly sales between 80k and 170k.
+
+10. No store in the east region has more than 170k monthly sales. East store 11 has 175.7 >170. So fails.
+
+Maybe: The only store in the east region has monthly sales of 175.7k. That's existential: There exists exactly one store in the east region, and its monthly sales are 175.7k. But we need to phrase as "There is exactly one store in the east region, and its monthly sales are 175.7k." That is true.
+
+11. All stores with staff count of 22 have avg basket size above 55. Store 13 has staff 22, basket 56.7 >55 yes. So universal.
+
+12. There exists at least one store with staff count of 11. Yes store 9.
+
+13. If a store has monthly sales above 160k, then its customer satisfaction is at least 3.8. Let's check: stores >160: 8:168.6 satisfaction 3.7 <3.8 fails. 9:162.8 satisfaction 4.6 >=3.8 yes. 11:175.7 satisfaction 3.8 >=3.8 yes. 12:163.5 satisfaction 3.7 <3.8 fails. 15:171.8 satisfaction 4.4 >=3.8 yes. So fails due to 8 and 12.
+
+Maybe: If a store has monthly sales above 160k, then its avg basket size is at least 55. Let's check: 8:168.6 basket 63.0 >=55 yes. 9:162.8 basket 50.4 <55 fails. 11:175.7 basket 48.4 <55 fails. 12:163.5 basket 66.1 >=55 yes. 15:171.8 basket 60.3 >=55 yes. So fails.
+
+Maybe: If a store has monthly sales above 160k, then its staff count is at most 20. Check: 8: staff 17 <=20 yes. 9: staff 11 <=20 yes. 11: staff 12 <=20 yes. 12: staff 20 <=20 yes. 15: staff 17 <=20 yes. So universal.
+
+14. There exists at least one store with avg basket size of 66.1. Yes store 12.
+
+15. All stores with avg basket size below 55 have customer satisfaction at least 3.6. Let's check: basket <55: store 1 52.7 sat 4.6 >=3.6 yes. 2 54.4 sat 3.9 >=3.6 yes. 3 50.2 sat 3.8 >=3.6 yes. 5 49.8 sat 4.6 >=3.6 yes. 6 51.0 sat 4.8 >=3.6 yes. 7 53.2 sat 3.6 >=3.6 yes. 9 50.4 sat 4.6 >=3.6 yes. 10 55.4 not <55. 11 48.4 sat 3.8 >=3.6 yes. 13 56.7 not <55. 14 55.1 not <55. 15 60.3 not <55. So all <55 have sat >=3.6. So universal.
+
+16. No store has avg basket size above 70. Max 66.1. So statement: No store has an average basket size greater than 70.
+
+17. If a store is in the south region, then its monthly sales are less than 90k. South stores: 3:87.4 <90 yes. 10:86.8 <90 yes. So universal.
+
+18. There exists at least one store with customer satisfaction of 3.6. Yes store 7.
+
+19. All stores with staff count of 20 have avg basket size above 60. Staff 20: store 12 basket 66.1 >60 yes. So universal.
+
+20. There exists at least one store with monthly sales between 140k and 150k. Let's check: store 1 146.9 yes. store 2 151.2 >150. store 4 107.5 <140. store 5 101.9 <140. store 6 96.3 <140. store 7 130.0 <140. store 8 168.6 >150. store 9 162.8 >150. store 10 86.8 <140. store 11 175.7 >150. store 12 163.5 >150. store 13 77.7 <140. store 14 149.2 >150? 149.2 >150? No, 149.2 <150. store 15 171.8 >150. So only store 1 is between 140-150. So statement: There exists at least one store with monthly sales between 140k and 150k. That's true.
+
+We have 20 statements. Let's list them in natural language.
+
+We need to ensure each statement is factually correct. Let's double-check each.
+
+1. All stores with an average basket size greater than 60 have monthly sales exceeding 150k. Check: store 8 (63.0, 168.6 >150), store 12 (66.1, 163.5 >150), store 15 (60.3, 171.8 >150). Yes.
+
+2. There exists at least one store with customer satisfaction of 4.8. Store 6 has 4.8. Yes.
+
+3. Most stores have fewer than 20 staff members. Count: 13/15 <20. Yes.
+
+4. No store has monthly sales less than 70k. Min 77.7 >70. Yes.
+
+5. If a store is in the north region, then its monthly sales are at least 90k. North stores: 6 96.3, 9 162.8. Yes.
+
+6. If a store has more than 2500 transactions, then its customer satisfaction is at most 4.3. Stores >2500: 3 sat 3.8 <=4.3, 8 sat 3.7 <=4.3, 13 sat 4.2 <=4.3. Yes.
+
+7. There exists at least one store with avg basket size below 50. Store 5 49.8, store 11 48.4. Yes.
+
+8. Most stores have monthly sales between 80k and 170k. Count: 10/15. Yes.
+
+9. There is exactly one store in the east region, and its monthly sales are 175.7k. Yes.
+
+10. All stores with staff count of 22 have avg basket size above 55. Store 13 only, basket 56.7 >55. Yes.
+
+11. There exists at least one store with staff count of 11. Store 9. Yes.
+
+12. If a store has monthly sales above 160k, then its staff count is at most 20. Stores >160: 8 staff 17 <=20, 9 staff 11 <=20, 11 staff 12 <=20, 12 staff 20 <=20, 15 staff 17 <=20. Yes.
+
+13. All stores with avg basket size below 55 have customer satisfaction at least 3.6. We checked all <55. Yes.
+
+14. No store has an average basket size greater than 70. Max 66.1. Yes.
+
+15. If a store is in the south region, then its monthly sales are less than 90k. South stores: 3 87.4 <90, 10 86.8 <90. Yes.
+
+16. There exists at least one store with customer satisfaction of 3.6. Store 7. Yes.
+
+17. All stores with staff count of 20 have avg basket size above 60. Staff 20: store 12 basket 66.1 >60. Yes.
+
+18. There exists at least one store with monthly sales between 140k and 150k. Store 1 146.9. Yes.
+
+19. All stores with staff count of 22 have avg basket size above 55. Wait we already used that as #10. We need a different statement. Let's replace #10 with something else.
+
+We need 20 unique statements. Let's craft new #10: All stores with customer satisfaction of 4.6 have staff count at least 18? Check: store 1 staff 18 yes, store 5 staff 19 yes, store 9 staff 11 no. So fails. Maybe: All stores with customer satisfaction of 4.6 have monthly sales above 140k? store 5 101.9 fails. So no.
+
+Maybe: All stores with staff count of 18 have monthly sales above 140k. Staff 18: store 1 146.9 >140, store 2 151.2 >140. Yes. So universal.
+
+So #10: All stores with staff count of 18 have monthly sales exceeding 140k.
+
+Check: store 1 146.9 >140, store 2 151.2 >140. Yes.
+
+Now we need to adjust numbering.
+
+Let's list final 20 statements:
+
+1. All stores with an average basket size greater than 60 have monthly sales exceeding 150k.
+2. There exists at least one store with customer satisfaction of 4.8.
+3. Most stores have fewer than 20 staff members.
+4. No store has monthly sales less than 70k.
+5. If a store is in the north region, then its monthly sales are at least 90k.
+6. If a store has more than 2500 transactions, then its customer satisfaction is at most 4.3.
+7. There exists at least one store with an average basket size below 50.
+8. Most stores have monthly sales between 80k and 170k.
+9. There is exactly one store in the east region, and its monthly sales are 175.7k.
+10. All stores with staff count of 18 have monthly sales exceeding 140k.
+11. There exists at least one store with staff count of 11.
+12. If a store has monthly sales above 160k, then its staff count is at most 20.
+13. All stores with an average basket size below 55 have customer satisfaction at least 3.6.
+14. No store has an average basket size greater than 70.
+15. If a store is in the south region, then its monthly sales are less than 90k.
+16. There exists at least one store with customer satisfaction of 3.6.
+17. All stores with staff count of 20 have average basket size above 60.
+18. There exists at least one store with monthly sales between 140k and 150k.
+19. All stores with staff count of 22 have average basket size above 55. (We used earlier but we can keep; it's true.)
+20. There exists at least one store with monthly sales of 77.7k. (Store 13). But we need to ensure it's not redundant. It's fine.
+
+But we already used staff count 22 earlier (#19). That's fine.
+
+Let's double-check #19: All stores with staff count of 22 have average basket size above 55. Only store 13, basket 56.7 >55. Yes.
+
+Now #20: There exists at least one store with monthly sales of 77.7k. Yes store 13.
+
+But we might want to avoid trivial statement like "exists at least one store with monthly sales of 77.7k" but it's fine.
+
+Alternatively, we could use "There exists at least one store with customer satisfaction of 4.2" but that's also fine. But we already have 20 statements.
+
+Let's ensure no duplicates or overlapping too much. It's okay.
+
+Now produce JSON: {"statements": ["..."]} with each statement as string.
+
+Make sure no trailing spaces, no markdown. Provide exactly 20 statements.
+
+Let's craft final JSON.assistantfinal{"statements":["All stores with an average basket size greater than 60 have monthly sales exceeding 150k.","There exists at least one store with customer satisfaction of 4.8.","Most stores have fewer than 20 staff members.","No store has monthly sales less than 70k.","If a store is in the north region, then its monthly sales are at least 90k.","If a store has more than 2500 transactions, then its customer satisfaction is at most 4.3.","There exists at least one store with an average basket size below 50.","Most stores have monthly sales between 80k and 170k.","There is exactly one store in the east region, and its monthly sales are 175.7k.","All stores with staff count of 18 have monthly sales exceeding 140k.","There exists at least one store with staff count of 11.","If a store has monthly sales above 160k, then its staff count is at most 20.","All stores with an average basket size below 55 have customer satisfaction at least 3.6.","No store has an average basket size greater than 70.","If a store is in the south region, then its monthly sales are less than 90k.","There exists at least one store with customer satisfaction of 3.6.","All stores with staff count of 20 have average basket size above 60.","There exists at least one store with monthly sales between 140k and 150k.","All stores with staff count of 22 have average basket size above 55.","There exists at least one store with monthly sales of 77.7k."]}

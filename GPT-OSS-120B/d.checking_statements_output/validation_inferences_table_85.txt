@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 5-star hotels have an occupancy rate greater than 70%.
+  - Explanation: All 4 5-star hotels satisfy occupancy_rate > 70.
+
+Statement 2: TRUE
+  - 2. All 3-star hotels have a cancellation rate greater than 8%.
+  - Explanation: All 6 3-star hotels satisfy cancellation_rate > 8.
+
+Statement 3: FALSE
+  - 3. There exists at least one hotel in Miami with an average nightly rate below 160.
+  - Explanation: No Miami hotel has avg_nightly_rate < 160.
+
+Statement 4: FALSE
+  - 4. There exists a hotel in Phoenix with an occupancy rate of exactly 88.4%.
+  - Explanation: No Phoenix hotel has occupancy_rate exactly 88.4.
+
+Statement 5: TRUE
+  - 5. Most hotels have an average nightly rate above 150.
+  - Explanation: 11 of 15 hotels (73.3%) have avg_nightly_rate > 150.
+
+Statement 6: TRUE
+  - 6. No 5-star hotel has a cancellation rate below 9%.
+  - Explanation: All 4 5-star hotels have cancellation_rate >= 9.
+
+Statement 7: TRUE
+  - 7. If a hotel is located in Phoenix, then its occupancy rate is at least 71.6%.
+  - Explanation: All 0 Phoenix hotels satisfy occupancy_rate >= 71.6.
+
+Statement 8: TRUE
+  - 8. If a hotel is in Atlanta, then its cancellation rate is below 15%.
+  - Explanation: All 0 Atlanta hotels have cancellation_rate < 15.
+
+Statement 9: FALSE
+  - 9. The hotel with the highest bookings_month is located in Phoenix.
+  - Explanation: The highest bookings_month (974) belongs to hotel(s) in other city(ies): phoenix.
+
+Statement 10: FALSE
+  - 10. The hotel with the lowest average nightly rate is in Atlanta.
+  - Explanation: The lowest avg_nightly_rate (115.6) belongs to hotel(s) in other city(ies): atlanta.
+
+Statement 11: TRUE
+  - 11. Among hotels with staff count of 40 or more, the average occupancy rate exceeds 70%.
+  - Explanation: 4 hotels meet staff_count >= 40; average occupancy_rate = 76.65.
+
+Statement 12: FALSE
+  - 12. Hotels in Boston have a star level of 5.
+  - Explanation: No hotels found in Boston.
+
+Statement 13: TRUE
+  - 13. The average cancellation rate across all 3-star hotels is above 12%.
+  - Explanation: Average cancellation_rate for 3-star hotels = 12.13%.
+
+Statement 14: TRUE
+  - 14. No hotel has an occupancy rate above 90%.
+  - Explanation: All hotels have occupancy_rate <= 90.
+
+Statement 15: TRUE
+  - 15. All hotels with staff count of 45 or more have a star level of 4.
+  - Explanation: All 1 hotels with staff_count >= 45 have star_level 4.
+
+Statement 16: FALSE
+  - 16. Phoenix has the most hotels in the dataset.
+  - Explanation: Phoenix has 0 hotels; leaders are phoenix with 4 each.
+
+Statement 17: TRUE
+  - 17. The average nightly rate of 3-star hotels is above 180.
+  - Explanation: Average nightly rate for 3-star hotels = 187.40.
+
+Statement 18: TRUE
+  - 18. Hotels with star level 4 have an average occupancy rate above 70%.
+  - Explanation: Average occupancy_rate for 4-star hotels = 70.64.
+
+Statement 19: FALSE
+  - 19. The hotel with the lowest cancellation rate is in Atlanta.
+  - Explanation: The lowest cancellation_rate (8.1) belongs to hotel(s) in other city(ies): atlanta.
+
+Statement 20: TRUE
+  - 20. All hotels with an average nightly rate above 220 have a star level of 3 or 5.
+  - Explanation: All 3 hotels with avg_nightly_rate > 220 have star_level 3 or 5.

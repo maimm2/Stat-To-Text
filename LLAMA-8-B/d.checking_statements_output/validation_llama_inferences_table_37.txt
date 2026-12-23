@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All sensors in the table are located in one of the following zones: industrial, park, downtown, or residential.
+  - Explanation: Found valid zones: ['industrial' 'park' 'downtown' 'residential'].
+
+Statement 2: TRUE
+  - 2. There exists at least one sensor in the table that is located in the industrial zone.
+  - Explanation: Found at least one industrial zone.
+
+Statement 3: FALSE
+  - 3. For all sensors in the table, if the zone is park, then the average temperature is greater than 25 degrees Celsius.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'park', 'avg_temp_c': 21.5}].
+
+Statement 4: TRUE
+  - 4. Most sensors in the table have an average temperature between 22 and 27 degrees Celsius.
+  - Explanation: Found 11 rows with average temperature between 22 and 27 degrees Celsius.
+
+Statement 5: FALSE
+  - 5. No sensors in the table are located in the park zone and have an average temperature less than 25 degrees Celsius.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'park', 'avg_temp_c': 21.5}].
+
+Statement 6: FALSE
+  - 6. If a sensor is located in the downtown zone, then its average humidity is less than 65%.
+  - Explanation: Found 1 violating rows. Violating rows: [{'zone': 'downtown', 'avg_humidity': 67.9}].
+
+Statement 7: FALSE
+  - 7. All sensors in the table have an average humidity between 53 and 67%.
+  - Explanation: Some rows have average humidity outside 53-67% range.
+
+Statement 8: TRUE
+  - 8. There exists at least one sensor in the table that has an average humidity greater than 60%.
+  - Explanation: Found at least one row with average humidity greater than 60%.
+
+Statement 9: FALSE
+  - 9. For all sensors in the table, if the average humidity is greater than 60%, then the zone is either industrial or downtown.
+  - Explanation: Found 3 violating rows. Violating rows: [{'avg_humidity': 61.8, 'zone': 'park'}, {'avg_humidity': 60.1, 'zone': 'residential'}, {'avg_humidity': 63.7, 'zone': 'residential'}].
+
+Statement 10: TRUE
+  - 10. Most sensors in the table have a PM2.5 reading between 13.7 and 35.9.
+  - Explanation: Found 14 rows with PM2.5 reading between 13.7 and 35.9.
+
+Statement 11: FALSE
+  - 11. No sensors in the table are located in the residential zone and have a PM2.5 reading greater than 20.
+  - Explanation: Found 2 violating rows. Violating rows: [{'zone': 'residential', 'pm25': 20.7}, {'zone': 'residential', 'pm25': 23.9}].
+
+Statement 12: TRUE
+  - 12. If a sensor is located in the industrial zone, then its PM2.5 reading is greater than 15.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 13: TRUE
+  - 13. All sensors in the table have a noise level between 42 and 74.8 decibels.
+  - Explanation: All rows have noise level between 42 and 74.8 decibels.
+
+Statement 14: TRUE
+  - 14. There exists at least one sensor in the table that has a noise level greater than 50 decibels.
+  - Explanation: Found at least one row with noise level greater than 50 decibels.
+
+Statement 15: FALSE
+  - 15. For all sensors in the table, if the noise level is greater than 50 decibels, then the zone is either industrial or downtown.
+  - Explanation: Found 4 violating rows. Violating rows: [{'noise_db': 50.9, 'zone': 'park'}, {'noise_db': 70.4, 'zone': 'park'}, {'noise_db': 67.5, 'zone': 'park'}, {'noise_db': 71.4, 'zone': 'residential'}].
+
+Statement 16: TRUE
+  - 16. Most sensors in the table have a foot traffic count between 529 and 1357.
+  - Explanation: Found 15 rows with foot traffic count between 529 and 1357.
+
+Statement 17: TRUE
+  - 17. No sensors in the table are located in the park zone and have a foot traffic count less than 790.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 18: FALSE
+  - 18. If a sensor is located in the residential zone, then its foot traffic count is greater than 1000.
+  - Explanation: Found 2 violating rows. Violating rows: [{'zone': 'residential', 'foot_traffic': 529}, {'zone': 'residential', 'foot_traffic': 600}].
+
+Statement 19: TRUE
+  - 19. All sensors in the table have a power usage between 113.6 and 434 kWh.
+  - Explanation: All rows have power usage between 113.6 and 434 kWh.
+
+Statement 20: TRUE
+  - 20. There exists at least one sensor in the table that has a power usage greater than 200 kWh.
+  - Explanation: Found at least one row with power usage greater than 200 kWh.

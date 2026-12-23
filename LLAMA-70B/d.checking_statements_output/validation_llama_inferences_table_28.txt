@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with organic crops have a soil quality index greater than 68.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 2: FALSE
+  - 2. There exists at least one farm with non-organic rice that has a yield of over 350 tons.
+  - Explanation: No farms with non-organic rice have a yield of over 350 tons.
+
+Statement 3: TRUE
+  - 3. Most farms with wheat crops have an irrigation hours per week of over 18.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 4: FALSE
+  - 4. If a farm has a soil quality index of over 79, then it has a yield of over 350 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 79.6, 'yield_tons': 275.6}].
+
+Statement 5: TRUE
+  - 5. No farm with organic crops has a fertilizer usage of over 1000 kg.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 6: TRUE
+  - 6. All farms with soybean crops have an acreage of less than 150.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with non-organic corn that has a yield of over 400 tons.
+  - Explanation: Found 3 violating rows. Violating rows: [{'yield_tons': 252.2, 'organic': 'no', 'crop_type': 'corn'}, {'yield_tons': 275.6, 'organic': 'no', 'crop_type': 'corn'}, {'yield_tons': 299.9, 'organic': 'no', 'crop_type': 'corn'}].
+
+Statement 8: TRUE
+  - 8. Most farms with rice crops have an irrigation hours per week of less than 17.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 9: FALSE
+  - 9. If a farm has a fertilizer usage of over 900 kg, then it has a yield of over 350 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'fertilizer_kg': 978, 'yield_tons': 343.9}, {'fertilizer_kg': 984, 'yield_tons': 299.9}].
+
+Statement 10: TRUE
+  - 10. All farms with wheat crops have a soil quality index of over 68.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one farm with organic soybean that has a yield of over 400 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 343.9, 'organic': 'yes', 'crop_type': 'soybean'}].
+
+Statement 12: FALSE
+  - 12. No farm with non-organic crops has a soil quality index of over 80.
+  - Explanation: Found 2 violating rows. Violating rows: [{'soil_quality_index': 80.4, 'organic': 'no'}, {'soil_quality_index': 80.7, 'organic': 'no'}].
+
+Statement 13: FALSE
+  - 13. Most farms with corn crops have an acreage of over 100.
+  - Explanation: Found 2 violating rows. Violating rows: [{'acreage': 96, 'crop_type': 'corn'}, {'acreage': 86, 'crop_type': 'corn'}].
+
+Statement 14: FALSE
+  - 14. If a farm has an acreage of over 140, then it has a yield of over 350 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'acreage': 148, 'yield_tons': 275.6}].
+
+Statement 15: TRUE
+  - 15. All farms with organic crops have a fertilizer usage of less than 1000 kg.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one farm with non-organic wheat that has a yield of over 450 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'yield_tons': 358.4, 'organic': 'no', 'crop_type': 'wheat'}].
+
+Statement 17: TRUE
+  - 17. Most farms with soybean crops have a fertilizer usage of over 700 kg.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 18: FALSE
+  - 18. If a farm has a soil quality index of over 78, then it has a yield of over 300 tons.
+  - Explanation: Found 1 violating rows. Violating rows: [{'soil_quality_index': 79.6, 'yield_tons': 275.6}].
+
+Statement 19: FALSE
+  - 19. No farm with organic crops has an irrigation hours per week of over 20.
+  - Explanation: Found 1 violating rows. Violating rows: [{'irrigation_hours_week': 20.9, 'organic': 'yes'}].
+
+Statement 20: TRUE
+  - 20. All farms with non-organic crops have a yield of over 250 tons.
+  - Explanation: No violations found. Checked 11 applicable rows.

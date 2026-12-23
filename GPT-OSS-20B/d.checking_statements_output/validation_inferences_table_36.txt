@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All forwards play at least 27.4 minutes per game.
+  - Explanation: All 0 forwards play at least 27.4 minutes per game.
+
+Statement 2: TRUE
+  - 2. All centers score fewer than 25 points per game.
+  - Explanation: All 0 centers score fewer than 25 points per game.
+
+Statement 3: FALSE
+  - 3. There exists at least one guard who averages more than 6 assists per game.
+  - Explanation: No guard averages more than 6 assists per game.
+
+Statement 4: TRUE
+  - 4. There exists at least one player who averages more than 9.5 rebounds per game.
+  - Explanation: Found 3 player(s) averaging more than 9.5 rebounds per game.
+
+Statement 5: TRUE
+  - 5. Most players have played more than 60 games.
+  - Explanation: 10 of 15 players have played more than 60 games.
+
+Statement 6: TRUE
+  - 6. Most players average more than 15 points per game.
+  - Explanation: 9 of 15 players average more than 15 points per game.
+
+Statement 7: TRUE
+  - 7. No player averages fewer than 1.4 assists per game.
+  - Explanation: All players average at least 1.4 assists per game.
+
+Statement 8: TRUE
+  - 8. Every guard scores fewer than 25 points per game.
+  - Explanation: All 0 guards score fewer than 25 points per game.
+
+Statement 9: TRUE
+  - 9. Every forward averages at least 27.4 minutes per game.
+  - Explanation: All 0 forwards average at least 27.4 minutes per game.
+
+Statement 10: TRUE
+  - 10. Every center scores no more than 24.6 points per game.
+  - Explanation: All 0 centers score no more than 24.6 points per game.
+
+Statement 11: TRUE
+  - 11. Every player aged 33 averages at least 12.5 points per game.
+  - Explanation: All 5 players aged 33 average at least 12.5 points per game.
+
+Statement 12: TRUE
+  - 12. There exists at least one 26‑year‑old player who averages more than 5 assists per game.
+  - Explanation: Found 1 26‑year‑old player(s) averaging more than 5 assists per game.
+
+Statement 13: TRUE
+  - 13. Most players average more than 6 rebounds per game.
+  - Explanation: 11 of 15 players average more than 6 rebounds per game.
+
+Statement 14: TRUE
+  - 14. No player averages fewer than 24.4 minutes per game.
+  - Explanation: All players average at least 24.4 minutes per game.
+
+Statement 15: TRUE
+  - 15. Every guard averages no more than 6.1 assists per game.
+  - Explanation: All 0 guards average no more than 6.1 assists per game.
+
+Statement 16: TRUE
+  - 16. There exists at least one player who has played exactly 75 games.
+  - Explanation: Found 1 player(s) who have played exactly 75 games.
+
+Statement 17: TRUE
+  - 17. If a player averages more than 34 minutes per game, then they score at least 10.8 points per game.
+  - Explanation: All 5 players averaging more than 34 minutes per game score at least 10.8 points per game.
+
+Statement 18: TRUE
+  - 18. Most players average more than 2.5 assists per game.
+  - Explanation: 10 of 15 players average more than 2.5 assists per game.
+
+Statement 19: TRUE
+  - 19. If a player has played more than 70 games, then they are 34 years old or younger.
+  - Explanation: All 6 players who have played more than 70 games are 34 years old or younger.
+
+Statement 20: TRUE
+  - 20. If a guard averages more than 5 assists per game, then they score more than 20 points per game.
+  - Explanation: No guard averages more than 5 assists per game; implication holds vacuously.

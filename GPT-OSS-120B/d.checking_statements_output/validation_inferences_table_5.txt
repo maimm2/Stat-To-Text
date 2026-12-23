@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 5-star hotels have occupancy rates of at least 69.5%.
+  - Explanation: All 6 5-star hotels meet the occupancy threshold.
+
+Statement 2: TRUE
+  - 2. No 3-star hotel has an average nightly rate below $120.
+  - Explanation: All 3 3-star hotels have avg nightly rate >= $120.
+
+Statement 3: TRUE
+  - 3. Most hotels (14 out of 15) have an average nightly rate above $120.
+  - Explanation: 14 out of 15 hotels have avg nightly rate > $120.
+
+Statement 4: FALSE
+  - 4. There exists at least one hotel in Phoenix with an occupancy rate above 86%.
+  - Explanation: No Phoenix hotel has occupancy > 86%.
+
+Statement 5: FALSE
+  - 5. There exists at least one hotel in Denver with a cancellation rate below 10%.
+  - Explanation: No Denver hotel meets the cancellation condition.
+
+Statement 6: TRUE
+  - 6. If a hotel is located in Chicago, its average nightly rate is at least $125.
+  - Explanation: All 0 Chicago hotels have avg nightly rate >= $125.
+
+Statement 7: FALSE
+  - 7. All hotels with a cancellation rate of 9.8% are located in Phoenix.
+  - Explanation: 2 such hotels are not in Phoenix (cities: phoenix).
+
+Statement 8: TRUE
+  - 8. No hotel in Atlanta has a staff count below 23.
+  - Explanation: All 0 Atlanta hotels have staff count >= 23.
+
+Statement 9: TRUE
+  - 9. Most hotels have monthly bookings exceeding 750.
+  - Explanation: 12 out of 15 hotels have bookings > 750.
+
+Statement 10: TRUE
+  - 10. If a hotel's star level is 5, its average nightly rate is at least $122.2.
+  - Explanation: All 6 5-star hotels have avg nightly rate >= $122.2.
+
+Statement 11: TRUE
+  - 11. All hotels in Boston have a star level of 4.
+  - Explanation: All 0 Boston hotels are 4-star.
+
+Statement 12: TRUE
+  - 12. No hotel in Austin has a staff count above 40.
+  - Explanation: All 0 Austin hotels have staff count <= 40.
+
+Statement 13: TRUE
+  - 13. If a hotel has an occupancy rate above 85%, it is a 5-star hotel.
+  - Explanation: All 2 hotels with occupancy >85% are 5-star.
+
+Statement 14: TRUE
+  - 14. There exists at least one hotel with a staff count of exactly 46.
+  - Explanation: At least one hotel has staff count 46.
+
+Statement 15: TRUE
+  - 15. All 4-star hotels have cancellation rates between 9.5% and 13.7% inclusive.
+  - Explanation: All 6 4-star hotels have cancellation rates within [9.5,13.7].
+
+Statement 16: TRUE
+  - 16. No hotel in Portland has a star level above 3.
+  - Explanation: All 0 Portland hotels have star level <= 3.
+
+Statement 17: TRUE
+  - 17. Most hotels have staff counts of 35 or more.
+  - Explanation: 12 out of 15 hotels have staff count >= 35.
+
+Statement 18: TRUE
+  - 18. If a hotel is in Denver, its bookings_month exceed 850.
+  - Explanation: All 0 Denver hotels have bookings_month > 850.
+
+Statement 19: FALSE
+  - 19. The hotel with the highest occupancy rate is a 5-star hotel in Phoenix.
+  - Explanation: The highest occupancy (86.9%) hotel(s) do not all satisfy being 5-star in Phoenix (details: [{'city': 'phoenix', 'star_level': 5}]).
+
+Statement 20: FALSE
+  - 20. The hotel with the lowest average nightly rate is a 4-star hotel in Phoenix.
+  - Explanation: The lowest avg nightly rate ($117.1) hotel(s) do not all satisfy being 4-star in Phoenix (details: [{'city': 'phoenix', 'star_level': 4}]).

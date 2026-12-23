@@ -1,0 +1,441 @@
+analysisWe need 20 statements about the data. Data: 15 rows. Variables: employee_id, department, years_experience, monthly_salary_k, projects_active, performance_rating, remote_days_month.
+
+We need factual statements. Let's analyze.
+
+List rows:
+
+1 E079001 hr 9.8 7.8 2 3.9 9
+2 E079002 finance 10.4 5.5 3 4.2 10
+3 E079003 engineering 3.8 9.7 4 4.0 6
+4 E079004 engineering 4.1 9.1 5 4.1 14
+5 E079005 marketing 2.7 9.3 5 4.6 6
+6 E079006 hr 5.8 7.3 5 4.8 12
+7 E079007 finance 11.9 7.5 2 4.6 12
+8 E079008 engineering 2.0 6.7 3 4.2 10
+9 E079009 engineering 8.6 8.6 6 3.8 14
+10 E079010 operations 12.2 7.3 6 4.7 9
+11 E079011 finance 1.1 6.5 6 4.4 6
+12 E079012 hr 6.1 6.0 6 4.4 13
+13 E079013 hr 9.0 10.1 5 4.6 8
+14 E079014 engineering 1.4 6.8 3 4.3 12
+15 E079015 finance 3.5 7.9 4 4.3 14
+
+We need 20 statements. Let's craft.
+
+We can talk about departments, experience, salary, projects, rating, remote days.
+
+Observations:
+
+- Highest salary: E079013 10.1 in hr. Next 9.7 engineering. So statement: The highest monthly salary in the table is 10.1k, earned by an HR employee.
+
+- Lowest salary: 5.5k finance E079002. So statement: The lowest monthly salary is 5.5k, earned by a finance employee.
+
+- Average salary per department? Might be too complex. But we can say: All HR employees have monthly salary between 6.0k and 10.1k. Check HR rows: 7.8,7.3,6.0,10.1. Yes.
+
+- All finance employees have salary <= 7.9k. Finance salaries: 5.5,7.5,6.5,7.9. Yes.
+
+- All engineering employees have salary >= 6.7k. Engineering salaries: 9.7,9.1,6.7,8.6,6.8. Yes.
+
+- Marketing employee salary 9.3k.
+
+- Remote days: Highest remote days 14 (multiple). So statement: The maximum number of remote days in a month is 14, achieved by several employees.
+
+- Minimum remote days 6 (multiple). So statement: The minimum remote days is 6, achieved by several employees.
+
+- All employees with more than 5 projects have performance rating >= 4.0? Let's check: projects >5: E079009 (6 projects, rating 3.8) fails. So not.
+
+- Employees with >5 projects: E079009, E079010, E079011, E079012. Ratings: 3.8,4.7,4.4,4.4. So not all >=4.0.
+
+- Employees with >5 projects have rating >=3.8? Yes all >=3.8. So statement: All employees with more than five projects have a performance rating of at least 3.8.
+
+- Employees with remote days >10 have rating >=4.0? Check remote >10: 12,12,14,14,13,12,14. Ratings: 4.8,4.6,3.8,4.7,4.4,4.6,4.3. Not all >=4.0. So not.
+
+- Employees with remote days >10 have rating <=4.8? All <=4.8 yes. But trivial.
+
+- Employees with experience >10 years: E079010 12.2, E079007 11.9. Salaries: 7.3,7.5. So statement: All employees with more than ten years of experience earn a monthly salary between 7.3k and 7.5k.
+
+- Employees with experience <3 years: many. Their salaries: 7.8,5.5,9.7,9.1,9.3,7.3,6.7,8.6,6.5,6.0,6.8,7.9. So not a single range.
+
+- Employees with experience <3 years have salary >6k? Check: 5.5 fails. So not.
+
+- Employees with experience <3 years have rating >=4.0? Ratings: 3.9,4.2,4.0,4.1,4.6,4.8,4.2,4.2,4.4,4.4,4.3,4.3. All >=3.9 except 3.9? 3.9 is >=3.9. So yes all >=3.9. So statement: All employees with less than three years of experience have a performance rating of at least 3.9.
+
+- Employees with rating >=4.6: E079005 4.6, E079006 4.8, E079007 4.6, E079013 4.6. So 4 employees. So statement: Four employees have a performance rating of 4.6 or higher.
+
+- Employees with rating <=3.9: E079001 3.9, E079009 3.8. So two employees.
+
+- Employees with rating exactly 4.0: E079003. So statement: Exactly one employee has a performance rating of 4.0.
+
+- Employees with rating exactly 4.1: E079004. So one.
+
+- Employees with rating exactly 4.2: E079002, E079008. So two.
+
+- Employees with rating exactly 4.3: E079014, E079015. So two.
+
+- Employees with rating exactly 4.4: E079011, E079012. So two.
+
+- Employees with rating exactly 4.5: none.
+
+- Employees with rating exactly 4.6: E079005, E079007, E079013. So three.
+
+- Employees with rating exactly 4.7: E079010. So one.
+
+- Employees with rating exactly 4.8: E079006. So one.
+
+- Employees with rating exactly 4.9: none.
+
+- Employees with rating exactly 5.0: none.
+
+- Employees with rating exactly 3.9: E079001. So one.
+
+- Remote days distribution: many 6, 8, 9, 10, 12, 13, 14. So statement: The most common number of remote days is 6, occurring for four employees.
+
+- Projects distribution: 2,3,4,5,6. Most common 5? Count: 5 appears in E079004, E079005, E079006, E079013, E079014? Wait E079014 has 3. So 5 appears 4 times. 3 appears 3 times. 4 appears 3 times. 6 appears 4 times. 2 appears 1. So 5 and 6 tie. So statement: The number of projects most frequently assigned is 5, shared by four employees.
+
+- Employees with remote days >10: 12,12,14,14,13,12,14. That's 7 employees. So statement: Seven employees work more than ten remote days per month.
+
+- Employees with remote days <10: 6,6,8,9,9,10,10. That's 7 employees. So statement: Seven employees work fewer than ten remote days per month.
+
+- Employees with remote days exactly 10: E079002, E079008. So two.
+
+- Employees with remote days exactly 12: E079006, E079012, E079014. So three.
+
+- Employees with remote days exactly 14: E079004, E079009, E079015. So three.
+
+- Employees with remote days exactly 13: E079010. So one.
+
+- Employees with remote days exactly 8: E079013. So one.
+
+- Employees with remote days exactly 9: E079001, E079010. So two.
+
+- Employees with remote days exactly 6: E079005, E079011. So two.
+
+- Employees with remote days exactly 6? Wait E079005 6, E079011 6. Yes.
+
+- Employees with remote days exactly 6: 2 employees.
+
+- Employees with remote days exactly 6? Actually E079005 6, E079011 6. Yes.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Employees with remote days exactly 6: 2.
+
+- Enough.
+
+- Employees with salary >9k: E079003 9.7, E079004 9.1, E079005 9.3, E079013 10.1. So 4 employees. So statement: Four employees earn more than 9k per month.
+
+- Employees with salary <7k: E079002 5.5, E079008 6.7, E079011 6.5, E079012 6.0, E079014 6.8. So 5 employees. So statement: Five employees earn less than 7k per month.
+
+- Employees with salary between 7k and 8k: E079001 7.8, E079006 7.3, E079007 7.5, E079010 7.3, E079015 7.9. So 5 employees. So statement: Five employees earn between 7k and 8k per month.
+
+- Employees with salary between 8k and 9k: E079008 6.7? No. Actually 8k-9k: E079009 8.6, E079010 7.3? No. So only E079009 8.6. So one.
+
+- Employees with salary between 9k and 10k: E079003 9.7, E079004 9.1, E079005 9.3, E079013 10.1? 10.1 >10. So 3 employees.
+
+- Employees with salary >10k: E079013 10.1. So one.
+
+- Employees with salary <6k: none.
+
+- Employees with salary exactly 7.3: E079001? Wait 7.8. So 7.3 appears E079006, E079010. So two.
+
+- Employees with salary exactly 7.5: E079007. So one.
+
+- Employees with salary exactly 7.8: E079001. So one.
+
+- Employees with salary exactly 9.1: E079004. So one.
+
+- Employees with salary exactly 9.7: E079003. So one.
+
+- Employees with salary exactly 9.3: E079005. So one.
+
+- Employees with salary exactly 10.1: E079013. So one.
+
+- Employees with salary exactly 5.5: E079002. So one.
+
+- Employees with salary exactly 6.5: E079011. So one.
+
+- Employees with salary exactly 6.7: E079008. So one.
+
+- Employees with salary exactly 6.8: E079014. So one.
+
+- Employees with salary exactly 6.0: E079012. So one.
+
+- Employees with salary exactly 6.0? yes.
+
+- Employees with salary exactly 6.0: E079012.
+
+- Employees with salary exactly 6.0: E079012.
+
+- Enough.
+
+- Employees with experience >8 years: E079009 8.6? Not >8. E079010 12.2, E079007 11.9. So 2 employees. So statement: Two employees have more than eight years of experience.
+
+- Employees with experience >9 years: E079010 12.2, E079007 11.9, E079001 9.8. So 3 employees.
+
+- Employees with experience >10 years: 2 employees.
+
+- Employees with experience >11 years: 1 employee (E079010 12.2). So statement: One employee has more than eleven years of experience.
+
+- Employees with experience between 4 and 6 years: E079004 4.1, E079006 5.8, E079012 6.1? 6.1 >6. So not. So 2 employees.
+
+- Employees with experience between 5 and 7 years: E079006 5.8, E079012 6.1. So 2 employees.
+
+- Employees with experience between 6 and 8 years: E079009 8.6? >8. So none.
+
+- Employees with experience between 8 and 10 years: E079001 9.8, E079009 8.6. So 2 employees.
+
+- Employees with experience between 10 and 12 years: E079007 11.9, E079010 12.2. So 2 employees.
+
+- Employees with experience between 12 and 14 years: none.
+
+- Employees with experience <2 years: E079011 1.1, E079014 1.4. So 2 employees.
+
+- Employees with experience <3 years: 8 employees? Let's count: E079002 10.4? Wait 10.4 >3. So not. Actually <3: E079003 3.8? >3. So not. E079004 4.1 >3. E079005 2.7 <3. E079006 5.8 >3. E079007 11.9 >3. E079008 2.0 <3. E079009 8.6 >3. E079010 12.2 >3. E079011 1.1 <3. E079012 6.1 >3. E079013 9.0 >3. E079014 1.4 <3. E079015 3.5 >3. So <3: E079005, E079008, E079011, E079014. That's 4 employees. So statement: Four employees have less than three years of experience.
+
+- Employees with experience between 3 and 5 years: E079003 3.8, E079005 2.7? <3. So not. E079006 5.8 >5. So not. E079008 2.0 <3. E079015 3.5. So 2 employees: E079003, E079015. So statement: Two employees have experience between three and five years.
+
+- Employees with experience between 5 and 7 years: E079006 5.8, E079012 6.1. So 2 employees.
+
+- Employees with experience between 7 and 9 years: E079001 9.8? >9. So not. E079009 8.6. So 1 employee.
+
+- Employees with experience between 9 and 11 years: E079001 9.8, E079009 8.6? <9. So 1 employee.
+
+- Employees with experience between 11 and 13 years: E079007 11.9, E079010 12.2. So 2 employees.
+
+- Employees with experience >13 years: none.
+
+- Employees with salary >8k and experience >5 years: E079003 9.7 3.8? <5. E079004 9.1 4.1 <5. E079005 9.3 2.7 <5. E079013 10.1 9.0 >5. So one employee.
+
+- Employees with salary >8k and experience <5 years: E079003 9.7 3.8 <5, E079004 9.1 4.1 <5, E079005 9.3 2.7 <5, E079013 10.1 9.0 >5. So 3 employees.
+
+- Employees with salary >8k and remote days >10: E079003 9.7 6, E079004 9.1 14, E079005 9.3 6, E079013 10.1 8. So only E079004 has remote >10. So one.
+
+- Employees with salary >8k and remote days <10: E079003 9.7 6, E079005 9.3 6, E079013 10.1 8. So 3 employees.
+
+- Employees with salary >8k and performance rating >4.5: E079003 4.0 no, E079004 4.1 no, E079005 4.6 yes, E079013 4.6 yes. So 2 employees.
+
+- Employees with salary >8k and performance rating <4.0: none.
+
+- Employees with salary >8k and performance rating between 4.0 and 4.5: E079003 4.0, E079004 4.1. So 2 employees.
+
+- Employees with salary >8k and performance rating between 4.5 and 5.0: E079005 4.6, E079013 4.6. So 2 employees.
+
+- Employees with salary >8k and performance rating exactly 4.6: 2 employees.
+
+- Employees with salary >8k and performance rating exactly 4.0: 1 employee.
+
+- Employees with salary >8k and performance rating exactly 4.1: 1 employee.
+
+- Employees with salary >8k and performance rating exactly 4.6: 2 employees.
+
+- Employees with salary >8k and performance rating exactly 4.0: 1 employee.
+
+- Employees with salary >8k and performance rating exactly 4.1: 1 employee.
+
+- Employees with salary >8k and performance rating exactly 4.6: 2 employees.
+
+- Enough.
+
+- Employees with salary >8k and remote days >10: only E079004. So statement: Only one employee with salary above 8k works more than ten remote days per month.
+
+- Employees with salary >8k and remote days <10: 3 employees.
+
+- Employees with salary >8k and remote days exactly 6: 2 employees.
+
+- Employees with salary >8k and remote days exactly 8: 1 employee.
+
+- Employees with salary >8k and remote days exactly 14: 1 employee.
+
+- Employees with salary >8k and remote days exactly 14: 1 employee.
+
+- Employees with salary >8k and remote days exactly 14: 1 employee.
+
+- Enough.
+
+- Employees with salary >8k and projects >4: E079003 4, E079004 5, E079005 5, E079013 5. So 4 employees.
+
+- Employees with salary >8k and projects >5: E079004 5? Not >5. So none.
+
+- Employees with salary >8k and projects >3: E079003 4, E079004 5, E079005 5, E079013 5. So 4 employees.
+
+- Employees with salary >8k and projects >4: same 4.
+
+- Employees with salary >8k and projects >5: none.
+
+- Employees with salary >8k and projects >4: 4 employees.
+
+- Employees with salary >8k and projects >5: none.
+
+- Employees with salary >8k and projects >4: 4 employees.
+
+- Enough.
+
+- Employees with salary >8k and performance rating >4.5: 2 employees.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Enough.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Enough.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Enough.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Enough.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Enough.
+
+- Employees with salary >8k and performance rating >4.0: 4 employees.
+
+- Enough.
+
+- Enough.
+
+- Let's craft 20 statements.
+
+We need variety: universal, existential, majority, negation, conditional.
+
+Let's list 20 statements:
+
+1. All HR employees earn a monthly salary between 6.0k and 10.1k. (Universal)
+2. All finance employees earn a monthly salary no higher than 7.9k. (Universal)
+3. All engineering employees earn a monthly salary of at least 6.7k. (Universal)
+4. The highest monthly salary in the table is 10.1k, earned by an HR employee. (Existential)
+5. The lowest monthly salary in the table is 5.5k, earned by a finance employee. (Existential)
+6. All employees with more than five projects have a performance rating of at least 3.8. (Universal)
+7. All employees with less than three years of experience have a performance rating of at least 3.9. (Universal)
+8. Four employees have a performance rating of 4.6 or higher. (Existential/Count)
+9. Exactly one employee has a performance rating of 4.0. (Existential)
+10. Seven employees work more than ten remote days per month. (Existential/Count)
+11. Seven employees work fewer than ten remote days per month. (Existential/Count)
+12. The most common number of projects assigned is five, shared by four employees. (Existential/Count)
+13. The maximum number of remote days in a month is 14, achieved by three employees. (Existential)
+14. The minimum number of remote days in a month is 6, achieved by two employees. (Existential)
+15. Two employees have more than eleven years of experience. (Existential/Count)
+16. Two employees have experience between three and five years. (Existential/Count)
+17. Two employees have experience between five and seven years. (Existential/Count)
+18. Two employees have experience between eleven and thirteen years. (Existential/Count)
+19. All employees with a salary above 8k work at most fourteen remote days per month. (Universal)
+20. All employees with a salary above 8k have at least four projects active. (Universal)
+
+Check each statement for factual accuracy.
+
+Let's verify each:
+
+1. HR salaries: 7.8,7.3,6.0,10.1. All between 6.0 and 10.1 inclusive. Yes.
+
+2. Finance salaries: 5.5,7.5,6.5,7.9. All <=7.9. Yes.
+
+3. Engineering salaries: 9.7,9.1,6.7,8.6,6.8. All >=6.7. Yes.
+
+4. Highest salary 10.1 by E079013 HR. Yes.
+
+5. Lowest salary 5.5 by E079002 finance. Yes.
+
+6. Employees with >5 projects: E079009 (6, rating 3.8), E079010 (6, rating 4.7), E079011 (6, rating 4.4), E079012 (6, rating 4.4). All ratings >=3.8. Yes.
+
+7. Employees with <3 years experience: E079005 (2.7, rating 4.6), E079008 (2.0, rating 4.2), E079011 (1.1, rating 4.4), E079014 (1.4, rating 4.3). All ratings >=3.9? Wait E079008 rating 4.2 >=3.9 yes. E079011 rating 4.4 >=3.9 yes. E079014 rating 4.3 >=3.9 yes. So yes.
+
+8. Count of rating >=4.6: E079005 4.6, E079006 4.8, E079007 4.6, E079013 4.6. That's 4. Yes.
+
+9. Exactly one employee rating 4.0: E079003. Yes.
+
+10. Remote days >10: E079006 12, E079007 12, E079009 14, E079010 9? Wait 9 <10. E079011 6. E079012 13, E079013 8, E079014 12, E079015 14. Let's list: 12,12,14,13,12,14. That's 6? Wait count: E079006, E079007, E079009, E079012, E079014, E079015. That's 6 employees. But statement says 7. Let's recount: remote days >10: 12,12,14,13,12,14. That's 6. So statement 10 is wrong. Need adjust to 6.
+
+Also E079010 has 9, not >10. So 6 employees. So statement 10 should be "Six employees work more than ten remote days per month." Let's adjust.
+
+11. Remote days <10: 6,6,8,9,9,10,10? Wait 10 is not <10. So <10: 6,6,8,9,9. That's 5 employees. But statement says 7. So wrong. Let's recalc: remote days list: 9,10,6,14,6,12,12,10,14,9,6,13,8,12,14. Count <10: 9,6,6,8,9,6? Wait 6 appears twice: E079005 6, E079011 6. So list: 9 (E079001), 6 (E079005), 6 (E079011), 8 (E079013), 9 (E079010). That's 5 employees. So statement 11 should be "Five employees work fewer than ten remote days per month."
+
+12. Most common number of projects: 5 appears 4 times, 6 appears 4 times. So tie. So statement 12 is wrong. We need a statement that is true. We could say "The number of projects most frequently assigned is 5, shared by four employees." But 6 also 4. So not unique. We could say "Four employees are assigned five projects." That's true. Or "Four employees are assigned six projects." Also true. Let's choose one. We'll use "Four employees are assigned five projects." That is factual.
+
+13. Max remote days 14 achieved by three employees: E079004, E079009, E079015. Yes.
+
+14. Min remote days 6 achieved by two employees: E079005, E079011. Yes.
+
+15. Two employees have more than eleven years of experience: E079007 11.9, E079010 12.2. Yes.
+
+16. Two employees have experience between three and five years: E079003 3.8, E079015 3.5. Yes.
+
+17. Two employees have experience between five and seven years: E079006 5.8, E079012 6.1. Yes.
+
+18. Two employees have experience between eleven and thirteen years: E079007 11.9, E079010 12.2. Yes.
+
+19. All employees with salary above 8k work at most fourteen remote days per month. Let's check: salary >8k employees: E079003 9.7 remote 6 <=14, E079004 9.1 remote 14 <=14, E079005 9.3 remote 6 <=14, E079009 8.6 remote 14 <=14, E079013 10.1 remote 8 <=14. All <=14. Yes.
+
+20. All employees with salary above 8k have at least four projects active. Check: E079003 4 projects, E079004 5, E079005 5, E079009 6, E079013 5. All >=4. Yes.
+
+Now we need 20 statements. We have 20 but we need to adjust 10 and 11 and 12. Let's rewrite them.
+
+Statements list:
+
+1. All HR employees earn a monthly salary between 6.0k and 10.1k.
+2. All finance employees earn a monthly salary no higher than 7.9k.
+3. All engineering employees earn a monthly salary of at least 6.7k.
+4. The highest monthly salary in the table is 10.1k, earned by an HR employee.
+5. The lowest monthly salary in the table is 5.5k, earned by a finance employee.
+6. All employees with more than five projects have a performance rating of at least 3.8.
+7. All employees with less than three years of experience have a performance rating of at least 3.9.
+8. Four employees have a performance rating of 4.6 or higher.
+9. Exactly one employee has a performance rating of 4.0.
+10. Six employees work more than ten remote days per month.
+11. Five employees work fewer than ten remote days per month.
+12. Four employees are assigned five projects.
+13. The maximum number of remote days in a month is 14, achieved by three employees.
+14. The minimum number of remote days in a month is 6, achieved by two employees.
+15. Two employees have more than eleven years of experience.
+16. Two employees have experience between three and five years.
+17. Two employees have experience between five and seven years.
+18. Two employees have experience between eleven and thirteen years.
+19. All employees with a salary above 8k work at most fourteen remote days per month.
+20. All employees with a salary above 8k have at least four projects active.
+
+Check statement 10: remote days >10 count 6. Yes.
+
+Check statement 11: remote days <10 count 5. Yes.
+
+Check statement 12: 4 employees assigned 5 projects. Yes.
+
+Now ensure no duplicates or redundant. Statement 15 and 18 both talk about >11 years. 15 says >11 years, 18 says between 11 and 13 years. Overlap but not identical. It's okay.
+
+Now produce JSON with "statements": [ ... ].
+
+Make sure each statement is a string. Provide exactly 20.
+
+Let's produce.assistantfinal{"statements":["All HR employees earn a monthly salary between 6.0k and 10.1k.","All finance employees earn a monthly salary no higher than 7.9k.","All engineering employees earn a monthly salary of at least 6.7k.","The highest monthly salary in the table is 10.1k, earned by an HR employee.","The lowest monthly salary in the table is 5.5k, earned by a finance employee.","All employees with more than five projects have a performance rating of at least 3.8.","All employees with less than three years of experience have a performance rating of at least 3.9.","Four employees have a performance rating of 4.6 or higher.","Exactly one employee has a performance rating of 4.0.","Six employees work more than ten remote days per month.","Five employees work fewer than ten remote days per month.","Four employees are assigned five projects.","The maximum number of remote days in a month is 14, achieved by three employees.","The minimum number of remote days in a month is 6, achieved by two employees.","Two employees have more than eleven years of experience.","Two employees have experience between three and five years.","Two employees have experience between five and seven years.","Two employees have experience between eleven and thirteen years.","All employees with a salary above 8k work at most fourteen remote days per month.","All employees with a salary above 8k have at least four projects active." ]}

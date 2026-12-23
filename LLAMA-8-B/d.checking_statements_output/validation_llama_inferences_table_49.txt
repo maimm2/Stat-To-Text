@@ -1,0 +1,80 @@
+
+Statement 1: FALSE
+  - 1. All employees in the hr department have a performance rating of 4.0 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049010', 'department': 'hr', 'performance_rating': 3.7}].
+
+Statement 2: TRUE
+  - 2. There exists at least one employee with 10 or more years of experience who has a monthly salary of $10k or more.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 3: FALSE
+  - 3. For all employees with 5 or more projects active, their monthly salary is $8k or more.
+  - Explanation: Found 4 violating rows. Violating rows: [{'employee_id': 'E049004', 'projects_active': 5, 'monthly_salary_k': 6.4}, {'employee_id': 'E049011', 'projects_active': 5, 'monthly_salary_k': 6.8}, {'employee_id': 'E049012', 'projects_active': 6, 'monthly_salary_k': 5.6}, {'employee_id': 'E049014', 'projects_active': 6, 'monthly_salary_k': 6.9}].
+
+Statement 4: FALSE
+  - 4. If an employee is in the finance department, then their performance rating is 4.3 or higher.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049012', 'department': 'finance', 'performance_rating': 3.9}].
+
+Statement 5: FALSE
+  - 5. Most employees with 8 or more years of experience have a monthly salary of $8k or more.
+  - Explanation: Found 4 violating rows. Violating rows: [{'employee_id': 'E049001', 'years_experience': 8.1, 'monthly_salary_k': 7.6}, {'employee_id': 'E049004', 'years_experience': 8.4, 'monthly_salary_k': 6.4}, {'employee_id': 'E049010', 'years_experience': 8.2, 'monthly_salary_k': 5.6}, {'employee_id': 'E049011', 'years_experience': 10.9, 'monthly_salary_k': 6.8}].
+
+Statement 6: TRUE
+  - 6. No employees with a performance rating of 4.5 have less than 3 projects active.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 7: FALSE
+  - 7. If an employee has a monthly salary of $10k or more, then they have 4 or more years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049007', 'monthly_salary_k': 10.4, 'years_experience': 2.1}].
+
+Statement 8: FALSE
+  - 8. All employees with a performance rating of 4.0 have 3 or more projects active.
+  - Explanation: Found 2 violating rows. Violating rows: [{'employee_id': 'E049006', 'performance_rating': 4.0, 'projects_active': 2}, {'employee_id': 'E049008', 'performance_rating': 4.0, 'projects_active': 2}].
+
+Statement 9: FALSE
+  - 9. There exists at least one employee in the operations department with a monthly salary of $7k or more.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049005', 'department': 'operations', 'monthly_salary_k': 7.5}].
+
+Statement 10: FALSE
+  - 10. For all employees with a monthly salary of $8k or more, their remote days per month are 5 or less.
+  - Explanation: Found 4 violating rows. Violating rows: [{'employee_id': 'E049006', 'monthly_salary_k': 8.8, 'remote_days_month': 10}, {'employee_id': 'E049008', 'monthly_salary_k': 10.8, 'remote_days_month': 6}, {'employee_id': 'E049009', 'monthly_salary_k': 10.1, 'remote_days_month': 8}, {'employee_id': 'E049013', 'monthly_salary_k': 8.6, 'remote_days_month': 14}].
+
+Statement 11: FALSE
+  - 11. If an employee has 2 or more years of experience, then their performance rating is 4.0 or higher.
+  - Explanation: Found 3 violating rows. Violating rows: [{'employee_id': 'E049005', 'years_experience': 7.0, 'performance_rating': 3.9}, {'employee_id': 'E049010', 'years_experience': 8.2, 'performance_rating': 3.7}, {'employee_id': 'E049012', 'years_experience': 7.3, 'performance_rating': 3.9}].
+
+Statement 12: FALSE
+  - 12. Most employees with a performance rating of 4.5 have 4 or more years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049003', 'performance_rating': 4.5, 'years_experience': 2.9}].
+
+Statement 13: TRUE
+  - 13. No employees with a monthly salary of $6k or less have a performance rating of 4.7.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 14: FALSE
+  - 14. If an employee is in the engineering department, then their remote days per month are 8 or more.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049007', 'department': 'engineering', 'remote_days_month': 4}].
+
+Statement 15: FALSE
+  - 15. All employees with 3 or more projects active have a performance rating of 4.0 or higher.
+  - Explanation: Found 3 violating rows. Violating rows: [{'employee_id': 'E049005', 'projects_active': 3, 'performance_rating': 3.9}, {'employee_id': 'E049010', 'projects_active': 3, 'performance_rating': 3.7}, {'employee_id': 'E049012', 'projects_active': 6, 'performance_rating': 3.9}].
+
+Statement 16: FALSE
+  - 16. There exists at least one employee with a monthly salary of $10k or more who has 2 or more projects active.
+  - Explanation: Found 3 violating rows. Violating rows: [{'employee_id': 'E049007', 'monthly_salary_k': 10.4, 'projects_active': 5}, {'employee_id': 'E049008', 'monthly_salary_k': 10.8, 'projects_active': 2}, {'employee_id': 'E049009', 'monthly_salary_k': 10.1, 'projects_active': 4}].
+
+Statement 17: TRUE
+  - 17. For all employees with a performance rating of 4.2, their years of experience are 8 or more.
+  - Explanation: No violations found. Checked 15 rows.
+
+Statement 18: FALSE
+  - 18. If an employee has a monthly salary of $7k or more, then they have 5 or more years of experience.
+  - Explanation: Found 2 violating rows. Violating rows: [{'employee_id': 'E049007', 'monthly_salary_k': 10.4, 'years_experience': 2.1}, {'employee_id': 'E049015', 'monthly_salary_k': 7.3, 'years_experience': 4.5}].
+
+Statement 19: FALSE
+  - 19. Most employees with a monthly salary of $8k or more have 5 or more years of experience.
+  - Explanation: Found 1 violating rows. Violating rows: [{'employee_id': 'E049007', 'monthly_salary_k': 10.4, 'years_experience': 2.1}].
+
+Statement 20: TRUE
+  - 20. No employees with a performance rating of 4.0 have a monthly salary of $5k or less.
+  - Explanation: No violations found. Checked 15 rows.

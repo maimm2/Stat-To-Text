@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All guards average at least 12.1 points per game.
+  - Explanation: All 7 guards have ≥12.1 PPG.
+
+Statement 2: TRUE
+  - 2. No center averages more than 8 assists per game.
+  - Explanation: All 3 centers have ≤8 APG.
+
+Statement 3: TRUE
+  - 3. There exists at least one forward who averages at least 11 rebounds per game.
+  - Explanation: 1 forward(s) meet the ≥11 RPG requirement.
+
+Statement 4: TRUE
+  - 4. Most players average more than 30 minutes per game.
+  - Explanation: 73.3% of players exceed 30 MPG.
+
+Statement 5: TRUE
+  - 5. If a guard is older than 28, then they average at least 14 points per game.
+  - Explanation: All 2 guards >28 yr have ≥14 PPG.
+
+Statement 6: TRUE
+  - 6. All players aged 22 have points per game above 14.
+  - Explanation: All 2 players aged 22 have >14 PPG.
+
+Statement 7: TRUE
+  - 7. No player with fewer than 5 rebounds per game averages more than 25 points per game.
+  - Explanation: All 3 low‑reb players stay ≤25 PPG.
+
+Statement 8: TRUE
+  - 8. The player with the highest points per game is a guard.
+  - Explanation: Top scorer(s) (1) are guard(s).
+
+Statement 9: TRUE
+  - 9. There exists at least one center who averages more than 6 rebounds per game.
+  - Explanation: 2 center(s) have >6 RPG.
+
+Statement 10: TRUE
+  - 10. All forwards have at least 4 assists per game.
+  - Explanation: All 5 forwards have ≥4 APG.
+
+Statement 11: TRUE
+  - 11. No guard averages fewer than 1.5 assists per game.
+  - Explanation: All 7 guards have ≥1.5 APG.
+
+Statement 12: TRUE
+  - 12. If a player averages more than 22 points per game, then they are either a guard or a center.
+  - Explanation: All 2 players >22 PPG are guard or center.
+
+Statement 13: TRUE
+  - 13. Most guards have at least 5 assists per game.
+  - Explanation: 57.1% of guards have ≥5 APG.
+
+Statement 14: TRUE
+  - 14. The average minutes per game for centers is greater than 31.
+  - Explanation: Center average MPG = 31.37.
+
+Statement 15: TRUE
+  - 15. There exists at least one player who averages exactly 7.0 assists per game.
+  - Explanation: 1 player(s) have exactly 7.0 APG.
+
+Statement 16: TRUE
+  - 16. All players with more than 70 games played have at least 4.4 rebounds per game.
+  - Explanation: All 5 players >70 games have ≥4.4 RPG.
+
+Statement 17: TRUE
+  - 17. No forward averages less than 25 minutes per game.
+  - Explanation: All 5 forwards have ≥25 MPG.
+
+Statement 18: TRUE
+  - 18. If a player is younger than 25, then they average at least 14 points per game.
+  - Explanation: All 4 players <25 yr have ≥14 PPG.
+
+Statement 19: TRUE
+  - 19. The player with the most rebounds per game is a guard.
+  - Explanation: Top rebounder(s) (1) are guard(s).
+
+Statement 20: TRUE
+  - 20. Most players have points per game between 12 and 20 inclusive.
+  - Explanation: 66.7% of players fall in 12‑20 PPG range.

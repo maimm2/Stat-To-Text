@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All rural households have household size no greater than six.
+  - Explanation: All 7 rural households have size <= 6.
+
+Statement 2: TRUE
+  - 2. All urban households have monthly income not exceeding 7.9 thousand.
+  - Explanation: All 3 urban households have income <= 7.9.
+
+Statement 3: TRUE
+  - 3. All suburban households have at most three vehicles.
+  - Explanation: All 5 suburban households have <= 3 vehicles.
+
+Statement 4: FALSE
+  - 4. Most households use either fiber or DSL internet.
+  - Explanation: 26.7% of households use fiber or DSL.
+
+Statement 5: TRUE
+  - 5. There exists at least one household with zero vehicles.
+  - Explanation: Found 1 household(s) with zero vehicles.
+
+Statement 6: TRUE
+  - 6. There exists at least one household with utility cost exceeding 200.
+  - Explanation: Found 2 household(s) with utility cost > 200.
+
+Statement 7: TRUE
+  - 7. All households with monthly income above eight thousand have rent below 2.8 thousand.
+  - Explanation: All 3 households with income > 8 have rent < 2.8.
+
+Statement 8: TRUE
+  - 8. All households with utility cost over 150 thousand have at least one vehicle.
+  - Explanation: All 9 households with utility cost > 150 have at least one vehicle.
+
+Statement 9: TRUE
+  - 9. All households with monthly income at most four thousand have rent below 2.8 thousand.
+  - Explanation: All 3 households with income <= 4 have rent < 2.8.
+
+Statement 10: TRUE
+  - 10. All households with monthly income at least eight thousand have utility cost above 150 thousand.
+  - Explanation: All 3 households with income >= 8 have utility cost > 150.
+
+Statement 11: TRUE
+  - 11. All households with rent over 2.5 thousand have monthly income not exceeding eight thousand.
+  - Explanation: All 4 households with rent > 2.5 have income <= 8.
+
+Statement 12: TRUE
+  - 12. All households with household size one use cable internet.
+  - Explanation: All 1 households with size 1 use cable internet.
+
+Statement 13: TRUE
+  - 13. All rural households have rent not exceeding 2.9 thousand.
+  - Explanation: All 7 rural households have rent <= 2.9.
+
+Statement 14: TRUE
+  - 14. All suburban households have rent not exceeding 2.9 thousand.
+  - Explanation: All 5 suburban households have rent <= 2.9.
+
+Statement 15: TRUE
+  - 15. All urban households have rent not exceeding 2.8 thousand.
+  - Explanation: All 3 urban households have rent <= 2.8.
+
+Statement 16: TRUE
+  - 16. All households with monthly income between four and five thousand have rent below 2.8 thousand.
+  - Explanation: All 4 households with income 4-5 have rent < 2.8.
+
+Statement 17: TRUE
+  - 17. All households with monthly income above nine thousand have rent not exceeding two thousand.
+  - Explanation: All 1 households with income > 9 have rent <= 2.0.
+
+Statement 18: TRUE
+  - 18. All households with utility cost above 200 thousand use satellite internet.
+  - Explanation: All 2 households with utility cost > 200 use satellite internet.
+
+Statement 19: TRUE
+  - 19. All households with monthly income at least five thousand have no more than three vehicles.
+  - Explanation: All 8 households with income >= 5 have <= 3 vehicles.
+
+Statement 20: TRUE
+  - 20. All households with monthly income at most six thousand have rent not exceeding 2.9 thousand.
+  - Explanation: All 8 households with income <= 6 have rent <= 2.9.

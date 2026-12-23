@@ -1,0 +1,9 @@
+
+[ERROR] Script exited with code 1
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_25.py", line 513, in <module>
+    main("/content/drive/MyDrive/RA2026/July_Final_Setup_Results/GPT-3-Tables/table_25.csv")
+  File "/content/drive/MyDrive/RA2026/July_Final_Setup_Results/LLAMA-8-B/c.checking_statements/python_code_table_25.py", line 484, in main
+    (1, stmt_1),
+        ^^^^^^
+NameError: name 'stmt_1' is not defined. Did you mean: 'stmt_2'?

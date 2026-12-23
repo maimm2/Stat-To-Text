@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the east region have monthly sales less than 150k.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one store in the south region with customer satisfaction less than 4.0.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'south', 'customer_satisfaction': 3.8}].
+
+Statement 3: TRUE
+  - 3. Most stores with staff count greater than 20 have customer satisfaction greater than 4.0.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 4: TRUE
+  - 4. If a store is in the north region, then its average basket size is greater than 60.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 5: TRUE
+  - 5. No store in the west region has monthly sales greater than 170k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 6: FALSE
+  - 6. All stores with transactions greater than 2500 have monthly sales greater than 130k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'transactions': 2521, 'monthly_sales_k': 84.5}].
+
+Statement 7: TRUE
+  - 7. There exists at least one store in the south region with staff count greater than 20.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'south', 'staff_count': 25}].
+
+Statement 8: TRUE
+  - 8. Most stores with customer satisfaction greater than 4.2 have staff count greater than 15.
+  - Explanation: No violations found. Checked 7 applicable rows.
+
+Statement 9: TRUE
+  - 9. If a store has monthly sales greater than 160k, then its transactions are greater than 1500.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 10: TRUE
+  - 10. All stores in the east region have customer satisfaction greater than 3.5.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 11: TRUE
+  - 11. There exists at least one store in the west region with average basket size greater than 64.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'west', 'avg_basket_size': 64.5}].
+
+Statement 12: TRUE
+  - 12. Most stores with staff count less than 15 have monthly sales less than 120k.
+  - Explanation: No violations found. Checked 4 applicable rows.
+
+Statement 13: TRUE
+  - 13. If a store is in the south region, then its customer satisfaction is less than 4.6.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 14: FALSE
+  - 14. No store with transactions less than 2000 has monthly sales greater than 140k.
+  - Explanation: Found 4 violating rows. Violating rows: [{'transactions': 1765, 'monthly_sales_k': 158.5}, {'transactions': 1613, 'monthly_sales_k': 146.1}, {'transactions': 1569, 'monthly_sales_k': 164.9}, {'transactions': 1609, 'monthly_sales_k': 166.3}].
+
+Statement 15: TRUE
+  - 15. All stores with customer satisfaction greater than 4.4 have staff count greater than 10.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one store in the north region with monthly sales greater than 165k.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'north', 'monthly_sales_k': 166.3}].
+
+Statement 17: TRUE
+  - 17. Most stores with average basket size greater than 62 have transactions greater than 2000.
+  - Explanation: No violations found. Checked 6 applicable rows.
+
+Statement 18: FALSE
+  - 18. If a store has staff count greater than 25, then its customer satisfaction is less than 4.2.
+  - Explanation: Found 1 violating rows. Violating rows: [{'staff_count': 26, 'customer_satisfaction': 4.3}].
+
+Statement 19: TRUE
+  - 19. All stores in the west region have monthly sales greater than 120k.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one store in the east region with average basket size greater than 65.
+  - Explanation: Found 1 violating rows. Violating rows: [{'region': 'east', 'avg_basket_size': 65.7}].

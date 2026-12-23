@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All sensors in the industrial zone have an average humidity above 65%.
+  - Explanation: All 2 industrial sensors have avg_humidity > 65%.
+
+Statement 2: TRUE
+  - 2. All sensors in the residential zone have an average temperature above 21°C.
+  - Explanation: All 4 residential sensors have avg_temp_c > 21°C.
+
+Statement 3: TRUE
+  - 3. All sensors in the park zone have a foot traffic above 600.
+  - Explanation: All 4 park sensors have foot_traffic > 600.
+
+Statement 4: TRUE
+  - 4. All sensors in the downtown zone have an average temperature below 29°C.
+  - Explanation: All 5 downtown sensors have avg_temp_c < 29°C.
+
+Statement 5: TRUE
+  - 5. All sensors in the industrial zone have a PM2.5 below 23.
+  - Explanation: All 2 industrial sensors have pm25 < 23.
+
+Statement 6: TRUE
+  - 6. All sensors in the residential zone have a noise level above 64 dB.
+  - Explanation: All 4 residential sensors have noise_db > 64 dB.
+
+Statement 7: TRUE
+  - 7. There exists at least one sensor in the industrial zone with a noise level below 50 dB.
+  - Explanation: 1 industrial sensor(s) have noise_db < 50 dB.
+
+Statement 8: TRUE
+  - 8. There exists at least one sensor in the residential zone with a foot traffic above 1200.
+  - Explanation: 1 residential sensor(s) have foot_traffic > 1200.
+
+Statement 9: TRUE
+  - 9. There exists at least one sensor in the park zone with a power use above 400 kWh.
+  - Explanation: 2 park sensor(s) have power_use_kwh > 400 kWh.
+
+Statement 10: TRUE
+  - 10. There exists at least one sensor in the downtown zone with a PM2.5 below 10.
+  - Explanation: 1 downtown sensor(s) have pm25 < 10.
+
+Statement 11: TRUE
+  - 11. There exists at least one sensor in the industrial zone with a foot traffic above 1100.
+  - Explanation: 1 industrial sensor(s) have foot_traffic > 1100.
+
+Statement 12: TRUE
+  - 12. Most sensors in the industrial zone have a noise level below 55 dB.
+  - Explanation: 100.0% of industrial sensors have noise_db < 55 dB.
+
+Statement 13: TRUE
+  - 13. Most sensors in the residential zone have a foot traffic above 600.
+  - Explanation: 100.0% of residential sensors have foot_traffic > 600.
+
+Statement 14: TRUE
+  - 14. Most sensors in the park zone have a power use above 200 kWh.
+  - Explanation: 75.0% of park sensors have power_use_kwh > 200 kWh.
+
+Statement 15: TRUE
+  - 15. Most sensors in the downtown zone have a PM2.5 below 30.
+  - Explanation: 80.0% of downtown sensors have pm25 < 30.
+
+Statement 16: TRUE
+  - 16. No sensor in the residential zone has a noise level below 60 dB.
+  - Explanation: No residential sensor has noise_db < 60 dB.
+
+Statement 17: TRUE
+  - 17. No sensor in the park zone has a PM2.5 above 35.
+  - Explanation: No park sensor has pm25 > 35.
+
+Statement 18: TRUE
+  - 18. No sensor in the downtown zone has a foot traffic below 400.
+  - Explanation: No downtown sensor has foot_traffic < 400.
+
+Statement 19: TRUE
+  - 19. If a sensor is in the industrial zone, then its average humidity is above 65%.
+  - Explanation: All 2 industrial sensors satisfy avg_humidity > 65%.
+
+Statement 20: TRUE
+  - 20. If a sensor is in the residential zone, then its power use is below 240 kWh.
+  - Explanation: All 4 residential sensors have power_use_kwh < 240 kWh.

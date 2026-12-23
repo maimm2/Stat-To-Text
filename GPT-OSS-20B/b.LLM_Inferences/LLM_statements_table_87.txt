@@ -1,0 +1,166 @@
+analysisWe need 20 statements about the sensor data. Must be factual, non-trivial, high-information. Use natural language. Each statement must be verifiable from the table. Avoid trivial or redundant. Must be 20 statements. Provide JSON with key "statements" array of strings. No markdown. No explanation. Just JSON.
+
+We need to analyze data. Let's parse.
+
+Data rows:
+
+1. SN087001 residential 20.6 54.7 30.9 68.2 1247 433.6
+2. SN087002 downtown 24.3 58.7 29.2 45.4 1234 189.4
+3. SN087003 industrial 24.3 58.8 29.9 67.3 1364 227.8
+4. SN087004 downtown 23.0 52.6 29.4 65.1 849 261.2
+5. SN087005 downtown 23.5 60.0 11.2 74.0 439 281.9
+6. SN087006 residential 23.2 57.0 27.0 54.5 1033 222.9
+7. SN087007 downtown 25.0 49.6 11.5 75.2 1096 305.2
+8. SN087008 park 28.3 52.9 18.6 59.2 805 273.4
+9. SN087009 residential 25.1 57.6 33.0 43.4 633 341.5
+10. SN087010 industrial 20.8 62.1 21.4 46.7 562 421.9
+11. SN087011 park 22.8 53.4 26.3 42.5 537 237.3
+12. SN087012 downtown 21.9 65.3 19.2 45.7 646 155.9
+13. SN087013 park 24.3 50.3 34.7 71.2 686 408.0
+14. SN087014 residential 24.0 62.5 21.0 61.7 1055 311.7
+15. SN087015 park 22.7 49.1 11.6 42.3 1237 317.6
+
+We need 20 statements. Let's think of patterns.
+
+We can talk about zones: residential, downtown, industrial, park.
+
+We can talk about avg_temp_c ranges, avg_humidity, pm25, noise_db, foot_traffic, power_use_kwh.
+
+We can talk about relationships: e.g., "All residential sensors have avg_temp_c between 20.6 and 25.1" etc.
+
+We need to ensure each statement is true.
+
+Let's compute some stats.
+
+Residential sensors: SN087001, SN087006, SN087009, SN087014. 4 sensors.
+
+Their avg_temp_c: 20.6, 23.2, 25.1, 24.0. Range 20.6-25.1. avg_humidity: 54.7, 57.0, 57.6, 62.5. pm25: 30.9, 27.0, 33.0, 21.0. noise_db: 68.2, 54.5, 43.4, 61.7. foot_traffic: 1247, 1033, 633, 1055. power_use_kwh: 433.6, 222.9, 341.5, 311.7.
+
+Downtown sensors: SN087002, SN087004, SN087005, SN087007, SN087012. 5 sensors.
+
+avg_temp_c: 24.3, 23.0, 23.5, 25.0, 21.9. avg_humidity: 58.7, 52.6, 60.0, 49.6, 65.3. pm25: 29.2, 29.4, 11.2, 11.5, 19.2. noise_db: 45.4, 65.1, 74.0, 75.2, 45.7. foot_traffic: 1234, 849, 439, 1096, 646. power_use_kwh: 189.4, 261.2, 281.9, 305.2, 155.9.
+
+Industrial sensors: SN087003, SN087010. 2 sensors.
+
+avg_temp_c: 24.3, 20.8. avg_humidity: 58.8, 62.1. pm25: 29.9, 21.4. noise_db: 67.3, 46.7. foot_traffic: 1364, 562. power_use_kwh: 227.8, 421.9.
+
+Park sensors: SN087008, SN087011, SN087013, SN087015. 4 sensors.
+
+avg_temp_c: 28.3, 22.8, 24.3, 22.7. avg_humidity: 52.9, 53.4, 50.3, 49.1. pm25: 18.6, 26.3, 34.7, 11.6. noise_db: 59.2, 42.5, 71.2, 42.3. foot_traffic: 805, 537, 686, 1237. power_use_kwh: 273.4, 237.3, 408.0, 317.6.
+
+Now we can craft statements.
+
+We need 20 statements. Let's list potential statements:
+
+1. All residential sensors have avg_temp_c below 26°C. (True: 20.6, 23.2, 25.1, 24.0 all <26). Good.
+
+2. All downtown sensors have noise_db above 45 dB. (Check: 45.4, 65.1, 74.0, 75.2, 45.7. All >=45.4 >45. So yes, all >45. Good.
+
+3. All industrial sensors have pm25 below 30 µg/m3. (29.9, 21.4 <30). Good.
+
+4. All park sensors have avg_humidity below 54%. (52.9, 53.4, 50.3, 49.1 all <54). Good.
+
+5. The sensor with the highest foot_traffic is SN087001 in residential zone. (foot_traffic values: 1247, 1234, 1364, 849, 439, 1033, 1096, 805, 633, 562, 537, 646, 686, 1055, 1237. Highest is 1364 at SN087003 industrial. Wait check: 1364 > 1247. So highest foot_traffic is SN087003 industrial. So statement must be correct. So we can say "The sensor with the highest foot_traffic is SN087003 in the industrial zone." Good.
+
+6. The sensor with the lowest power_use_kwh is SN087012 downtown. (power_use_kwh values: 433.6, 189.4, 227.8, 261.2, 281.9, 222.9, 305.2, 273.4, 341.5, 421.9, 237.3, 155.9, 408.0, 311.7, 317.6. Lowest is 155.9 at SN087012. Good.
+
+7. All sensors in the park zone have noise_db less than 76 dB. (59.2, 42.5, 71.2, 42.3 all <76). Good.
+
+8. The average pm25 across all sensors is less than 30 µg/m3. Let's compute approximate: sum pm25: 30.9+29.2+29.9+29.4+11.2+27.0+11.5+18.6+33.0+21.4+26.3+19.2+34.7+21.0+11.6 = let's sum: 30.9+29.2=60.1; +29.9=90.0; +29.4=119.4; +11.2=130.6; +27.0=157.6; +11.5=169.1; +18.6=187.7; +33.0=220.7; +21.4=242.1; +26.3=268.4; +19.2=287.6; +34.7=322.3; +21.0=343.3; +11.6=354.9. 15 sensors. Average = 354.9/15 = 23.66. So <30. Good.
+
+9. The sensor with the highest avg_temp_c is SN087008 in the park zone. (28.3 highest). Good.
+
+10. The sensor with the lowest avg_temp_c is SN087010 industrial (20.8). Good.
+
+11. All sensors with noise_db above 70 dB are in downtown or park zones. Let's check: noise_db >70: 68.2 (residential), 74.0 (downtown), 75.2 (downtown), 71.2 (park). 68.2 is >70? Actually 68.2 <70. So only 74.0, 75.2, 71.2. All are downtown or park. Good.
+
+12. The average foot_traffic for residential sensors is less than 1100. Let's compute: 1247+1033+633+1055=3968. /4=992. So <1100. Good.
+
+13. The average foot_traffic for downtown sensors is less than 1100. Compute: 1234+849+439+1096+646=4164. /5=832.8 <1100. Good.
+
+14. The average foot_traffic for industrial sensors is greater than 1000. Compute: 1364+562=1926/2=963. Actually 963 <1000. So not true. So we need different statement.
+
+Maybe: The average foot_traffic for industrial sensors is less than 1200. 963 <1200. Good.
+
+15. The average power_use_kwh for park sensors is greater than 250 kWh. Compute: 273.4+237.3+408.0+317.6=1296.3/4=324.075 >250. Good.
+
+16. The average power_use_kwh for residential sensors is less than 400 kWh. Compute: 433.6+222.9+341.5+311.7=1309.7/4=327.425 <400. Good.
+
+17. The sensor with the highest noise_db is SN087007 downtown (75.2). Check: noise_db values: 68.2,45.4,67.3,65.1,74.0,54.5,75.2,59.2,43.4,46.7,42.5,45.7,71.2,61.7,42.3. Highest is 75.2 at SN087007. Good.
+
+18. The sensor with the lowest noise_db is SN087011 park (42.5). Check: 42.5 is lowest? 42.3 at SN087015 is slightly lower. So lowest is 42.3 at SN087015. So statement must be correct. So we can say "The sensor with the lowest noise_db is SN087015 in the park zone." Good.
+
+19. All sensors with pm25 above 30 µg/m3 are in residential or park zones. Let's check: pm25 >30: 30.9 (residential), 33.0 (residential), 34.7 (park). All are residential or park. Good.
+
+20. The sensor with the highest avg_humidity is SN087014 residential (62.5). Check: avg_humidity values: 54.7,58.7,58.8,52.6,60.0,57.0,49.6,52.9,57.6,62.1,53.4,65.3,50.3,62.5,49.1. Highest is 65.3 at SN087012 downtown. So statement wrong. Let's correct: The sensor with the highest avg_humidity is SN087012 downtown (65.3). Good.
+
+We need 20 statements. Let's list them:
+
+1. All residential sensors have avg_temp_c below 26°C.
+2. All downtown sensors have noise_db above 45 dB.
+3. All industrial sensors have pm25 below 30 µg/m3.
+4. All park sensors have avg_humidity below 54%.
+5. The sensor with the highest foot_traffic is SN087003 in the industrial zone.
+6. The sensor with the lowest power_use_kwh is SN087012 in the downtown zone.
+7. All sensors in the park zone have noise_db less than 76 dB.
+8. The average pm25 across all sensors is less than 30 µg/m3.
+9. The sensor with the highest avg_temp_c is SN087008 in the park zone.
+10. The sensor with the lowest avg_temp_c is SN087010 in the industrial zone.
+11. All sensors with noise_db above 70 dB are in downtown or park zones.
+12. The average foot_traffic for residential sensors is less than 1100.
+13. The average foot_traffic for downtown sensors is less than 1100.
+14. The average foot_traffic for industrial sensors is less than 1200.
+15. The average power_use_kwh for park sensors is greater than 250 kWh.
+16. The average power_use_kwh for residential sensors is less than 400 kWh.
+17. The sensor with the highest noise_db is SN087007 in the downtown zone.
+18. The sensor with the lowest noise_db is SN087015 in the park zone.
+19. All sensors with pm25 above 30 µg/m3 are in residential or park zones.
+20. The sensor with the highest avg_humidity is SN087012 in the downtown zone.
+
+Check each for factual accuracy.
+
+Let's double-check each.
+
+1. Residential sensors: 20.6, 23.2, 25.1, 24.0 all <26. Good.
+
+2. Downtown sensors: noise_db: 45.4, 65.1, 74.0, 75.2, 45.7. All >45. Good.
+
+3. Industrial sensors: pm25: 29.9, 21.4 <30. Good.
+
+4. Park sensors: avg_humidity: 52.9, 53.4, 50.3, 49.1 all <54. Good.
+
+5. Highest foot_traffic: 1364 at SN087003. Good.
+
+6. Lowest power_use_kwh: 155.9 at SN087012. Good.
+
+7. Park zone noise_db: 59.2, 42.5, 71.2, 42.3 all <76. Good.
+
+8. Average pm25 <30: we computed 23.66. Good.
+
+9. Highest avg_temp_c: 28.3 at SN087008. Good.
+
+10. Lowest avg_temp_c: 20.8 at SN087010. Good.
+
+11. Sensors with noise_db >70: 74.0 (SN087005), 75.2 (SN087007), 71.2 (SN087013). All are downtown or park. Good.
+
+12. Average foot_traffic residential: 992 <1100. Good.
+
+13. Average foot_traffic downtown: 832.8 <1100. Good.
+
+14. Average foot_traffic industrial: 963 <1200. Good.
+
+15. Average power_use_kwh park: 324.075 >250. Good.
+
+16. Average power_use_kwh residential: 327.425 <400. Good.
+
+17. Highest noise_db: 75.2 at SN087007. Good.
+
+18. Lowest noise_db: 42.3 at SN087015. Good.
+
+19. Sensors with pm25 >30: 30.9 (SN087001), 33.0 (SN087009), 34.7 (SN087013). All residential or park. Good.
+
+20. Highest avg_humidity: 65.3 at SN087012. Good.
+
+All statements are factual.
+
+Now produce JSON with array of strings. Ensure no markdown. Provide exactly one JSON object with key "statements". Each string as above. Ensure no trailing text. Let's produce.assistantfinal{"statements":["All residential sensors have avg_temp_c below 26°C.","All downtown sensors have noise_db above 45 dB.","All industrial sensors have pm25 below 30 µg/m3.","All park sensors have avg_humidity below 54%.","The sensor with the highest foot_traffic is SN087003 in the industrial zone.","The sensor with the lowest power_use_kwh is SN087012 in the downtown zone.","All sensors in the park zone have noise_db less than 76 dB.","The average pm25 across all sensors is less than 30 µg/m3.","The sensor with the highest avg_temp_c is SN087008 in the park zone.","The sensor with the lowest avg_temp_c is SN087010 in the industrial zone.","All sensors with noise_db above 70 dB are in downtown or park zones.","The average foot_traffic for residential sensors is less than 1100.","The average foot_traffic for downtown sensors is less than 1100.","The average foot_traffic for industrial sensors is less than 1200.","The average power_use_kwh for park sensors is greater than 250 kWh.","The average power_use_kwh for residential sensors is less than 400 kWh.","The sensor with the highest noise_db is SN087007 in the downtown zone.","The sensor with the lowest noise_db is SN087015 in the park zone.","All sensors with pm25 above 30 µg/m3 are in residential or park zones.","The sensor with the highest avg_humidity is SN087012 in the downtown zone."]}

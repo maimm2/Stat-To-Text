@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All guards average at least 6.6 rebounds per game.
+  - Explanation: All 4 guards have rebounds >= 6.6.
+
+Statement 2: TRUE
+  - 2. There exists at least one forward who scores more than 24 points per game.
+  - Explanation: At least one forward exceeds 24 PPG (e.g., PL026012).
+
+Statement 3: TRUE
+  - 3. Most players have points per game above 15.
+  - Explanation: 11/15 players (73.3%) have >15 PPG.
+
+Statement 4: TRUE
+  - 4. If a player is a guard, then they have at least 1.4 assists per game.
+  - Explanation: All 4 guards have assists >= 1.4.
+
+Statement 5: TRUE
+  - 5. No forward averages more than 12 rebounds per game.
+  - Explanation: No forward exceeds 12 rebounds per game.
+
+Statement 6: TRUE
+  - 6. There exists at least one player who played all 78 games.
+  - Explanation: Player(s) PL026014 played all 78 games.
+
+Statement 7: TRUE
+  - 7. All players older than 30 have points per game of at least 15.
+  - Explanation: All 3 players >30 have >=15 PPG.
+
+Statement 8: TRUE
+  - 8. If a player averages more than 5 assists per game, then they are either a center or a guard.
+  - Explanation: All 2 players with >5 assists are centers or guards.
+
+Statement 9: TRUE
+  - 9. Most players have minutes per game above 25.
+  - Explanation: 13/15 players (86.7%) have >25 minutes per game.
+
+Statement 10: TRUE
+  - 10. There exists at least one guard who averages more than 10 rebounds per game.
+  - Explanation: Guard(s) PL026008 exceed 10 rebounds.
+
+Statement 11: TRUE
+  - 11. All players with minutes per game above 34 have at least 1.7 assists per game.
+  - Explanation: All 2 players >34 minutes have >=1.7 assists.
+
+Statement 12: TRUE
+  - 12. If a player is younger than 25, then they have points per game less than 24.
+  - Explanation: All 2 players <25 have <24 PPG.
+
+Statement 13: TRUE
+  - 13. No player older than 33 has minutes per game below 30.
+  - Explanation: No player >33 has minutes <30.
+
+Statement 14: TRUE
+  - 14. There exists at least one forward with assists per game above 4.0.
+  - Explanation: Forward(s) PL026005, PL026012 have >4 assists.
+
+Statement 15: TRUE
+  - 15. Most guards have rebounds per game above 8.
+  - Explanation: 3/4 guards (75.0%) have >8 rebounds.
+
+Statement 16: TRUE
+  - 16. All players with points per game above 25 also have assists per game above 4.
+  - Explanation: All 3 players >25 PPG have >4 assists.
+
+Statement 17: TRUE
+  - 17. If a player’s assists per game are below 2, then they have points per game below 24.
+  - Explanation: All 2 players with <2 assists have <24 PPG.
+
+Statement 18: TRUE
+  - 18. There exists at least one center who averages more than 10 rebounds per game.
+  - Explanation: Center(s) PL026010, PL026013 exceed 10 rebounds.
+
+Statement 19: TRUE
+  - 19. Most players have games played of at least 70.
+  - Explanation: 11/15 players (73.3%) have >=70 games played.
+
+Statement 20: TRUE
+  - 20. All forwards are older than 20.
+  - Explanation: All 5 forwards are older than 20.

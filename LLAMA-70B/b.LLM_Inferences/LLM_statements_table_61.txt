@@ -1,0 +1,20 @@
+1. All individuals in the table have a systolic blood pressure between 112 and 151 mmHg.
+2. There exists at least one individual with a diagnosis of hypertension who is a smoker.
+3. For all individuals with a diagnosis of arthritis, their age is greater than 22 years.
+4. If an individual has a diagnosis of asthma, then their age is less than 38 years.
+5. Most individuals in the table have a cholesterol level greater than 200 mg/dL.
+6. No individual in the table has a diastolic blood pressure greater than 97 mmHg and is a smoker.
+7. All individuals with a BMI greater than 33 have a diagnosis of either diabetes or hypertension.
+8. There exists at least one individual with a diagnosis of migraine who is a smoker.
+9. For all individuals with a systolic blood pressure greater than 140 mmHg, their diastolic blood pressure is greater than 75 mmHg.
+10. If an individual has a diagnosis of arthritis, then their BMI is less than 34.
+11. Most individuals in the table have a systolic blood pressure greater than 120 mmHg.
+12. No individual in the table has a cholesterol level less than 175 mg/dL and is a smoker.
+13. All individuals with a diagnosis of hypertension have a systolic blood pressure greater than 140 mmHg.
+14. There exists at least one individual with a diagnosis of asthma who has a BMI less than 25.
+15. For all individuals with a diastolic blood pressure greater than 85 mmHg, their systolic blood pressure is greater than 130 mmHg.
+16. If an individual is a smoker, then their BMI is greater than 22.
+17. Most individuals in the table have a diastolic blood pressure greater than 75 mmHg.
+18. No individual in the table has a systolic blood pressure less than 120 mmHg and has a diagnosis of hypertension.
+19. All individuals with a cholesterol level greater than 240 mg/dL have a diagnosis of either arthritis or asthma.
+20. There exists at least one individual with a diagnosis of diabetes who has a BMI greater than 33.

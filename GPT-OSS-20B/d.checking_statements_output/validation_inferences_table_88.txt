@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All corn farms have acreage between 90 and 137 acres.
+  - Explanation: All 3 corn farms have acreage between 90 and 137.
+
+Statement 2: TRUE
+  - 2. All wheat farms have yield_tons greater than 250.
+  - Explanation: All 4 wheat farms have yield_tons > 250.
+
+Statement 3: TRUE
+  - 3. There exists at least one rice farm with irrigation_hours_week less than 12.
+  - Explanation: 1 rice farm(s) have irrigation_hours_week < 12.
+
+Statement 4: TRUE
+  - 4. Most farms in the dataset are organic.
+  - Explanation: 12 out of 15 farms are organic.
+
+Statement 5: TRUE
+  - 5. No soybean farm has soil_quality_index above 72.
+  - Explanation: All 3 soybean farms have soil_quality_index <= 72.
+
+Statement 6: TRUE
+  - 6. If a farm has soil_quality_index above 80, then its yield_tons is less than 350.
+  - Explanation: All 1 farms with soil_quality_index > 80 have yield_tons < 350.
+
+Statement 7: TRUE
+  - 7. All farms with irrigation_hours_week above 18 have yield_tons above 300.
+  - Explanation: All 4 farms with irrigation_hours_week > 18 have yield_tons > 300.
+
+Statement 8: TRUE
+  - 8. There exists at least one farm with acreage less than 100 that is organic.
+  - Explanation: 5 farm(s) have acreage < 100 and are organic.
+
+Statement 9: FALSE
+  - 9. No farm has fertilizer_kg less than 600.
+  - Explanation: 3 farm(s) have fertilizer_kg < 600.
+
+Statement 10: TRUE
+  - 10. All corn farms are organic.
+  - Explanation: All 3 corn farms are organic.
+
+Statement 11: TRUE
+  - 11. All rice farms have yield_tons greater than 330.
+  - Explanation: All 5 rice farms have yield_tons > 330.
+
+Statement 12: TRUE
+  - 12. All soybean farms have yield_tons between 341 and 433.3.
+  - Explanation: All 3 soybean farms have yield_tons between 341 and 433.3.
+
+Statement 13: TRUE
+  - 13. The average irrigation_hours_week for corn farms is less than 18.
+  - Explanation: Average irrigation_hours_week for corn farms is 17.00 (< 18).
+
+Statement 14: TRUE
+  - 14. The maximum fertilizer_kg among wheat farms is 905.
+  - Explanation: Maximum fertilizer_kg among wheat farms is 905.
+
+Statement 15: TRUE
+  - 15. The minimum soil_quality_index among all farms is 68.0.
+  - Explanation: Minimum soil_quality_index is 68.0.
+
+Statement 16: FALSE
+  - 16. The farm with the highest yield_tons is F088003.
+  - Explanation: Farm with highest yield_tons is F088004 (expected F088003).
+
+Statement 17: TRUE
+  - 17. The farm with the lowest acreage is F088014.
+  - Explanation: Farm with lowest acreage is F088014.
+
+Statement 18: FALSE
+  - 18. The number of farms with organic = yes is 13.
+  - Explanation: There are 12 organic farms (expected 13).
+
+Statement 19: TRUE
+  - 19. The average soil_quality_index for corn farms is greater than 75.
+  - Explanation: Average soil_quality_index for corn farms is 78.10 (> 75).
+
+Statement 20: TRUE
+  - 20. The average irrigation_hours_week for all farms is less than 18.
+  - Explanation: Average irrigation_hours_week for all farms is 15.75 (< 18).

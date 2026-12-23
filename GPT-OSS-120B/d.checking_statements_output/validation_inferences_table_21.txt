@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All patients with hypertension have systolic blood pressure of at least 148 mmHg.
+  - Explanation: All 2 hypertension patients satisfy systolic >= 148.
+
+Statement 2: TRUE
+  - 2. All patients with diabetes have cholesterol levels between 207 mg/dL and 224 mg/dL.
+  - Explanation: All 5 diabetes patients have cholesterol in [207,224].
+
+Statement 3: TRUE
+  - 3. Most patients (12 out of 15) have systolic blood pressure above 120 mmHg.
+  - Explanation: 12 out of 15 patients have systolic > 120.
+
+Statement 4: TRUE
+  - 4. All smokers have a body mass index of at least 24.8.
+  - Explanation: All 7 smokers have BMI >= 24.8.
+
+Statement 5: TRUE
+  - 5. All non‑smokers have systolic blood pressure of at least 112 mmHg.
+  - Explanation: All 8 non‑smokers have systolic >= 112.
+
+Statement 6: TRUE
+  - 6. All patients with a BMI greater than 30 have a diagnosis of diabetes, hypertension, or asthma.
+  - Explanation: All 6 patients with BMI>30 have an allowed diagnosis.
+
+Statement 7: TRUE
+  - 7. There exists at least one patient with migraine whose diastolic blood pressure exceeds 90 mmHg.
+  - Explanation: Found 1 migraine patient(s) with diastolic > 90.
+
+Statement 8: TRUE
+  - 8. All patients aged 60 years or older have cholesterol of at least 180 mg/dL.
+  - Explanation: All 6 patients aged >=60 have cholesterol >= 180.
+
+Statement 9: TRUE
+  - 9. All patients have a BMI between 20 and 35.
+  - Explanation: All 15 patients have BMI in [20,35].
+
+Statement 10: TRUE
+  - 10. All patients with cholesterol above 230 mg/dL have systolic blood pressure of at least 141 mmHg.
+  - Explanation: All 3 high‑cholesterol patients have systolic >= 141.
+
+Statement 11: TRUE
+  - 11. All patients whose diastolic blood pressure is exactly 70 mmHg have systolic blood pressure of 123 mmHg or less.
+  - Explanation: All 2 patients with diastolic 70 have systolic <= 123.
+
+Statement 12: TRUE
+  - 12. There exists at least one patient with arthritis whose BMI is below 26.
+  - Explanation: Found 1 arthritis patient(s) with BMI < 26.
+
+Statement 13: TRUE
+  - 13. All patients with a systolic blood pressure of 154 mmHg have a diagnosis of either hypertension or diabetes.
+  - Explanation: All 2 patients with systolic 154 have an allowed diagnosis.
+
+Statement 14: FALSE
+  - 14. All patients with cholesterol below 200 mg/dL have a diagnosis of arthritis.
+  - Explanation: 1 patients violate (diagnoses: hypertension).
+
+Statement 15: TRUE
+  - 15. All patients with cholesterol between 200 mg/dL and 210 mg/dL have a diagnosis of diabetes, asthma, or migraine.
+  - Explanation: All 4 patients in cholesterol range have an allowed diagnosis.
+
+Statement 16: TRUE
+  - 16. There exists at least one patient with a BMI under 22 who is a non‑smoker.
+  - Explanation: Found 1 patient(s) with BMI < 22 and non‑smoker.
+
+Statement 17: TRUE
+  - 17. All patients younger than 30 years have cholesterol levels above 200 mg/dL.
+  - Explanation: All 3 patients under 30 have cholesterol > 200.
+
+Statement 18: TRUE
+  - 18. All patients with asthma have diastolic blood pressure of at most 93 mmHg.
+  - Explanation: All 5 asthma patients have diastolic <= 93.
+
+Statement 19: TRUE
+  - 19. All patients with hypertension have cholesterol levels above 180 mg/dL.
+  - Explanation: All 2 hypertension patients have cholesterol > 180.
+
+Statement 20: TRUE
+  - 20. All patients with migraine have a BMI of at least 25.
+  - Explanation: All 1 migraine patients have BMI >= 25.

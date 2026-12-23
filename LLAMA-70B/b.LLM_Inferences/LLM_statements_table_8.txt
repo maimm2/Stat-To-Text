@@ -1,0 +1,20 @@
+1. All farms with wheat as the crop type have an acreage of less than 150 acres.
+2. There exists at least one farm with rice as the crop type that has an irrigation hours per week of more than 19 hours.
+3. Most farms with organic soil quality have a fertilizer usage of more than 900 kg.
+4. If a farm has a soil quality index of more than 80, then it has a yield of more than 300 tons.
+5. No farm with wheat as the crop type has an irrigation hours per week of more than 17 hours.
+6. All farms with soybean as the crop type have an acreage of more than 90 acres.
+7. There exists at least one farm with rice as the crop type that has a yield of less than 300 tons.
+8. Most farms with non-organic soil quality have a fertilizer usage of less than 1000 kg.
+9. If a farm has an acreage of more than 120 acres, then it has a yield of more than 300 tons.
+10. All farms with a soil quality index of more than 75 have a fertilizer usage of more than 700 kg.
+11. There exists at least one farm with wheat as the crop type that has a yield of more than 400 tons.
+12. No farm with soybean as the crop type has an irrigation hours per week of more than 19 hours.
+13. Most farms with organic soil quality have a yield of more than 300 tons.
+14. If a farm has a fertilizer usage of more than 1000 kg, then it has a yield of more than 300 tons.
+15. All farms with a soil quality index of less than 75 have an acreage of less than 100 acres.
+16. There exists at least one farm with rice as the crop type that has a fertilizer usage of less than 700 kg.
+17. Most farms with non-organic soil quality have an acreage of less than 120 acres.
+18. If a farm has an irrigation hours per week of more than 15 hours, then it has a yield of more than 250 tons.
+19. All farms with wheat as the crop type have a soil quality index of more than 74.
+20. There exists at least one farm with soybean as the crop type that has a soil quality index of more than 75.

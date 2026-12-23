@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All 5-star hotels in the table have an occupancy rate above 80%.
+  - Explanation: All 1 5-star hotels have occupancy > 80%.
+
+Statement 2: TRUE
+  - 2. No 3-star hotel has an occupancy rate above 80%.
+  - Explanation: No 3-star hotel exceeds 80% occupancy.
+
+Statement 3: FALSE
+  - 3. The hotel with the highest average nightly rate (224.5) is a 4-star hotel in Chicago.
+  - Explanation: Max rate = 224.5. Conditions met? star_level==4: True, city=='Chicago': False.
+
+Statement 4: FALSE
+  - 4. There exists at least one hotel in Denver with a staff count of 41.
+  - Explanation: No Denver hotel has staff count 41.
+
+Statement 5: TRUE
+  - 5. Most hotels (more than half) have a cancellation rate of at least 12%.
+  - Explanation: 53.33% of hotels have cancellation >=12%.
+
+Statement 6: TRUE
+  - 6. If a hotel is located in Seattle, its average nightly rate is either 124.0 or 216.0.
+  - Explanation: All 0 Seattle hotels have allowed rates.
+
+Statement 7: TRUE
+  - 7. All hotels with occupancy rate above 85% have a cancellation rate above 14%.
+  - Explanation: All 2 hotels with occupancy >85% have cancellation >14%.
+
+Statement 8: TRUE
+  - 8. No hotel with a staff count of 22 has a star level of 5.
+  - Explanation: No staff‑22 hotel is 5‑star.
+
+Statement 9: FALSE
+  - 9. The average nightly rate of hotels in Austin exceeds 160.0.
+  - Explanation: No Austin hotels in data.
+
+Statement 10: TRUE
+  - 10. All hotels in Chicago have occupancy rates above 68%.
+  - Explanation: All 0 Chicago hotels satisfy the condition.
+
+Statement 11: TRUE
+  - 11. There exists at least one hotel with bookings per month above 900 and a star level of 4.
+  - Explanation: Found matching hotel.
+
+Statement 12: TRUE
+  - 12. The hotel with a staff count of 45 has a cancellation rate equal to the minimum cancellation rate in the dataset.
+  - Explanation: Staff‑45 cancellation = 8.3, dataset min = 8.3.
+
+Statement 13: TRUE
+  - 13. If a hotel has a star level of 5, its occupancy rate is above 80%.
+  - Explanation: All 1 5-star hotels have occupancy > 80%.
+
+Statement 14: TRUE
+  - 14. Most 4-star hotels have occupancy rates above 70%.
+  - Explanation: 57.14% of 4-star hotels have occupancy >70%.
+
+Statement 15: TRUE
+  - 15. No hotel in Boston has a star level of 3.
+  - Explanation: No Boston hotel is 3‑star.
+
+Statement 16: FALSE
+  - 16. The combined bookings per month of the two Portland hotels exceed 1450.
+  - Explanation: Combined bookings = 0.
+
+Statement 17: TRUE
+  - 17. All hotels with average nightly rate above 200 are 3-star or 4-star.
+  - Explanation: All 2 high‑rate hotels are 3‑ or 4‑star.
+
+Statement 18: TRUE
+  - 18. If a hotel’s cancellation rate is below 9%, its star level is either 3 or 4.
+  - Explanation: All 2 low‑cancel hotels are 3‑ or 4‑star.
+
+Statement 19: FALSE
+  - 19. The hotel with the highest staff count (45) is located in Atlanta.
+  - Explanation: Max staff = 45. Condition city=='Atlanta'? False.
+
+Statement 20: TRUE
+  - 20. All hotels in Denver have occupancy rates above 70%.
+  - Explanation: All 0 Denver hotels satisfy the condition.

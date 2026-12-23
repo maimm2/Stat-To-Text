@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All centers have at least 3.8 rebounds per game.
+  - Explanation: All 6 centers have rebounds ≥ 3.8.
+
+Statement 2: TRUE
+  - 2. There exists a forward who averages more than 19 points per game.
+  - Explanation: Found 1 forward(s) with >19 PPG.
+
+Statement 3: TRUE
+  - 3. Most players average more than 25 minutes per game.
+  - Explanation: 93.3% of players exceed 25 MPG.
+
+Statement 4: TRUE
+  - 4. No guard averages fewer than 14 points per game.
+  - Explanation: All 4 guards have ≥14 PPG.
+
+Statement 5: TRUE
+  - 5. If a player is a forward older than 30, then they have at least 3.7 assists per game.
+  - Explanation: All 2 forwards >30 have ≥3.7 APG.
+
+Statement 6: TRUE
+  - 6. If a player averages more than 23 points per game, then they are a center.
+  - Explanation: All 2 players >23 PPG are centers.
+
+Statement 7: TRUE
+  - 7. All players with rebounds per game above 8 also have points per game above 17.
+  - Explanation: All 4 players with >8 rebounds have >17 PPG.
+
+Statement 8: TRUE
+  - 8. There exists a player aged 20 who records at least 7 assists per game.
+  - Explanation: 1 player(s) age 20 have ≥7 APG.
+
+Statement 9: TRUE
+  - 9. Most centers have minutes per game above 26.
+  - Explanation: 66.7% of centers exceed 26 MPG.
+
+Statement 10: TRUE
+  - 10. If a player is younger than 24, then they have rebounds per game at least 4.1.
+  - Explanation: All 4 players <24 have ≥4.1 rebounds.
+
+Statement 11: TRUE
+  - 11. All players who play at least 75 games have points per game above 17.
+  - Explanation: All 4 players with ≥75 games have >17 PPG.
+
+Statement 12: TRUE
+  - 12. There exists a center who averages fewer than 2 assists per game.
+  - Explanation: 1 center(s) have <2 APG.
+
+Statement 13: TRUE
+  - 13. Most players have assists per game between 4 and 7 inclusive.
+  - Explanation: 60.0% of players have APG in [4,7].
+
+Statement 14: TRUE
+  - 14. If a player is a guard, then their minutes per game are at least 25.3.
+  - Explanation: All 4 guards have ≥25.3 MPG.
+
+Statement 15: TRUE
+  - 15. All players with points per game above 23 are centers.
+  - Explanation: All 2 players >23 PPG are centers.
+
+Statement 16: TRUE
+  - 16. There exists a forward who records at least 9 rebounds per game.
+  - Explanation: 1 forward(s) have ≥9 rebounds.
+
+Statement 17: TRUE
+  - 17. If a player averages at least 8 rebounds per game, then they are either a forward or a center.
+  - Explanation: All 4 players with ≥8 rebounds are forwards or centers.
+
+Statement 18: TRUE
+  - 18. No player older than 31 averages fewer than 14 points per game.
+  - Explanation: All 3 players >31 have ≥14 PPG.
+
+Statement 19: TRUE
+  - 19. Most players have games played at least 60.
+  - Explanation: 93.3% of players have ≥60 games.
+
+Statement 20: TRUE
+  - 20. If a player’s minutes per game exceed 34, then they are either a forward or a center.
+  - Explanation: All 2 players >34 MPG are forwards or centers.

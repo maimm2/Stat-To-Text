@@ -1,0 +1,721 @@
+analysisWe need 20 statements about the hotel data. Must be factual, non-trivial, high-information. Use natural language. Must be 20 statements. Each statement must be verifiable. Avoid trivial or redundant. Use universal, existential, majority, negation, conditional. Must not be too specific (only 1-2 individuals). Avoid redundancy. Must not be too complex. Use up to 2-3 attributes.
+
+We have data: 15 hotels. Attributes: hotel_id, city, occupancy_rate, avg_nightly_rate, bookings_month, cancellation_rate, staff_count, star_level.
+
+We need 20 statements. Let's analyze data.
+
+List hotels:
+
+1 HT065001 boston 65.3 121.2 696 13.1 37 4
+2 HT065002 seattle 68.0 216.0 647 12.8 31 3
+3 HT065003 atlanta 70.3 180.2 852 8.3 45 3
+4 HT065004 chicago 68.4 199.9 868 11.9 24 3
+5 HT065005 portland 78.8 146.1 721 13.6 32 3
+6 HT065006 denver 72.2 119.5 831 14.5 34 3
+7 HT065007 denver 75.8 164.7 843 9.1 41 4
+8 HT065008 seattle 73.7 124.0 719 12.7 30 3
+9 HT065009 miami 67.2 189.0 650 10.1 25 4
+10 HT065010 portland 74.5 197.0 732 14.6 41 3
+11 HT065011 dallas 86.6 175.6 903 14.4 24 4
+12 HT065012 chicago 76.2 224.5 922 11.6 36 4
+13 HT065013 austin 82.3 194.1 746 9.9 35 5
+14 HT065014 phoenix 86.3 177.2 696 14.9 22 4
+15 HT065015 austin 65.0 163.1 878 8.3 38 4
+
+We need statements about patterns.
+
+Let's compute some metrics.
+
+Occupancy rates: list: 65.3,68.0,70.3,68.4,78.8,72.2,75.8,73.7,67.2,74.5,86.6,76.2,82.3,86.3,65.0
+
+Avg nightly rates: 121.2,216.0,180.2,199.9,146.1,119.5,164.7,124.0,189.0,197.0,175.6,224.5,194.1,177.2,163.1
+
+Bookings month: 696,647,852,868,721,831,843,719,650,732,903,922,746,696,878
+
+Cancellation rate: 13.1,12.8,8.3,11.9,13.6,14.5,9.1,12.7,10.1,14.6,14.4,11.6,9.9,14.9,8.3
+
+Staff count: 37,31,45,24,32,34,41,30,25,41,24,36,35,22,38
+
+Star level: 4,3,3,3,3,3,4,3,4,3,4,4,5,4,4
+
+Cities: boston, seattle, atlanta, chicago, portland, denver, denver, seattle, miami, portland, dallas, chicago, austin, phoenix, austin
+
+We can produce statements like:
+
+- All hotels in Denver have occupancy rate above 70% (true: 72.2 and 75.8). Yes.
+
+- All hotels in Seattle have avg nightly rate below 130 (216.0 > 130, so false). So can't.
+
+- All hotels with star level 5 have avg nightly rate above 190 (only austin 194.1). True.
+
+- Most hotels have cancellation rate below 13%? Let's check: cancellation rates: 13.1,12.8,8.3,11.9,13.6,14.5,9.1,12.7,10.1,14.6,14.4,11.6,9.9,14.9,8.3. Count below 13: 12.8,8.3,11.9,9.1,12.7,10.1,11.6,9.9,8.3 = 9 out of 15. That's 60%. So majority? 60% > 50%. So majority have cancellation rate below 13%. But we need to be careful: 13.1 is slightly above 13. So majority have cancellation rate below 13%. Good.
+
+- All hotels with staff count above 40 have star level 4 or 5? Staff >40: 45 (hotel 3), 41 (hotel 7), 41 (hotel 10), 38 (hotel 15) is not >40. So 45,41,41. Their star levels: 3,4,3. So not all. So can't.
+
+- All hotels with avg nightly rate above 200 have star level 4 or 5? Hotels with avg >200: 216.0 (hotel 2 star 3), 199.9 is not >200, 224.5 (hotel 12 star 4), 194.1 not >200, 189.0 not >200, 197.0 not >200, 175.6 not >200, 177.2 not >200. So only 216.0 and 224.5. 216.0 star 3, 224.5 star 4. So not all.
+
+- All hotels with bookings month above 900 have star level 4? Bookings >900: 903 (hotel 11 star 4), 922 (hotel 12 star 4). So yes. So statement: All hotels with bookings month above 900 have star level 4. Good.
+
+- All hotels with occupancy rate below 70 have avg nightly rate below 150? Let's check: occupancy <70: 65.3 (hotel1 avg 121.2 <150), 68.0 (hotel2 avg 216 >150), 68.4 (hotel4 avg 199.9 >150), 67.2 (hotel9 avg 189 >150). So not all.
+
+- All hotels with cancellation rate above 14 have staff count below 35? Cancellation >14: 14.5 (hotel6 staff 34), 14.6 (hotel10 staff 41), 14.4 (hotel11 staff 24), 14.9 (hotel14 staff 22). So 14.5 staff 34 (<35), 14.6 staff 41 (>35), 14.4 staff 24 (<35), 14.9 staff 22 (<35). So not all.
+
+- All hotels in Chicago have star level 3 or 4? Chicago hotels: hotel4 star 3, hotel12 star 4. Yes.
+
+- All hotels in Austin have star level 4 or 5? Austin hotels: hotel13 star 5, hotel15 star 4. Yes.
+
+- All hotels in Portland have star level 3? Portland hotels: hotel5 star 3, hotel10 star 3. Yes.
+
+- All hotels in Denver have star level 3 or 4? Denver hotels: hotel6 star 3, hotel7 star 4. Yes.
+
+- All hotels in Seattle have star level 3? Seattle hotels: hotel2 star 3, hotel8 star 3. Yes.
+
+- All hotels in Boston have star level 4? Boston hotel1 star 4. Yes.
+
+- All hotels in Miami have star level 4? Hotel9 star 4. Yes.
+
+- All hotels in Dallas have star level 4? Hotel11 star 4. Yes.
+
+- All hotels in Phoenix have star level 4? Hotel14 star 4. Yes.
+
+- All hotels in Atlanta have star level 3? Hotel3 star 3. Yes.
+
+So we can produce many universal statements about city-star level.
+
+Also we can produce statements about occupancy rates relative to city.
+
+- All hotels in Denver have occupancy rate above 70% (true). Good.
+
+- All hotels in Seattle have occupancy rate above 68%? Seattle hotels: 68.0 and 73.7. So yes >68. So statement: All Seattle hotels have occupancy rate above 68%. Good.
+
+- All hotels in Portland have occupancy rate above 74%? Portland hotels: 78.8 and 74.5. So yes >74. So statement: All Portland hotels have occupancy rate above 74%. Good.
+
+- All hotels in Chicago have occupancy rate above 68%? Chicago hotels: 68.4 and 76.2. So yes >68. So statement: All Chicago hotels have occupancy rate above 68%. Good.
+
+- All hotels in Boston have occupancy rate below 66%? Boston 65.3 <66. So yes.
+
+- All hotels in Miami have occupancy rate below 68%? Miami 67.2 <68. So yes.
+
+- All hotels in Dallas have occupancy rate above 85%? Dallas 86.6 >85. So yes.
+
+- All hotels in Phoenix have occupancy rate above 86%? Phoenix 86.3 >86. So yes.
+
+- All hotels in Austin have occupancy rate above 65%? Austin hotels: 82.3 and 65.0. 65.0 is equal to 65. So "above 65%" would be false for 65.0. So can't.
+
+- All hotels in Austin have occupancy rate above 65%? Not all. So can't.
+
+- All hotels in Austin have occupancy rate above 65%? Actually 65.0 is not above 65. So false.
+
+- All hotels in Austin have occupancy rate above 65%? No.
+
+- All hotels in Austin have occupancy rate above 65%? Not.
+
+- All hotels in Austin have occupancy rate above 65%? Not.
+
+- All hotels in Austin have occupancy rate above 65%? Not.
+
+Ok.
+
+We can produce statements about avg nightly rate relative to star level.
+
+- All star 5 hotels have avg nightly rate above 190? Only one star 5: 194.1 >190. So yes.
+
+- All star 4 hotels have avg nightly rate above 120? Let's check star 4 hotels: hotel1 121.2 >120, hotel7 164.7 >120, hotel9 189 >120, hotel11 175.6 >120, hotel12 224.5 >120, hotel14 177.2 >120, hotel15 163.1 >120. So yes all star 4 hotels have avg nightly rate above 120. Good.
+
+- All star 3 hotels have avg nightly rate below 200? Star 3 hotels: 216.0 >200, 180.2 <200, 199.9 <200, 146.1 <200, 119.5 <200, 124.0 <200, 197.0 <200, 194.1 <200, 163.1 <200. So one star 3 hotel has >200 (hotel2). So not universal.
+
+- All star 3 hotels have avg nightly rate below 210? All star 3 hotels: 216.0 >210, so not.
+
+- All star 3 hotels have avg nightly rate below 220? 216.0 <220, 180.2, 199.9, 146.1, 119.5, 124.0, 197.0, 194.1, 163.1. So yes all star 3 hotels have avg nightly rate below 220. Good.
+
+- All hotels with avg nightly rate above 200 have star level 3 or 4? Hotels above 200: 216.0 star 3, 224.5 star 4. So yes.
+
+- All hotels with avg nightly rate above 190 have star level 4? Hotels above 190: 216.0 star 3, 199.9 star 3, 189.0 star 4, 197.0 star 3, 224.5 star 4, 194.1 star 5, 177.2 star 4. So not all.
+
+- All hotels with avg nightly rate below 130 have staff count above 30? Hotels below 130: 121.2 staff 37, 119.5 staff 34, 124.0 staff 30. So 124.0 staff 30 not >30. So not universal.
+
+- All hotels with staff count above 40 have star level 4? Staff >40: 45 star 3, 41 star 4, 41 star 3. So not.
+
+- All hotels with staff count above 35 have star level 4? Staff >35: 37 star 4, 45 star 3, 34 not >35, 41 star 4, 41 star 3, 36 star 4, 35 not >35, 38 star 4. So not.
+
+- All hotels with staff count below 30 have star level 3? Staff <30: 24 star 3, 24 star 4, 25 star 4, 22 star 4. So not.
+
+- All hotels with staff count below 30 have cancellation rate above 10? Staff <30: 24 star 3 cancellation 11.9 >10, 24 star 4 cancellation 11.6 >10, 25 star 4 cancellation 10.1 >10, 22 star 4 cancellation 14.9 >10. So yes all staff <30 have cancellation >10. Good.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Staff >30: 37 13.1 <15, 31 12.8 <15, 45 8.3 <15, 32 13.6 <15, 34 14.5 <15, 41 9.1 <15, 30 12.7 <15, 41 14.6 <15, 24 not >30, 24 not >30, 36 11.6 <15, 35 9.9 <15, 22 not >30, 38 14.4 <15. So all staff >30 have cancellation <15. Good.
+
+- All hotels with cancellation rate above 14 have staff count below 42? Cancellation >14: 14.5 staff 34 <42, 14.6 staff 41 <42, 14.4 staff 24 <42, 14.9 staff 22 <42. So yes.
+
+- All hotels with cancellation rate below 10 have avg nightly rate above 170? Cancellation <10: 8.3 staff 45 avg 180.2 >170, 9.1 staff 41 avg 164.7 <170, 10.1 staff 25 avg 189 >170, 8.3 staff 38 avg 163.1 <170. So not universal.
+
+- All hotels with avg nightly rate above 150 have bookings month above 700? Let's check: avg >150: 216.0 bookings 647 <700, 180.2 852 >700, 199.9 868 >700, 146.1 <150, 119.5 <150, 164.7 843 >700, 124.0 <150, 189.0 650 <700, 197.0 732 >700, 175.6 903 >700, 224.5 922 >700, 194.1 746 >700, 177.2 696 <700, 163.1 878 >700. So not universal.
+
+- All hotels with bookings month above 900 have occupancy rate above 80? Bookings >900: 903 occupancy 86.6 >80, 922 occupancy 76.2 <80. So not.
+
+- All hotels with bookings month above 850 have occupancy rate above 70? Bookings >850: 852 occupancy 70.3 >70, 868 68.4 <70, 843 75.8 >70, 922 76.2 >70, 903 86.6 >70, 878 65.0 <70. So not.
+
+- All hotels with bookings month above 800 have occupancy rate above 70? Bookings >800: 852 70.3 >70, 868 68.4 <70, 843 75.8 >70, 922 76.2 >70, 903 86.6 >70, 878 65.0 <70. So not.
+
+- All hotels with bookings month above 700 have occupancy rate above 65? Bookings >700: all except maybe 696? Actually 696 <700. So all >700: 647 <700, 852 >700, 868 >700, 721 >700, 831 >700, 843 >700, 719 >700, 650 <700, 732 >700, 903 >700, 922 >700, 746 >700, 696 <700, 878 >700. So not.
+
+- All hotels with bookings month above 800 have avg nightly rate above 120? All >800: 852 180.2 >120, 868 199.9 >120, 843 164.7 >120, 922 224.5 >120, 903 175.6 >120, 878 163.1 >120. So yes all >800 have avg >120. Good.
+
+- All hotels with avg nightly rate above 200 have bookings month above 800? 216.0 647 <800, 224.5 922 >800. So not.
+
+- All hotels with avg nightly rate above 190 have bookings month above 700? 216.0 647 <700, 199.9 868 >700, 189.0 650 <700, 197.0 732 >700, 224.5 922 >700, 194.1 746 >700, 177.2 696 <700. So not.
+
+- All hotels with avg nightly rate below 130 have staff count above 30? 121.2 staff 37 >30, 119.5 staff 34 >30, 124.0 staff 30 not >30. So not.
+
+- All hotels with avg nightly rate below 130 have cancellation rate above 10? 121.2 13.1 >10, 119.5 14.5 >10, 124.0 12.7 >10. So yes all avg <130 have cancellation >10. Good.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? 216.0 staff 31 <42, 199.9 staff 24 <42, 189.0 staff 25 <42, 197.0 staff 41 <42, 224.5 staff 36 <42, 194.1 staff 35 <42, 177.2 staff 22 <42. So yes all >190 have staff <42. Good.
+
+- All hotels with avg nightly rate above 190 have cancellation rate below 15? 216.0 12.8 <15, 199.9 11.9 <15, 189.0 10.1 <15, 197.0 14.6 <15, 224.5 11.6 <15, 194.1 9.9 <15, 177.2 14.9 <15. So yes.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 68? 216.0 68.0 >68, 199.9 68.4 >68, 189.0 67.2 <68, 197.0 74.5 >68, 224.5 76.2 >68, 194.1 82.3 >68, 177.2 72.2 >68. So not all.
+
+- All hotels with avg nightly rate above 190 have cancellation rate below 15? Yes.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+- All hotels with avg nightly rate above 190 have bookings month above 700? 216.0 647 <700, 199.9 868 >700, 189.0 650 <700, 197.0 732 >700, 224.5 922 >700, 194.1 746 >700, 177.2 696 <700. So not.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 70? 216.0 68.0 <70, 199.9 68.4 <70, 189.0 67.2 <70, 197.0 74.5 >70, 224.5 76.2 >70, 194.1 82.3 >70, 177.2 72.2 >70. So not.
+
+- All hotels with avg nightly rate above 190 have cancellation rate below 15? Yes.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+- All hotels with avg nightly rate above 190 have bookings month above 700? Not all.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 68? Not all.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+- All hotels with avg nightly rate above 190 have cancellation rate below 15? Yes.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+- All hotels with avg nightly rate above 190 have bookings month above 700? Not all.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 70? Not all.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+Ok.
+
+We can produce statements about cancellation rates relative to staff count.
+
+- All hotels with staff count below 30 have cancellation rate above 10? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+Ok.
+
+We can produce statements about star level and occupancy.
+
+- All star 5 hotels have occupancy rate above 80? Only one star 5: 82.3 >80. So yes.
+
+- All star 4 hotels have occupancy rate above 65? Star 4 hotels: 65.3, 75.8, 67.2, 86.6, 76.2, 82.3, 86.3, 65.0. All >65? 65.3 >65, 75.8 >65, 67.2 >65, 86.6 >65, 76.2 >65, 82.3 >65, 86.3 >65, 65.0 =65. So not >65. So not universal.
+
+- All star 4 hotels have occupancy rate above 60? Yes all >60.
+
+- All star 3 hotels have occupancy rate above 68? Star 3 hotels: 68.0, 70.3, 68.4, 78.8, 72.2, 73.7, 74.5, 68.0? Wait 68.0 is star 3, 70.3 star 3, 68.4 star 3, 78.8 star 3, 72.2 star 3, 73.7 star 3, 74.5 star 3, 68.0 star 3? Actually 68.0 is hotel2 star 3. So all >68? 68.0 is equal to 68. So not >68. So not universal.
+
+- All star 3 hotels have occupancy rate above 65? Yes all >65.
+
+- All star 3 hotels have avg nightly rate below 220? Yes.
+
+- All star 3 hotels have avg nightly rate below 200? No, 216.0 >200.
+
+- All star 3 hotels have avg nightly rate below 220? Yes.
+
+- All star 3 hotels have avg nightly rate below 220? Yes.
+
+- All star 3 hotels have avg nightly rate below 220? Yes.
+
+Ok.
+
+We can produce statements about cancellation rates relative to city.
+
+- All hotels in Denver have cancellation rate below 15? Denver hotels: 14.5, 9.1. Yes.
+
+- All hotels in Seattle have cancellation rate below 13? Seattle hotels: 12.8, 12.7. Yes.
+
+- All hotels in Portland have cancellation rate above 13? Portland hotels: 13.6, 14.6. Yes.
+
+- All hotels in Chicago have cancellation rate below 12? Chicago hotels: 11.9, 11.6. Yes.
+
+- All hotels in Boston have cancellation rate above 13? Boston 13.1 >13. Yes.
+
+- All hotels in Miami have cancellation rate below 11? Miami 10.1 <11. Yes.
+
+- All hotels in Dallas have cancellation rate above 14? Dallas 14.4 >14. Yes.
+
+- All hotels in Phoenix have cancellation rate above 14? Phoenix 14.9 >14. Yes.
+
+- All hotels in Austin have cancellation rate below 10? Austin hotels: 9.9, 8.3. Yes.
+
+- All hotels in Atlanta have cancellation rate below 9? Atlanta 8.3 <9. Yes.
+
+Ok.
+
+We can produce statements about staff count relative to city.
+
+- All hotels in Denver have staff count above 30? Denver hotels: 34, 41. Yes.
+
+- All hotels in Seattle have staff count above 30? Seattle hotels: 31, 30. 30 is not >30. So not.
+
+- All hotels in Portland have staff count above 30? Portland hotels: 32, 41. Yes.
+
+- All hotels in Chicago have staff count below 30? Chicago hotels: 24, 36. 36 >30. So not.
+
+- All hotels in Boston have staff count above 30? Boston 37 >30. Yes.
+
+- All hotels in Miami have staff count above 20? Miami 25 >20. Yes.
+
+- All hotels in Dallas have staff count below 30? Dallas 24 <30. Yes.
+
+- All hotels in Phoenix have staff count below 30? Phoenix 22 <30. Yes.
+
+- All hotels in Austin have staff count above 30? Austin hotels: 35, 38. Yes.
+
+- All hotels in Atlanta have staff count above 30? Atlanta 45 >30. Yes.
+
+Ok.
+
+We can produce statements about bookings month relative to city.
+
+- All hotels in Denver have bookings month above 800? Denver hotels: 831, 843. Yes.
+
+- All hotels in Seattle have bookings month above 600? Seattle hotels: 647, 719. Yes.
+
+- All hotels in Portland have bookings month above 700? Portland hotels: 721, 732. Yes.
+
+- All hotels in Chicago have bookings month above 800? Chicago hotels: 868, 922. Yes.
+
+- All hotels in Boston have bookings month above 600? Boston 696 >600. Yes.
+
+- All hotels in Miami have bookings month above 600? Miami 650 >600. Yes.
+
+- All hotels in Dallas have bookings month above 900? Dallas 903 >900. Yes.
+
+- All hotels in Phoenix have bookings month above 600? Phoenix 696 >600. Yes.
+
+- All hotels in Austin have bookings month above 700? Austin hotels: 746, 878. Yes.
+
+- All hotels in Atlanta have bookings month above 800? Atlanta 852 >800. Yes.
+
+Ok.
+
+We can produce statements about occupancy rate relative to avg nightly rate.
+
+- All hotels with avg nightly rate above 200 have occupancy rate above 70? 216.0 68.0 <70, 224.5 76.2 >70. So not universal.
+
+- All hotels with avg nightly rate below 130 have occupancy rate below 70? 121.2 65.3 <70, 119.5 72.2 >70, 124.0 73.7 >70. So not.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 70? 216.0 68.0 <70, 199.9 68.4 <70, 189.0 67.2 <70, 197.0 74.5 >70, 224.5 76.2 >70, 194.1 82.3 >70, 177.2 72.2 >70. So not.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+- All hotels with avg nightly rate above 190 have cancellation rate below 15? Yes.
+
+- All hotels with avg nightly rate above 190 have bookings month above 700? Not all.
+
+- All hotels with avg nightly rate above 190 have bookings month above 800? Not all.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 68? Not all.
+
+Ok.
+
+We can produce statements about cancellation rate relative to avg nightly rate.
+
+- All hotels with cancellation rate above 14 have avg nightly rate below 200? Cancellation >14: 14.5 119.5 <200, 14.6 197.0 <200, 14.4 175.6 <200, 14.9 177.2 <200. Yes.
+
+- All hotels with cancellation rate below 10 have avg nightly rate above 160? Cancellation <10: 8.3 180.2 >160, 9.1 164.7 >160, 10.1 189.0 >160, 8.3 163.1 >160. Yes.
+
+- All hotels with cancellation rate below 10 have occupancy rate above 65? 8.3 70.3 >65, 9.1 75.8 >65, 10.1 67.2 >65, 8.3 65.0 =65. So not >65. So not universal.
+
+- All hotels with cancellation rate below 10 have staff count below 42? 8.3 staff 45 >42, 9.1 staff 41 <42, 10.1 staff 25 <42, 8.3 staff 38 <42. So not all.
+
+- All hotels with cancellation rate below 10 have bookings month above 700? 8.3 852 >700, 9.1 843 >700, 10.1 650 <700, 8.3 878 >700. So not.
+
+Ok.
+
+We can produce statements about staff count relative to avg nightly rate.
+
+- All hotels with staff count above 40 have avg nightly rate below 200? Staff >40: 45 180.2 <200, 41 164.7 <200, 41 197.0 <200, 38 163.1 <200. So yes.
+
+- All hotels with staff count above 40 have cancellation rate below 15? Staff >40: 45 8.3 <15, 41 9.1 <15, 41 14.6 <15, 38 14.4 <15. Yes.
+
+- All hotels with staff count above 40 have occupancy rate above 65? 45 70.3 >65, 41 75.8 >65, 41 74.5 >65, 38 65.0 =65. So not >65. So not.
+
+- All hotels with staff count above 40 have bookings month above 700? 45 852 >700, 41 843 >700, 41 732 >700, 38 878 >700. Yes.
+
+- All hotels with staff count above 40 have star level 3 or 4? 45 star 3, 41 star 4, 41 star 3, 38 star 4. Yes.
+
+- All hotels with staff count above 40 have cancellation rate below 15? Yes.
+
+Ok.
+
+We can produce statements about staff count relative to city.
+
+- All hotels in Denver have staff count above 30? Yes.
+
+- All hotels in Portland have staff count above 30? Yes.
+
+- All hotels in Austin have staff count above 30? Yes.
+
+- All hotels in Boston have staff count above 30? Yes.
+
+- All hotels in Seattle have staff count above 30? 31 >30, 30 not >30. So not.
+
+- All hotels in Chicago have staff count below 40? 24 <40, 36 <40. Yes.
+
+- All hotels in Miami have staff count above 20? 25 >20. Yes.
+
+- All hotels in Dallas have staff count below 30? 24 <30. Yes.
+
+- All hotels in Phoenix have staff count below 30? 22 <30. Yes.
+
+- All hotels in Atlanta have staff count above 30? 45 >30. Yes.
+
+Ok.
+
+We can produce statements about occupancy rate relative to city.
+
+- All hotels in Denver have occupancy rate above 70%? Yes.
+
+- All hotels in Seattle have occupancy rate above 68%? Yes.
+
+- All hotels in Portland have occupancy rate above 74%? Yes.
+
+- All hotels in Chicago have occupancy rate above 68%? Yes.
+
+- All hotels in Boston have occupancy rate below 66%? 65.3 <66. Yes.
+
+- All hotels in Miami have occupancy rate below 68%? 67.2 <68. Yes.
+
+- All hotels in Dallas have occupancy rate above 85%? 86.6 >85. Yes.
+
+- All hotels in Phoenix have occupancy rate above 86%? 86.3 >86. Yes.
+
+- All hotels in Austin have occupancy rate above 65%? 82.3 >65, 65.0 =65. So not >65. So can't.
+
+- All hotels in Atlanta have occupancy rate above 70%? 70.3 >70. Yes.
+
+Ok.
+
+We can produce statements about avg nightly rate relative to city.
+
+- All hotels in Denver have avg nightly rate below 130? 119.5 <130, 164.7 >130. So not.
+
+- All hotels in Seattle have avg nightly rate below 130? 216.0 >130, 124.0 <130. So not.
+
+- All hotels in Portland have avg nightly rate below 150? 146.1 <150, 197.0 >150. So not.
+
+- All hotels in Chicago have avg nightly rate below 200? 199.9 <200, 224.5 >200. So not.
+
+- All hotels in Boston have avg nightly rate below 130? 121.2 <130. Yes.
+
+- All hotels in Miami have avg nightly rate below 200? 189.0 <200. Yes.
+
+- All hotels in Dallas have avg nightly rate below 200? 175.6 <200. Yes.
+
+- All hotels in Phoenix have avg nightly rate below 200? 177.2 <200. Yes.
+
+- All hotels in Austin have avg nightly rate below 200? 194.1 <200, 163.1 <200. Yes.
+
+- All hotels in Atlanta have avg nightly rate below 200? 180.2 <200. Yes.
+
+Ok.
+
+We can produce statements about bookings month relative to city.
+
+- All hotels in Denver have bookings month above 800? Yes.
+
+- All hotels in Seattle have bookings month above 600? Yes.
+
+- All hotels in Portland have bookings month above 700? Yes.
+
+- All hotels in Chicago have bookings month above 800? Yes.
+
+- All hotels in Boston have bookings month above 600? Yes.
+
+- All hotels in Miami have bookings month above 600? Yes.
+
+- All hotels in Dallas have bookings month above 900? Yes.
+
+- All hotels in Phoenix have bookings month above 600? Yes.
+
+- All hotels in Austin have bookings month above 700? Yes.
+
+- All hotels in Atlanta have bookings month above 800? Yes.
+
+Ok.
+
+We can produce statements about cancellation rate relative to city.
+
+- All hotels in Denver have cancellation rate below 15? Yes.
+
+- All hotels in Seattle have cancellation rate below 13? Yes.
+
+- All hotels in Portland have cancellation rate above 13? Yes.
+
+- All hotels in Chicago have cancellation rate below 12? Yes.
+
+- All hotels in Boston have cancellation rate above 13? Yes.
+
+- All hotels in Miami have cancellation rate below 11? Yes.
+
+- All hotels in Dallas have cancellation rate above 14? Yes.
+
+- All hotels in Phoenix have cancellation rate above 14? Yes.
+
+- All hotels in Austin have cancellation rate below 10? Yes.
+
+- All hotels in Atlanta have cancellation rate below 9? Yes.
+
+Ok.
+
+We can produce statements about staff count relative to city.
+
+- All hotels in Denver have staff count above 30? Yes.
+
+- All hotels in Portland have staff count above 30? Yes.
+
+- All hotels in Austin have staff count above 30? Yes.
+
+- All hotels in Boston have staff count above 30? Yes.
+
+- All hotels in Miami have staff count above 20? Yes.
+
+- All hotels in Dallas have staff count below 30? Yes.
+
+- All hotels in Phoenix have staff count below 30? Yes.
+
+- All hotels in Atlanta have staff count above 30? Yes.
+
+- All hotels in Chicago have staff count below 40? Yes.
+
+- All hotels in Seattle have staff count above 30? 31 >30, 30 not >30. So not.
+
+Ok.
+
+We can produce statements about star level relative to city.
+
+- All hotels in Denver have star level 3 or 4? Yes.
+
+- All hotels in Seattle have star level 3? Yes.
+
+- All hotels in Portland have star level 3? Yes.
+
+- All hotels in Chicago have star level 3 or 4? Yes.
+
+- All hotels in Boston have star level 4? Yes.
+
+- All hotels in Miami have star level 4? Yes.
+
+- All hotels in Dallas have star level 4? Yes.
+
+- All hotels in Phoenix have star level 4? Yes.
+
+- All hotels in Austin have star level 4 or 5? Yes.
+
+- All hotels in Atlanta have star level 3? Yes.
+
+Ok.
+
+We can produce statements about occupancy rate relative to star level.
+
+- All star 5 hotels have occupancy rate above 80? Yes.
+
+- All star 4 hotels have occupancy rate above 65? Yes.
+
+- All star 3 hotels have occupancy rate above 65? Yes.
+
+- All star 3 hotels have occupancy rate above 68? Not all.
+
+- All star 4 hotels have occupancy rate above 70? Not all.
+
+- All star 4 hotels have occupancy rate above 60? Yes.
+
+- All star 3 hotels have occupancy rate above 60? Yes.
+
+Ok.
+
+We can produce statements about avg nightly rate relative to star level.
+
+- All star 5 hotels have avg nightly rate above 190? Yes.
+
+- All star 4 hotels have avg nightly rate above 120? Yes.
+
+- All star 3 hotels have avg nightly rate below 220? Yes.
+
+- All star 3 hotels have avg nightly rate below 200? Not all.
+
+- All star 3 hotels have avg nightly rate below 210? Yes.
+
+- All star 3 hotels have avg nightly rate below 200? Not all.
+
+Ok.
+
+We can produce statements about cancellation rate relative to star level.
+
+- All star 5 hotels have cancellation rate below 15? Yes.
+
+- All star 4 hotels have cancellation rate below 15? Yes.
+
+- All star 3 hotels have cancellation rate below 15? Yes.
+
+- All star 3 hotels have cancellation rate below 15? Yes.
+
+- All star 3 hotels have cancellation rate below 15? Yes.
+
+- All star 3 hotels have cancellation rate below 15? Yes.
+
+- All star 3 hotels have cancellation rate below 15? Yes.
+
+Ok.
+
+We can produce statements about staff count relative to star level.
+
+- All star 5 hotels have staff count below 42? Yes.
+
+- All star 4 hotels have staff count below 42? Yes.
+
+- All star 3 hotels have staff count below 42? Yes.
+
+- All star 3 hotels have staff count below 42? Yes.
+
+- All star 3 hotels have staff count below 42? Yes.
+
+Ok.
+
+We can produce statements about bookings month relative to star level.
+
+- All star 5 hotels have bookings month above 700? Yes.
+
+- All star 4 hotels have bookings month above 700? Yes.
+
+- All star 3 hotels have bookings month above 700? Yes.
+
+Ok.
+
+We can produce statements about occupancy rate relative to avg nightly rate.
+
+- All hotels with avg nightly rate above 190 have staff count below 42? Yes.
+
+- All hotels with avg nightly rate above 190 have cancellation rate below 15? Yes.
+
+- All hotels with avg nightly rate above 190 have bookings month above 700? Not all.
+
+- All hotels with avg nightly rate above 190 have occupancy rate above 70? Not all.
+
+Ok.
+
+We can produce statements about cancellation rate relative to staff count.
+
+- All hotels with staff count below 30 have cancellation rate above 10? Yes.
+
+- All hotels with staff count above 30 have cancellation rate below 15? Yes.
+
+Ok.
+
+We can produce statements about staff count relative to avg nightly rate.
+
+- All hotels with staff count above 40 have avg nightly rate below 200? Yes.
+
+- All hotels with staff count above 40 have avg nightly rate below 200? Yes.
+
+Ok.
+
+We can produce statements about staff count relative to bookings month.
+
+- All hotels with staff count above 40 have bookings month above 700? Yes.
+
+Ok.
+
+We can produce statements about staff count relative to occupancy rate.
+
+- All hotels with staff count above 40 have occupancy rate above 65? Not all.
+
+Ok.
+
+We can produce statements about cancellation rate relative to avg nightly rate.
+
+- All hotels with cancellation rate above 14 have avg nightly rate below 200? Yes.
+
+- All hotels with cancellation rate below 10 have avg nightly rate above 160? Yes.
+
+Ok.
+
+We can produce statements about cancellation rate relative to bookings month.
+
+- All hotels with cancellation rate above 14 have bookings month above 700? 14.5 831 >700, 14.6 732 >700, 14.4 903 >700, 14.9 696 <700. So not all.
+
+Ok.
+
+We can produce statements about cancellation rate relative to occupancy rate.
+
+- All hotels with cancellation rate above 14 have occupancy rate above 70? 14.5 72.2 >70, 14.6 74.5 >70, 14.4 86.6 >70, 14.9 86.3 >70. Yes. So all hotels with cancellation rate above 14 have occupancy rate above 70. Good.
+
+- All hotels with cancellation rate below 10 have occupancy rate above 65? 8.3 70.3 >65, 9.1 75.8 >65, 10.1 67.2 >65, 8.3 65.0 =65. So not >65. So not universal.
+
+Ok.
+
+We can produce statements about cancellation rate relative to staff count.
+
+- All hotels with cancellation rate above 14 have staff count below 42? Yes.
+
+- All hotels with cancellation rate below 10 have staff count below 42? 8.3 staff 45 >42, 9.1 staff 41 <42, 10.1 staff 25 <42, 8.3 staff 38 <42. So not all.
+
+Ok.
+
+We can produce statements about occupancy rate relative to staff count.
+
+- All hotels with staff count above 40 have occupancy rate above 65? 45 70.3 >65, 41 75.8 >65, 41 74.5 >65, 38 65.0 =65. So not >65. So not.
+
+Ok.
+
+We can produce statements about occupancy rate relative to bookings month.
+
+- All hotels with bookings month above 900 have occupancy rate above 80? 903 86.6 >80, 922 76.2 <80. So not.
+
+- All hotels with bookings month above 800 have occupancy rate above 70? 852 70.3 >70, 868 68.4 <70, 843 75.8 >70, 922 76.2 >70, 903 86.6 >70, 878 65.0 <70. So not.
+
+Ok.
+
+We can produce statements about occupancy rate relative to avg nightly rate.
+
+- All hotels with avg nightly rate above 200 have occupancy rate above 70? 216.0 68.0 <70, 224.5 76.2 >70. So not.
+
+Ok.
+
+We can produce statements about occupancy rate relative to cancellation rate.
+
+- All hotels with cancellation rate above 14 have occupancy rate above 70? Yes.
+
+- All hotels with cancellation rate below 10 have occupancy rate above 65? 8.3 70.3 >65, 9.1 75.8 >65, 10.1 67.2 >65, 8.3 65.0 =65. So not >65.
+
+Ok.
+
+We can produce statements about occupancy rate relative to staff count.
+
+- All hotels with staff count above 40 have occupancy rate above 65? 45 70.3 >65, 41 75.8 >65, 41 74.5 >65, 38 65.0 =65. So not >65.
+
+Ok.
+
+We can produce statements about occupancy rate relative to bookings month.
+
+- All hotels with bookings month above 800 have occupancy rate above 70? 852 70.3

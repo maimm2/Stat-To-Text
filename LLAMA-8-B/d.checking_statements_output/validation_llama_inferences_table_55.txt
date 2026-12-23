@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All hotels in the table have a star level of 3 or higher.
+  - Explanation: All hotels have a star level of 3 or higher.
+
+Statement 2: TRUE
+  - 2. There exists at least one hotel in the table with a cancellation rate of 15.1%.
+  - Explanation: There exists at least one hotel with a cancellation rate of 15.1%.
+
+Statement 3: TRUE
+  - 3. For all hotels in Austin, the average nightly rate is greater than $150.
+  - Explanation: For all hotels in Austin, the average nightly rate is greater than $150.
+
+Statement 4: FALSE
+  - 4. Most hotels in the table have a staff count of 30 or less.
+  - Explanation: Some hotels have a staff count greater than 30. Violating rows: [{'hotel_id': 'HT055001', 'staff_count': 45}, {'hotel_id': 'HT055002', 'staff_count': 38}, {'hotel_id': 'HT055004', 'staff_count': 34}, {'hotel_id': 'HT055006', 'staff_count': 42}, {'hotel_id': 'HT055007', 'staff_count': 44}, {'hotel_id': 'HT055008', 'staff_count': 40}, {'hotel_id': 'HT055010', 'staff_count': 31}, {'hotel_id': 'HT055011', 'staff_count': 46}, {'hotel_id': 'HT055013', 'staff_count': 41}].
+
+Statement 5: FALSE
+  - 5. No hotels in the table have a cancellation rate of 0%.
+  - Explanation: Some hotels have a cancellation rate of 0%. Violating rows: [].
+
+Statement 6: TRUE
+  - 6. If a hotel is in Austin, then its occupancy rate is greater than 70%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 7: FALSE
+  - 7. For all hotels with a star level of 4 or higher, the average nightly rate is greater than $150.
+  - Explanation: Some hotels with a star level of 4 or higher have an average nightly rate less than or equal to $150. Violating rows: [{'hotel_id': 'HT055002', 'avg_nightly_rate': 149.2}, {'hotel_id': 'HT055011', 'avg_nightly_rate': 130.0}].
+
+Statement 8: TRUE
+  - 8. There exists at least one hotel in the table with a booking month of 790.
+  - Explanation: There exists at least one hotel with a booking month of 790.
+
+Statement 9: TRUE
+  - 9. For all hotels in Seattle, the average nightly rate is greater than $150.
+  - Explanation: For all hotels in Seattle, the average nightly rate is greater than $150.
+
+Statement 10: FALSE
+  - 10. Most hotels in the table have a cancellation rate of 10% or less.
+  - Explanation: Some hotels have a cancellation rate greater than 10%. Violating rows: [{'hotel_id': 'HT055001', 'cancellation_rate': 11.7}, {'hotel_id': 'HT055002', 'cancellation_rate': 10.3}, {'hotel_id': 'HT055003', 'cancellation_rate': 15.1}, {'hotel_id': 'HT055007', 'cancellation_rate': 10.3}, {'hotel_id': 'HT055008', 'cancellation_rate': 12.9}, {'hotel_id': 'HT055010', 'cancellation_rate': 15.2}, {'hotel_id': 'HT055012', 'cancellation_rate': 12.5}, {'hotel_id': 'HT055015', 'cancellation_rate': 15.1}].
+
+Statement 11: FALSE
+  - 11. If a hotel has a cancellation rate of 15.1%, then its occupancy rate is greater than 79.6%.
+  - Explanation: Found 2 violating rows. Violating rows: [{'hotel_id': 'HT055003', 'cancellation_rate': 15.1, 'occupancy_rate': 79.6}, {'hotel_id': 'HT055015', 'cancellation_rate': 15.1, 'occupancy_rate': 74.2}].
+
+Statement 12: TRUE
+  - 12. For all hotels with a staff count of 30 or less, the average nightly rate is greater than $150.
+  - Explanation: For all hotels with a staff count of 30 or less, the average nightly rate is greater than $150.
+
+Statement 13: TRUE
+  - 13. There exists at least one hotel in the table with a star level of 5.
+  - Explanation: There exists at least one hotel with a star level of 5.
+
+Statement 14: TRUE
+  - 14. For all hotels in Austin, the average nightly rate is greater than $150.
+  - Explanation: For all hotels in Austin, the average nightly rate is greater than $150.
+
+Statement 15: TRUE
+  - 15. No hotels in the table have a cancellation rate of 12.9% and a staff count of 40.
+  - Explanation: No hotel has a cancellation rate of 12.9% and a staff count of 40.
+
+Statement 16: TRUE
+  - 16. If a hotel is in Dallas, then its occupancy rate is greater than 77.5%.
+  - Explanation: No violations found. Checked 0 applicable rows.
+
+Statement 17: TRUE
+  - 17. For all hotels with a cancellation rate of 9.0%, the average nightly rate is greater than $130.
+  - Explanation: For all hotels with a cancellation rate of 9.0%, the average nightly rate is greater than $130.
+
+Statement 18: TRUE
+  - 18. There exists at least one hotel in the table with a booking month of 940.
+  - Explanation: There exists at least one hotel with a booking month of 940.
+
+Statement 19: TRUE
+  - 19. For all hotels in Miami, the average nightly rate is greater than $150.
+  - Explanation: For all hotels in Miami, the average nightly rate is greater than $150.
+
+Statement 20: FALSE
+  - 20. Most hotels in the table have a staff count of 26 or less.
+  - Explanation: Some hotels have a staff count greater than 26. Violating rows: [{'hotel_id': 'HT055001', 'staff_count': 45}, {'hotel_id': 'HT055002', 'staff_count': 38}, {'hotel_id': 'HT055003', 'staff_count': 30}, {'hotel_id': 'HT055004', 'staff_count': 34}, {'hotel_id': 'HT055006', 'staff_count': 42}, {'hotel_id': 'HT055007', 'staff_count': 44}, {'hotel_id': 'HT055008', 'staff_count': 40}, {'hotel_id': 'HT055010', 'staff_count': 31}, {'hotel_id': 'HT055011', 'staff_count': 46}, {'hotel_id': 'HT055012', 'staff_count': 29}, {'hotel_id': 'HT055013', 'staff_count': 41}, {'hotel_id': 'HT055014', 'staff_count': 28}, {'hotel_id': 'HT055015', 'staff_count': 29}].

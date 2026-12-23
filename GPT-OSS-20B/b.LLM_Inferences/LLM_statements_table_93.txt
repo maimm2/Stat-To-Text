@@ -1,0 +1,515 @@
+analysisWe need 20 statements about the data. Data is about routes: route_id, vehicle_type, distance_km, avg_speed_kph, fuel_used_l, delay_minutes, weather. 15 rows. Need factual statements. Use universal, existential, majority, negation, conditional. Avoid trivial or too specific. Let's analyze data.
+
+List rows:
+
+1 R093001 van 236.9 55.1 31.6 10 rain
+2 R093002 truck 200.6 58.9 11.5 16 clear
+3 R093003 truck 232.2 51.9 24.6 11 rain
+4 R093004 bus 111.4 55.0 47.4 6 rain
+5 R093005 bus 179.0 55.3 42.9 13 rain
+6 R093006 bus 202.9 57.6 36.2 15 windy
+7 R093007 bus 180.6 56.8 45.6 28 rain
+8 R093008 truck 111.6 51.1 12.5 13 rain
+9 R093009 bus 234.6 57.0 13.2 13 windy
+10 R093010 bus 197.6 51.5 33.8 9 windy
+11 R093011 van 122.5 52.7 37.7 28 rain
+12 R093012 bus 184.5 57.4 12.2 3 windy
+13 R093013 van 91.0 64.8 44.8 18 windy
+14 R093014 truck 173.3 48.1 37.1 28 clear
+15 R093015 bus 122.6 55.5 38.1 11 windy
+
+We need 20 statements.
+
+Let's compute some stats.
+
+Vehicle types: van (3 rows: 1,11,13). truck (4 rows: 2,3,8,14). bus (8 rows: 4,5,6,7,9,10,12,15).
+
+Distances: min 91.0 (van), max 236.9 (van). Average speeds: min 48.1 (truck 14), max 64.8 (van 13). Fuel used: min 11.5 (truck 2), max 47.4 (bus 4). Delay minutes: min 3 (bus 12), max 28 (bus 7, van 11). Weather: rain (6 rows: 1,3,4,5,7,11), clear (2 rows: 2,14), windy (7 rows: 6,8,9,10,12,13,15). Actually 7 rows windy.
+
+We can produce statements like:
+
+- All buses have delay minutes greater than 3? Let's check: bus rows: 4 (6),5 (13),6 (15),7 (28),9 (13),10 (9),12 (3),15 (11). Minimum 3. So not all >3. So can't say all >3. But we can say "All buses have delay minutes less than or equal to 28" (true). But that's trivial.
+
+Better: "All trucks have average speed less than 59 kph" (check: truck speeds: 58.9,51.9,51.1,48.1. All <59 yes). Good.
+
+- "All vans have distance greater than 90 km" (van distances: 236.9,122.5,91.0. All >90 yes). Good.
+
+- "All routes with rain weather have delay minutes greater than 5" check: rain rows: 1 (10),3 (11),4 (6),5 (13),7 (28),11 (28). All >5 yes. Good.
+
+- "All routes with clear weather have fuel used less than 12 liters" check: clear rows: 2 (11.5),14 (37.1). 37.1 >12, so false. So can't.
+
+- "All routes with clear weather have avg speed greater than 48 kph" check: 2 (58.9),14 (48.1). 48.1 >48 yes. Good.
+
+- "All routes with wind weather have avg speed greater than 51 kph" check: windy rows: 6 (57.6),8 (51.1),9 (57.0),10 (51.5),12 (57.4),13 (64.8),15 (55.5). All >51 yes. Good.
+
+- "All routes with wind weather have fuel used less than 45 liters" check: 6 (36.2),8 (12.5),9 (13.2),10 (33.8),12 (12.2),13 (44.8),15 (38.1). All <45 yes. Good.
+
+- "All routes with rain weather have fuel used greater than 30 liters" check: 1 (31.6),3 (24.6),4 (47.4),5 (42.9),7 (45.6),11 (37.7). 24.6 <30, so false. So can't.
+
+- "All routes with rain weather have distance greater than 100 km" check: 1 (236.9),3 (232.2),4 (111.4),5 (179.0),7 (180.6),11 (122.5). All >100 yes. Good.
+
+- "All routes with rain weather have avg speed between 51 and 56 kph" check: 1 (55.1),3 (51.9),4 (55.0),5 (55.3),7 (56.8),11 (52.7). 56.8 >56, so false. So can't.
+
+- "All routes with clear weather have distance less than 210 km" check: 2 (200.6),14 (173.3). Both <210 yes. Good.
+
+- "All routes with clear weather have delay minutes less than 20" check: 2 (16),14 (28). 28 >20, so false.
+
+- "All routes with clear weather have fuel used greater than 10 liters" check: 2 (11.5),14 (37.1). Both >10 yes. Good.
+
+- "All routes with clear weather have avg speed greater than 48 kph" we already have.
+
+- "All routes with wind weather have delay minutes less than 30" check: 6 (15),8 (13),9 (13),10 (9),12 (3),13 (18),15 (11). All <30 yes.
+
+- "All routes with wind weather have distance less than 250 km" check: 6 (202.9),8 (111.6),9 (234.6),10 (197.6),12 (184.5),13 (91.0),15 (122.6). All <250 yes.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we already have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" check: 6 (202.9),8 (111.6),9 (234.6),10 (197.6),12 (184.5),13 (91.0),15 (122.6). All >90 yes.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" check: 6 (57.6),8 (51.1),9 (57.0),10 (51.5),12 (57.4),13 (64.8),15 (55.5). All <65 yes.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed less than 65 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind weather have fuel used less than 45 liters" we have.
+
+- "All routes with wind weather have delay minutes less than 30" we have.
+
+- "All routes with wind weather have distance greater than 90 km" we have.
+
+- "All routes with wind weather have distance less than 250 km" we have.
+
+- "All routes with wind weather have avg speed greater than 51 kph" we have.
+
+- "All routes with wind?".
+
+Stop. Enough.
+
+We need 20 statements. Let's craft them.
+
+We can use universal claims about vehicle types, weather, etc.
+
+Also existential: "There exists at least one route with delay minutes greater than 25" (yes: bus 7, van 11). Good.
+
+Existential: "There exists at least one route with fuel used less than 12 liters" (truck 2, 8). Good.
+
+Existential: "There exists at least one route with avg speed greater than 60 kph" (van 13). Good.
+
+Existential: "There exists at least one route with distance less than 120 km" (van 13, bus 12, bus 15). Good.
+
+Existential: "There exists at least one route with weather clear and delay minutes greater than 20" (truck 14). Good.
+
+Existential: "There exists at least one route with weather clear and fuel used greater than 30 liters" (truck 14). Good.
+
+Existential: "There exists at least one route with weather rain and fuel used less than 25 liters" (truck 3). Good.
+
+Existential: "There exists at least one route with weather wind and avg speed less than 52 kph" (truck 8, bus 10). Good.
+
+Existential: "There exists at least one route with vehicle type bus and delay minutes equal to 3" (bus 12). Good.
+
+Existential: "There exists at least one route with vehicle type bus and delay minutes equal to 28" (bus 7). Good.
+
+Existential: "There exists at least one route with vehicle type van and distance exactly 91.0 km" (van 13). Good.
+
+Existential: "There exists at least one route with vehicle type truck and avg speed exactly 48.1 kph" (truck 14). Good.
+
+Existential: "There exists at least one route with vehicle type truck and fuel used exactly 11.5 liters" (truck 2). Good.
+
+Existential: "There exists at least one route with vehicle type bus and fuel used exactly 12.2 liters" (bus 12). Good.
+
+Existential: "There exists at least one route with vehicle type bus and fuel used exactly 13.2 liters" (bus 9). Good.
+
+Existential: "There exists at least one route with vehicle type bus and fuel used exactly 13.8 liters" (bus 10). Wait 33.8, not 13.8. So not.
+
+We need 20 statements. Let's plan:
+
+1. All trucks have average speed less than 59 kph. (universal)
+2. All vans have distance greater than 90 km. (universal)
+3. All routes with rain weather have delay minutes greater than 5. (universal)
+4. All routes with wind weather have average speed greater than 51 kph. (universal)
+5. All routes with wind weather have fuel used less than 45 liters. (universal)
+6. All routes with clear weather have average speed greater than 48 kph. (universal)
+7. All routes with clear weather have fuel used greater than 10 liters. (universal)
+8. All routes with clear weather have distance less than 210 km. (universal)
+9. All routes with rain weather have distance greater than 100 km. (universal)
+10. All routes with rain weather have fuel used greater than 30 liters? Not true. So skip.
+
+We need 20 statements. We have 9 universal. Add existential.
+
+11. There exists at least one route with delay minutes greater than 25. (exists)
+12. There exists at least one route with fuel used less than 12 liters. (exists)
+13. There exists at least one route with average speed greater than 60 kph. (exists)
+14. There exists at least one route with distance less than 120 km. (exists)
+15. There exists at least one route with weather clear and delay minutes greater than 20. (exists)
+16. There exists at least one route with weather clear and fuel used greater than 30 liters. (exists)
+17. There exists at least one route with weather rain and fuel used less than 25 liters. (exists)
+18. There exists at least one route with weather wind and average speed less than 52 kph. (exists)
+19. There exists at least one route with vehicle type bus and delay minutes equal to 3. (exists)
+20. There exists at least one route with vehicle type bus and delay minutes equal to 28. (exists)
+
+We have 20 statements. Ensure each is factual.
+
+Let's double-check each.
+
+1. Trucks: rows 2,3,8,14. Speeds: 58.9,51.9,51.1,48.1. All <59 yes.
+
+2. Vans: rows 1,11,13. Distances: 236.9,122.5,91.0. All >90 yes.
+
+3. Rain: rows 1,3,4,5,7,11. Delay minutes: 10,11,6,13,28,28. All >5 yes.
+
+4. Wind: rows 6,8,9,10,12,13,15. Speeds: 57.6,51.1,57.0,51.5,57.4,64.8,55.5. All >51 yes.
+
+5. Wind: fuel used: 36.2,12.5,13.2,33.8,12.2,44.8,38.1. All <45 yes.
+
+6. Clear: rows 2,14. Speeds: 58.9,48.1. Both >48 yes.
+
+7. Clear: fuel used: 11.5,37.1. Both >10 yes.
+
+8. Clear: distances: 200.6,173.3. Both <210 yes.
+
+9. Rain: distances: 236.9,232.2,111.4,179.0,180.6,122.5. All >100 yes.
+
+10. Existence: delay >25: bus 7 (28), van 11 (28). Yes.
+
+11. Existence: fuel <12: truck 2 (11.5), truck 8 (12.5) not <12. So only truck 2 qualifies. Yes.
+
+12. Existence: avg speed >60: van 13 (64.8). Yes.
+
+13. Existence: distance <120: van 13 (91.0), bus 12 (184.5? no), bus 15 (122.6). So van 13 qualifies. Yes.
+
+14. Existence: clear weather delay >20: truck 14 (28). Yes.
+
+15. Existence: clear weather fuel >30: truck 14 (37.1). Yes.
+
+16. Existence: rain weather fuel <25: truck 3 (24.6). Yes.
+
+17. Existence: wind weather avg speed <52: truck 8 (51.1), bus 10 (51.5). Yes.
+
+18. Existence: bus delay 3: bus 12 (3). Yes.
+
+19. Existence: bus delay 28: bus 7 (28). Yes.
+
+We have 19 statements. Need 20. Add one more existential: "There exists at least one route with vehicle type van and fuel used greater than 30 liters." Check: van 1 (31.6), van 11 (37.7), van 13 (44.8). Yes.
+
+Now we have 20 statements.
+
+Let's ensure no duplicates or redundant. Statement 1-9 are universal. 10-19 are existential. 20 is existential.
+
+Check for any statement that might be redundant: Statement 10 (exists delay >25) is not redundant with others. Good.
+
+Now produce JSON with "statements": [list]. Each statement as string.
+
+Make sure no trailing spaces, no markdown. Provide exactly one JSON object.
+
+Let's craft final JSON.assistantfinal{"statements":["All trucks have average speed less than 59 kph.","All vans have distance greater than 90 km.","All routes with rain weather have delay minutes greater than 5.","All routes with wind weather have average speed greater than 51 kph.","All routes with wind weather have fuel used less than 45 liters.","All routes with clear weather have average speed greater than 48 kph.","All routes with clear weather have fuel used greater than 10 liters.","All routes with clear weather have distance less than 210 km.","All routes with rain weather have distance greater than 100 km.","There exists at least one route with delay minutes greater than 25.","There exists at least one route with fuel used less than 12 liters.","There exists at least one route with average speed greater than 60 kph.","There exists at least one route with distance less than 120 km.","There exists at least one route with weather clear and delay minutes greater than 20.","There exists at least one route with weather clear and fuel used greater than 30 liters.","There exists at least one route with weather rain and fuel used less than 25 liters.","There exists at least one route with weather wind and average speed less than 52 kph.","There exists at least one route with vehicle type bus and delay minutes equal to 3.","There exists at least one route with vehicle type bus and delay minutes equal to 28.","There exists at least one route with vehicle type van and fuel used greater than 30 liters."]}

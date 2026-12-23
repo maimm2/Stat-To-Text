@@ -1,0 +1,20 @@
+1. All hotels in the table have an occupancy rate between 65.0 and 86.6 percent.
+2. There exists at least one hotel in the table with an average nightly rate greater than $200.
+3. For all hotels with a star level of 4, their average nightly rate is greater than $120.
+4. If a hotel is in Denver, then its occupancy rate is greater than 70 percent.
+5. Most hotels in the table have a cancellation rate between 10 and 15 percent.
+6. No hotel in the table has a staff count greater than 45 and an occupancy rate less than 70 percent.
+7. All hotels with a star level of 3 have an average nightly rate less than $220.
+8. There exists at least one hotel in the table with a bookings month greater than 900.
+9. For all hotels in Portland, their occupancy rate is greater than 74 percent.
+10. If a hotel has a star level of 5, then its average nightly rate is greater than $190.
+11. Most hotels in the table have a staff count between 20 and 40.
+12. No hotel in the table has an occupancy rate greater than 80 percent and a cancellation rate less than 9 percent.
+13. All hotels with an average nightly rate greater than $180 have a star level of 3 or 4.
+14. There exists at least one hotel in the table with a staff count less than 25 and an occupancy rate greater than 85 percent.
+15. For all hotels in Austin, their average nightly rate is greater than $160.
+16. If a hotel has a bookings month greater than 850, then its occupancy rate is greater than 70 percent.
+17. Most hotels in the table have an average nightly rate between $100 and $200.
+18. No hotel in the table has a star level of 5 and an occupancy rate less than 80 percent.
+19. All hotels with a cancellation rate less than 10 percent have a star level of 4 or 5.
+20. There exists at least one hotel in the table with an occupancy rate greater than 85 percent and a staff count less than 30.

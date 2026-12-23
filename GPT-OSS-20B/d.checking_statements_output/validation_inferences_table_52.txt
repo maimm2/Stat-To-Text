@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All stores in the south have monthly_sales_k greater than 80.
+  - Explanation: All 5 south stores have monthly_sales_k > 80.
+
+Statement 2: TRUE
+  - 2. All stores in the east have customer_satisfaction of at least 3.6.
+  - Explanation: All 4 east stores have customer_satisfaction >= 3.6.
+
+Statement 3: TRUE
+  - 3. All stores with staff_count of 26 have monthly_sales_k above 120.
+  - Explanation: All 2 stores with staff_count 26 have monthly_sales_k > 120.
+
+Statement 4: TRUE
+  - 4. All stores with monthly_sales_k above 150 have transactions above 1500.
+  - Explanation: All 4 stores with monthly_sales_k > 150 have transactions > 1500.
+
+Statement 5: TRUE
+  - 5. All stores in the west have avg_basket_size between 58 and 65.
+  - Explanation: All 3 west stores have avg_basket_size between 58 and 65.
+
+Statement 6: TRUE
+  - 6. All stores in the north have staff_count of at least 16.
+  - Explanation: All 3 north stores have staff_count >= 16.
+
+Statement 7: TRUE
+  - 7. All stores with staff_count less than 12 have customer_satisfaction of at least 4.0.
+  - Explanation: All 2 stores with staff_count < 12 have customer_satisfaction >= 4.0.
+
+Statement 8: TRUE
+  - 8. All stores with monthly_sales_k above 170 have staff_count less than 20.
+  - Explanation: All 1 stores with monthly_sales_k > 170 have staff_count < 20.
+
+Statement 9: TRUE
+  - 9. All stores with monthly_sales_k above 170 have customer_satisfaction of 4.0 or higher.
+  - Explanation: All 1 stores with monthly_sales_k > 170 have customer_satisfaction >= 4.0.
+
+Statement 10: TRUE
+  - 10. All stores with monthly_sales_k above 170 have transactions above 2500.
+  - Explanation: All 1 stores with monthly_sales_k > 170 have transactions > 2500.
+
+Statement 11: TRUE
+  - 11. All stores have transactions above 1500.
+  - Explanation: All 15 stores have transactions > 1500.
+
+Statement 12: TRUE
+  - 12. Most stores have staff_count of 20 or fewer.
+  - Explanation: 66.7% of stores have staff_count <= 20.
+
+Statement 13: TRUE
+  - 13. Most stores have avg_basket_size between 55 and 65.
+  - Explanation: 66.7% of stores have avg_basket_size between 55 and 65.
+
+Statement 14: TRUE
+  - 14. Most stores have monthly_sales_k above 100.
+  - Explanation: 80.0% of stores have monthly_sales_k > 100.
+
+Statement 15: TRUE
+  - 15. There exists at least one store with customer_satisfaction of 4.7.
+  - Explanation: At least one store has customer_satisfaction 4.7.
+
+Statement 16: TRUE
+  - 16. There exists at least one store with staff_count of 25.
+  - Explanation: At least one store has staff_count 25.
+
+Statement 17: TRUE
+  - 17. There exists at least one store with avg_basket_size below 55.
+  - Explanation: At least one store has avg_basket_size < 55.
+
+Statement 18: TRUE
+  - 18. No store has monthly_sales_k below 70.
+  - Explanation: All stores have monthly_sales_k >= 70.
+
+Statement 19: TRUE
+  - 19. If a store has staff_count of 11, then its customer_satisfaction is at least 4.0.
+  - Explanation: All 2 stores with staff_count 11 have customer_satisfaction >= 4.0.
+
+Statement 20: TRUE
+  - 20. If a store has staff_count greater than 20, then its monthly_sales_k is above 90.
+  - Explanation: All 5 stores with staff_count > 20 have monthly_sales_k > 90.

@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All farms with wheat as the crop type have an acreage of less than 150 acres.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 2: TRUE
+  - 2. There exists at least one farm with rice as the crop type that has an irrigation hours per week of more than 19 hours.
+  - Explanation: Found 2 rows that satisfy the condition. Rows: [{'crop_type': 'rice', 'irrigation_hours_week': 19.7}, {'crop_type': 'rice', 'irrigation_hours_week': 20.4}].
+
+Statement 3: FALSE
+  - 3. Most farms with organic soil quality have a fertilizer usage of more than 900 kg.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 4: TRUE
+  - 4. If a farm has a soil quality index of more than 80, then it has a yield of more than 300 tons.
+  - Explanation: No violations found. Checked 3 applicable rows.
+
+Statement 5: FALSE
+  - 5. No farm with wheat as the crop type has an irrigation hours per week of more than 17 hours.
+  - Explanation: Found 1 violating rows. Violating rows: [{'crop_type': 'wheat', 'irrigation_hours_week': 17.3}].
+
+Statement 6: TRUE
+  - 6. All farms with soybean as the crop type have an acreage of more than 90 acres.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 7: TRUE
+  - 7. There exists at least one farm with rice as the crop type that has a yield of less than 300 tons.
+  - Explanation: Found 1 rows that satisfy the condition. Rows: [{'crop_type': 'rice', 'yield_tons': 256.9}].
+
+Statement 8: TRUE
+  - 8. Most farms with non-organic soil quality have a fertilizer usage of less than 1000 kg.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 9: FALSE
+  - 9. If a farm has an acreage of more than 120 acres, then it has a yield of more than 300 tons.
+  - Explanation: Found 2 violating rows. Violating rows: [{'acreage': 143, 'yield_tons': 253.9}, {'acreage': 122, 'yield_tons': 256.9}].
+
+Statement 10: FALSE
+  - 10. All farms with a soil quality index of more than 75 have a fertilizer usage of more than 700 kg.
+  - Explanation: Found 2 violating rows. Violating rows: [{'soil_quality_index': 80.4, 'fertilizer_kg': 613}, {'soil_quality_index': 78.1, 'fertilizer_kg': 682}].
+
+Statement 11: TRUE
+  - 11. There exists at least one farm with wheat as the crop type that has a yield of more than 400 tons.
+  - Explanation: Found 1 rows that satisfy the condition. Rows: [{'crop_type': 'wheat', 'yield_tons': 459.1}].
+
+Statement 12: TRUE
+  - 12. No farm with soybean as the crop type has an irrigation hours per week of more than 19 hours.
+  - Explanation: No violations found. Checked 2 applicable rows.
+
+Statement 13: FALSE
+  - 13. Most farms with organic soil quality have a yield of more than 300 tons.
+  - Explanation: Found 0 violating rows. Violating rows: [].
+
+Statement 14: TRUE
+  - 14. If a farm has a fertilizer usage of more than 1000 kg, then it has a yield of more than 300 tons.
+  - Explanation: No violations found. Checked 1 applicable rows.
+
+Statement 15: TRUE
+  - 15. All farms with a soil quality index of less than 75 have an acreage of less than 100 acres.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 16: TRUE
+  - 16. There exists at least one farm with rice as the crop type that has a fertilizer usage of less than 700 kg.
+  - Explanation: Found 1 rows that satisfy the condition. Rows: [{'crop_type': 'rice', 'fertilizer_kg': 613}].
+
+Statement 17: TRUE
+  - 17. Most farms with non-organic soil quality have an acreage of less than 120 acres.
+  - Explanation: No violations found. Checked 15 applicable rows.
+
+Statement 18: TRUE
+  - 18. If a farm has an irrigation hours per week of more than 15 hours, then it has a yield of more than 250 tons.
+  - Explanation: No violations found. Checked 8 applicable rows.
+
+Statement 19: TRUE
+  - 19. All farms with wheat as the crop type have a soil quality index of more than 74.
+  - Explanation: No violations found. Checked 5 applicable rows.
+
+Statement 20: TRUE
+  - 20. There exists at least one farm with soybean as the crop type that has a soil quality index of more than 75.
+  - Explanation: Found 1 rows that satisfy the condition. Rows: [{'crop_type': 'soybean', 'soil_quality_index': 75.3}].

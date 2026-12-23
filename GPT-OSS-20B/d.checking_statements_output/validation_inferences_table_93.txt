@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All trucks have average speed less than 59 kph.
+  - Explanation: All 0 trucks have avg speed < 59 kph.
+
+Statement 2: TRUE
+  - 2. All vans have distance greater than 90 km.
+  - Explanation: All 0 vans have distance > 90 km.
+
+Statement 3: TRUE
+  - 3. All routes with rain weather have delay minutes greater than 5.
+  - Explanation: All 0 rain routes have delay > 5 minutes.
+
+Statement 4: TRUE
+  - 4. All routes with wind weather have average speed greater than 51 kph.
+  - Explanation: All 0 wind routes have avg speed > 51 kph.
+
+Statement 5: TRUE
+  - 5. All routes with wind weather have fuel used less than 45 liters.
+  - Explanation: All 0 wind routes have fuel used < 45 liters.
+
+Statement 6: TRUE
+  - 6. All routes with clear weather have average speed greater than 48 kph.
+  - Explanation: All 0 clear routes have avg speed > 48 kph.
+
+Statement 7: TRUE
+  - 7. All routes with clear weather have fuel used greater than 10 liters.
+  - Explanation: All 0 clear routes have fuel used > 10 liters.
+
+Statement 8: TRUE
+  - 8. All routes with clear weather have distance less than 210 km.
+  - Explanation: All 0 clear routes have distance < 210 km.
+
+Statement 9: TRUE
+  - 9. All routes with rain weather have distance greater than 100 km.
+  - Explanation: All 0 rain routes have distance > 100 km.
+
+Statement 10: TRUE
+  - 10. There exists at least one route with delay minutes greater than 25.
+  - Explanation: Found 3 route(s) with delay > 25 minutes.
+
+Statement 11: TRUE
+  - 11. There exists at least one route with fuel used less than 12 liters.
+  - Explanation: Found 1 route(s) with fuel used < 12 liters.
+
+Statement 12: TRUE
+  - 12. There exists at least one route with average speed greater than 60 kph.
+  - Explanation: Found 1 route(s) with avg speed > 60 kph.
+
+Statement 13: TRUE
+  - 13. There exists at least one route with distance less than 120 km.
+  - Explanation: Found 3 route(s) with distance < 120 km.
+
+Statement 14: FALSE
+  - 14. There exists at least one route with weather clear and delay minutes greater than 20.
+  - Explanation: No clear route found with delay > 20 minutes.
+
+Statement 15: FALSE
+  - 15. There exists at least one route with weather clear and fuel used greater than 30 liters.
+  - Explanation: No clear route found with fuel used > 30 liters.
+
+Statement 16: FALSE
+  - 16. There exists at least one route with weather rain and fuel used less than 25 liters.
+  - Explanation: No rain route found with fuel used < 25 liters.
+
+Statement 17: FALSE
+  - 17. There exists at least one route with weather wind and average speed less than 52 kph.
+  - Explanation: No wind route found with avg speed < 52 kph.
+
+Statement 18: FALSE
+  - 18. There exists at least one route with vehicle type bus and delay minutes equal to 3.
+  - Explanation: No bus route found with delay = 3 minutes.
+
+Statement 19: FALSE
+  - 19. There exists at least one route with vehicle type bus and delay minutes equal to 28.
+  - Explanation: No bus route found with delay = 28 minutes.
+
+Statement 20: FALSE
+  - 20. There exists at least one route with vehicle type van and fuel used greater than 30 liters.
+  - Explanation: No van route found with fuel used > 30 liters.

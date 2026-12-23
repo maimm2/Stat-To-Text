@@ -1,0 +1,80 @@
+
+Statement 1: TRUE
+  - 1. All engineering employees have a performance rating of at least 3.7.
+  - Explanation: All 6 engineering employees meet the rating threshold.
+
+Statement 2: TRUE
+  - 2. All operations employees have a monthly salary of at least 6.9 k.
+  - Explanation: All 2 operations employees earn ≥6.9k.
+
+Statement 3: TRUE
+  - 3. There exists at least one finance employee with more than 12 remote days per month.
+  - Explanation: 2 finance employee(s) have >12 remote days.
+
+Statement 4: TRUE
+  - 4. Most employees (11 out of 15) have a performance rating of 4.0 or higher.
+  - Explanation: Exactly 11 of 15 employees have rating ≥4.0.
+
+Statement 5: TRUE
+  - 5. Every employee with more than 5 active projects earns a monthly salary of at least 5.3 k.
+  - Explanation: All 3 employees with >5 projects earn ≥5.3k.
+
+Statement 6: TRUE
+  - 6. No employee with less than 3 years of experience has a performance rating below 4.0.
+  - Explanation: All 5 employees with <3 years have rating ≥4.0.
+
+Statement 7: TRUE
+  - 7. The highest monthly salary (10.5 k) belongs to an operations employee who is handling 6 projects.
+  - Explanation: Highest salary is 10.5k, held by 1 operations employee(s) with 6 projects.
+
+Statement 8: TRUE
+  - 8. The lowest performance rating (3.7) is shared by one engineering employee and one operations employee.
+  - Explanation: Rating 3.7 appears exactly twice: one engineering and one operations employee.
+
+Statement 9: TRUE
+  - 9. All finance employees have a performance rating of at least 4.0.
+  - Explanation: All 3 finance employees meet the rating threshold.
+
+Statement 10: TRUE
+  - 10. There exists at least one marketing employee with more than 10 remote days per month.
+  - Explanation: 1 marketing employee(s) have >10 remote days.
+
+Statement 11: TRUE
+  - 11. HR employees have the lowest average monthly salary among all departments.
+  - Explanation: HR average salary 5.35k is uniquely the lowest.
+
+Statement 12: TRUE
+  - 12. The maximum number of remote days (13) is observed among finance employees.
+  - Explanation: Maximum remote days 13 observed only in finance (2 employee(s)).
+
+Statement 13: TRUE
+  - 13. Employees with exactly 2 active projects have performance ratings ranging from 3.8 to 4.3.
+  - Explanation: 2 employees have ratings between 3.8 and 4.3 (min 3.8, max 4.3).
+
+Statement 14: TRUE
+  - 14. No engineering employee works more than 12 remote days in a month.
+  - Explanation: All 6 engineering employees have ≤12 remote days.
+
+Statement 15: TRUE
+  - 15. The average years of experience for operations employees exceeds 9 years.
+  - Explanation: Operations average experience is 9.35 years (>9).
+
+Statement 16: TRUE
+  - 16. All employees earning above 9 k per month have a performance rating of at least 4.0.
+  - Explanation: All 2 employees earning >9k have rating ≥4.0.
+
+Statement 17: TRUE
+  - 17. There exists at least one marketing employee with more than 12 years of experience.
+  - Explanation: 1 marketing employee(s) have >12 years of experience.
+
+Statement 18: TRUE
+  - 18. Finance and operations departments share the highest average number of active projects (5.0).
+  - Explanation: Both finance and operations have the highest average projects (5.0).
+
+Statement 19: TRUE
+  - 19. The employee with the shortest tenure (1.5 years) works in HR and has a performance rating of 4.4.
+  - Explanation: Shortest tenure is 1.5 years, employee(s) in HR with rating 4.4.
+
+Statement 20: TRUE
+  - 20. All employees with 13 remote days have a performance rating of either 4.8 or 4.0.
+  - Explanation: All 2 employees with 13 remote days have allowed ratings.
